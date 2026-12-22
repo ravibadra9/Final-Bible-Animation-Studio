@@ -1,0 +1,41 @@
+# Secrets & Machine-Local Config (NEVER commit API keys or machine paths)
+.env
+render_tool_settings.json
+
+# Virtual Environments & Node Dependencies (reinstalled per PC via SETUP_NEW_PC.bat)
+.venv/
+.venv-demucs/
+engine/node_modules/
+engine/dist/
+engine/build/
+engine/.remotion/
+__pycache__/
+*.pyc
+*.pyo
+
+# Generated Heavy Outputs & Temp Files (rebuilt locally in ~20s via rebuild_showcase.py; >100MB breaks GitHub)
+projects/*/build/
+projects/*/out/
+projects/*/voice/chunks/
+projects/*/assets/inbox/
+projects/*/_old_standins/
+*.mp4
+*.mkv
+*.webm
+*.mov
+*.tmp
+*.bak
+*.log
+
+# Raw large reference media already summarized into reference/ contact sheets
+reference/**/*.mp4
+reference/**/*.wav
+reference/**/*.npz
+data/vg/frames/
+
+# Only paid voice / sound parts are kept from the cache (never pay twice)
+cache/*
+!cache/paid/
+projects/*/voice/voice.wav
+projects/*/brain/review/
+.claude/settings.local.json

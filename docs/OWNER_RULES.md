@@ -1,0 +1,26 @@
+# What the owner wants (collected 2 to 23 December 2026)
+
+**Story and picture**
+- A visual outline first, with the reason for every picture. Not decoration, not "the same flow" in every video.
+- The first 3 minutes must be so strong that people subscribe. Three open questions in the first 3 minutes.
+- Understand the sentence, not its words ("this cup" = suffering, never a clay cup).
+- Many meaningful objects that relate to each other. No stickers. No single object alone for 20–30 seconds.
+- Never more than about 15 seconds on one painting without a real change.
+- Verses always complete, never cut with "…". Quotes checked against the Bible text.
+- No two videos open the same way. About one viewer question every 2 minutes, never in the first 30 seconds, never crammed.
+
+**Clean frame**
+- Nothing outside the frame. No overlaps. No text on faces. People look at the thing they talk about.
+- Default: hero left, text right, but change it. Top text at y 0.21 or lower. The hero is on screen from the first frame of a shot.
+- Titles in Lilita One, quiet text in Baloo 2. Cross-out = bold red X.
+- Logo: top right only, 16 % wide, 65 % visible.
+
+**Sound**
+- Voice: David, ElevenLabsOfficial, natural pauses. Loud and clear.
+- One soft warm music bed, far under the voice. Every sound has a meaning. No repeated "bomb" on cuts. Deep boom at most 3 times.
+- The owner's last chosen mix is saved in `app_settings.json`.
+
+**Never again:** shofar logo · echo trails · black blob silhouettes · rows of objects with label boxes · generic pops · childish cartoon people ·
+rendering without asking.
+
+**Working style:** simple English, short · show cost, wait for yes · find your own mistakes first.

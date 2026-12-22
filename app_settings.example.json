@@ -1,0 +1,45 @@
+{
+ "tts_service": "elevenlabsofficial",
+ "eo_engine": "elpro",
+ "eo_speed": 1.0,
+ "eo_narrator": {
+  "voice_id": "EL:gSaBu1pZi4Eb56QGbOoS",
+  "name": "David - Engaging, Professional & Clear"
+ },
+ "eo_verse": {
+  "voice_id": "EL:gSaBu1pZi4Eb56QGbOoS",
+  "name": "David - Engaging, Professional & Clear"
+ },
+ "narrator": {
+  "voice_id": "elevenlabs_gSaBu1pZi4Eb56QGbOoS",
+  "name": "David - Engaging, Professional & Clear"
+ },
+ "verse": {
+  "voice_id": "elevenlabs_gSaBu1pZi4Eb56QGbOoS",
+  "name": "David - Engaging, Professional & Clear"
+ },
+ "verse_separate": false,
+ "model": "eleven_multilingual_v2",
+ "speed": 1.0,
+ "provider": "elevenlabs",
+ "sfx_level": "less",
+ "pause_target": 0.45,
+ "pause_keep_short": 0.3,
+ "pause_max": 0.9,
+ "mix_lufs": -13.0,
+ "mix_lra": 3.0,
+ "mix_peak": -1.5,
+ "music_under_db": 20.0,
+ "duck_db": 4.0,
+ "logo_file": "library\\logo.png",
+ "logo_corner": "top_right",
+ "logo_width_pct": 16.0,
+ "logo_opacity_pct": 65.0,
+ "logo_margin_pct": 1.5,
+ "last_project": "",
+ "audio_logo": false,
+ "logo_x": 0.825,
+ "logo_y": 0.0266,
+ "logo_locked": true,
+ "sfx_boost_db": -8
+}

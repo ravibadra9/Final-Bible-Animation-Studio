@@ -1,0 +1,36 @@
+# Final Bible Animation Studio: read this first
+
+YouTube channel **"Why In The Bible"**. A topic goes in, a finished animated video comes out.
+
+**The owner** is a beginner and writes Hinglish. Reply in simple English, short steps, short messages. Token cost matters: small reads,
+small outputs.
+
+## Start of every chat
+1. `git pull`. 2. Read `HANDOFF.md` ("Status now"). 3. If `.venv` or `engine/node_modules` is missing, follow `NEW_PC.md`.
+
+## The owner gives a topic (or a script): start at once
+Follow **`docs/MAKE_A_VIDEO.md`** step by step. Do not ask how to begin. Your first result is the **visual blueprint** (rooprekha).
+No topic given? Suggest 3 from `docs/TOPICS.md`.
+
+## Never without a clear yes from the owner
+- anything paid (voice, new music, new sounds): show the exact cost first · any render · deleting files
+- Never type, print, save or commit an API key. Only the owner enters keys.
+
+## Always
+- Every picture has a WHY. The blueprint comes before any device, shot card or image prompt.
+- Our own art and people only (`docs/CAST.md`). Never copy names, designs, logo or music from another channel. God never has a face.
+- Check your own work and tell the owner the faults before they find them.
+- New wish or complaint from the owner → one line in `docs/LESSONS.md` the same day.
+
+## End of every work session
+Update `HANDOFF.md`, run `.venv\Scripts\python -I scripts\make_handoff_pdf.py`, commit, `git push`. One PC at a time.
+
+## Files
+| File | What |
+|---|---|
+| `docs/MAKE_A_VIDEO.md` | the only pipeline |
+| `docs/STUDY_AND_BLUEPRINT.md` | why and how great videos work + the blueprint form |
+| `docs/OWNER_RULES.md` · `docs/LESSONS.md` | what the owner likes, dislikes, and past mistakes |
+| `docs/CAST.md` · `docs/IMAGE_STYLE.md` | our people · how to write image prompts |
+| `docs/SHOT_CARD_FORMAT.md` · `docs/DEVICE_MENU.md` · `docs/PLAN_FORMAT.md` | how the engine draws |
+| `docs/MEANING_PASS.md` · `docs/VOICE_RULES.md` · `docs/TOPICS.md` | sentence meaning · voice · topic list |
