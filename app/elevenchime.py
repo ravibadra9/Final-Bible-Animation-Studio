@@ -91,8 +91,9 @@ class ElevenChime:
             d = self._call("POST", "/api/check-tts-job", tries=4, json={"log_id": int(task_id)})
             if on_progress:
                 on_progress(d.get("status"), None)
-            if d.get("status") == "ready" and d.get("audio_url"):
-                return {"status": "done", "output_uri": d["audio_url"], "task_id": task_id, "credit_cost": d.get("cost")}
+            link = d.get("audio_url") or d.get("url")  # the live service says "url", its manual says "audio_url"
+            if d.get("status") == "ready" and link:
+                return {"status": "done", "output_uri": link, "task_id": task_id, "credit_cost": d.get("cost")}
             if d.get("status") == "failed":
                 raise ECError("the voice could not be made for this text")
             self._sleep(poll)

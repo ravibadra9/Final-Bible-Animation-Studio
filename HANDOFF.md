@@ -16,7 +16,8 @@
   `opening.py` (scenes) -> `engine/src/flat` (new scene player for this style) -> `build/OPENING_TEST_1080p.mp4`. WAITS for the owner's verdict.
 - Images: `make_images.py` (ElevenChime, 0 credits) -> `new/` -> `prep.py` (cuts them out). 44 made; redo `ch-foe-small-01` (shows two figures).
 - NEXT: Acts 1 to 9 as scenes like `opening.py`; more movement (measured 2.6, target 5): walking, arm moves, more layers. Calendar with 7 doors still to draw.
-- VOICE: David is NOT in ElevenChime's 28 voices; his id is untested (about 60 credits, ask first). Full voice about 9,400 credits.
+- VOICE: David WORKS on ElevenChime (test 2026-12-23, `voice/test_david.wav`, model eleven_multilingual_v2, pitch 137 vs 139 in the pork video). A job can take 2+ minutes.
+  Full voice = 9,361 characters = 9,361 credits: waits for the owner's yes.
 - Voice service is now ElevenChime (`app/elevenchime.py`, also makes images). Key window: `scripts/save_ec_key.py`. ElevenLabsOfficial fell back to a Free plan.
 - **Next:** the owner gives a topic. A test blueprint exists: `docs/blueprints/why-did-god-strike-uzzah.md`.
 
