@@ -1,0 +1,13 @@
+id,kind,batch,reused,prompt
+bg-golgotha-dusk-01,bg,1,yes,(reused image: library/master_bgs/bg-golgotha-dusk-01.jpg)
+ch-jesus-cross-01,ch,1,yes,(reused image: library/master_cutouts/ch-jesus-cross-01.png)
+ch-mourners-crowd-01,ch,1,yes,(reused image: library/master_cutouts/ch-mourners-crowd-01.png)
+ch-soldiers-dice-01,ch,1,yes,(reused image: library/master_cutouts/ch-soldiers-dice-01.png)
+pr-hammer-nails-01,pr,1,yes,(reused image: library/master_cutouts/pr-hammer-nails-01.png)
+bg-temple-court-01,bg,1,yes,(reused image: library/master_bgs/bg-temple-court-01.jpg)
+ch-king-throne-01,ch,1,yes,(reused image: library/master_cutouts/ch-king-throne-01.png)
+pr-open-scroll-01,pr,1,yes,(reused image: library/master_cutouts/pr-open-scroll-01.png)
+pr-papyrus-01,pr,1,yes,(reused image: library/master_cutouts/pr-papyrus-01.png)
+pr-greek-scroll-01,pr,1,yes,(reused image: library/master_cutouts/pr-greek-scroll-01.png)
+bg-heaven-sky-01,bg,1,yes,(reused image: library/master_bgs/bg-heaven-sky-01.jpg)
+pr-roman-cross-01,pr,1,yes,(reused image: library/master_cutouts/pr-roman-cross-01.png)

@@ -8,6 +8,7 @@
 - Tested here: the pork video's cards compile, layout 0 errors, voice cost shows without paying.
 - WAITS FOR THE OWNER: the checker still wants 4 NEW images per minute and 2 objects in half of the shots. A video that returns to its
   pictures on purpose needs fewer. Relax these two as well? (`MIN_NEW_PER_MIN`, `MIN_RICH_SHOT_SHARE` in `app/pro_gate.py`)
+- First demo made (34 s, 1080p, no voice): `projects/demo-30s-forsaken`. Voice would cost 411 credits: waits for the owner's yes and verdict.
 - **Next:** the owner gives a topic. A test blueprint exists: `docs/blueprints/why-did-god-strike-uzzah.md`.
 
 ## Videos made before this studio (do not repeat their opening or main picture)

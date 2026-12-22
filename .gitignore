@@ -39,3 +39,6 @@ cache/*
 projects/*/voice/voice.wav
 projects/*/brain/review/
 .claude/settings.local.json
+
+# Demo copies of library art (the compiler makes them again)
+projects/demo-*/assets/

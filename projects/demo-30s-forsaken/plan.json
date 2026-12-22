@@ -1,0 +1,1271 @@
+{
+ "meta": {
+  "title": "Why Did Jesus Cry \"Why Have You Forsaken Me?\"",
+  "fps": 30,
+  "resolution": [
+   1920,
+   1080
+  ],
+  "format": "brain",
+  "opening": "quote_open",
+  "brain": true,
+  "meaning_pass": {
+   "entries": 0,
+   "sentences": 11,
+   "problems": [
+    "s001 has no meaning entry",
+    "s002 has no meaning entry",
+    "s003 has no meaning entry",
+    "s004 has no meaning entry",
+    "s005 has no meaning entry",
+    "s006 has no meaning entry"
+   ]
+  },
+  "story_set": {
+   "metaphor": "pr-open-scroll-01",
+   "anchors": [
+    "pr-hammer-nails-01"
+   ]
+  },
+  "notes": "Planned by the AI editor (docs/MAKE_A_VIDEO.md), compiled by app/brain_compile.py"
+ },
+ "assets": [
+  {
+   "id": "bg-golgotha-dusk-01",
+   "kind": "bg",
+   "cutout": false,
+   "batch": 1,
+   "reused": true,
+   "source": "library/master_bgs/bg-golgotha-dusk-01.jpg",
+   "prompt": "(reused image: library/master_bgs/bg-golgotha-dusk-01.jpg)",
+   "reuse_reason": "master picture: colour, no colour, clues, callback"
+  },
+  {
+   "id": "ch-jesus-cross-01",
+   "kind": "ch",
+   "cutout": true,
+   "batch": 1,
+   "reused": true,
+   "source": "library/master_cutouts/ch-jesus-cross-01.png",
+   "prompt": "(reused image: library/master_cutouts/ch-jesus-cross-01.png)",
+   "facing": "front"
+  },
+  {
+   "id": "ch-mourners-crowd-01",
+   "kind": "ch",
+   "cutout": true,
+   "batch": 1,
+   "reused": true,
+   "source": "library/master_cutouts/ch-mourners-crowd-01.png",
+   "prompt": "(reused image: library/master_cutouts/ch-mourners-crowd-01.png)",
+   "facing": "front"
+  },
+  {
+   "id": "ch-soldiers-dice-01",
+   "kind": "ch",
+   "cutout": true,
+   "batch": 1,
+   "reused": true,
+   "source": "library/master_cutouts/ch-soldiers-dice-01.png",
+   "prompt": "(reused image: library/master_cutouts/ch-soldiers-dice-01.png)",
+   "facing": "front"
+  },
+  {
+   "id": "pr-hammer-nails-01",
+   "kind": "pr",
+   "cutout": true,
+   "batch": 1,
+   "anchor": true,
+   "reuse_reason": "anchor prop: the clue returns (LK6)",
+   "reused": true,
+   "source": "library/master_cutouts/pr-hammer-nails-01.png",
+   "prompt": "(reused image: library/master_cutouts/pr-hammer-nails-01.png)"
+  },
+  {
+   "id": "bg-temple-court-01",
+   "kind": "bg",
+   "cutout": false,
+   "batch": 1,
+   "reused": true,
+   "source": "library/master_bgs/bg-temple-court-01.jpg",
+   "prompt": "(reused image: library/master_bgs/bg-temple-court-01.jpg)"
+  },
+  {
+   "id": "ch-king-throne-01",
+   "kind": "ch",
+   "cutout": true,
+   "batch": 1,
+   "reused": true,
+   "source": "library/master_cutouts/ch-king-throne-01.png",
+   "prompt": "(reused image: library/master_cutouts/ch-king-throne-01.png)",
+   "facing": "left"
+  },
+  {
+   "id": "pr-open-scroll-01",
+   "kind": "pr",
+   "cutout": true,
+   "batch": 1,
+   "anchor": true,
+   "reuse_reason": "story symbol: returns through the video, each time changed (LK5)",
+   "reused": true,
+   "source": "library/master_cutouts/pr-open-scroll-01.png",
+   "prompt": "(reused image: library/master_cutouts/pr-open-scroll-01.png)"
+  },
+  {
+   "id": "pr-papyrus-01",
+   "kind": "pr",
+   "cutout": true,
+   "batch": 1,
+   "reused": true,
+   "source": "library/master_cutouts/pr-papyrus-01.png",
+   "prompt": "(reused image: library/master_cutouts/pr-papyrus-01.png)"
+  },
+  {
+   "id": "pr-greek-scroll-01",
+   "kind": "pr",
+   "cutout": true,
+   "batch": 1,
+   "reused": true,
+   "source": "library/master_cutouts/pr-greek-scroll-01.png",
+   "prompt": "(reused image: library/master_cutouts/pr-greek-scroll-01.png)"
+  },
+  {
+   "id": "bg-heaven-sky-01",
+   "kind": "bg",
+   "cutout": false,
+   "batch": 1,
+   "reused": true,
+   "source": "library/master_bgs/bg-heaven-sky-01.jpg",
+   "prompt": "(reused image: library/master_bgs/bg-heaven-sky-01.jpg)"
+  },
+  {
+   "id": "pr-roman-cross-01",
+   "kind": "pr",
+   "cutout": true,
+   "batch": 1,
+   "reused": true,
+   "source": "library/master_cutouts/pr-roman-cross-01.png",
+   "prompt": "(reused image: library/master_cutouts/pr-roman-cross-01.png)"
+  }
+ ],
+ "chapters": [
+  {
+   "id": "c01",
+   "title": "The Cry",
+   "number": 1,
+   "first_scene": "s001"
+  },
+  {
+   "id": "c02",
+   "title": "The Song",
+   "number": 2,
+   "first_scene": "s005"
+  }
+ ],
+ "music_segments": [
+  {
+   "id": "m01",
+   "first_scene": "s001",
+   "last_scene": "s004",
+   "mood": "somber",
+   "gain_db": -18
+  },
+  {
+   "id": "m02",
+   "first_scene": "s005",
+   "last_scene": "s011",
+   "mood": "reverent",
+   "gain_db": -18
+  }
+ ],
+ "cast": {
+  "NARRATOR": {
+   "role": "narrator",
+   "asset": "ch-presenter2-explain-01"
+  }
+ },
+ "pronunciations": [],
+ "scenes": [
+  {
+   "id": "s001",
+   "speaker": "VERSE",
+   "text": "\"My God, my God, why have you forsaken me?\"",
+   "chapter": "c01",
+   "world": "CURSE",
+   "shot": "medium",
+   "layers": [
+    {
+     "asset": "bg-golgotha-dusk-01",
+     "role": "bg",
+     "x": 0.5,
+     "feet_y": 0.95,
+     "height": 1.0,
+     "enter": {
+      "type": "cut"
+     }
+    },
+    {
+     "asset": "fx-builtin-glory",
+     "role": "fx",
+     "x": 0.5,
+     "feet_y": 0.3,
+     "height": 0.8,
+     "enter": {
+      "type": "cut"
+     }
+    },
+    {
+     "asset": "ch-jesus-cross-01",
+     "role": "hero",
+     "x": 0.27,
+     "feet_y": 0.97,
+     "height": 0.82,
+     "motion": "none",
+     "enter": {
+      "type": "cut"
+     }
+    },
+    {
+     "asset": "ch-mourners-crowd-01",
+     "role": "support",
+     "x": 0.72,
+     "feet_y": 0.99,
+     "height": 0.25,
+     "motion": "sway",
+     "enter": {
+      "type": "cut"
+     },
+     "face": "left"
+    }
+   ],
+   "connectors": [],
+   "text_blocks": [
+    {
+     "style": "keyword",
+     "text": "MY GOD, MY GOD",
+     "anim": "type",
+     "at_word": 0,
+     "x": 0.69,
+     "y": 0.27
+    },
+    {
+     "style": "keyword",
+     "text": "WHY HAVE YOU",
+     "anim": "slide_up",
+     "at_word": "why",
+     "x": 0.69,
+     "y": 0.42
+    },
+    {
+     "style": "keyword",
+     "text": "FORSAKEN ME?",
+     "size": "big",
+     "anim": "slam",
+     "tone": "red",
+     "at_word": "forsaken",
+     "x": 0.69,
+     "y": 0.57
+    }
+   ],
+   "sfx": [
+    {
+     "id": "wind_gust",
+     "at_word": 0
+    },
+    {
+     "id": "thunder",
+     "at_word": "forsaken"
+    }
+   ],
+   "cues": [
+    "[[MOOD: somber]]",
+    "[[PAUSE]]"
+   ],
+   "types": [
+    "CLAIM"
+   ],
+   "meaning": {},
+   "pause_after": 0.8,
+   "camera": {
+    "move": "push_in",
+    "amount": 1.14
+   },
+   "transition_in": "cut",
+   "notes": "start inside the hardest moment; the cry builds beside him",
+   "brain": {
+    "shot": 1,
+    "idea": "start inside the hardest moment; the cry builds beside him",
+    "devices": [
+     "quote_build"
+    ],
+    "alive": [
+     "dust",
+     "slow push"
+    ],
+    "links": [
+     "mourners looks_at cross"
+    ],
+    "handover": {
+     "type": "T5",
+     "keep": []
+    },
+    "beats": [
+     {
+      "at": "why",
+      "do": "question"
+     },
+     {
+      "at": "forsaken",
+      "do": "red slam"
+     }
+    ]
+   },
+   "link": [
+    "looks_at"
+   ]
+  },
+  {
+   "id": "s002",
+   "speaker": "NARRATOR",
+   "text": "Did God really leave him?",
+   "chapter": "c01",
+   "world": "CURSE",
+   "shot": "medium",
+   "layers": [
+    {
+     "asset": "bg-golgotha-dusk-01",
+     "role": "bg",
+     "x": 0.5,
+     "feet_y": 0.95,
+     "height": 1.0,
+     "enter": {
+      "type": "cut"
+     }
+    },
+    {
+     "asset": "fx-builtin-glory",
+     "role": "fx",
+     "x": 0.5,
+     "feet_y": 0.3,
+     "height": 0.8,
+     "enter": {
+      "type": "cut"
+     }
+    },
+    {
+     "asset": "ch-jesus-cross-01",
+     "role": "hero",
+     "x": 0.27,
+     "feet_y": 0.97,
+     "height": 0.82,
+     "motion": "none",
+     "enter": {
+      "type": "cut"
+     }
+    }
+   ],
+   "connectors": [],
+   "text_blocks": [
+    {
+     "style": "big_word",
+     "text": "GONE?",
+     "anim": "dissolve",
+     "tone": "red",
+     "at_word": "leave",
+     "x": 0.64,
+     "y": 0.5
+    }
+   ],
+   "sfx": [
+    {
+     "id": "heartbeat",
+     "at_word": 0
+    }
+   ],
+   "cues": [
+    "[[PAUSE]]"
+   ],
+   "types": [
+    "CLAIM"
+   ],
+   "meaning": {},
+   "pause_after": 0.8,
+   "camera": {
+    "move": "push_in",
+    "amount": 1.22
+   },
+   "grade": "bw",
+   "transition_in": "cut",
+   "notes": "the doubt drains the colour; same place, no music feeling",
+   "brain": {
+    "shot": 2,
+    "idea": "the doubt drains the colour; same place, no music feeling",
+    "devices": [
+     "colour_drain"
+    ],
+    "alive": [
+     "dust",
+     "slow push"
+    ],
+    "links": [
+     "cross relation text"
+    ],
+    "handover": {
+     "type": "cut",
+     "reason": "the light returns when we look closer"
+    },
+    "beats": [
+     {
+      "at": "leave",
+      "do": "the word GONE?"
+     }
+    ]
+   },
+   "link": [
+    "relation"
+   ]
+  },
+  {
+   "id": "s003",
+   "speaker": "NARRATOR",
+   "text": "Soldiers throw dice for his clothes.",
+   "chapter": "c01",
+   "world": "CURSE",
+   "shot": "medium",
+   "layers": [
+    {
+     "asset": "bg-golgotha-dusk-01",
+     "role": "bg",
+     "x": 0.5,
+     "feet_y": 0.95,
+     "height": 1.0,
+     "enter": {
+      "type": "cut"
+     }
+    },
+    {
+     "asset": "fx-builtin-glory",
+     "role": "fx",
+     "x": 0.5,
+     "feet_y": 0.3,
+     "height": 0.8,
+     "enter": {
+      "type": "cut"
+     }
+    },
+    {
+     "asset": "ch-jesus-cross-01",
+     "role": "hero",
+     "x": 0.27,
+     "feet_y": 0.97,
+     "height": 0.82,
+     "motion": "none",
+     "enter": {
+      "type": "cut"
+     }
+    },
+    {
+     "asset": "ch-soldiers-dice-01",
+     "role": "support",
+     "x": 0.72,
+     "feet_y": 0.97,
+     "height": 0.36,
+     "motion": "sway",
+     "enter": {
+      "type": "slide_r",
+      "at_word": "soldiers"
+     }
+    }
+   ],
+   "connectors": [],
+   "text_blocks": [
+    {
+     "style": "label",
+     "text": "DICE",
+     "at_word": "dice",
+     "x": 0.9,
+     "y": 0.62
+    }
+   ],
+   "sfx": [
+    {
+     "id": "whoosh_soft",
+     "at_word": 0
+    },
+    {
+     "id": "click",
+     "at_word": "dice"
+    }
+   ],
+   "cues": [],
+   "types": [
+    "CLAIM"
+   ],
+   "meaning": {},
+   "camera": {
+    "move": "push_in",
+    "amount": 1.12
+   },
+   "transition_in": "flash",
+   "notes": "two clues enter the same picture; remember them",
+   "brain": {
+    "shot": 3,
+    "idea": "two clues enter the same picture; remember them",
+    "devices": [
+     "clue_drop"
+    ],
+    "alive": [
+     "dust",
+     "slow push"
+    ],
+    "links": [
+     "cross relation soldiers",
+     "nails relation cross"
+    ],
+    "handover": {
+     "type": "cut",
+     "reason": "time jump"
+    },
+    "beats": [
+     {
+      "at": "soldiers",
+      "do": "soldiers slide in"
+     },
+     {
+      "at": "dice",
+      "do": "label"
+     },
+     {
+      "at": "nails",
+      "do": "nails drop"
+     }
+    ]
+   },
+   "link": [
+    "relation",
+    "story"
+   ]
+  },
+  {
+   "id": "s004",
+   "speaker": "NARRATOR",
+   "text": "Nails go through his hands.",
+   "chapter": "c01",
+   "world": "CURSE",
+   "shot": "medium",
+   "layers": [
+    {
+     "asset": "pr-hammer-nails-01",
+     "role": "support",
+     "x": 0.72,
+     "feet_y": 0.46,
+     "height": 0.25,
+     "motion": "float",
+     "enter": {
+      "type": "drop",
+      "at_word": "nails"
+     },
+     "aura": true,
+     "story": "anchor"
+    }
+   ],
+   "connectors": [],
+   "text_blocks": [
+    {
+     "style": "label",
+     "text": "NAILS",
+     "at_word": "nails",
+     "x": 0.52,
+     "y": 0.36
+    }
+   ],
+   "sfx": [
+    {
+     "id": "hammer_clang",
+     "at_word": "nails"
+    }
+   ],
+   "cues": [],
+   "types": [
+    "CLAIM"
+   ],
+   "meaning": {},
+   "cont": true,
+   "camera": {
+    "move": "push_in",
+    "amount": 1.12
+   },
+   "link": [
+    "relation",
+    "story"
+   ]
+  },
+  {
+   "id": "s005",
+   "speaker": "NARRATOR",
+   "text": "Now open a song, written about a thousand years before.",
+   "chapter": "c02",
+   "world": "DESERT",
+   "shot": "medium",
+   "layers": [
+    {
+     "asset": "bg-temple-court-01",
+     "role": "bg",
+     "x": 0.5,
+     "feet_y": 0.95,
+     "height": 1.0,
+     "enter": {
+      "type": "cut"
+     }
+    },
+    {
+     "asset": "fx-builtin-glory",
+     "role": "fx",
+     "x": 0.5,
+     "feet_y": 0.3,
+     "height": 0.8,
+     "enter": {
+      "type": "cut"
+     }
+    },
+    {
+     "asset": "ch-king-throne-01",
+     "role": "hero",
+     "x": 0.27,
+     "feet_y": 0.97,
+     "height": 0.74,
+     "enter": {
+      "type": "cut"
+     },
+     "face": "right"
+    },
+    {
+     "asset": "pr-open-scroll-01",
+     "role": "support",
+     "x": 0.7,
+     "feet_y": 0.86,
+     "height": 0.42,
+     "motion": "float",
+     "enter": {
+      "type": "rise",
+      "at_word": "song"
+     },
+     "story": "metaphor"
+    }
+   ],
+   "connectors": [],
+   "text_blocks": [
+    {
+     "style": "keyword",
+     "text": "PSALM 22",
+     "anim": "wipe",
+     "at_word": "song",
+     "x": 0.7,
+     "y": 0.65,
+     "on_asset": "pr-open-scroll-01"
+    },
+    {
+     "style": "date_stamp",
+     "text": "1,000 YEARS BEFORE",
+     "at_word": "written",
+     "x": 0.7,
+     "y": 0.27
+    }
+   ],
+   "sfx": [
+    {
+     "id": "page_turn",
+     "at_word": 0
+    },
+    {
+     "id": "stamp",
+     "at_word": "written"
+    }
+   ],
+   "cues": [],
+   "types": [
+    "CLAIM"
+   ],
+   "meaning": {},
+   "camera": {
+    "move": "push_in",
+    "amount": 1.14
+   },
+   "grade": "sepia",
+   "transition_in": "flash",
+   "notes": "time jump: an old king and his song",
+   "brain": {
+    "shot": 4,
+    "idea": "time jump: an old king and his song",
+    "devices": [
+     "time_jump"
+    ],
+    "alive": [
+     "dust",
+     "slow push"
+    ],
+    "links": [
+     "king looks_at scroll"
+    ],
+    "handover": {
+     "type": "T1",
+     "keep": []
+    },
+    "beats": [
+     {
+      "at": "song",
+      "do": "scroll rises"
+     },
+     {
+      "at": "written",
+      "do": "date"
+     }
+    ]
+   },
+   "link": [
+    "looks_at",
+    "story"
+   ]
+  },
+  {
+   "id": "s006",
+   "speaker": "VERSE",
+   "text": "\"They cast lots for my clothing.\"",
+   "chapter": "c02",
+   "world": "PAPER",
+   "shot": "medium",
+   "layers": [
+    {
+     "asset": "bg-builtin-grid",
+     "role": "bg",
+     "x": 0.5,
+     "feet_y": 0.95,
+     "height": 1.0,
+     "enter": {
+      "type": "cut"
+     }
+    },
+    {
+     "asset": "fx-builtin-glory",
+     "role": "fx",
+     "x": 0.5,
+     "feet_y": 0.3,
+     "height": 0.8,
+     "enter": {
+      "type": "cut"
+     }
+    },
+    {
+     "asset": "pr-papyrus-01",
+     "role": "hero",
+     "x": 0.27,
+     "feet_y": 0.97,
+     "height": 0.36,
+     "motion": "none",
+     "enter": {
+      "type": "cut"
+     }
+    },
+    {
+     "asset": "ch-soldiers-dice-01",
+     "role": "support",
+     "x": 0.72,
+     "feet_y": 0.97,
+     "height": 0.36,
+     "motion": "sway",
+     "enter": {
+      "type": "fade",
+      "at_word": "lots"
+     }
+    }
+   ],
+   "connectors": [],
+   "text_blocks": [
+    {
+     "style": "keyword",
+     "text": "CAST LOTS",
+     "anim": "wipe",
+     "at_word": "cast",
+     "x": 0.27,
+     "y": 0.79,
+     "on_asset": "pr-papyrus-01"
+    },
+    {
+     "style": "label",
+     "text": "PSALM 22:18",
+     "at_word": "they",
+     "x": 0.27,
+     "y": 0.93
+    }
+   ],
+   "sfx": [
+    {
+     "id": "paper_snap",
+     "at_word": 0
+    },
+    {
+     "id": "ding",
+     "at_word": "lots"
+    }
+   ],
+   "cues": [],
+   "types": [
+    "CLAIM"
+   ],
+   "meaning": {},
+   "camera": {
+    "move": "push_in",
+    "amount": 1.14
+   },
+   "transition_in": "dissolve",
+   "notes": "the same soldiers and nails, at the same spot, now beside the song",
+   "brain": {
+    "shot": 5,
+    "idea": "the same soldiers and nails, at the same spot, now beside the song",
+    "devices": [
+     "same_spot_match"
+    ],
+    "alive": [
+     "dust",
+     "slow push"
+    ],
+    "links": [
+     "slip2 points_to soldiers @ lots",
+     "slip1 points_to nails @ pierced"
+    ],
+    "handover": {
+     "type": "cut",
+     "reason": "back to the first picture"
+    },
+    "beats": [
+     {
+      "at": "lots",
+      "do": "same soldiers return"
+     },
+     {
+      "at": "pierced",
+      "do": "same nails return"
+     }
+    ]
+   },
+   "link": [
+    "relation",
+    "story"
+   ]
+  },
+  {
+   "id": "s007",
+   "speaker": "VERSE",
+   "text": "\"They have pierced my hands and feet.\"",
+   "chapter": "c02",
+   "world": "PAPER",
+   "shot": "medium",
+   "layers": [
+    {
+     "asset": "pr-greek-scroll-01",
+     "role": "support",
+     "x": 0.27,
+     "feet_y": 0.52,
+     "height": 0.3,
+     "motion": "none",
+     "enter": {
+      "type": "slide_l",
+      "at_word": "pierced"
+     }
+    },
+    {
+     "asset": "pr-hammer-nails-01",
+     "role": "support",
+     "x": 0.72,
+     "feet_y": 0.46,
+     "height": 0.25,
+     "motion": "float",
+     "enter": {
+      "type": "drop",
+      "at_word": "pierced"
+     },
+     "aura": true,
+     "story": "anchor"
+    }
+   ],
+   "connectors": [],
+   "text_blocks": [
+    {
+     "style": "keyword",
+     "text": "PIERCED",
+     "anim": "wipe",
+     "tone": "red",
+     "at_word": "pierced",
+     "x": 0.27,
+     "y": 0.37,
+     "on_asset": "pr-greek-scroll-01"
+    },
+    {
+     "style": "label",
+     "text": "PSALM 22:16",
+     "at_word": "pierced",
+     "x": 0.27,
+     "y": 0.48
+    }
+   ],
+   "sfx": [
+    {
+     "id": "rock_strike",
+     "at_word": "pierced"
+    }
+   ],
+   "cues": [],
+   "types": [
+    "CLAIM"
+   ],
+   "meaning": {},
+   "cont": true,
+   "camera": {
+    "move": "push_in",
+    "amount": 1.14
+   },
+   "link": [
+    "relation",
+    "story"
+   ]
+  },
+  {
+   "id": "s008",
+   "speaker": "NARRATOR",
+   "text": "And how does that song begin?",
+   "chapter": "c02",
+   "world": "CURSE",
+   "shot": "medium",
+   "layers": [
+    {
+     "asset": "bg-golgotha-dusk-01",
+     "role": "bg",
+     "x": 0.5,
+     "feet_y": 0.95,
+     "height": 1.0,
+     "enter": {
+      "type": "cut"
+     }
+    },
+    {
+     "asset": "fx-builtin-glory",
+     "role": "fx",
+     "x": 0.5,
+     "feet_y": 0.3,
+     "height": 0.8,
+     "enter": {
+      "type": "cut"
+     }
+    },
+    {
+     "asset": "ch-jesus-cross-01",
+     "role": "hero",
+     "x": 0.27,
+     "feet_y": 0.97,
+     "height": 0.82,
+     "motion": "none",
+     "enter": {
+      "type": "cut"
+     }
+    },
+    {
+     "asset": "pr-open-scroll-01",
+     "role": "support",
+     "x": 0.7,
+     "feet_y": 0.86,
+     "height": 0.52,
+     "motion": "none",
+     "enter": {
+      "type": "rise",
+      "at_word": "begin"
+     },
+     "story": "metaphor"
+    }
+   ],
+   "connectors": [],
+   "text_blocks": [],
+   "sfx": [
+    {
+     "id": "curtain_whoosh",
+     "at_word": 0
+    }
+   ],
+   "cues": [],
+   "types": [
+    "CLAIM"
+   ],
+   "meaning": {},
+   "camera": {
+    "move": "push_in",
+    "amount": 1.14
+   },
+   "transition_in": "cut",
+   "notes": "the first shot again, but now the same words are line 1 of a song",
+   "brain": {
+    "shot": 6,
+    "idea": "the first shot again, but now the same words are line 1 of a song",
+    "devices": [
+     "callback"
+    ],
+    "alive": [
+     "dust",
+     "slow push"
+    ],
+    "links": [
+     "cross relation scroll"
+    ],
+    "handover": {
+     "type": "T4",
+     "keep": []
+    },
+    "beats": [
+     {
+      "at": "begin",
+      "do": "scroll rises"
+     },
+     {
+      "at": "my",
+      "do": "LINE 1"
+     },
+     {
+      "at": "why",
+      "do": "the cry on the scroll"
+     },
+     {
+      "at": "pointing",
+      "do": "riser"
+     }
+    ]
+   },
+   "link": [
+    "relation",
+    "story"
+   ]
+  },
+  {
+   "id": "s009",
+   "speaker": "VERSE",
+   "text": "\"My God, my God, why have you forsaken me?\"",
+   "chapter": "c02",
+   "world": "CURSE",
+   "shot": "medium",
+   "layers": [],
+   "connectors": [],
+   "text_blocks": [
+    {
+     "style": "stamp",
+     "text": "LINE 1",
+     "at_word": "my",
+     "x": 0.7,
+     "y": 0.25
+    },
+    {
+     "style": "keyword",
+     "text": "WHY HAVE YOU",
+     "on_asset": "pr-open-scroll-01",
+     "anim": "type",
+     "at_word": "why",
+     "x": 0.7,
+     "y": 0.53
+    },
+    {
+     "style": "keyword",
+     "text": "FORSAKEN ME?",
+     "on_asset": "pr-open-scroll-01",
+     "anim": "slam",
+     "tone": "red",
+     "at_word": "forsaken",
+     "x": 0.7,
+     "y": 0.68
+    }
+   ],
+   "sfx": [],
+   "cues": [],
+   "types": [
+    "CLAIM"
+   ],
+   "meaning": {},
+   "cont": true,
+   "camera": {
+    "move": "push_in",
+    "amount": 1.14
+   },
+   "link": [
+    "relation",
+    "story"
+   ]
+  },
+  {
+   "id": "s010",
+   "speaker": "NARRATOR",
+   "text": "He was pointing to the whole song.",
+   "chapter": "c02",
+   "world": "CURSE",
+   "shot": "medium",
+   "layers": [],
+   "connectors": [],
+   "text_blocks": [],
+   "sfx": [
+    {
+     "id": "riser",
+     "at_word": "pointing"
+    }
+   ],
+   "cues": [
+    "[[PAUSE]]"
+   ],
+   "types": [
+    "CLAIM"
+   ],
+   "meaning": {},
+   "cont": true,
+   "pause_after": 0.8,
+   "camera": {
+    "move": "push_in",
+    "amount": 1.14
+   },
+   "link": [
+    "relation",
+    "story"
+   ]
+  },
+  {
+   "id": "s011",
+   "speaker": "NARRATOR",
+   "text": "And its last line says, he has done it.",
+   "chapter": "c02",
+   "world": "GLORY",
+   "shot": "medium",
+   "layers": [
+    {
+     "asset": "bg-heaven-sky-01",
+     "role": "bg",
+     "x": 0.5,
+     "feet_y": 0.95,
+     "height": 1.0,
+     "enter": {
+      "type": "cut"
+     }
+    },
+    {
+     "asset": "fx-builtin-rays",
+     "role": "fx",
+     "x": 0.5,
+     "feet_y": 0.3,
+     "height": 0.8,
+     "enter": {
+      "type": "cut"
+     }
+    },
+    {
+     "asset": "pr-roman-cross-01",
+     "role": "hero",
+     "x": 0.27,
+     "feet_y": 0.97,
+     "height": 0.82,
+     "motion": "none",
+     "enter": {
+      "type": "cut"
+     },
+     "aura": true
+    }
+   ],
+   "connectors": [],
+   "text_blocks": [
+    {
+     "style": "label",
+     "text": "THE LAST LINE",
+     "at_word": "last",
+     "x": 0.69,
+     "y": 0.3
+    },
+    {
+     "style": "keyword",
+     "text": "HE HAS",
+     "anim": "slide_up",
+     "at_word": "says",
+     "x": 0.69,
+     "y": 0.47
+    },
+    {
+     "style": "keyword",
+     "size": "big",
+     "text": "DONE IT",
+     "anim": "slam_big",
+     "at_word": "done",
+     "x": 0.69,
+     "y": 0.64
+    },
+    {
+     "style": "quiet",
+     "text": "Psalm 22:31",
+     "at_word": "last",
+     "x": 0.69,
+     "y": 0.82
+    }
+   ],
+   "sfx": [
+    {
+     "id": "choir_swell",
+     "at_word": 0
+    },
+    {
+     "id": "boom_low",
+     "at_word": "done"
+    }
+   ],
+   "cues": [],
+   "types": [
+    "CLAIM"
+   ],
+   "meaning": {},
+   "camera": {
+    "move": "push_in",
+    "amount": 1.14
+   },
+   "transition_in": "flash",
+   "notes": "last frame answers the first: same spot, empty cross, light",
+   "brain": {
+    "shot": 7,
+    "idea": "last frame answers the first: same spot, empty cross, light",
+    "devices": [
+     "bookend"
+    ],
+    "alive": [
+     "light rays",
+     "slow push"
+    ],
+    "links": [
+     "empty relation text"
+    ],
+    "handover": {
+     "type": "cut",
+     "reason": "end"
+    },
+    "beats": [
+     {
+      "at": "last",
+      "do": "LAST LINE"
+     },
+     {
+      "at": "says",
+      "do": "he has"
+     },
+     {
+      "at": "done",
+      "do": "DONE IT"
+     }
+    ]
+   },
+   "link": [
+    "relation"
+   ],
+   "pause_after": 3.0
+  }
+ ],
+ "qc": {
+  "warnings": [
+   "device mix: c01: quote_build, colour_drain, clue_drop; c02: time_jump, same_spot_match, callback, bookend"
+  ]
+ }
+}

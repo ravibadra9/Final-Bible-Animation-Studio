@@ -35,3 +35,5 @@
 - 2026-12-23 · Owner not satisfied with the old observations → fresh study. One MASTER PICTURE carries a video and returns changed; every picture needs a WHY → `docs/STUDY_AND_BLUEPRINT.md` first, device menu last.
 - 2026-12-23 · Explaining scenes may stay long if they fill up step by step; story scenes change faster. Choose 2–4 real silences per video.
 - 2026-12-23 · Library cleaned to ONE style (white ink people + teal presenter). Never bring back the childish cartoon figures.
+- 2026-12-23 · First demo with the blueprint method (`projects/demo-30s-forsaken`): the story reads without sound, but motion is 2.3 (target 5): the engine needs livelier people and depth. The self-review score (9/10) did not notice real faults → always look at the frames.
+- 2026-12-23 · `big_word` is always dark grey (weak on dark pictures); "embers" draws a star-burst (use dust); two scrolls or a wide scroll touching another object gets removed by the layout check → keep free space between objects.
