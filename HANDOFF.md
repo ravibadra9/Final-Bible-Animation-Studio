@@ -9,10 +9,14 @@
 - WAITS FOR THE OWNER: the checker still wants 4 NEW images per minute and 2 objects in half of the shots. A video that returns to its
   pictures on purpose needs fewer. Relax these two as well? (`MIN_NEW_PER_MIN`, `MIN_RICH_SHOT_SHARE` in `app/pro_gate.py`)
 - First demo made (34 s, 1080p, no voice): `projects/demo-30s-forsaken`. Voice would cost 411 credits: waits for the owner's yes and verdict.
-- Owner disliked the demo's look (flat light, thin lines). New style "One Flame" drawn in code: `projects/why-satan-feared-a-baby/style/` (3 frames)
-  + 11-minute `blueprint.md`. WAITS for the owner's OK on both, then: 30-second moving test, script, voice.
-- Voice service is now ElevenChime (`app/elevenchime.py`, also makes images). The owner saves the key with `scripts/save_ec_key.py`. David's id is not
-  tested there yet. ElevenLabsOfficial fell back to a Free plan.
+- STYLE (owner, 2026-12-23): match the look of the reference Christmas video as closely as possible (thick black lines, white people, flat
+  coloured backgrounds, red villain, orange / black-box Montserrat text), only with OUR characters. "One Flame" was rejected.
+  How: `projects/why-satan-stop-christmas/match/flat.py` (turns our cut-outs into that look) + `frames.py` (4 test frames). WAITS for the owner's OK.
+- VIDEO IN WORK: `projects/why-satan-stop-christmas` "Why Satan Tried to Stop Christmas". Style OK by the owner. Script written (1,810 words, 9,363 characters,
+  about 11 min), verses checked (WEB): waits for the owner's OK. Master picture: Christmas calendar with 7 doors, door 7 locked until the end.
+- Images: ElevenChime `seedream-4-5` hits the style perfectly (`make_images.py`, `new/`), 0 credits, 200 a day. `CAST_NEEDED.md` = the missing 28.
+- The key is saved on this PC. David is NOT in ElevenChime's list of 28 voices; his id is untested (needs a tiny paid test, ask first).
+- Voice service is now ElevenChime (`app/elevenchime.py`, also makes images). Key window: `scripts/save_ec_key.py`. ElevenLabsOfficial fell back to a Free plan.
 - **Next:** the owner gives a topic. A test blueprint exists: `docs/blueprints/why-did-god-strike-uzzah.md`.
 
 ## Videos made before this studio (do not repeat their opening or main picture)

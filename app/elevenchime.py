@@ -74,7 +74,8 @@ class ElevenChime:
     # ---------- voice ----------
     def voices(self, search="", size=36):
         d = self._call("GET", "/api/elevenlabs-library", tries=3, params={"search_query": search, "page": 1, "size": size})
-        return d.get("data") or d.get("voices") or []
+        x = d.get("data") or d.get("voices") or []
+        return (x.get("list") or []) if isinstance(x, dict) else x
 
     def submit_tts(self, text, voice_id, model_id=None, speed=1.0, dictionary_id=None):
         """PAID, 1 credit per character. Sent once, never repeated."""
@@ -117,7 +118,10 @@ class ElevenChime:
 
     def download(self, url, dst):
         """Result links are plain https files; the key is NOT sent to them."""
-        if not str(url).startswith("https://"):
+        url = str(url)
+        if url.startswith("/") and not url.startswith("//"):  # their own storage
+            url = BASE + url
+        if not url.startswith("https://"):
             raise ECError("unsafe download link")
         with requests.get(url, stream=True, timeout=(10, 180)) as r:
             r.raise_for_status()
