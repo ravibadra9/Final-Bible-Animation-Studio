@@ -12,10 +12,11 @@
 - STYLE (owner, 2026-12-23): match the look of the reference Christmas video as closely as possible (thick black lines, white people, flat
   coloured backgrounds, red villain, orange / black-box Montserrat text), only with OUR characters. "One Flame" was rejected.
   How: `projects/why-satan-stop-christmas/match/flat.py` (turns our cut-outs into that look) + `frames.py` (4 test frames). WAITS for the owner's OK.
-- VIDEO IN WORK: `projects/why-satan-stop-christmas` "Why Satan Tried to Stop Christmas". Style OK by the owner. Script written (1,810 words, 9,363 characters,
-  about 11 min), verses checked (WEB): waits for the owner's OK. Master picture: Christmas calendar with 7 doors, door 7 locked until the end.
-- Images: ElevenChime `seedream-4-5` hits the style perfectly (`make_images.py`, `new/`), 0 credits, 200 a day. `CAST_NEEDED.md` = the missing 28.
-- The key is saved on this PC. David is NOT in ElevenChime's list of 28 voices; his id is untested (needs a tiny paid test, ask first).
+- VIDEO IN WORK: `projects/why-satan-stop-christmas` "Why Satan Tried to Stop Christmas". Style OK, script OK (owner). Opening test (34 s) made:
+  `opening.py` (scenes) -> `engine/src/flat` (new scene player for this style) -> `build/OPENING_TEST_1080p.mp4`. WAITS for the owner's verdict.
+- Images: `make_images.py` (ElevenChime, 0 credits) -> `new/` -> `prep.py` (cuts them out). 44 made; redo `ch-foe-small-01` (shows two figures).
+- NEXT: Acts 1 to 9 as scenes like `opening.py`; more movement (measured 2.6, target 5): walking, arm moves, more layers. Calendar with 7 doors still to draw.
+- VOICE: David is NOT in ElevenChime's 28 voices; his id is untested (about 60 credits, ask first). Full voice about 9,400 credits.
 - Voice service is now ElevenChime (`app/elevenchime.py`, also makes images). Key window: `scripts/save_ec_key.py`. ElevenLabsOfficial fell back to a Free plan.
 - **Next:** the owner gives a topic. A test blueprint exists: `docs/blueprints/why-did-god-strike-uzzah.md`.
 
