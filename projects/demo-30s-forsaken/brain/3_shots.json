@@ -34,7 +34,7 @@
    "world": "CURSE",
    "camera": {
     "move": "push_in",
-    "amount": 1.14
+    "amount": 1.24
    },
    "layers": [
     {
@@ -142,7 +142,7 @@
    "grade": "bw",
    "camera": {
     "move": "push_in",
-    "amount": 1.22
+    "amount": 1.3
    },
    "layers": [
     {
@@ -164,14 +164,25 @@
    ],
    "texts": [
     {
-     "style": "big_word",
-     "text": "GONE?",
+     "style": "keyword",
+     "text": "DID GOD",
+     "at": "god",
+     "pos": [
+      0.69,
+      0.4
+     ],
+     "anim": "slide_up",
+     "tone": "white"
+    },
+    {
+     "style": "keyword",
+     "text": "LEAVE HIM?",
      "at": "leave",
      "pos": [
-      0.64,
-      0.5
+      0.69,
+      0.56
      ],
-     "anim": "dissolve",
+     "anim": "slam_big",
      "tone": "red"
     }
    ],
@@ -212,7 +223,7 @@
    "world": "CURSE",
    "camera": {
     "move": "push_in",
-    "amount": 1.12
+    "amount": 1.24
    },
    "layers": [
     {
@@ -259,6 +270,7 @@
    "texts": [
     {
      "style": "label",
+     "size": "big",
      "text": "DICE",
      "at": "dice",
      "pos": [
@@ -268,6 +280,7 @@
     },
     {
      "style": "label",
+     "size": "big",
      "text": "NAILS",
      "at": "nails",
      "pos": [
@@ -324,7 +337,7 @@
    "grade": "sepia",
    "camera": {
     "move": "push_in",
-    "amount": 1.14
+    "amount": 1.24
    },
    "layers": [
     {
@@ -363,13 +376,15 @@
      "anim": "wipe"
     },
     {
-     "style": "date_stamp",
+     "style": "keyword",
      "text": "1,000 YEARS BEFORE",
      "at": "written",
      "pos": [
-      0.7,
-      0.27
-     ]
+      0.69,
+      0.29
+     ],
+     "anim": "wipe",
+     "tone": "white"
     }
    ],
    "beats": [
@@ -414,7 +429,7 @@
    "world": "PAPER",
    "camera": {
     "move": "push_in",
-    "amount": 1.1
+    "amount": 1.24
    },
    "layers": [
     {
@@ -453,7 +468,7 @@
       0.97
      ],
      "height": 0.36,
-     "enter": "fade@lots",
+     "enter": "cut",
      "motion": "sway",
      "role": "support"
     },
@@ -550,7 +565,7 @@
    "world": "CURSE",
    "camera": {
     "move": "push_in",
-    "amount": 1.14
+    "amount": 1.24
    },
    "layers": [
     {
@@ -664,7 +679,7 @@
    "world": "GLORY",
    "camera": {
     "move": "push_in",
-    "amount": 1.14
+    "amount": 1.24
    },
    "layers": [
     {

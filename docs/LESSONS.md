@@ -37,3 +37,4 @@
 - 2026-12-23 · Library cleaned to ONE style (white ink people + teal presenter). Never bring back the childish cartoon figures.
 - 2026-12-23 · First demo with the blueprint method (`projects/demo-30s-forsaken`): the story reads without sound, but motion is 2.3 (target 5): the engine needs livelier people and depth. The self-review score (9/10) did not notice real faults → always look at the frames.
 - 2026-12-23 · `big_word` is always dark grey (weak on dark pictures); "embers" draws a star-burst (use dust); two scrolls or a wide scroll touching another object gets removed by the layout check → keep free space between objects.
+- 2026-12-23 · Owner: "not happy with the visual style" (demo). Cause: even light everywhere, thin pencil lines, people like stickers on a painting. The reference is dark with ONE glowing thing, thick outlines, a black villain shape, huge against tiny → every picture needs one light source, one hero, one big size contrast.

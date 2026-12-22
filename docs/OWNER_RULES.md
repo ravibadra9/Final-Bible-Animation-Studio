@@ -16,7 +16,7 @@
 - Logo: top right only, 16 % wide, 65 % visible.
 
 **Sound**
-- Voice: David, ElevenLabsOfficial, natural pauses. Loud and clear.
+- Voice: David, ElevenChime (since 2026-12-23), natural pauses. Loud and clear.
 - One soft warm music bed, far under the voice. Every sound has a meaning. No repeated "bomb" on cuts. Deep boom at most 3 times.
 - The owner's last chosen mix is saved in `app_settings.json`.
 

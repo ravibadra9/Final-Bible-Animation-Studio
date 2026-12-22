@@ -288,7 +288,7 @@
    "pause_after": 0.8,
    "camera": {
     "move": "push_in",
-    "amount": 1.14
+    "amount": 1.24
    },
    "transition_in": "cut",
    "notes": "start inside the hardest moment; the cry builds beside him",
@@ -367,13 +367,22 @@
    "connectors": [],
    "text_blocks": [
     {
-     "style": "big_word",
-     "text": "GONE?",
-     "anim": "dissolve",
+     "style": "keyword",
+     "text": "DID GOD",
+     "anim": "slide_up",
+     "tone": "white",
+     "at_word": "god",
+     "x": 0.69,
+     "y": 0.4
+    },
+    {
+     "style": "keyword",
+     "text": "LEAVE HIM?",
+     "anim": "slam_big",
      "tone": "red",
      "at_word": "leave",
-     "x": 0.64,
-     "y": 0.5
+     "x": 0.69,
+     "y": 0.56
     }
    ],
    "sfx": [
@@ -392,7 +401,7 @@
    "pause_after": 0.8,
    "camera": {
     "move": "push_in",
-    "amount": 1.22
+    "amount": 1.3
    },
    "grade": "bw",
    "transition_in": "cut",
@@ -481,6 +490,7 @@
    "text_blocks": [
     {
      "style": "label",
+     "size": "big",
      "text": "DICE",
      "at_word": "dice",
      "x": 0.9,
@@ -504,7 +514,7 @@
    "meaning": {},
    "camera": {
     "move": "push_in",
-    "amount": 1.12
+    "amount": 1.24
    },
    "transition_in": "flash",
    "notes": "two clues enter the same picture; remember them",
@@ -573,6 +583,7 @@
    "text_blocks": [
     {
      "style": "label",
+     "size": "big",
      "text": "NAILS",
      "at_word": "nails",
      "x": 0.52,
@@ -593,7 +604,7 @@
    "cont": true,
    "camera": {
     "move": "push_in",
-    "amount": 1.12
+    "amount": 1.24
    },
    "link": [
     "relation",
@@ -665,11 +676,13 @@
      "on_asset": "pr-open-scroll-01"
     },
     {
-     "style": "date_stamp",
+     "style": "keyword",
      "text": "1,000 YEARS BEFORE",
+     "anim": "wipe",
+     "tone": "white",
      "at_word": "written",
-     "x": 0.7,
-     "y": 0.27
+     "x": 0.69,
+     "y": 0.29
     }
    ],
    "sfx": [
@@ -689,7 +702,7 @@
    "meaning": {},
    "camera": {
     "move": "push_in",
-    "amount": 1.14
+    "amount": 1.24
    },
    "grade": "sepia",
    "transition_in": "flash",
@@ -774,8 +787,7 @@
      "height": 0.36,
      "motion": "sway",
      "enter": {
-      "type": "fade",
-      "at_word": "lots"
+      "type": "cut"
      }
     }
    ],
@@ -815,7 +827,7 @@
    "meaning": {},
    "camera": {
     "move": "push_in",
-    "amount": 1.14
+    "amount": 1.24
    },
    "transition_in": "dissolve",
    "notes": "the same soldiers and nails, at the same spot, now beside the song",
@@ -922,7 +934,7 @@
    "cont": true,
    "camera": {
     "move": "push_in",
-    "amount": 1.14
+    "amount": 1.24
    },
    "link": [
     "relation",
@@ -997,7 +1009,7 @@
    "meaning": {},
    "camera": {
     "move": "push_in",
-    "amount": 1.14
+    "amount": 1.24
    },
    "transition_in": "cut",
    "notes": "the first shot again, but now the same words are line 1 of a song",
@@ -1088,7 +1100,7 @@
    "cont": true,
    "camera": {
     "move": "push_in",
-    "amount": 1.14
+    "amount": 1.24
    },
    "link": [
     "relation",
@@ -1122,7 +1134,7 @@
    "pause_after": 0.8,
    "camera": {
     "move": "push_in",
-    "amount": 1.14
+    "amount": 1.24
    },
    "link": [
     "relation",
@@ -1221,7 +1233,7 @@
    "meaning": {},
    "camera": {
     "move": "push_in",
-    "amount": 1.14
+    "amount": 1.24
    },
    "transition_in": "flash",
    "notes": "last frame answers the first: same spot, empty cross, light",

@@ -17,6 +17,7 @@ from resolve import words_of  # noqa: E402
 CREDITS_PER_CHAR = 1.12   # measured 2026-12-03: 390 credits / 349 chars without ai33's transcript
 EO_CREDITS_PER_CHAR = 1.0  # ElevenLabsOfficial: 1 credit per character, failed generations not charged
 EO = "elevenlabsofficial"
+EC = "elevenchime"  # owner 2026-12-23: app/elevenchime.py, 1 credit per character
 EO_PAUSE = {"target_median": 0.45, "keep_short": 0.30, "max_pause": 0.90}
 MAX_CHARS = 1200          # chunk size: small enough that one edit re-makes little, big enough for natural flow
 SR = vt.SR
@@ -28,11 +29,30 @@ def norm(w):
 
 def is_eo(st):
     """Settings "tts_service": "ai33" (default) or "elevenlabsofficial" (app/elofficial.py)."""
-    return st.get("tts_service") == EO
+    return st.get("tts_service") in (EO, EC)
+
+
+def is_ec(st):
+    return st.get("tts_service") == EC
+
+
+def svc(st):
+    return EC if is_ec(st) else EO if is_eo(st) else "ai33"
+
+
+def narrator(st):
+    return st["ec_narrator"] if is_ec(st) else st["eo_narrator"] if is_eo(st) else st["narrator"]
+
+
+def engine(st):
+    return st.get("ec_model", "eleven_multilingual_v2") if is_ec(st) else st.get("eo_engine", "elpro")
 
 
 def tts_api(st, api):
     """The service that makes the voice. Music and sound effects always stay on ai33pro (app/sound.py)."""
+    if is_ec(st):
+        from elevenchime import ElevenChime
+        return ElevenChime()
     if is_eo(st):
         from elofficial import ElevenOfficial
         return ElevenOfficial()
@@ -41,6 +61,8 @@ def tts_api(st, api):
 
 def voice_for(speaker, plan, st):
     role = plan.get("cast", {}).get(speaker, {}).get("role", "narrator")
+    if is_ec(st):
+        return st["ec_narrator"]
     if is_eo(st):
         return st["eo_verse"] if role == "verse" and st.get("verse_separate") and st.get("eo_verse") else st["eo_narrator"]
     if role == "verse" and st.get("verse_separate"):
@@ -70,7 +92,7 @@ def make_chunks(plan, st):
 
 def chunk_params(ch, st, dict_id):
     if is_eo(st):  # its own cache keys: an ai33 take is never mistaken for an ElevenLabsOfficial one
-        return {"service": EO, "text": ch["text"], "voice_id": ch["voice_id"], "engine": st.get("eo_engine", "elpro"),
+        return {"service": svc(st), "text": ch["text"], "voice_id": ch["voice_id"], "engine": engine(st),
                 "speed": st.get("eo_speed", 1.0)}
     return {"text": ch["text"], "voice_id": ch["voice_id"], "model_id": st["model"], "speed": st["speed"],
             "dict": dict_id}
@@ -78,7 +100,7 @@ def chunk_params(ch, st, dict_id):
 
 def dictionary_id(api, plan, cache_dir: Path):
     rules = plan.get("pronunciations") or []
-    if not rules or getattr(api, "make_dictionary", None) is None or type(api).__name__ == "ElevenOfficial":
+    if not rules or getattr(api, "make_dictionary", None) is None or type(api).__name__ in ("ElevenOfficial", "ElevenChime"):
         return None
     h = hashlib.sha1(json.dumps(rules, sort_keys=True).encode()).hexdigest()[:12]
     f = cache_dir / "dicts.json"
@@ -102,7 +124,7 @@ def estimate(project: Path, st, cache):
     todo = [c for c in chunks if not cache.cached("tts", chunk_params(c, st, dict_known), ".mp3")]
     chars = sum(len(c["text"]) for c in todo)
     rate = EO_CREDITS_PER_CHAR if is_eo(st) else CREDITS_PER_CHAR
-    return {"chunks": len(chunks), "to_make": len(todo), "chars": chars, "service": EO if is_eo(st) else "ai33",
+    return {"chunks": len(chunks), "to_make": len(todo), "chars": chars, "service": svc(st),
             "credits": int(chars * rate + 0.5), "total_chars": sum(len(c["text"]) for c in chunks)}
 
 
@@ -335,9 +357,9 @@ def make_voice(project: Path, st, api, cache, progress=None):
     y = np.concatenate(out) if out else np.zeros(1, np.float32)
     vt.write_wav(vdir / "voice.wav", y)
     info = {"scenes": seg_words, "scene_start": starts, "scene_len": lens, "total": round(t, 3),
-            "voice": (st["eo_narrator"] if is_eo(st) else st["narrator"])["name"],
+            "voice": narrator(st)["name"],
             "speed": st.get("eo_speed", st["speed"]) if is_eo(st) else st["speed"],
-            "model": (EO + ":" + st.get("eo_engine", "el")) if is_eo(st) else st["model"],
+            "model": (svc(st) + ":" + engine(st)) if is_eo(st) else st["model"],
             "word_match": round(float(np.mean(match_rates)), 3) if match_rates else None}
     (vdir / "words.json").write_text(json.dumps(info, indent=1), encoding="utf-8")
     if progress:

@@ -9,6 +9,10 @@
 - WAITS FOR THE OWNER: the checker still wants 4 NEW images per minute and 2 objects in half of the shots. A video that returns to its
   pictures on purpose needs fewer. Relax these two as well? (`MIN_NEW_PER_MIN`, `MIN_RICH_SHOT_SHARE` in `app/pro_gate.py`)
 - First demo made (34 s, 1080p, no voice): `projects/demo-30s-forsaken`. Voice would cost 411 credits: waits for the owner's yes and verdict.
+- Owner disliked the demo's look (flat light, thin lines). New style "One Flame" drawn in code: `projects/why-satan-feared-a-baby/style/` (3 frames)
+  + 11-minute `blueprint.md`. WAITS for the owner's OK on both, then: 30-second moving test, script, voice.
+- Voice service is now ElevenChime (`app/elevenchime.py`, also makes images). The owner saves the key with `scripts/save_ec_key.py`. David's id is not
+  tested there yet. ElevenLabsOfficial fell back to a Free plan.
 - **Next:** the owner gives a topic. A test blueprint exists: `docs/blueprints/why-did-god-strike-uzzah.md`.
 
 ## Videos made before this studio (do not repeat their opening or main picture)
