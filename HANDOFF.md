@@ -13,7 +13,7 @@
   coloured backgrounds, red villain, orange / black-box Montserrat text), only with OUR characters. "One Flame" was rejected.
   How: `projects/why-satan-stop-christmas/match/flat.py` (turns our cut-outs into that look) + `frames.py` (4 test frames). WAITS for the owner's OK.
 - **FINISHED 2026-12-23: "Why Satan Tried to Stop Christmas"** (10:08, 1080p, 197 shots): `projects/why-satan-stop-christmas/out/`, copy in
-  `Videos\Bible Finished Videos`. WAITS for the owner's verdict. Measured: movement 4.6 (reference 5.3+), nothing still, brightness 111 (reference 122+), -14 LUFS.
+  `Videos\Bible Finished Videos`. Owner: all good EXCEPT the voice (David, accent). New voice being chosen, see docs/VOICE_RULES.md; then make_voice, align, film, film_sound, render again. PUBLISH.md + thumbnails are ready (chapter times change with the new voice). Measured: movement 4.6 (reference 5.3+), nothing still, brightness 111 (reference 122+), -14 LUFS.
   Method for the next video: `docs/MAKE_A_VIDEO.md`, "THE FLAT METHOD".
 - Voice service is now ElevenChime (`app/elevenchime.py`, also makes images). Key window: `scripts/save_ec_key.py`. ElevenLabsOfficial fell back to a Free plan.
 - **Next:** the owner gives a topic. A test blueprint exists: `docs/blueprints/why-did-god-strike-uzzah.md`.

@@ -44,3 +44,4 @@ projects/*/brain/review/
 projects/demo-*/assets/
 
 projects/*/voice/*.wav
+projects/*/voice_options/

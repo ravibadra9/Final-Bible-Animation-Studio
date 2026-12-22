@@ -34,3 +34,9 @@ Result: **177 wpm, pauses 0.47 s, pitch 137 Hz, 13 semitones** vs competitor **1
   Do not stack "..." to force long pauses — use `[[PAUSE]]` instead.
 - No SSML / `<break>` tags: this API has no pause tags (only `speed`).
 
+
+## 2026-12-23: owner is NOT happy with David (accent sounds different)
+- Checked with `scripts/voice_timbre.py` (tone colour + pitch, free): David only matches the competitor in pitch and speed. In tone colour he is far down the list.
+- Never choose a voice on pitch and speed alone. Rank tone colour, then let the OWNER listen, then a small paid test on our own script, then the full voice.
+- Shortlist (ElevenLabs ids): Jonathon oyxaSt75JW8l04MCJaSo, Julian 9Qapfs54ENAyR3s5T0ki, Easton tNVtBIMx6qIDsEVlHPHg, Dylan nF0O6s45DRguoQfSSA3a, Ryan GQQpeRnV5mCWTgxKhGo5. Verdict open.
+- ElevenChime's voice search does not list ElevenLabs names, but David's ElevenLabs id worked when ordered.
