@@ -6,9 +6,13 @@ def cut(f):
     i=cv2.imread(str(f)).astype(np.float32); b,g,r=i[...,0],i[...,1],i[...,2]; ex=g-np.maximum(r,b)
     a=np.clip(1-(ex-40)/110,0,1); m=(a>.5).astype(np.uint8); n,l,s,_=cv2.connectedComponentsWithStats(m,8)
     keep=np.isin(l,[k for k in range(1,n) if s[k,4]>(.2*s[1:,4].max() if 'foe' in f.stem else 1500)]); a[~keep&(a>.5)]=0
+    if 'foe-hand' in f.stem:
+        a[l==1+int(np.argmin([c[0] for c in _[1:]]))]=0
     lim=np.maximum(r,b)+6; i[...,1]=np.where(ex>8,np.minimum(g,lim),g)
     ys,xs=np.where(a>.4); y0,y1,x0,x1=max(ys.min()-4,0),ys.max()+5,max(xs.min()-4,0),xs.max()+5
     o=np.dstack([i,a*255])[y0:y1,x0:x1].astype(np.uint8); k=min(1,1250/o.shape[0]); return cv2.resize(o,None,fx=k,fy=k,interpolation=cv2.INTER_AREA) if k<1 else o
+import shutil
+for f in (H/"extra").glob("*.png"): o=cv2.imread(str(f),-1); A[f.stem]=round(o.shape[1]/o.shape[0],4); shutil.copy2(f,P/f.name)
 for f in sorted((H/"new").glob("*.png")):
     if f.stem.startswith("bg-"): cv2.imwrite(str(P/f"{f.stem}.jpg"),cv2.resize(cv2.imread(str(f)),(2240,1260),interpolation=cv2.INTER_AREA),[1,92])
     else: o=cut(f); cv2.imwrite(str(P/f"{f.stem}.png"),o); A[f.stem]=round(o.shape[1]/o.shape[0],4)

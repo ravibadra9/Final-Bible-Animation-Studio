@@ -1,0 +1,27 @@
+"""David's voice, one job per act. Job numbers are kept in voice/jobs.json: an act is never ordered twice."""
+import json, re, sys, concurrent.futures as cf, threading
+from pathlib import Path
+H=Path(__file__).parent; sys.path.insert(0,str(H.parents[1]/"app")); import elevenchime as e
+V=H/"voice"; J=V/"jobs.json"; jobs=json.loads(J.read_text()) if J.exists() else {}; lock=threading.Lock()
+src=(H/"script.md").read_text(encoding="utf8"); body="==="+src.split("===",1)[1]; acts=[]
+for a in re.split(r"(?m)^=== ",body)[1:]:
+    h,t=a.split("\n",1); L=[]
+    for l in t.splitlines():
+        p="[[PAUSE]]" in l; m=re.search(r"\[\[MOOD: (\w+)",l); q=re.search(r"\[\[PILL: (.*?)\]\]",l); x=re.sub(r"\s*\[\[.*?\]\]\s*"," ",l).strip()
+        if x: L.append(dict(text=x,pause=p,mood=m and m[1],ref=q and q[1]))
+    acts.append(dict(title=h.strip("= "),lines=L))
+(H/"build").mkdir(exist_ok=True); (H/"build/lines.json").write_text(json.dumps(acts,ensure_ascii=False,indent=1),encoding="utf8")
+a=e.ElevenChime()
+def one(n):
+    k=f"act{n+1}"; f=V/f"{k}.wav"
+    if f.exists(): return k+" have"
+    t=" ".join(l["text"] for l in acts[n]["lines"])
+    with lock:
+        if k not in jobs: jobs[k]="SENDING"; J.write_text(json.dumps(jobs)); jobs[k]=a.submit_tts(t,"gSaBu1pZi4Eb56QGbOoS","eleven_multilingual_v2",1.0); J.write_text(json.dumps(jobs))
+    if jobs[k]=="SENDING": return k+" UNSURE: look at the history on their website"
+    r=a.wait(jobs[k],poll=8,max_wait=1500); p=f.with_suffix(".part"); a.download(r["output_uri"],p); p.replace(f); return f"{k} ok {len(t)}"
+with cf.ThreadPoolExecutor(3) as x:
+    for r in cf.as_completed([x.submit(one,n) for n in range(len(acts))]):
+        try: print(r.result(),flush=True)
+        except Exception as ex: print("ERR",ex,flush=True)
+print("DONE")

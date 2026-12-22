@@ -6,6 +6,7 @@ R=Path(__file__).resolve().parents[2]; sys.path.insert(0,str(R/"app")); import e
 O=Path(__file__).parent/"new"; O.mkdir(exist_ok=True); a=e.ElevenChime()
 C="Flat 2D cartoon cut-out character for an explainer video. Pure white fill on skin, hair and clothes, ONE flat pale pinkish-grey shadow tone (#CBBCBE), very thick bold black outer outline, few and simple inner lines, no hatching, no texture, no gradients, no other colour. Normal adult proportions, simple calm face with small closed-line eyes. Everything fully visible, centred, on a perfectly flat solid pure green background (#00FF00). No shadow on the ground, no text."
 V="Flat 2D cartoon cut-out character for an explainer video. A tall sinister hooded figure in a long ragged hooded robe with a pointed collar, face hidden in black shadow with two small glowing slanted white eyes, thin clawed hands. Flat deep crimson red fill (#A8101A) with ONE darker red shadow tone, very thick bold black outer outline, few simple inner lines, no texture, no gradients, no horns, no wings, no tail. Whole figure visible, centred, on a perfectly flat solid pure green background (#00FF00). No shadow on the ground, no text."
+OB="Flat 2D cartoon object cut-out for an explainer video, very thick bold black outer outline, few simple inner lines, flat colours, one flat shadow tone, no texture, no gradients. ONLY the object described, absolutely no person, no body, no face, no eyes, no smile. Centred, on a perfectly flat solid pure green background (#00FF00). No shadow on the ground, no text."
 B="Flat vector cartoon background for an explainer video, big simple clean shapes, soft flat colours with gentle light, NO black outlines, slightly simplified details, wide empty ground in the lower third for characters, calm area at the top for a title. No people, no animals, no text, no letters. Wide 16:9."
 P={
 "ch-mary-baby-01":"Mary, a young woman of first-century Judea in a long simple robe and head veil, standing, holding her newborn baby wrapped in cloth in both arms and looking down at him, body turned three-quarters right. ",
@@ -53,16 +54,67 @@ P={
 "bg-tomb-01":"A stone garden tomb at sunrise with the round stone rolled to the side, bright golden light shining out of the open entrance, green bushes. ",
 "bg-desert-road-01":"A sandy desert road at night leading toward far pyramids, blue moonlight, big moon, low dunes. ",
 }
+P.update({
+"ch-foe-small-02":"One single figure only: he is on his knees on the ground, bent low, making himself small, one arm raised to shield his face from above. ",
+"ch-foe-laugh-01":"He stands with crossed arms and chin raised, proud and victorious, front view. ",
+"ch-foe-point-01":"He stretches one long arm far to the right and points with a clawed finger, body turned three-quarters right. ",
+"ch-foe-peek-01":"Only his hooded head and two clawed hands are visible, peeking over a straight horizontal edge from below, front view. ",
+"pr-foe-hand-01":"Only one huge clawed hand and ragged sleeve reaching in from the right side with spread fingers, no body and no face. ",
+"ch-foe-search-01":"He bends far forward and looks down at the ground, searching with both hands hanging low, side view facing right. ",
+"pr-god-hand-02":"One large white human hand with a wide white sleeve coming down from the top edge, back of the hand visible, index finger stretched and pointing straight down, the other fingers folded, pale grey shadow tone. ",
+"pr-heel-serpent-02":"Close-up: one bare white human foot and ankle coming down from the top edge, its heel pressing on the head of a thick deep crimson red snake that lies on the ground with a coiled body and open mouth. ",
+"pr-lamp-02":"One small ancient clay oil lamp without a flame, side view, flat orange-brown. ",
+"ch-eve-stand-01":"Eve, a woman with long hair in a simple ancient tunic, standing and looking up with hope, hands folded, facing three-quarters right. ",
+"ch-abel-down-01":"A grown man with a short beard in an ancient knee-length tunic, lying still on his back on the ground with closed eyes, side view, no blood. ",
+"ch-slaves-01":"Three tired Hebrew slaves in simple loincloth skirts and head cloths carrying heavy bricks on their shoulders, walking to the right in a row. ",
+"ch-mothers-cry-01":"Three mothers in head veils and long robes, kneeling close together and crying, hands over their faces, one looks up. ",
+"ch-moses-lead-01":"Moses, an old strong man with a long beard and robe, holding a tall staff high, walking to the right, followed by four people with bundles. ",
+"ch-david-harp-01":"King David, a man with a short beard, a simple crown and a long robe, sitting and playing a small harp, facing three-quarters right. ",
+"ch-prophet-01":"An old prophet with a long beard and robe, holding an open scroll in one hand and raising the other hand with one finger up, front view. ",
+"ch-princes-01":"Four small royal children of different ages in simple robes with little crowns, standing in a row holding hands, looking worried, front view. ",
+"ch-athaliah-point-01":"Queen Athaliah, a cold older queen with a tall crown and long robe, standing and pointing sharply to the left with a hard face. ",
+"ch-jehosheba-run-01":"Jehosheba, a young woman in a head veil and long robe, running to the right while pressing a wrapped one-year-old child to her chest, looking back in fear. ",
+"ch-joash-play-01":"A small boy about four years old in a simple robe, sitting on the floor with one finger on his lips, playing silently with a small wooden animal. ",
+"ch-persian-king-01":"A Persian king with a long curled beard, tall crown and rich robe, sitting on a throne and pressing a seal ring onto a scroll. ",
+"ch-courier-01":"A Persian messenger with a bag of letters riding a fast galloping horse to the right, holding up a rolled scroll. ",
+"ch-people-01":"A crowd of twelve simple ancient people, men, women and children, standing close together, worried faces, front view. ",
+"ch-soldiers-march-01":"Four ancient soldiers of King Herod with helmets, round shields and spears marching to the right in step, side view. ",
+"ch-soldier-torch-01":"One ancient soldier with helmet and sword holding up a burning torch, looking to the right with a hard face. The flame is yellow and orange. ",
+"ch-wise-camels-01":"Three wise men in rich robes riding three camels to the left in a row, side view. ",
+"ch-jesus-walk-01":"Jesus, a man about thirty with shoulder-length hair and a short beard, in a simple long robe and sandals, walking calmly to the right, kind face, side view. ",
+"ch-jesus-teach-01":"Jesus, a man about thirty with shoulder-length hair and a short beard, in a simple long robe, standing and opening both arms in welcome, kind face, front view. ",
+"ch-jesus-bound-01":"Jesus, a man about thirty with shoulder-length hair and a short beard, in a simple long robe, standing calm with his hands tied in front with a rope, head slightly lowered, facing three-quarters left. ",
+"ch-jesus-cross-01":"Jesus on a wooden cross, head lowered, arms spread, a cloth around his waist, respectful and calm, no blood, front view. The wood is flat brown. ",
+"ch-jesus-risen-01":"Jesus risen, a man about thirty with shoulder-length hair and a short beard, in a long bright robe, standing upright with one hand raised, calm smile, front view. ",
+"ch-disciples-table-01":"Twelve men with beards and simple robes sitting together behind one long low table with bread and cups, front view. ",
+"ch-crowd-shout-01":"An angry crowd of ten ancient men shouting with raised fists, seen from the front. ",
+"ch-crowd-back-01":"The backs of many heads and shoulders of ancient people in head cloths, seen from behind in one long row, only from the shoulders up. ",
+"ch-viewer-01":"A modern young person in a hoodie and jeans, standing with hands in the pockets, looking up with curiosity, facing three-quarters right. ",
+"ch-host-think-01":"Our presenter, a friendly man about thirty with short dark hair and short beard, hand on chin, thinking, facing three-quarters right. Only his long robe is flat deep teal (#0D6E73) with a mustard yellow sash, skin is white. ",
+"ch-host-explain-02":"Our presenter, a friendly man about thirty with short solid BLACK hair and a short solid BLACK beard, one open hand raised to explain, facing three-quarters right. Only his long robe is flat deep teal (#0D6E73) with a mustard yellow sash, skin is white. ",
+"ch-host-stop-01":"Our presenter, a friendly man about thirty with short dark hair and short beard, holding up one flat hand honestly as if to say wait, front view. Only his long robe is flat deep teal (#0D6E73) with a mustard yellow sash, skin is white. ",
+"bg-bedroom-01":"A small dark bedroom in an ancient palace at night, blue and purple walls, a simple bed, a curtain, one thin line of warm light under the closed door. ",
+"bg-temple-01":"The inside of an ancient temple, warm golden light, tall cedar columns, a curtain at the far end, small oil lamps on the walls. ",
+"bg-upper-room-01":"A simple upper room at night, clay walls, small windows with stars, warm lamp light. ",
+"bg-street-01":"An ancient sunny town street with clay houses, awnings and palm trees, bright blue sky. ",
+"bg-living-room-01":"A cosy modern living room at Christmas in the evening, decorated tree with lights, window with snow, a small empty wooden table in the middle. ",
+"bg-map-01":"A simple flat map of an ancient empire seen from above on old paper, land in warm sand colours, sea in teal, a few hills and rivers, no words. ",
+})
 lock=threading.Lock(); last=[0.0]
 def one(k):
     f,j=O/f"{k}.png",O/f"{k}.job"
     if f.exists(): return f"{k} have"
-    s=P[k]+(B if k.startswith("bg-") else V if k.startswith("ch-foe") else C)
+    s=P[k]+(OB if k.startswith("pr-") and "foe" not in k else B if k.startswith("bg-") else V if k.startswith(("ch-foe","pr-foe")) else C)
     try:
         if not j.exists():
             with lock:
                 w=7-(time.time()-last[0]); time.sleep(max(0,w)); last[0]=time.time()
-            j.write_text(a.submit_image(s,model="seedream-4-5",ratio="16:9" if k.startswith(("bg-","ch-family","ch-shep","ch-wise","ch-joseph-sleep")) else "3:4"))
+            for n in range(8):  # HTTP 429 = refused, nothing ordered: wait and ask again
+                try:
+                    j.write_text(a.submit_image(s,model="seedream-4-5",ratio="16:9" if k.startswith(("bg-","ch-family","ch-shep","ch-wise","ch-joseph-sleep","ch-abel","ch-slaves","ch-mothers","ch-moses","ch-princes","ch-courier","ch-people","ch-soldiers","ch-wise-camels","ch-disciples","ch-crowd","pr-")) else "3:4")); break
+                except e.ECError as x:
+                    if "429" not in str(x) or n==7: raise
+                    time.sleep(35)
         u,left=a.wait_image(j.read_text(),poll=9,max_wait=500); t=f.with_suffix(".part"); a.download(u[0],t); t.replace(f); j.unlink(); return f"{k} ok {left}"
     except Exception as x:
         if "could not be made" in str(x): j.unlink(missing_ok=True)

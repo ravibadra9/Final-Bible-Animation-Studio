@@ -2,6 +2,16 @@
 
 Python = `.venv\Scripts\python -X utf8 -I`. All files of a video live in `projects/<slug>/`. **ASK** = stop and wait for the owner.
 
+## THE FLAT METHOD (owner's choice since 2026-12-23: use this one)
+Copy the folder `projects/why-satan-stop-christmas` as the model. Steps 1 to 3 (blueprint, script, OK) stay as below, then:
+1. `make_images.py`: people, things and backgrounds in our flat style (ElevenChime, 0 credits, 200 a day). The two style texts in it are the look. Then `prep.py sheet` and LOOK at `build/sheet.jpg`.
+2. `make_voice.py`: David, one job per act (PAID, 1 credit per character: show the cost, wait for a yes). Never orders an act twice.
+3. `align.py`: exact time of every word, a little slower (0.94), at least 0.5 s between lines, real silences (`HOLD`).
+4. `film.py`: the film as shots. Times are words (`"24:bite"`). A new shot about every 3 seconds, a new thing inside it on the spoken word. Devices: calendar, check, count, map, photo, x, arrow, spot, flame, lights, clock, comment, qs, dawn, crack, line, panels, strings, verse pages.
+5. `sheet.sh`: two moments of every shot on 7 pages. LOOK at all pages, fix, repeat. No text on faces.
+6. `film_sound.py` (voice, music per mood, sounds), then `render.sh` (1080p). No captions at the bottom (owner).
+
+## The older pipeline (kept for its checks)
 | # | Step | Result | Cost |
 |---|---|---|---|
 | 1 | **Read** `docs/STUDY_AND_BLUEPRINT.md`, `docs/OWNER_RULES.md`, `docs/LESSONS.md`. | | free |

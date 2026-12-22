@@ -1,8 +1,9 @@
 import React from "react";
 import { Composition, registerRoot } from "remotion";
-import { Flat, Video } from "./Flat";
+import { Flat, Sheet, Video } from "./Flat";
 const empty: Video = { fps: 30, scenes: [{ d: 1 }] };
-registerRoot(() => (
+registerRoot(() => (<>
   <Composition id="Flat" component={Flat as any} width={1920} height={1080} fps={30} durationInFrames={30} defaultProps={{ video: empty }}
     calculateMetadata={({ props }: any) => ({ fps: props.video.fps, durationInFrames: Math.round(props.video.scenes.reduce((a: number, s: any) => a + s.d, 0) * props.video.fps) })} />
-));
+  <Composition id="Sheet" component={Sheet as any} width={1920} height={1080} fps={30} durationInFrames={30} defaultProps={{ video: empty }} calculateMetadata={({ props }: any) => ({ durationInFrames: props.video.scenes.length * 2 })} />
+</>));
