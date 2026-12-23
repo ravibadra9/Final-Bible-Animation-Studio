@@ -3,7 +3,7 @@
 Python = `.venv\Scripts\python -X utf8 -I`. All files of a video live in `projects/<slug>/`. **ASK** = stop and wait for the owner.
 
 ## THE FLAT METHOD (owner's choice since 2026-12-23: use this one)
-Copy the folder `projects/why-satan-stop-christmas` as the model. Steps 1 to 3 (blueprint, script, OK) stay as below, then:
+Copy the folder `projects/why-celebrate-christmas` as the model (newest, best numbers). First change the project name inside `sheet.sh` and `render.sh`, or they work in the old folder. Steps 1 to 3 (blueprint, script, OK) stay as below, then:
 1. `make_images.py`: people, things and backgrounds in our flat style (ElevenChime, 0 credits, 200 a day). The two style texts in it are the look. Then `prep.py sheet` and LOOK at `build/sheet.jpg`.
 2. `make_voice.py`: Jonathon, one job per act (PAID, 1 credit per character: show the cost, wait for a yes). Never orders an act twice.
 3. `align.py`: exact time of every word, a little slower (0.95), at least 0.5 s between lines, real silences (`HOLD`).

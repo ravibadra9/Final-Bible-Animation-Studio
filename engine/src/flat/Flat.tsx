@@ -116,9 +116,44 @@ const Calendar: React.FC<{ d: any; t: number }> = ({ d, t }) => {
     </g></Svg>
   );
 };
+// The present that gets smaller: 6 paper layers (each its own colour and sign), layer 7 = the small golden box. d: x,y (bottom centre), s, lvl, tear (time), open (time, only lvl 7), label
+const PAPERS = [["#c22a2f", "#f3c04a"], ["#e58a1d", "#fff0c0"], ["#263c7c", "#cfe0ff"], ["#2f7d4a", "#f0d060"], ["#7d828c", "#e9e2d2"], ["#b08d5a", "#2c5fa8"], ["#f0b73a", "#c22a2f"]];
+const Sign: React.FC<{ n: number; c: string }> = ({ n, c }) => { const o = { stroke: "#14100c", strokeWidth: 7, strokeLinejoin: "round" as const, strokeLinecap: "round" as const };
+  if (n === 1) return <g fill={c} {...o}><rect x={-12} y={-20} width={24} height={64} /><path d="M0,-24 C-20,-44 0,-56 2,-78 C22,-54 18,-36 0,-24Z" /></g>;
+  if (n === 2) return <g fill={c} {...o}>{Array.from({ length: 12 }, (_, i) => <path key={i} transform={`rotate(${i * 30})`} d="M-9,-40 L0,-70 L9,-40Z" />)}<circle r={36} /></g>;
+  if (n === 3) return <text y={36} textAnchor="middle" fontFamily={FONT} fontWeight={900} fontSize={110} fill={c} stroke="#14100c" strokeWidth={14} paintOrder="stroke">9</text>;
+  if (n === 4) return <g fill={c} {...o}><path d="M0,-72 L36,-22 L18,-22 L48,24 L-48,24 L-18,-22 L-36,-22Z" /><rect x={-10} y={24} width={20} height={24} /></g>;
+  if (n === 5) return <g fill={c} {...o}><rect x={-44} y={-54} width={88} height={100} /><path d="M-26,-30 H26 M-26,-8 H26 M-26,14 H6" fill="none" /></g>;
+  if (n === 6) return <g fill={c} {...o}><path d="M-52,6 C-40,40 40,40 52,6 L68,-6 L44,-2 H-44Z" /><path d="M58,-10 C46,-24 58,-34 60,-50 C74,-34 70,-20 58,-10Z" fill="#ffb02e" /></g>;
+  return <g fill={c} {...o}><path d="M0,-64 L14,-14 L64,0 L14,14 L0,64 L-14,14 L-64,0 L-14,-14Z" /></g>; };
+const Box: React.FC<{ n: number; k: number; lid?: number }> = ({ n, k, lid = 0 }) => { const [a, b] = PAPERS[n - 1], w = 330, h = 460; return <g transform={`scale(${k})`} stroke="#14100c" strokeWidth={13} strokeLinejoin="round">
+  <rect x={-w} y={-h} width={2 * w} height={h} fill={a} /><rect x={w - 70} y={-h} width={70} height={h} fill="#000" opacity={0.16} stroke="none" />{Array.from({ length: 8 }, (_, i) => <circle key={i} cx={-270 + (i % 4) * 180} cy={-380 + Math.floor(i / 4) * 290} r={15} fill={b} stroke="none" opacity={0.55} />)}
+  <rect x={-42} y={-h} width={84} height={h} fill={b} /><g transform="translate(0,-215) scale(1.35)"><circle r={92} fill={a} /><Sign n={n} c={b} /></g>
+  <g transform={`translate(${lid * 260},${-h - lid * 330}) rotate(${lid * 50})`}><rect x={-w - 28} y={-78} width={2 * w + 56} height={96} fill={a} /><rect x={-42} y={-78} width={84} height={96} fill={b} /><path d="M0,-78 C-170,-230 -230,-90 0,-78 C170,-230 230,-90 0,-78Z" fill={b} /><circle cy={-84} r={30} fill={b} /></g></g>; };
+const Gift: React.FC<{ d: any; t: number }> = ({ d, t }) => { const n = d.lvl, k = (l: number) => (d.s || 1) * (1 - 0.095 * (l - 1)), u = d.tear !== undefined ? t - d.tear : -1, p = mix(u, 0, 0.75, 0, 1, out), op = d.open !== undefined ? mix(t, d.open, d.open + 0.7, 0, 1, out) : 0, wob = d.rattle && t > d.rattle && t < d.rattle + 0.8 ? 3 * Math.sin(t * 55) : 0.6 * Math.sin(t * 1.6), W = 2300, sh = [[-40, -820], [-70, -640], [-10, -520], [-60, -380], [0, -230], [-50, -90], [-20, 60]];
+  const left = `M-${W},-900 L${sh.map((q) => q.join(",")).join(" L")} L-${W},60Z`, right = `M${W},-900 L${sh.map((q) => q.join(",")).join(" L")} L${W},60Z`, id = "tr" + n;
+  return <Svg><defs><clipPath id={id + "a"}><path d={left} /></clipPath><clipPath id={id + "b"}><path d={right} /></clipPath><radialGradient id="gg"><stop offset="0" stopColor="#fff3c0" /><stop offset=".4" stopColor="#ffd45e" stopOpacity=".75" /><stop offset="1" stopColor="#ffb52e" stopOpacity="0" /></radialGradient></defs>
+    <g transform={`translate(${d.x},${d.y}) rotate(${wob})`}><ellipse cy={4} rx={360 * k(n)} ry={26} fill="#000" opacity={0.3} />
+      {(d.glow || op > 0) && <circle cy={-300 * k(n)} r={(d.glow ? 520 : 0) + 900 * op} fill="url(#gg)" opacity={0.9} />}
+      {u >= 0 && n < 7 && <Box n={n + 1} k={k(n + 1) * (1 + 0.06 * Math.sin(Math.min(1, p) * Math.PI))} />}
+      {p < 1 && (u < 0 ? <Box n={n} k={k(n)} lid={n === 7 ? op : 0} /> : [-1, 1].map((q) => <g key={q} transform={`translate(${q * 1150 * p},${-240 * Math.sin(p * Math.PI) + 380 * p * p}) rotate(${q * 46 * p})`} opacity={1 - Math.max(0, p - 0.75) * 4} clipPath={`url(#${id}${q < 0 ? "a" : "b"})`}><Box n={n} k={k(n)} /></g>))}
+      {u >= 0 && u < 1.6 && Array.from({ length: 22 }, (_, i) => { const r = (z: string) => random(z + i + n), a = r("a") * 6.28, v = 300 + 700 * r("v"); return <path key={i} transform={`translate(${Math.cos(a) * v * u},${-300 * k(n) + Math.sin(a) * v * u + 700 * u * u}) rotate(${r("r") * 720 * u})`} d="M-24,-16 L20,-22 L26,12 L-14,20Z" fill={PAPERS[n - 1][i % 3 ? 0 : 1]} stroke="#14100c" strokeWidth={5} opacity={1 - u / 1.6} />; })}
+      {d.label && u < 0 && <g transform={`translate(${-250 * k(n)},${-395 * k(n)}) rotate(-12) scale(${k(n)})`} stroke="#14100c" strokeWidth={9}><path d="M-120,-46 H96 L136,0 L96,46 H-120Z" fill="#fffaf0" /><text x={-10} y={20} textAnchor="middle" fontFamily={FONT} fontWeight={900} fontSize={54} fill="#14100c" stroke="none">{d.label}</text></g>}
+    </g></Svg>; };
+// Scoreboard MARK (red) : ANNA (blue). a = [mark, anna] before, b = after, hit = time of the change
+const Score: React.FC<{ d: any; t: number }> = ({ d, t }) => { const s = d.s || 1, u = t - (d.at || 0), p = mix(u, 0, 0.4, 0, 1, back), hit = d.hit ?? 1e9, q = t >= hit ? 1 + 0.55 * Math.exp(-(t - hit) * 6) : 1; if (u < 0) return null;
+  return <Svg><g transform={`translate(${d.x},${d.y}) scale(${s * p})`} stroke="#14100c" strokeWidth={10} strokeLinejoin="round">{[0, 1].map((i) => { const v = t >= hit ? d.b[i] : d.a[i], ch = d.b && d.a[i] !== d.b[i] && t >= hit; return <g key={i} transform={`translate(${i ? 235 : -235},0)`}><rect x={-215} y={-105} width={430} height={210} rx={26} fill={i ? "#2c5fa8" : "#c8202a"} /><text x={i ? 72 : -72} y={22} textAnchor="middle" fontFamily={FONT} fontWeight={900} fontSize={62} fill="#fff" stroke="none">{i ? "ANNA" : "MARK"}</text>
+    <g transform={`translate(${i ? -125 : 125},0) scale(${ch ? q : 1})`}><rect x={-66} y={-76} width={132} height={152} rx={18} fill={ch ? "#ffe22e" : "#fffaf0"} /><text y={46} textAnchor="middle" fontFamily={FONT} fontWeight={900} fontSize={128} fill="#14100c" stroke="none">{v}</text></g></g>; })}</g></Svg>; };
+// Buttons: subscribe / like, pressed by a cursor hand at `hit`
+const Btn: React.FC<{ d: any; t: number }> = ({ d, t }) => { const u = t - (d.at || 0), p = mix(u, 0, 0.35, 0, 1, back), h = d.hit ?? 1e9, on = t >= h, pr = on ? 1 - 0.12 * Math.exp(-(t - h) * 7) * Math.cos((t - h) * 20) : 1; if (u < 0) return null;
+  return <Svg><g transform={`translate(${d.x},${d.y}) scale(${(d.s || 1) * p * pr})`} stroke="#14100c" strokeWidth={11} strokeLinejoin="round" strokeLinecap="round">{d.kind === "sub" ? <><rect x={-330} y={-85} width={660} height={170} rx={34} fill={on ? "#5b5f69" : "#e3211b"} /><text y={28} textAnchor="middle" fontFamily={FONT} fontWeight={900} fontSize={82} fill="#fff" stroke="none">{on ? "SUBSCRIBED" : "SUBSCRIBE"}</text></> : <><circle r={170} fill={on ? "#2c5fa8" : "#fffaf0"} /><path d="M-78,-8 H-36 V88 H-78Z M-24,86 V-6 L16,-96 C44,-100 48,-74 40,-50 L30,-14 H78 C98,-12 100,12 88,22 C100,34 94,54 80,58 C88,72 76,88 62,88Z" fill={on ? "#fff" : "#cbbcbe"} /></>}
+    <g transform={`translate(${(d.kind === "sub" ? 200 : 90) + 240 * (1 - mix(t, h - 0.6, h))},${60 + 260 * (1 - mix(t, h - 0.6, h))})`} opacity={mix(t, h - 0.7, h - 0.5)}><path d="M0,0 L0,118 L28,92 L50,140 L74,128 L52,82 L90,78Z" fill="#fff" /></g></g></Svg>; };
 const Dev: React.FC<{ d: any; t: number }> = ({ d, t }) => {
   const u = t - (d.at || 0), p = mix(u, 0, d.dur || 0.5), end = d.end !== undefined ? mix(t, d.end - 0.2, d.end, 1, 0) : 1;
   if (d.k === "calendar") return <Calendar d={d} t={t} />;
+  if (d.k === "gift") return <Gift d={d} t={t} />;
+  if (d.k === "score") return <Score d={d} t={t} />;
+  if (d.k === "btn") return <Btn d={d} t={t} />;
   if (u < 0 || end <= 0) return null;
   if (d.k === "check") return <>{d.items.map((q: any, i: number) => { const v = t - q.at; if (v < 0) return null; const a = mix(v, 0, 0.3, 0, 1, back), y = d.y + i * (d.gap || 118), s = d.s || 58; return <React.Fragment key={i}><div style={{ position: "absolute", left: d.x, top: y, transform: `translate(0,-50%) translateX(${-60 * (1 - a)}px)`, opacity: Math.min(1, a) * end, whiteSpace: "nowrap", fontFamily: FONT, fontWeight: 900, fontSize: s, lineHeight: 1, color: "#fff", background: "#1b191a", padding: `${s * 0.24}px ${s * 0.4}px` }}>{q.t}</div>{q.ok !== undefined && <Svg o={end}><Tick ok={q.ok} x={d.x - 58} y={y} s={1.5} p={mix(v, q.mark || 0.3, (q.mark || 0.3) + 0.25)} /></Svg>}</React.Fragment>; })}</>;
   if (d.k === "count") { const v = Math.round(mix(u, 0, d.dur, d.from, d.to, Easing.inOut(Easing.quad))); return <Word t={t} x={{ k: d.red ? "red" : "key", text: `${d.pre || ""}${d.sep ? v.toLocaleString("en-US") : v}${d.post || ""}`, x: d.x, y: d.y, s: d.s, at: d.at || 0, end: d.end }} />; }
@@ -164,6 +199,7 @@ const One: React.FC<{ s: Scene; t: number }> = ({ s, t }) => {
       <AbsoluteFill style={{ background: "radial-gradient(ellipse at center,transparent 58%,rgba(0,0,0,.5) 115%)" }} />
       {(s.dev || []).filter((d) => d.z === "front").map((d, i) => <Dev key={i} d={d} t={t} />)}
       {T(false)}
+      {(s.dev || []).filter((d) => d.z === "top").map((d, i) => <Dev key={i} d={d} t={t} />)}
       {(s.sub || []).map(([a, b, x], i) => t >= a && t < b && <div key={i} style={{ position: "absolute", left: 0, right: 0, bottom: 22, textAlign: "center" }}><span style={{ fontFamily: FONT, fontWeight: 600, fontSize: 32, color: "#fff", background: "rgba(0,0,0,.62)", padding: "7px 18px", borderRadius: 8 }}>{x}</span></div>)}
     </AbsoluteFill>
   );
