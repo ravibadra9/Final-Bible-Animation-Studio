@@ -43,3 +43,5 @@
 - 2026-12-23 · Owner on the flat demo: "perfect". Wishes for full videos: NO captions at the bottom, as many devices as possible, very engaging, better than the competitor.
 - 2026-12-23 · Titles drawn with a clipped background sometimes became solid colour bars → draw them as SVG text. ElevenChime answers 429 when asked too fast → wait 35 s and ask again (nothing was ordered).
 - 2026-12-23 · Christmas film approved as final with Jonathon's voice. Test a new voice on our own script and let the owner compare it with the competitor BEFORE ordering the full voice (David cost about 9,350 credits and was rejected).
+- 2026-12-23 · SEO package, free method: YouTube search suggestions (what people type) + the search results page (views and age of competing videos), then title = our "why" question + a phrase people really search ("The Bible Story Explained"). Model: `projects/why-satan-stop-christmas/PUBLISH.md`.
+- 2026-12-23 · Thumbnails that won in the Christmas topic: enemy above the whole scene, bright golden light, 2 to 3 big words. Model: `thumbnails/make.py`, picture 4.
