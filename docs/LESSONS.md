@@ -61,3 +61,4 @@
 - 2026-12-23 · Owner: narration felt slow, voice too soft against the sounds. → 1.2x, voice on top, sound effects 6 dB down under the words. Owner also wants every film analysed sentence by sentence BEFORE editing. → `scripts/analyse_script.py` + gate.
 - 2026-12-23 · At 1.2x the shots are shorter: texts near the edge get cut by the camera zoom. Keep `cam` z under 1.08 when a device fills the frame.
 - 2026-12-23 · Owner approved the Jonah demo: narration first at 1.2x, then **1.1x = final**, voice on top, ducked sounds, one meaningful device per sentence. Keep these exact settings (`projects/_template/`).
+- 2026-12-23 · Eleven v4 works over ElevenChime (`model_id: eleven_v4`) with Jonathon; emotion tags in [brackets] are followed, not read aloud. Same sentences: melody 3.1 → 5.7 semitones, pitch 128 → 156 Hz (sounds higher). Owner wants the full films of 2026-12-23 remade with v4 + emotion + speed 1.1; WAITS for which ones. Test: `projects/voice-v4-test/`.
