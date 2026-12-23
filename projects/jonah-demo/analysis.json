@@ -13,7 +13,7 @@
    "act": 1,
    "text": "God gave Jonah one simple job.",
    "ref": null,
-   "seconds": 1.8,
+   "seconds": 1.9,
    "signals": [
     "number",
     "person",
@@ -41,7 +41,7 @@
    "act": 1,
    "text": "\"Arise, go to Nineveh, that great city.\"",
    "ref": "Jonah 1:2",
-   "seconds": 2.1,
+   "seconds": 2.4,
    "signals": [
     "quote",
     "many",
@@ -71,7 +71,7 @@
    "act": 1,
    "text": "And Jonah ran the other way.",
    "ref": null,
-   "seconds": 1.8,
+   "seconds": 1.5,
    "signals": [
     "run",
     "person"
@@ -97,7 +97,7 @@
    "act": 1,
    "text": "Everybody says that he was afraid.",
    "ref": null,
-   "seconds": 1.8,
+   "seconds": 1.3,
    "signals": [
     "heart",
     "proof",
@@ -126,7 +126,7 @@
    "act": 1,
    "text": "But the Bible gives another reason. And it's an ugly one.",
    "ref": null,
-   "seconds": 3.3,
+   "seconds": 2.6,
    "signals": [
     "contrast",
     "number",
@@ -156,7 +156,7 @@
    "act": 1,
    "text": "He got on a ship, and God sent a storm.",
    "ref": null,
-   "seconds": 3.0,
+   "seconds": 2.2,
    "signals": [
     "journey",
     "danger",
@@ -184,7 +184,7 @@
    "act": 1,
    "text": "One man ran, and a whole crew almost died.",
    "ref": null,
-   "seconds": 2.7,
+   "seconds": 2.6,
    "signals": [
     "number",
     "run",
@@ -214,7 +214,7 @@
    "act": 1,
    "text": "Then came the fish. Three days in the dark.",
    "ref": null,
-   "seconds": 2.7,
+   "seconds": 2.6,
    "signals": [
     "time",
     "number",
@@ -245,7 +245,7 @@
    "act": 1,
    "text": "And there, at the very bottom, Jonah prayed.",
    "ref": null,
-   "seconds": 2.4,
+   "seconds": 2.8,
    "signals": [
     "prayer",
     "deep",
@@ -302,7 +302,7 @@
    "act": 1,
    "text": "It should have been the best day of his life. But Jonah was furious.",
    "ref": null,
-   "seconds": 4.2,
+   "seconds": 3.2,
    "signals": [
     "contrast",
     "time",
@@ -331,7 +331,7 @@
    "act": 1,
    "text": "Why? Listen to his own words.",
    "ref": null,
-   "seconds": 1.8,
+   "seconds": 1.6,
    "signals": [
     "question",
     "person"
@@ -358,7 +358,7 @@
    "act": 1,
    "text": "\"I knew that you are a gracious God, and merciful, slow to anger.\"",
    "ref": "Jonah 4:2",
-   "seconds": 3.9,
+   "seconds": 3.3,
    "signals": [
     "quote",
     "you",
@@ -388,7 +388,7 @@
    "act": 1,
    "text": "That's why he ran. He wasn't afraid that God would punish them.",
    "ref": null,
-   "seconds": 3.6,
+   "seconds": 3.1,
    "signals": [
     "cause",
     "run",
@@ -418,7 +418,7 @@
    "act": 1,
    "text": "He was afraid that God would forgive them.",
    "ref": null,
-   "seconds": 2.4,
+   "seconds": 1.8,
    "signals": [
     "forgive",
     "heart",
@@ -446,7 +446,7 @@
    "act": 1,
    "text": "He wanted mercy for himself, and justice for everyone else.",
    "ref": null,
-   "seconds": 3.0,
+   "seconds": 2.7,
    "signals": [
     "forgive",
     "many",
@@ -474,7 +474,7 @@
    "act": 1,
    "text": "And then the book ends, with a question.",
    "ref": null,
-   "seconds": 2.4,
+   "seconds": 2.2,
    "signals": [
     "time",
     "structure"
@@ -501,7 +501,7 @@
    "act": 1,
    "text": "\"Shouldn't I be concerned for Nineveh?\"",
    "ref": "Jonah 4:11",
-   "seconds": 1.8,
+   "seconds": 1.4,
    "signals": [
     "question",
     "quote",
@@ -530,7 +530,7 @@
    "act": 1,
    "text": "There's no answer. The page just stops.",
    "ref": null,
-   "seconds": 2.1,
+   "seconds": 2.3,
    "signals": [
     "person",
     "answer"
@@ -557,7 +557,7 @@
    "act": 1,
    "text": "Maybe because the answer has to come from you.",
    "ref": null,
-   "seconds": 2.7,
+   "seconds": 1.9,
    "signals": [
     "cause",
     "you",

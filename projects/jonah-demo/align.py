@@ -2,7 +2,7 @@
 import json,re,difflib,subprocess,numpy as np,wave
 from pathlib import Path
 from faster_whisper import WhisperModel
-H=Path(__file__).parent; acts=json.loads((H/"build/lines.json").read_text(encoding="utf8")); SR=48000; SLOW=1.2; GAP=.34; M=WhisperModel("base.en",device="cpu",compute_type="int8",cpu_threads=2,num_workers=3)
+H=Path(__file__).parent; acts=json.loads((H/"build/lines.json").read_text(encoding="utf8")); SR=48000; SLOW=1.1; GAP=.34; M=WhisperModel("base.en",device="cpu",compute_type="int8",cpu_threads=2,num_workers=3)
 nz=lambda w:re.sub(r"[^a-z0-9]","",w.lower()); HOLD=json.loads((H/"holds.json").read_text()) if (H/"holds.json").exists() else {}; HOLD={int(k):v for k,v in HOLD.items()}
 def pcm(f): return np.frombuffer(subprocess.run(["ffmpeg","-v","error","-i",str(f),"-af",f"highpass=f=60,atempo={SLOW}","-ac","1","-ar",str(SR),"-f","f32le","-"],capture_output=True,check=True).stdout,np.float32)
 from concurrent.futures import ThreadPoolExecutor

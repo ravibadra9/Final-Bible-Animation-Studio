@@ -32,4 +32,4 @@ rendering without asking.
 
 **Working style:** simple English, short · report the voice cost afterwards · find your own mistakes first.
 
-**2026-12-23, LOCKED:** (1) our own style: trademark devices + our 50. (2) First a detailed script analysis, then editing. (3) Narration 1.2x, voice louder than everything, sounds duck under the voice. (4) Always more variation.
+**2026-12-23, LOCKED:** (1) our own style: trademark devices + our 50. (2) First a detailed script analysis, then editing. (3) Narration 1.1x (final), voice louder than everything, sounds duck under the voice. (4) Always more variation.

@@ -43,7 +43,7 @@ Update `HANDOFF.md`, run `.venv\Scripts\python -I scripts\make_handoff_pdf.py`, 
 
 **OUR OWN STYLE, LOCKED (owner, 2026-12-23):** `docs/OUR_DEVICES.md` (12 trademark devices + our 50 + the kit) and `docs/SIGNATURE_KIT.md`. The Why Window and the Truth Stamp are in every film. New films start from `projects/_template/` (shared tools: `scripts/filmlib.py`).
 
-**VOICE AND SOUND, LOCKED (owner, 2026-12-23):** narration 1.2 times faster (`align.py` SLOW=1.2), voice clearly on top: music 22.5 dB under it, sound effects go 6 dB down while he speaks and are full in the gaps.
+**VOICE AND SOUND, LOCKED (owner, 2026-12-23):** narration 1.1 times faster (`align.py` SLOW=1.1, final word of the owner), voice clearly on top: music 22.5 dB under it, sound effects go 6 dB down while he speaks and are full in the gaps.
 
 **EDITING, LOCKED (owner, 2026-12-23): never repetitive.** Read `docs/EXCITEMENT_KIT.md` before writing shots. Use the kit (stack, giant, hollow, slam, hand, type, define, sign, chapter, pixel, rank, whisper, neon, tiles, banner, dict, third; medal, desk, cinema, journey, lids, wipe, boxes, crowd, note, ring, pile, pen, scale, three, heads, laser, slices, swap, tv, web, armies, wall, meter, timeline, lock, tangle, ruler, chips, venn, file, portal, rain, arrows, curtain, board, reveal; iris, whip, through, tear). `scripts/variety.py projects/<slug>` must say VARIETY OK before a render.
 

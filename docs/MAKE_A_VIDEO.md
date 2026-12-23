@@ -3,7 +3,7 @@
 Python = `.venv\Scripts\python -X utf8 -I`. All files of a video live in `projects/<slug>/`. **ASK** = stop and wait for the owner.
 
 ## THE FLAT METHOD (owner's choice since 2026-12-23: use this one)
-**Newest order (2026-12-23), wins over the older lines below:** copy `projects/_template/` to `projects/<slug>/` → `script.md` + `scripts/check_script.py` → **`docs/SCRIPT_ANALYSIS.md` (gate)** → `make_voice.py` (standing yes) → `newp.py` + `make_images.py` + `prep.py` → `align.py` (1.2x, pauses in `holds.json`) → `film.py` → `look.sh` / `sheet.sh`, look at every shot → `sound.json` + `film_sound.py` → `render.sh` → `check.sh`. For short tests put an empty file `demo` in the folder (skips the full-film variety gate).
+**Newest order (2026-12-23), wins over the older lines below:** copy `projects/_template/` to `projects/<slug>/` → `script.md` + `scripts/check_script.py` → **`docs/SCRIPT_ANALYSIS.md` (gate)** → `make_voice.py` (standing yes) → `newp.py` + `make_images.py` + `prep.py` → `align.py` (1.1x, pauses in `holds.json`) → `film.py` → `look.sh` / `sheet.sh`, look at every shot → `sound.json` + `film_sound.py` → `render.sh` → `check.sh`. For short tests put an empty file `demo` in the folder (skips the full-film variety gate).
 
 Copy the folder `projects/why-celebrate-christmas` as the model (newest, best numbers). First change the project name inside `sheet.sh` and `render.sh`, or they work in the old folder. Steps 1 to 3 (blueprint, script, OK) stay as below, then:
 1. `make_images.py`: people, things and backgrounds in our flat style (ElevenChime, 0 credits, 200 a day). The two style texts in it are the look. Then `prep.py sheet` and LOOK at `build/sheet.jpg`.
