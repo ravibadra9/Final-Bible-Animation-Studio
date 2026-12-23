@@ -2,15 +2,18 @@
 import json,re,difflib,subprocess,numpy as np,wave
 from pathlib import Path
 from faster_whisper import WhisperModel
-H=Path(__file__).parent; acts=json.loads((H/"build/lines.json").read_text(encoding="utf8")); SR=48000; SLOW=.94; GAP=.52; M=WhisperModel("base.en",device="cpu",compute_type="int8")
+H=Path(__file__).parent; acts=json.loads((H/"build/lines.json").read_text(encoding="utf8")); SR=48000; SLOW=.95; GAP=.52; M=WhisperModel("base.en",device="cpu",compute_type="int8",cpu_threads=2,num_workers=3)
 nz=lambda w:re.sub(r"[^a-z0-9]","",w.lower()); HOLD={8:1.5,42:1.1,93:1.6,135:1.5,161:2.6}
 def pcm(f): return np.frombuffer(subprocess.run(["ffmpeg","-v","error","-i",str(f),"-af",f"highpass=f=60,atempo={SLOW}","-ac","1","-ar",str(SR),"-f","f32le","-"],capture_output=True,check=True).stdout,np.float32)
+from concurrent.futures import ThreadPoolExecutor
+def hear(k): return list(M.transcribe(str(H/f"voice/act{k+1}.wav"),word_timestamps=True,beam_size=5)[0])
+with ThreadPoolExecutor(3) as X: HEARD=list(X.map(hear,range(len(acts))))
 out=[];lines=[];T=0.0;n=0;bad=[]
 def add(x): 
     global T; out.append(x); T+=len(x)/SR
 add(np.zeros(int(.12*SR),np.float32))
 for k,a in enumerate(acts):
-    x=pcm(H/f"voice/act{k+1}.wav"); s,_=M.transcribe(str(H/f"voice/act{k+1}.wav"),word_timestamps=True,beam_size=5); W=[(nz(w.word),w.start,w.end) for g in s for w in g.words if nz(w.word)]
+    x=pcm(H/f"voice/act{k+1}.wav"); s=HEARD[k]; W=[(nz(w.word),w.start,w.end) for g in s for w in g.words if nz(w.word)]
     P=[(i,j,w) for i,l in enumerate(a["lines"]) for j,w in enumerate(l["text"].replace("—"," ").split()) if nz(w)]
     sm=difflib.SequenceMatcher(None,[nz(p[2]) for p in P],[w[0] for w in W],autojunk=False); t=[None]*len(P)
     for b in sm.get_matching_blocks():

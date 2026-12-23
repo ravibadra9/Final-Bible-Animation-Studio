@@ -1,4 +1,4 @@
-"""David's voice, one job per act. Job numbers are kept in voice/jobs.json: an act is never ordered twice."""
+"""Jonathon's voice (owner's choice 2026-12-23), one job per act. Job numbers are kept in voice/jobs.json: an act is never ordered twice."""
 import json, re, sys, concurrent.futures as cf, threading
 from pathlib import Path
 H=Path(__file__).parent; sys.path.insert(0,str(H.parents[1]/"app")); import elevenchime as e
@@ -17,7 +17,7 @@ def one(n):
     if f.exists(): return k+" have"
     t=" ".join(l["text"] for l in acts[n]["lines"])
     with lock:
-        if k not in jobs: jobs[k]="SENDING"; J.write_text(json.dumps(jobs)); jobs[k]=a.submit_tts(t,"gSaBu1pZi4Eb56QGbOoS","eleven_multilingual_v2",1.0); J.write_text(json.dumps(jobs))
+        if k not in jobs: jobs[k]="SENDING"; J.write_text(json.dumps(jobs)); jobs[k]=a.submit_tts(t,"oyxaSt75JW8l04MCJaSo","eleven_multilingual_v2",1.0); J.write_text(json.dumps(jobs))
     if jobs[k]=="SENDING": return k+" UNSURE: look at the history on their website"
     r=a.wait(jobs[k],poll=8,max_wait=1500); p=f.with_suffix(".part"); a.download(r["output_uri"],p); p.replace(f); return f"{k} ok {len(t)}"
 with cf.ThreadPoolExecutor(3) as x:

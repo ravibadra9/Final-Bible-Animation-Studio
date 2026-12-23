@@ -38,5 +38,5 @@ Result: **177 wpm, pauses 0.47 s, pitch 137 Hz, 13 semitones** vs competitor **1
 ## 2026-12-23: owner is NOT happy with David (accent sounds different)
 - Checked with `scripts/voice_timbre.py` (tone colour + pitch, free): David only matches the competitor in pitch and speed. In tone colour he is far down the list.
 - Never choose a voice on pitch and speed alone. Rank tone colour, then let the OWNER listen, then a small paid test on our own script, then the full voice.
-- Shortlist (ElevenLabs ids): Jonathon oyxaSt75JW8l04MCJaSo, Julian 9Qapfs54ENAyR3s5T0ki, Easton tNVtBIMx6qIDsEVlHPHg, Dylan nF0O6s45DRguoQfSSA3a, Ryan GQQpeRnV5mCWTgxKhGo5. Verdict open.
+- Shortlist (ElevenLabs ids): Jonathon oyxaSt75JW8l04MCJaSo, Julian 9Qapfs54ENAyR3s5T0ki, Easton tNVtBIMx6qIDsEVlHPHg, Dylan nF0O6s45DRguoQfSSA3a, Ryan GQQpeRnV5mCWTgxKhGo5. Owner picked Jonathon; test on our script measured 0.98 (David 1.71, competitor samples between themselves 0.98), raw 193 wpm so slow to about 0.92. Full voice ordered on the owner's yes, used in the Christmas film: `align.py` SLOW .95, GAP .52. **Use Jonathon for new videos.**
 - ElevenChime's voice search does not list ElevenLabs names, but David's ElevenLabs id worked when ordered.

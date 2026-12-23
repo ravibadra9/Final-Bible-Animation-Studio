@@ -45,3 +45,4 @@ projects/demo-*/assets/
 
 projects/*/voice/*.wav
 projects/*/voice_options/
+projects/*/voice_david/*.wav

@@ -14,14 +14,14 @@ Which door surprised you most? Tell me in the comments.
 
 CHAPTERS
 0:00 The baby he feared
-1:07 Door 1: The sentence in the garden
-1:43 Door 2: Cain and Abel
-2:37 Door 3: Pharaoh and the river
-3:48 Door 4: The last prince
-5:21 Door 5: Haman's letter
-6:13 Door 6: Bethlehem
-7:42 Door 7: The trap
-9:13 Why a baby?
+1:12 Door 1: The sentence in the garden
+1:50 Door 2: Cain and Abel
+2:45 Door 3: Pharaoh and the river
+3:56 Door 4: The last prince
+5:34 Door 5: Haman's letter
+6:30 Door 6: Bethlehem
+8:04 Door 7: The trap
+9:43 Why a baby?
 
 BIBLE VERSES (World English Bible)
 Genesis 3:15, 4:25 | Exodus 1:22 | 2 Kings 11:1 | Esther 3:13 | Matthew 2:13, 2:16 | Luke 2:11, 22:53 | John 13:27 | 1 Corinthians 2:8 | Hebrews 2:14 | 1 John 3:12 | Revelation 12:4
