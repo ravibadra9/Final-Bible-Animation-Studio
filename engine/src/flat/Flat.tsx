@@ -3,6 +3,7 @@ import React from "react";
 import { AbsoluteFill, Audio, Easing, Img, interpolate, random, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { loadFont } from "@remotion/google-fonts/Montserrat";
 import { KitText, KitDev, KITTXT, KITDEV } from "./Kit";
+import { Kit2Text, Kit2Dev, KIT2TXT, KIT2DEV } from "./Kit2";
 const FONT = loadFont("normal", { weights: ["600", "800", "900"], subsets: ["latin"] }).fontFamily;
 const C = { extrapolateLeft: "clamp" as const, extrapolateRight: "clamp" as const };
 const io = Easing.inOut(Easing.cubic), out = Easing.out(Easing.cubic), back = Easing.out(Easing.back(1.5));
@@ -55,6 +56,7 @@ const Cloth: React.FC<{ src: string; w: number; h: number; t: number; s: number;
   const N = 44; return <>{Array.from({ length: N }, (_, i) => { const y0 = Math.floor((i * h) / N), y1 = Math.min(h, Math.floor(((i + 1) * h) / N) + 3), k = i / N, g = Math.max(0, k - 0.34) / 0.66; return <div key={i} style={{ position: "absolute", left: -60, right: -60, top: y0, height: y1 - y0, overflow: "hidden" }}><Img src={src} style={{ position: "absolute", left: 60 + amp * g * g * Math.sin(t * 2.7 - k * 5 + s) + amp * 0.35 * g * Math.sin(t * 5.3 - k * 11 + s), top: -y0, width: w, height: h }} /></div>; })}</>;
 };
 const Word: React.FC<{ x: Txt; t: number }> = ({ x, t }) => {
+  if (KIT2TXT.includes(x.k)) return <Kit2Text x={x} t={t} />;
   if (KITTXT.includes(x.k)) return <KitText x={x} t={t} />;
   const u = t - x.at; if (u < 0 || (x.end !== undefined && t > x.end)) return null;
   const p = mix(u, 0, 0.26, 0, 1, back), op = Math.min(1, u / 0.1) * (x.end !== undefined ? mix(t, x.end - 0.18, x.end, 1, 0) : 1), str = x.typed ? x.text.slice(0, Math.ceil(u * 26)) : x.text;
@@ -155,6 +157,7 @@ const Btn: React.FC<{ d: any; t: number }> = ({ d, t }) => { const u = t - (d.at
 const Dev: React.FC<{ d: any; t: number }> = ({ d, t }) => {
   const u = t - (d.at || 0), p = mix(u, 0, d.dur || 0.5), end = d.end !== undefined ? mix(t, d.end - 0.2, d.end, 1, 0) : 1;
   if (d.k === "calendar") return <Calendar d={d} t={t} />;
+  if (KIT2DEV.includes(d.k)) return <Kit2Dev d={d} t={t} />;
   if (KITDEV.includes(d.k)) return <KitDev d={d} t={t} />;
   if (d.k === "gift") return <Gift d={d} t={t} />;
   if (d.k === "score") return <Score d={d} t={t} />;

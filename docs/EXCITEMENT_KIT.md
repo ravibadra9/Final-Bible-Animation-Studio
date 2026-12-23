@@ -35,3 +35,43 @@ transitions iris, whip, through, tear.
 6. The scene CHANGES into something (photo, film, medal, colour) more often than it is just cut.
 7. Every device still needs a reason in the sentence. Variety is not decoration.
 Model: `projects/why-god-created-lucifer/film.py`.
+
+# PART 2: the next 10 videos (studied 2026-12-23)
+Old Testament part everyone hates · Slavery was God's genius idea · 2+ hours of character analysis · Why Israel killed thousands · Powers behind false gods (778K) ·
+Entire ancient world · Noah's flood · Nephilim (576K) · Humans before Adam and Eve (2.6M) · Age of the earth. ("Meet the BA team" was skipped: no animation.)
+How: 45 to 48 frames spread over each video; the first 8 minutes every 10 s for four of them; close looks (a frame every 1.2 to 2.6 s) in False gods,
+Character analysis and Nephilim. Sound was not studied.
+
+| Idea | Where | Our tool |
+|---|---|---|
+| **Top ranks shown with the NAME PIXELATED, so you must stay** | False gods 1:45 "RANK #3 ▒▒▒" | text `rank` with `clear`, text `pixel` |
+| Key words of a verse hidden in pixels, opened one by one | Nephilim 2:25 | text `pixel` |
+| Photos thrown on each other, one per idea, while the voice lists them | Character 0:12 to 0:28 | `pile` |
+| A hand with a pen writes on paper | Character 2:34 | `pen` (picture `pr-pen-hand-01`) |
+| Black screen, tiny white words, sparks: "look..." | Character 0:31 | text `whisper` |
+| Glowing sign | False gods 0:00 | text `neon` |
+| Weighing scale for two views | Ancient world 2:50, Humans 22:40 | `scale` |
+| Numbered panels 1 2 3, wrong ones die | Slavery 16:00, Ancient world 70:50 | `three` (`out` = crossed) |
+| Crowd heads in front of us, arms up | Nephilim 0:37, False gods 0:18 | `heads` |
+| White light lines through black, big mystery words | Nephilim 0:27 | `laser` |
+| Slanted slices, one world in each, one word over all | Nephilim 0:16 | `slices` |
+| Same person stands still, the PLACE behind changes | Nephilim 0:52 to 0:58 | `swap` |
+| Old TV with star rating | Character 3:18 | `tv` |
+| Family tree / who belongs to whom | Nephilim 17:20 | `web` |
+| Battlefield from above, blocks of soldiers move | False gods 0:24 | `armies` |
+| Wall of many scenes, one is picked | Character 3:16 | `wall` |
+| Giant blurred figure behind a tiny person; black figure in front | False gods 0:14, Character 0:44 | layer `blur`, layer `sil` |
+
+## How to use them for curiosity (the real lesson)
+- **Hide something early, open it late.** One `pixel` / `rank` secret in the first 60 seconds, opened in the last third.
+- **List = `pile` or `three`**, never a plain list. **Doubt = `scale`. History = `swap`. Everything at once = `wall`.**
+- After 3 loud shots one quiet one (`whisper`, black), then a hit.
+
+## See them
+`projects/excitement-kit/reel2.py` makes the show reel; `reel.sh reel2` renders it.
+![Lucifer opening 1](kit/lucifer_opening_1.jpg)
+![Lucifer opening 2](kit/lucifer_opening_2.jpg)
+![Part 1 tools](kit/part1_tools.jpg)
+![Part 2, page 1](kit/part2_1.jpg)
+![Part 2, page 2](kit/part2_2.jpg)
+![Part 2, page 3](kit/part2_3.jpg)
