@@ -25,3 +25,6 @@
 - Bans: England 1647 (Parliament, not Cromwell alone), Massachusetts 1659 to 1681, fine 5 shillings.
 - Feast of Dedication (Hanukkah): John 10:22-23. Not commanded in the law of Moses.
 - Freedom: Romans 14:5-6. First celebration: Luke 2:10-14.
+
+**10. The score game (keeps people to the end).** A small scoreboard MARK : ANNA. Bible page 0:1 · birthdays 0:2 · sun god, no point · nine months 1:2 · tree 2:2 · ban 2:3 · other feast 3:3 · last box: no point, both get the answer. Viewer picks a side at about 1:00 and is asked again at the end.
+**11. Subscribe, twice only, with a reason.** After layer 2 ("When nobody knows, we say so"), and in the last lines. A subscribe button is drawn in our style on those words.

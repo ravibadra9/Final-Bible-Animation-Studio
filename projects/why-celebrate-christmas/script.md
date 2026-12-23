@@ -24,14 +24,14 @@ There's a Roman book, almost seventeen hundred years old, with two birthdays wri
 One of them belongs to Jesus.
 The other one doesn't.
 So did Christians steal Christmas?
-This is Mark. He thinks that's a lie.
-And this is Anna. She loves Jesus too, and she threw her tree away.
+This is Mark. He says no, never.
+This is Anna. She loves Jesus too, and she threw her tree away.
 Between them, there's one present, wrapped in six layers of paper.
-One layer will make Anna look right. The next will make Mark look right.
-And under the last one, Jesus himself walks into a feast that the law of Moses never mentions.
-But in the smallest box is something they both missed.
-And that one is in the Bible.
-So don't pick a side yet.
+Under every layer there's a piece of evidence, and we're keeping score.
+So pick a side right now. Mark, or Anna?
+Remember your choice. At the last box, I'll ask you again.
+And in the smallest box is something they both missed.
+That one is in the Bible.
 
 === ACT 2 — THE EMPTY LINE ===
 [[MOOD: mystery]] First, let's be fair to Anna.
@@ -50,6 +50,7 @@ So the clue doesn't settle it.
 And here's what Jesus did ask his friends to remember.
 Not his birth. His death.
 So Anna is right about this. The date is not in the Bible, and neither is the command.
+One point for Anna.
 Then where did it come from?
 Tear off the first layer. There are two dead men under it.
 
@@ -63,6 +64,7 @@ The second one belonged to King Herod. That day, John the Baptist lost his head.
 Two parties. Two dead men.
 So Origen said that only sinners make a big feast on the day they were born.
 Imagine telling him about Christmas.
+Two points for Anna. Mark has nothing.
 For about three hundred years, we have no clear record of anyone keeping this feast.
 And then, suddenly, it's there.
 So what changed?
@@ -89,8 +91,11 @@ Honestly, nobody can prove it.
 The early Christian writers never say, "We took this from the sun."
 The first note that says so was written about eight hundred years later.
 Could Rome's sun festival have helped the date to spread? Yes, it could.
-But "Christians stole it" is a guess, not a fact.
-And there's another answer that most people have never heard.
+But "Christians stole it" is a guess, not a fact. So nobody gets this point.
+And that's the deal on this channel. When we know, we show you. When nobody knows, we say so.
+If that's how you want your Bible questions answered, subscribe now, while Mark looks for the next layer.
+He needs it.
+Because there's another answer that most people have never heard.
 It doesn't start at the manger. It starts at the cross.
 
 === ACT 5 — LAYER THREE: NINE MONTHS ===
@@ -109,6 +114,7 @@ Count nine months from there, and you get January sixth.
 That's the very day when Armenian Christians still celebrate his birth.
 Does this prove the real birthday? No. It was an idea, not a birth certificate.
 But it means that the date may have come from the cross, and not from the sun.
+Mark is on the board. Two to one.
 Tell me in the comments. Had you ever heard that one before?
 So Mark is smiling now. But Anna has just found a verse about his tree.
 
@@ -125,7 +131,7 @@ Jeremiah is talking about a statue. Someone carves a piece of wood, covers it wi
 And he wrote that about six hundred years before Jesus.
 The first clear records of Christmas trees come from northern Europe, in the fifteen hundreds.
 That's about two thousand years later.
-So the verse isn't about your tree.
+So the verse isn't about your tree. Two to two.
 But Jeremiah's warning is still a good one.
 If anything under that tree matters more to you than God, then you do have an idol in the house.
 It just isn't the tree.
@@ -147,6 +153,7 @@ You already know their first reason.
 But they had a second one. In those days, Christmas was often a week of heavy drinking and trouble.
 The law in Massachusetts lasted for twenty-two years.
 So Anna isn't strange, and she isn't alone. Serious Christians have stood where she stands for hundreds of years.
+Three to two for Anna.
 So is that the end of it? If God didn't command it, is it wrong?
 There's one layer left. And it's the one that makes Anna go quiet. [[PAUSE]]
 
@@ -169,7 +176,7 @@ Read that again with Mark and Anna at the table.
 Mark keeps the day. Anna doesn't.
 And Paul doesn't tell either of them to leave.
 He says that the one who keeps the day should keep it for the Lord.
-So are they both right? Almost. They both still missed something.
+Three to three. And only one box is left.
 
 === ACT 9 — THE SMALLEST BOX ===
 [[MOOD: warm]] So all the paper is on the floor.
@@ -195,7 +202,9 @@ You're free to leave it, like Anna.
 But don't miss the one the party is for.
 Because at a lot of tables this year, there will be food, and lights, and presents.
 And one empty chair. [[PAUSE]]
-So tell me honestly. Do you celebrate Christmas, yes or no, and why?
+So I'm asking you again. Mark, or Anna? And are you still on the side you picked at the start?
+Tell me below.
 Be kind down there. Mark and Anna are still friends.
+And if this video made you think, subscribe. We open one hard question from the Bible at a time, and we're always fair to both sides.
 And long before that night in Bethlehem, someone was trying to make sure that this child was never born.
 That story is waiting for you right here.
