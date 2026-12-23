@@ -1,0 +1,16 @@
+# OUR PICTURES: the names for film.py
+Use the name in `F("name", ...)`, `fig("name", ...)`, `art("name")`. Places: `S(at, "name", ...)` or `sc("name", ...)`.
+New people, things or places: `newp.py` + `make_images.py` (0 credits), then `prep.py`.
+
+**Rules:** God is only `hands-light`, never a face. Satan is `foe-*` (after `shadow_foe.py` a violet shadow) or the device `shadow`. The viewer is `viewer*`. The presenter is `host-*`. Mark (red scarf) and Anna (blue scarf) belong to the Christmas film. Things with snow or a Christmas tree (`forest`, `old-village`, `england-street`, `boston-snow`, `living-room`, `living-tree`, `dining`, `tree`) only in Christmas films.
+
+## People and things (152)
+`abel-down`, `adam-eve-hide`, `angels-choir`, `anna-arms`, `anna-bible`, `anna-happy`, `anna-quiet`, `armenian`, `athaliah-point`, `athaliah-throne`, `augustine`, `axe-tree`, `baby-trough`, `baker`, `basket-baby`, `bible-open`, `bill`, `bridge`, `brothers-bow`, `cain-abel`, `cain-alone`, `cake`, `chain`, `chair`, `clay-angel`, `clay-you`, `coffins`, `coins`, `courier`, `cross`, `crowd-back`, `crowd-shout`, `crown`, `david-harp`, `disciples-table`, `doll`, `door-closed`, `door-open`, `drunk-men`, `esther`, `eve-seth`, `eve-stand`, `family-donkey`, `family-hide`, `farmer`, `foe-back`, `foe-hand`, `foe-laugh`, `foe-leash`, `foe-loom`, `foe-peek`, `foe-point`, `foe-rage`, `foe-search`, `foe-small`, `foe-sow`, `foe-think`, `friends-table`, `fruit-hand`, `gabriel`, `german-tree`, `god-hand`, `haman-letter`, `hands-light`, `heel-serpent`, `herod-rage`, `herod-smile`, `host-explain`, `host-stop`, `host-think`, `idol`, `idol-carver`, `idol-worship`, `jehosheba-hide`, `jehosheba-run`, `jeremiah`, `jesus-bound`, `jesus-cross`, `jesus-hug`, `jesus-risen`, `jesus-table`, `jesus-teach`, `jesus-walk`, `joash-crown`, `joash-play`, `job`, `john-baptist`, `joseph-egypt`, `joseph-sleep`, `joseph-staff`, `judas-bag`, `king-babylon`, `king-feast`, `king-tyre`, `lamp`, `lucifer-fall`, `lucifer-glory`, `lucifer-mirror`, `lucifer-walk`, `manger-cloth`, `mark-happy`, `mark-open`, `mark-point`, `mark-sad`, `mark-think`, `mary-baby`, `mary-sit`, `moses-lead`, `mother-basket`, `mothers-cry`, `notice`, `origen`, `paul-write`, `pen-hand`, `people`, `persian-king`, `peter`, `peter-cry`, `peter-deny`, `peter-run`, `pharaoh-point`, `priest-lamp`, `princes`, `princess`, `prophet`, `puritan-knock`, `puritan-law`, `robot-angel`, `roman-book`, `roman-party`, `rooster`, `scribe`, `servants-angry`, `sheep`, `shepherds`, `shepherds-run`, `shopkeeper`, `slaves`, `soldier-torch`, `soldiers-march`, `sun-statue`, `table-feast`, `tertullian`, `tree`, `viewer`, `viewer-doubt`, `viewer-sad`, `viewer-walk`, `wheat-weeds`, `wise-camels`, `wise-kneel`, `wise-men`
+
+![people 1](kit/cast_1.jpg)
+![people 2](kit/cast_2.jpg)
+
+## Places (39)
+`babylon`, `bedroom`, `bethlehem`, `boston-snow`, `colonial-room`, `courtyard`, `desert-road`, `dining`, `egypt-hall`, `england-street`, `field`, `forest`, `garden`, `golgotha`, `heaven`, `heaven-gate`, `herod`, `idol-temple`, `library`, `living-room`, `living-tree`, `map`, `night-count`, `nile`, `old-village`, `palace-dark`, `persia`, `rome-feast`, `rome-sun`, `sheepfield`, `stable`, `street`, `temple`, `temple-winter`, `tomb`, `tyre`, `upper-room`, `war`, `wheat`
+
+![places](kit/places.jpg)

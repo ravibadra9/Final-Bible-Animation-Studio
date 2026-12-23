@@ -5,4 +5,6 @@ import sys; from pathlib import Path; sys.path.insert(0, str(Path(__file__).reso
 # after prep.py: python ../../scripts/shadow_foe.py build/public/art (our Satan). Check time words: scripts/check_words.py
 # S(at, background, figures, texts, effects, [D(device, ...)], cam=, tr=, sfx=[...])
 
+# ===== ACT 1 (keep this line: sheet.sh needs it)
+
 main()
