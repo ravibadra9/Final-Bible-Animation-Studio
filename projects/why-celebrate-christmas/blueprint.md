@@ -10,11 +10,11 @@
 
 **5. What returns.** Present (smaller every time) · the empty chair (for whom is the party? → at the end light falls on it) · the empty line on the Bible page (date missing → at the end filled with a song) · Mark and Anna (against each other → side by side) · the word NOT IN THE BIBLE (stamp → half of it is crossed out).
 
-**6. Three open questions in the first 3 minutes.** Who picked December 25? Did Christians steal it from a sun god? Why did Christians themselves once make Christmas illegal?
+**6. Three open questions in the first 3 minutes.** Who picked December 25? Did Christians steal Christmas (one book, two birthdays)? What did both friends miss, that IS in the Bible?
 
 **7. Sound.** One calm flow: mystery (acts 1 to 5) → somber (acts 6 to 7) → warm (acts 8 to 9). Silences: after "Nobody was invited", after the ban, before the box opens.
 
-**8. First and last frame.** First: a dark party table, one empty chair. Last: the same table, light on the empty chair, both friends sitting there.
+**8. First and last frame.** First: closed curtains, one candle, a hidden Christmas dinner in Boston, 1659 (cold open). Then the party table with one empty chair. Last: the same table, light on the empty chair, both friends sitting there.
 
 **9. Facts and sources**
 - No date and no command: Matthew 1 to 2, Luke 1 to 2 (Mark and John have no birth story).

@@ -4,29 +4,34 @@ AUTO-SETTINGS
 - Language English · Jonathon (ElevenChime) · about 168 words per minute
 - Cast: NARRATOR (our presenter), MARK (celebrates), ANNA (does not celebrate), VERSE (Bible quote)
 
-=== ACT 1 — A PARTY WITH NO DATE ===
-[[MOOD: mystery]] This is the biggest birthday party in the world.
-About two billion people know the date by heart.
-December twenty-fifth.
-There's just one problem.
-The person it's for never told anyone his birthday.
-Open the Bible and look for it.
-There is no December.
-There is no twenty-fifth.
-And there isn't one verse that says, "Celebrate this day." [[PAUSE]]
-So who picked the date?
-Some people say Christians stole it from a sun god.
-Some say the tree in your living room is an idol.
-And it gets stranger.
-There was a time when Christmas was against the law.
-And the people who banned it were Christians.
-So this is Mark. He loves Christmas.
-And this is Anna. She loves Jesus too, and she won't celebrate it.
-They read the same Bible.
-On the table between them there is one present.
-It's wrapped in six layers of paper, and every layer is an answer that people give.
-Let's tear them off, one by one.
-Because what is inside the smallest box surprises both of them.
+=== ACT 1 — THE ILLEGAL DINNER ===
+[[MOOD: mystery]] Imagine you're hiding your Christmas dinner.
+The curtains are closed. The door is locked.
+Because if anyone catches you, you'll have to pay.
+It's December twenty-fifth, sixteen fifty-nine. You live in Boston.
+And Christmas is against the law.
+Now guess who banned it.
+Not atheists. Not another religion.
+Christians. [[PAUSE]]
+And they had one reason.
+"It's not in the Bible."
+And here's the uncomfortable part.
+They were right.
+Search every page. There's no December twenty-fifth.
+There isn't one verse that says, "Celebrate this day."
+So who picked that date?
+There's a Roman book, almost seventeen hundred years old, with two birthdays written on the same day.
+One of them belongs to Jesus.
+The other one doesn't.
+So did Christians steal Christmas?
+This is Mark. He thinks that's a lie.
+And this is Anna. She loves Jesus too, and she threw her tree away.
+Between them, there's one present, wrapped in six layers of paper.
+One layer will make Anna look right. The next will make Mark look right.
+And under the last one, Jesus himself walks into a feast that the law of Moses never mentions.
+But in the smallest box is something they both missed.
+And that one is in the Bible.
+So don't pick a side yet.
 
 === ACT 2 — THE EMPTY LINE ===
 [[MOOD: mystery]] First, let's be fair to Anna.
@@ -46,7 +51,7 @@ And here's what Jesus did ask his friends to remember.
 Not his birth. His death.
 So Anna is right about this. The date is not in the Bible, and neither is the command.
 Then where did it come from?
-Tear off the first layer.
+Tear off the first layer. There are two dead men under it.
 
 === ACT 3 — LAYER ONE: THE DEADLY BIRTHDAYS ===
 [[MOOD: tension]] Here is something strange about the first Christians.
@@ -86,6 +91,7 @@ The first note that says so was written about eight hundred years later.
 Could Rome's sun festival have helped the date to spread? Yes, it could.
 But "Christians stole it" is a guess, not a fact.
 And there's another answer that most people have never heard.
+It doesn't start at the manger. It starts at the cross.
 
 === ACT 5 — LAYER THREE: NINE MONTHS ===
 [[MOOD: mystery]] Tear off the third layer, and you find a page of counting.
@@ -104,6 +110,7 @@ That's the very day when Armenian Christians still celebrate his birth.
 Does this prove the real birthday? No. It was an idea, not a birth certificate.
 But it means that the date may have come from the cross, and not from the sun.
 Tell me in the comments. Had you ever heard that one before?
+So Mark is smiling now. But Anna has just found a verse about his tree.
 
 === ACT 6 — LAYER FOUR: THE TREE ===
 [[MOOD: tension]] The fourth layer is green, and it smells like a forest.
@@ -122,9 +129,11 @@ So the verse isn't about your tree.
 But Jeremiah's warning is still a good one.
 If anything under that tree matters more to you than God, then you do have an idol in the house.
 It just isn't the tree.
+But one group of Christians didn't stop at the tree. They threw out the whole day.
 
 === ACT 7 — LAYER FIVE: THE BAN ===
-[[MOOD: somber]] The fifth layer isn't pretty. It looks like a police notice.
+[[MOOD: somber]] Remember the dinner behind the closed curtains?
+This is that layer, and it looks like a police notice.
 The year is sixteen forty-seven. The country is England.
 Parliament has ended Christmas.
 On December twenty-fifth, the shops are ordered to stay open.
@@ -134,13 +143,12 @@ In sixteen fifty-nine, Massachusetts makes a law.
 If you're caught keeping Christmas, you pay five shillings.
 Now, who would do that? People who hated Jesus?
 No. They were Puritans, and they knew their Bibles better than almost anyone.
-Their reason was the title of this video.
-It's not in the Bible.
-And they had a second reason. In those days, Christmas was often a week of heavy drinking and trouble.
+You already know their first reason.
+But they had a second one. In those days, Christmas was often a week of heavy drinking and trouble.
 The law in Massachusetts lasted for twenty-two years.
 So Anna isn't strange, and she isn't alone. Serious Christians have stood where she stands for hundreds of years.
 So is that the end of it? If God didn't command it, is it wrong?
-There's one layer left. [[PAUSE]]
+There's one layer left. And it's the one that makes Anna go quiet. [[PAUSE]]
 
 === ACT 8 — LAYER SIX: THE OTHER FEAST ===
 [[MOOD: reverent]] And this one has Jesus on it.
@@ -161,6 +169,7 @@ Read that again with Mark and Anna at the table.
 Mark keeps the day. Anna doesn't.
 And Paul doesn't tell either of them to leave.
 He says that the one who keeps the day should keep it for the Lord.
+So are they both right? Almost. They both still missed something.
 
 === ACT 9 — THE SMALLEST BOX ===
 [[MOOD: warm]] So all the paper is on the floor.
