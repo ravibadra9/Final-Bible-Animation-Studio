@@ -1,3 +1,4 @@
+PATH="$(cd "$(dirname "$0")/../.." && pwd)/.venv/Scripts:$PATH"; export PATH  # our own Python, the same on every PC
 # usage: sheet.sh -> build/check_1..5.jpg (two moments of every shot, 40 shots a page)
 export N=$(basename "$(cd "$(dirname "$0")" && pwd)"); cd "$(dirname "$0")/../../engine" || exit 1; P=../projects/$N/build
 npx remotion render src/flat/index.tsx Sheet $P/sheet.mp4 --props=$P/film.json --public-dir=$P/public --scale=0.25 --muted --gl=angle --crf=14 --log=error 2>&1 | grep -iE "error" | head -5

@@ -1,3 +1,4 @@
+PATH="$(cd "$(dirname "$0")/../.." && pwd)/.venv/Scripts:$PATH"; export PATH  # our own Python, the same on every PC
 # small moving test: build/look_0..3.jpg (3 pictures per second)
 N=$(basename "$(cd "$(dirname "$0")" && pwd)"); cd "$(dirname "$0")/../../engine"; P=../projects/$N/build
 timeout 150 npx remotion render src/flat/index.tsx Flat $P/t.mp4 --props=$P/film.json --public-dir=$P/public --scale=0.4 --muted --gl=angle --crf=16 --log=error 2>&1 | grep -iE "rror" | head -4 | cut -c1-400

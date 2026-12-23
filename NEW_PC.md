@@ -1,14 +1,16 @@
 # Use the studio on another PC
 
-**You need:** about 5 GB free space and internet.
+**You need:** Windows, about 8 GB free space, good internet, and your GitHub account (the studio is private).
 
-1. Open PowerShell and install the tools (once):
-   `winget install Git.Git GitHub.cli Python.Python.3.11 OpenJS.NodeJS.LTS Gyan.FFmpeg`
-   Close PowerShell and open it again.
-2. Sign in: `gh auth login` (GitHub.com, HTTPS, browser).
-3. Download the studio: `gh repo clone ravibadra9/Final-Bible-Animation-Studio "$HOME\Documents\Final Bible Animation Studio"`
-4. Open that folder and double-click **`SETUP_NEW_PC.bat`**. Wait for "Setup Complete".
-5. Add your voice key yourself: `.venv\Scripts\python -I scripts\save_eo_key.py` (a small window opens).
-6. Open the folder in Claude Code and type only your topic, for example: **"Topic: Why did God harden Pharaoh's heart?"**
+1. Open PowerShell. Install the two starters (once): `winget install Git.Git GitHub.cli`, then close PowerShell and open it again.
+2. Sign in to GitHub: `gh auth login` (GitHub.com, HTTPS, browser).
+3. Download the studio: `gh repo clone ravibadra9/Final-Bible-Animation-Studio "$HOME\Desktop\Final Bible Animation Studio"`
+4. Open that folder and double-click **`SETUP_NEW_PC.bat`**. It installs everything, builds our characters, and makes a test video. If it says "double-click one more time", do that. Wait for **THIS PC IS READY**.
+5. A small window opens at the end: type your ElevenChime key there. Only you, never in a chat.
+6. Open the folder in Claude Code and write your topic, for example: **"Topic: Why did God harden Pharaoh's heart?"**
 
-**Every day:** start = Claude pulls the newest version. End = say "save and push". Use one PC at a time.
+Something red in the test? Run `SETUP_NEW_PC.bat` again, or tell Claude: "run scripts/selftest.py and fix it".
+
+**Not in GitHub (too big):** finished videos, ZIP packages and the voice recordings of old films. New films do not need them. To change an OLD film on the new PC, copy its folder `projects\<film>\voice` with a USB stick.
+
+**Two PCs:** use one at a time. Start = Claude downloads the newest version (`git pull`). End = say "save and push".

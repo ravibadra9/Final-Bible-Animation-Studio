@@ -46,3 +46,6 @@ projects/demo-*/assets/
 projects/*/voice/*.wav
 projects/*/voice_options/
 projects/*/voice_david/*.wav
+
+# made by scripts/selftest.py
+projects/_selftest/

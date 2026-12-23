@@ -1,3 +1,4 @@
+PATH="$(cd "$(dirname "$0")/../.." && pwd)/.venv/Scripts:$PATH"; export PATH  # our own Python, the same on every PC
 # final checks of the rendered film: size, loudness, black or frozen parts, movement, brightness (4 pieces side by side)
 cd "$(dirname "$0")"; V=${1:-out/film_1080p.mp4}
 ffprobe -v error -show_entries format=duration,size:stream=codec_name,width,height,r_frame_rate -of csv=p=0 "$V"

@@ -1,3 +1,4 @@
+PATH="$(cd "$(dirname "$0")/../.." && pwd)/.venv/Scripts:$PATH"; export PATH  # our own Python, the same on every PC
 # LOCKED ORDER: no analysis = no film. Then variety, then the render.
 export PYTHONIOENCODING=utf8; D="$(cd "$(dirname "$0")" && pwd)"; N=$(basename "$D"); cd "$D/../../engine" || exit 1; P=../projects/$N
 python ../scripts/analyse_script.py $P --check || exit 1
