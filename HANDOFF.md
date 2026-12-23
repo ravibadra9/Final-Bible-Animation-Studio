@@ -12,7 +12,7 @@
 - STYLE (owner, 2026-12-23): match the look of the reference Christmas video as closely as possible (thick black lines, white people, flat
   coloured backgrounds, red villain, orange / black-box Montserrat text), only with OUR characters. "One Flame" was rejected.
   How: `projects/why-satan-stop-christmas/match/flat.py` (turns our cut-outs into that look) + `frames.py` (4 test frames). WAITS for the owner's OK.
-- **FINISHED 2026-12-23: "Why Do Christians Celebrate Christmas If It's Not in the Bible?"** (11:04, 194 shots, Jonathon, movement 5.45, brightness 124, both inside the reference). `projects/why-celebrate-christmas/`; everything for the upload is in `Videos\Bible Finished Videos\Why Celebrate Christmas`. WAITS for the owner's verdict. New devices in `Flat.tsx`: gift (paper layers), score, btn (subscribe / like). Best model folder for the next video.
+- **FINISHED 2026-12-23: "Why Do Christians Celebrate Christmas If It's Not in the Bible?"** (11:04, 194 shots, Jonathon, movement 5.45, brightness 124, both inside the reference). `projects/why-celebrate-christmas/`; everything for the upload is in `Videos\Bible Finished Videos\Why Celebrate Christmas`. **Owner: FINAL (2026-12-23).** The owner uploads it. New devices in `Flat.tsx`: gift (paper layers), score, btn (subscribe / like). Best model folder for the next video.
 - NEWEST FILE: `Why Satan Tried to Stop Christmas Before Jesus Was Born - NEW MUSIC.mp4` (the files without NEW MUSIC have the old, jumping music).
 - **FINISHED 2026-12-23: "Why Satan Tried to Stop Christmas"** (YouTube title: "Why Satan Tried to Stop Christmas Before Jesus Was Born", thumbnail A snow globe) (10:43, 1080p, 197 shots, voice Jonathon, music redone as one calm flow): `projects/why-satan-stop-christmas/out/`, copy in
   `Videos\Bible Finished Videos`. Voice changed from David to Jonathon (owner picked it); **Owner: FINAL (2026-12-23).** Not uploaded by us; the owner uploads. PUBLISH.md + 3 thumbnails are ready. Measured: movement 4.4 (reference 5.3+), nothing still, brightness 111 (reference 122+), -14 LUFS.
@@ -28,6 +28,6 @@
 | Why Did God Shorten Human Life From 900 Years to 80? | debate | (template) | no verdict noted |
 | Why Did God Make Humans? (pilot) | creation | keyhole | "same style, boring, useless sounds" |
 | Why Did God Hide Moses' Body? | cold case file | Moses from behind | sound and variety fixed in 3 rounds |
-| Why Do Christians Celebrate Christmas...? | one present with 6 paper layers, a score MARK : ANNA | hiding an illegal dinner, Boston 1659 | verdict open |
+| Why Do Christians Celebrate Christmas...? | one present with 6 paper layers, a score MARK : ANNA | hiding an illegal dinner, Boston 1659 | approved, final |
 | Why Satan Tried to Stop Christmas | a calendar with 7 doors, door 7 locked | "Silent night... but not silent for everyone" | approved, final |
 | Why Do Christians Eat Pork? | one table through time, an empty plate | quote on screen | final verdict open |
