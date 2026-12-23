@@ -1,0 +1,3709 @@
+{
+ "film": {
+  "one_line": "It looks like God made a mistake, but really he made something good, left the door open and paid the bill himself.",
+  "master_picture": "A door in heaven, and the Why Window that is filled piece by piece (6, 28, 64, 101, 121, 141).",
+  "secret": "The third clue is about YOU: said at 11, kept back until 121, opened at 129 to 133.",
+  "feeling_curve": "wonder and shock, cold investigation, anger at the easy answer, hope at the door, sadness at the bill, awe at the cross, warmth to you",
+  "colours": "gold heaven, violet window, red pride, orange field, dark blue questions, light at the end",
+  "speed": "fast hook, calm facts, one held silence after 4 and 133, fast lists, slow end"
+ },
+ "lines": [
+  {
+   "n": 0,
+   "act": 1,
+   "text": "God is about to make the most beautiful creature in heaven.",
+   "ref": null,
+   "seconds": 3.3,
+   "signals": [
+    "person"
+   ],
+   "role": "HOOK",
+   "ideas": [
+    "reveal",
+    "file",
+    "figure",
+    "medal"
+   ],
+   "meaning": "he is about to create",
+   "feeling": "wonder",
+   "shows": "hands of light around clay",
+   "device": "figure",
+   "why": "the making itself is the strongest first picture",
+   "moves": "eyes open slowly",
+   "sound": "choir"
+  },
+  {
+   "n": 1,
+   "act": 1,
+   "text": "And he already knows how it ends.",
+   "ref": null,
+   "seconds": 2.1,
+   "signals": [
+    "structure"
+   ],
+   "role": "HOOK",
+   "ideas": [
+    "medal",
+    "board",
+    "window",
+    "journey"
+   ],
+   "meaning": "he knows the end already",
+   "feeling": "tense",
+   "shows": "perfect angel, then THE END in red",
+   "device": "figure",
+   "why": "beauty and end in one picture make the shock",
+   "moves": "colour falls over the scene",
+   "sound": "boom"
+  },
+  {
+   "n": 2,
+   "act": 1,
+   "text": "He sees the lie in the garden. He sees the first murder.",
+   "ref": null,
+   "seconds": 3.6,
+   "signals": [
+    "lie",
+    "person",
+    "structure"
+   ],
+   "role": "HOOK",
+   "ideas": [
+    "medal",
+    "mask",
+    "figure",
+    "window",
+    "shadow",
+    "journey"
+   ],
+   "meaning": "he sees two sins coming",
+   "feeling": "fear",
+   "shows": "road with stops: the lie, the murder",
+   "device": "journey",
+   "why": "a road shows that he sees everything in order",
+   "moves": "camera flies stop to stop",
+   "sound": "whip"
+  },
+  {
+   "n": 3,
+   "act": 1,
+   "text": "He sees every war, every coffin, and a cross with his own Son on it.",
+   "ref": null,
+   "seconds": 4.5,
+   "signals": [
+    "list",
+    "danger",
+    "person"
+   ],
+   "role": "HOOK",
+   "ideas": [
+    "storm",
+    "three",
+    "pile",
+    "figure",
+    "chips",
+    "boxes"
+   ],
+   "meaning": "he sees wars, graves, the cross",
+   "feeling": "sad",
+   "shows": "same road: war, coffins, his own Son",
+   "device": "=",
+   "why": "the road must end at the cross",
+   "moves": "camera flies on",
+   "sound": "whip, drum"
+  },
+  {
+   "n": 4,
+   "act": 1,
+   "text": "He can stop it all right now. He only has to do nothing.",
+   "ref": null,
+   "seconds": 3.9,
+   "signals": [
+    "person"
+   ],
+   "role": "HOOK",
+   "ideas": [
+    "figure",
+    "reveal",
+    "file"
+   ],
+   "meaning": "one word could stop it",
+   "feeling": "tense",
+   "shows": "clay in the dark, STOP IT ALL NOW, just do nothing",
+   "device": "figure",
+   "why": "empty dark makes the choice feel heavy",
+   "moves": "words slam, then typing",
+   "sound": "hits, silence",
+   "say": "[whispers]"
+  },
+  {
+   "n": 5,
+   "act": 1,
+   "text": "He makes him anyway.",
+   "ref": null,
+   "seconds": 1.2,
+   "signals": [
+    "person"
+   ],
+   "role": "HOOK",
+   "ideas": [
+    "file",
+    "figure"
+   ],
+   "meaning": "he creates him",
+   "feeling": "awe",
+   "shows": "angel in full light, ANYWAY",
+   "device": "figure",
+   "why": "the key word of the whole film",
+   "moves": "flash and push in",
+   "sound": "choir, hit"
+  },
+  {
+   "n": 6,
+   "act": 1,
+   "text": "Why?",
+   "ref": null,
+   "seconds": 0.3,
+   "signals": [
+    "question",
+    "person"
+   ],
+   "role": "HOOK",
+   "ideas": [
+    "window",
+    "depth",
+    "knock",
+    "heart"
+   ],
+   "meaning": "the question of the film",
+   "feeling": "shock",
+   "shows": "the Why Window stands whole and breaks",
+   "device": "window",
+   "why": "our trademark opens the big question",
+   "moves": "glass falls out",
+   "sound": "glass break"
+  },
+  {
+   "n": 7,
+   "act": 1,
+   "text": "Some people say God made a mistake. Some say he didn't know.",
+   "ref": null,
+   "seconds": 3.6,
+   "signals": [
+    "opinion",
+    "many",
+    "person"
+   ],
+   "role": "HOOK",
+   "ideas": [
+    "spread",
+    "wall",
+    "crowd",
+    "truth",
+    "multiply",
+    "magnify"
+   ],
+   "meaning": "two answers people give",
+   "feeling": "curious",
+   "shows": "two notes fall on a photo",
+   "device": "desk",
+   "why": "a case with theories looks like a desk",
+   "moves": "notes fall one by one",
+   "sound": "paper"
+  },
+  {
+   "n": 8,
+   "act": 1,
+   "text": "And some say the worst thing of all. That he wanted it.",
+   "ref": null,
+   "seconds": 3.6,
+   "signals": [
+    "person"
+   ],
+   "role": "HOOK",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "the worst answer",
+   "feeling": "angry",
+   "shows": "dark shadow figure, HE WANTED IT",
+   "device": "figure",
+   "why": "the ugliest idea needs the darkest picture",
+   "moves": "words fill with red",
+   "sound": "thunder"
+  },
+  {
+   "n": 9,
+   "act": 1,
+   "text": "The Bible gives three clues, and most people stop at the first one.",
+   "ref": null,
+   "seconds": 3.9,
+   "signals": [
+    "number",
+    "proof",
+    "opinion",
+    "many",
+    "person",
+    "structure"
+   ],
+   "role": "",
+   "ideas": [
+    "truth",
+    "multiply",
+    "evidence",
+    "desk",
+    "crowd",
+    "redacted"
+   ],
+   "meaning": "three clues, most stop at one",
+   "feeling": "curious",
+   "shows": "three round clues, a red ring round the first",
+   "device": "medal",
+   "why": "the map of the film in one look",
+   "moves": "clues spin in",
+   "sound": "pops"
+  },
+  {
+   "n": 10,
+   "act": 1,
+   "text": "Because the third clue isn't about Satan.",
+   "ref": null,
+   "seconds": 2.1,
+   "signals": [
+    "cause",
+    "satan",
+    "person",
+    "structure",
+    "answer"
+   ],
+   "role": "",
+   "ideas": [
+    "shadow",
+    "domino",
+    "bloom",
+    "window",
+    "veil",
+    "rewind"
+   ],
+   "meaning": "not about Satan",
+   "feeling": "serious",
+   "shows": "the shadow on a cinema screen, ABOUT SATAN struck out",
+   "device": "cinema",
+   "why": "we watched the wrong film until now",
+   "moves": "line strikes on the word",
+   "sound": "stamp"
+  },
+  {
+   "n": 11,
+   "act": 1,
+   "text": "It's about you.",
+   "ref": null,
+   "seconds": 0.9,
+   "signals": [
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "step",
+    "mirror",
+    "knock",
+    "heart",
+    "fork",
+    "lids"
+   ],
+   "meaning": "it is about you",
+   "feeling": "warm",
+   "shows": "the viewer in front of a giant YOU",
+   "device": "figure",
+   "why": "the viewer must feel meant",
+   "moves": "big push in",
+   "sound": "boom"
+  },
+  {
+   "n": 12,
+   "act": 2,
+   "text": "So who was he?",
+   "ref": null,
+   "seconds": 1.2,
+   "signals": [
+    "question",
+    "cause",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "rewind",
+    "knock",
+    "heart",
+    "window",
+    "domino",
+    "depth"
+   ],
+   "meaning": "who was he",
+   "feeling": "curious",
+   "shows": "black angel shape with question mark",
+   "device": "reveal",
+   "why": "a hidden person makes us want the name",
+   "moves": "shape opens on the name",
+   "sound": "sparkle"
+  },
+  {
+   "n": 13,
+   "act": 2,
+   "text": "Most of us call him Lucifer.",
+   "ref": null,
+   "seconds": 1.8,
+   "signals": [
+    "you",
+    "satan",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "heart",
+    "fork",
+    "chess",
+    "step",
+    "shadow",
+    "mirror"
+   ],
+   "meaning": "his name",
+   "feeling": "calm",
+   "shows": "the shape becomes the angel",
+   "device": "=",
+   "why": "answer to the question before",
+   "moves": "light comes on",
+   "sound": "sparkle"
+  },
+  {
+   "n": 14,
+   "act": 2,
+   "text": "But open a modern Bible, and that name is usually gone.",
+   "ref": null,
+   "seconds": 3.3,
+   "signals": [
+    "contrast",
+    "proof",
+    "person"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "evidence",
+    "scale",
+    "desk",
+    "xray",
+    "tug",
+    "redacted"
+   ],
+   "meaning": "the name is gone in new Bibles",
+   "feeling": "shock",
+   "shows": "a board flips LUCIFER to MORNING STAR",
+   "device": "flap",
+   "why": "a changed name is what a flap board shows",
+   "moves": "letters rattle and stop",
+   "sound": "ticks"
+  },
+  {
+   "n": 15,
+   "act": 2,
+   "text": "It's a Latin word. It means light-bringer.",
+   "ref": null,
+   "seconds": 2.1,
+   "signals": [
+    "word",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "geode",
+    "rain"
+   ],
+   "meaning": "Latin word",
+   "feeling": "wonder",
+   "shows": "a stone LUCIFER cracks, LIGHT-BRINGER shines inside",
+   "device": "geode",
+   "why": "the old word is hidden inside the known one",
+   "moves": "crack and light",
+   "sound": "crack"
+  },
+  {
+   "n": 16,
+   "act": 2,
+   "text": "It comes from one line in Isaiah.",
+   "ref": null,
+   "seconds": 2.1,
+   "signals": [
+    "number",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "hourglass",
+    "flap",
+    "multiply",
+    "ruler",
+    "meter"
+   ],
+   "meaning": "one line in Isaiah",
+   "feeling": "calm",
+   "shows": "a living scroll rolls open, Isaiah stands inside",
+   "device": "scroll",
+   "why": "the line comes from a scroll, so we open one",
+   "moves": "scroll rolls open",
+   "sound": "paper"
+  },
+  {
+   "n": 17,
+   "act": 2,
+   "text": "\"How you have fallen from heaven, morning star, son of the dawn!\"",
+   "ref": "Isaiah 14:12",
+   "seconds": 3.6,
+   "signals": [
+    "quote",
+    "time",
+    "you",
+    "person",
+    "quote"
+   ],
+   "role": "",
+   "ideas": [
+    "sundial",
+    "seal",
+    "rip",
+    "echo",
+    "context",
+    "candle"
+   ],
+   "meaning": "the famous line",
+   "feeling": "sad",
+   "shows": "purple page, falling angel",
+   "device": "verse",
+   "why": "the exact words matter here",
+   "moves": "words light up",
+   "sound": "page"
+  },
+  {
+   "n": 18,
+   "act": 2,
+   "text": "And here I have to be honest with you.",
+   "ref": null,
+   "seconds": 2.7,
+   "signals": [
+    "you"
+   ],
+   "role": "",
+   "ideas": [
+    "step",
+    "mirror",
+    "lids",
+    "knock",
+    "heart",
+    "fork"
+   ],
+   "meaning": "honest moment",
+   "feeling": "serious",
+   "shows": "presenter, big word HONEST",
+   "device": "figure",
+   "why": "trust is made by one open face",
+   "moves": "word slides behind",
+   "sound": "pop"
+  },
+  {
+   "n": 19,
+   "act": 2,
+   "text": "That line was spoken to a king. The king of Babylon.",
+   "ref": null,
+   "seconds": 3.3,
+   "signals": [
+    "king",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "crown"
+   ],
+   "meaning": "spoken to Babylon",
+   "feeling": "serious",
+   "shows": "the quote with three rings: Isaiah, a king, Babylon",
+   "device": "context",
+   "why": "who speaks, to whom and where is the whole point",
+   "moves": "rings connect",
+   "sound": "pops"
+  },
+  {
+   "n": 20,
+   "act": 2,
+   "text": "And there's another one, in Ezekiel, spoken to the king of Tyre.",
+   "ref": null,
+   "seconds": 3.6,
+   "signals": [
+    "number",
+    "king",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "multiply",
+    "crown",
+    "ruler",
+    "meter",
+    "hourglass",
+    "flap"
+   ],
+   "meaning": "and to Tyre",
+   "feeling": "curious",
+   "shows": "king of Tyre with golden ship",
+   "device": "figure",
+   "why": "the second king needs his own face",
+   "moves": "strips fly in",
+   "sound": "whip"
+  },
+  {
+   "n": 21,
+   "act": 2,
+   "text": "But listen to how God talks to him.",
+   "ref": null,
+   "seconds": 2.4,
+   "signals": [
+    "contrast",
+    "person"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "xray",
+    "tug",
+    "peel",
+    "wipe",
+    "scale",
+    "mask"
+   ],
+   "meaning": "listen now",
+   "feeling": "tense",
+   "shows": "LISTEN with sound rings",
+   "device": "echo",
+   "why": "one word that must sound in the ear",
+   "moves": "rings run out",
+   "sound": "heartbeat",
+   "say": "[whispers]"
+  },
+  {
+   "n": 22,
+   "act": 2,
+   "text": "\"You were in Eden, the garden of God.\"",
+   "ref": "Ezekiel 28:13",
+   "seconds": 2.4,
+   "signals": [
+    "quote",
+    "you",
+    "person",
+    "quote"
+   ],
+   "role": "",
+   "ideas": [
+    "echo",
+    "context",
+    "verse",
+    "tablet",
+    "letter",
+    "seal"
+   ],
+   "meaning": "Eden",
+   "feeling": "wonder",
+   "shows": "grey world, on the word Eden the garden gets its colour",
+   "device": "bloom",
+   "why": "paradise must feel different from everything before",
+   "moves": "colour runs out",
+   "sound": "choir"
+  },
+  {
+   "n": 23,
+   "act": 2,
+   "text": "\"You were the anointed cherub who covers.\"",
+   "ref": "Ezekiel 28:14",
+   "seconds": 2.1,
+   "signals": [
+    "quote",
+    "you",
+    "person",
+    "quote"
+   ],
+   "role": "",
+   "ideas": [
+    "verse",
+    "tablet",
+    "letter",
+    "seal",
+    "echo",
+    "context"
+   ],
+   "meaning": "the cherub",
+   "feeling": "awe",
+   "shows": "blue page, the angel rises",
+   "device": "verse",
+   "why": "exact words, they do not fit a king",
+   "moves": "words light up",
+   "sound": "page"
+  },
+  {
+   "n": 24,
+   "act": 2,
+   "text": "That doesn't sound like an ordinary king.",
+   "ref": null,
+   "seconds": 2.1,
+   "signals": [
+    "king",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "crown"
+   ],
+   "meaning": "not a normal king",
+   "feeling": "curious",
+   "shows": "A NORMAL KING under a glass: REALLY?",
+   "device": "magnify",
+   "why": "we look closer and doubt",
+   "moves": "glass slides in",
+   "sound": "pop"
+  },
+  {
+   "n": 25,
+   "act": 2,
+   "text": "So for many centuries, Christians have seen someone else standing behind those two kings.",
+   "ref": null,
+   "seconds": 4.2,
+   "signals": [
+    "cause",
+    "number",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "domino",
+    "ruler",
+    "meter",
+    "rewind",
+    "hourglass",
+    "flap"
+   ],
+   "meaning": "someone behind the kings",
+   "feeling": "fear",
+   "shows": "two small kings, a huge living shadow behind",
+   "device": "shadow",
+   "why": "this is the old Christian reading in one picture",
+   "moves": "shadow grows up",
+   "sound": "deep drone",
+   "say": "[whispers]"
+  },
+  {
+   "n": 26,
+   "act": 2,
+   "text": "Not everyone agrees. But if they're right, this is his file.",
+   "ref": null,
+   "seconds": 3.3,
+   "signals": [
+    "contrast",
+    "many",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "crowd",
+    "peel",
+    "spread",
+    "wipe",
+    "slices",
+    "wall"
+   ],
+   "meaning": "not all agree",
+   "feeling": "serious",
+   "shows": "stamp WE DON'T KNOW, then his file opens",
+   "device": "truth + file",
+   "why": "we must say honestly how sure we are",
+   "moves": "stamp lands, file opens",
+   "sound": "stamp"
+  },
+  {
+   "n": 27,
+   "act": 2,
+   "text": "Full of wisdom. Perfect in beauty. Covered in precious stones.",
+   "ref": null,
+   "seconds": 3.0,
+   "signals": [
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "three good things",
+   "feeling": "awe",
+   "shows": "file: wisdom, beauty, jewels",
+   "device": "=",
+   "why": "facts about one person belong in a file",
+   "moves": "facts typed one by one",
+   "sound": "typing"
+  },
+  {
+   "n": 28,
+   "act": 2,
+   "text": "And in the middle of that file is the first clue.",
+   "ref": null,
+   "seconds": 3.3,
+   "signals": [
+    "structure"
+   ],
+   "role": "",
+   "ideas": [
+    "journey",
+    "board",
+    "window"
+   ],
+   "meaning": "the first clue",
+   "feeling": "tense",
+   "shows": "first piece of the window locks",
+   "device": "window",
+   "why": "every clue is one piece of the window",
+   "moves": "piece flies in",
+   "sound": "glass note 1"
+  },
+  {
+   "n": 29,
+   "act": 3,
+   "text": "\"You were perfect in your ways from the day that you were created, until unrighteousness was found in you.\"",
+   "ref": "Ezekiel 28:15",
+   "seconds": 5.8,
+   "signals": [
+    "quote",
+    "time",
+    "you",
+    "person",
+    "quote"
+   ],
+   "role": "",
+   "ideas": [
+    "rip",
+    "candle",
+    "seed",
+    "letter",
+    "sundial",
+    "seal"
+   ],
+   "meaning": "until",
+   "feeling": "serious",
+   "shows": "page with the angel, UNTIL marked",
+   "device": "verse",
+   "why": "the whole clue is one word of this verse",
+   "moves": "words light up",
+   "sound": "page"
+  },
+  {
+   "n": 30,
+   "act": 3,
+   "text": "Did you see it? One small word.",
+   "ref": null,
+   "seconds": 2.1,
+   "signals": [
+    "number",
+    "you",
+    "word",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "geode",
+    "meter",
+    "lids",
+    "knock",
+    "hourglass",
+    "heart"
+   ],
+   "meaning": "one small word",
+   "feeling": "curious",
+   "shows": "word in pixels on stars",
+   "device": "figure",
+   "why": "hidden first, open one second later",
+   "moves": "pixels get sharp",
+   "sound": "magic",
+   "say": "[whispers]"
+  },
+  {
+   "n": 31,
+   "act": 3,
+   "text": "Until.",
+   "ref": null,
+   "seconds": 0.3,
+   "signals": [
+    "person"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "the word",
+   "feeling": "shock",
+   "shows": "UNTIL huge",
+   "device": "=",
+   "why": "the word is the clue",
+   "moves": "slam and shake",
+   "sound": "hit"
+  },
+  {
+   "n": 32,
+   "act": 3,
+   "text": "God didn't create a devil.",
+   "ref": null,
+   "seconds": 1.5,
+   "signals": [
+    "satan",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "chess",
+    "shadow"
+   ],
+   "meaning": "God made no devil",
+   "feeling": "serious",
+   "shows": "our shadow Satan, crossed out",
+   "device": "shadow",
+   "why": "a clear no to a clear picture",
+   "moves": "cross slams",
+   "sound": "stamp"
+  },
+  {
+   "n": 33,
+   "act": 3,
+   "text": "He created an angel. Perfect. And the angel became the devil.",
+   "ref": null,
+   "seconds": 3.3,
+   "signals": [
+    "satan",
+    "change",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "wipe",
+    "portal",
+    "mend",
+    "chain",
+    "bloom",
+    "flap"
+   ],
+   "meaning": "angel became devil",
+   "feeling": "fear",
+   "shows": "angel, then a dark world opens behind",
+   "device": "portal",
+   "why": "one becomes the other in front of our eyes",
+   "moves": "circle grows",
+   "sound": "thunder"
+  },
+  {
+   "n": 34,
+   "act": 3,
+   "text": "God made the light. The darkness began when someone turned his back on it.",
+   "ref": null,
+   "seconds": 4.2,
+   "signals": [
+    "change",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "mend",
+    "chain",
+    "bloom",
+    "flap",
+    "wipe",
+    "portal"
+   ],
+   "meaning": "light and turning away",
+   "feeling": "sad",
+   "shows": "angel walks away from the light, DARKNESS",
+   "device": "figure",
+   "why": "darkness starts when he turns, so we see him turn",
+   "moves": "light goes down",
+   "sound": "wind"
+  },
+  {
+   "n": 35,
+   "act": 3,
+   "text": "So what turned him?",
+   "ref": null,
+   "seconds": 1.2,
+   "signals": [
+    "question",
+    "cause",
+    "change",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "bloom",
+    "window",
+    "flap",
+    "depth",
+    "wipe",
+    "portal"
+   ],
+   "meaning": "what turned him",
+   "feeling": "curious",
+   "shows": "WHAT TURNED HIM slam",
+   "device": "figure",
+   "why": "a short hard question needs three hits",
+   "moves": "three slams",
+   "sound": "hits"
+  },
+  {
+   "n": 36,
+   "act": 3,
+   "text": "Nobody tempted him. There was no snake in heaven.",
+   "ref": null,
+   "seconds": 2.7,
+   "signals": [
+    "satan",
+    "hidden",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "well",
+    "redacted",
+    "magnify",
+    "lamp",
+    "peel",
+    "chess"
+   ],
+   "meaning": "nobody tempted him",
+   "feeling": "serious",
+   "shows": "TEMPTED no, SNAKE no",
+   "device": "boxes",
+   "why": "two reasons are ticked off",
+   "moves": "boxes crossed",
+   "sound": "clicks"
+  },
+  {
+   "n": 37,
+   "act": 3,
+   "text": "He only looked at himself.",
+   "ref": null,
+   "seconds": 1.5,
+   "signals": [
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "he looked at himself",
+   "feeling": "shock",
+   "shows": "angel in front of a mirror, ME",
+   "device": "mirror",
+   "why": "he falls in love with his own picture",
+   "moves": "mirror clears",
+   "sound": "glass"
+  },
+  {
+   "n": 38,
+   "act": 3,
+   "text": "\"Your heart was lifted up because of your beauty.\"",
+   "ref": "Ezekiel 28:17",
+   "seconds": 2.7,
+   "signals": [
+    "quote",
+    "cause",
+    "you",
+    "heart",
+    "person",
+    "answer",
+    "quote"
+   ],
+   "role": "",
+   "ideas": [
+    "heart",
+    "veil",
+    "puzzle",
+    "letter",
+    "seal",
+    "echo"
+   ],
+   "meaning": "proud heart",
+   "feeling": "tense",
+   "shows": "pride meter fills to red",
+   "device": "meter",
+   "why": "a growing feeling is a rising meter",
+   "moves": "fills with the verse",
+   "sound": "riser"
+  },
+  {
+   "n": 39,
+   "act": 3,
+   "text": "It started as one quiet thought.",
+   "ref": null,
+   "seconds": 1.8,
+   "signals": [
+    "number",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "hourglass",
+    "flap",
+    "multiply",
+    "ruler",
+    "meter"
+   ],
+   "meaning": "one quiet thought",
+   "feeling": "fear",
+   "shows": "a seed A THOUGHT grows to A WAR",
+   "device": "seed",
+   "why": "big evil starts as a small seed",
+   "moves": "grows fast",
+   "sound": "soft creak",
+   "say": "[whispers]"
+  },
+  {
+   "n": 40,
+   "act": 3,
+   "text": "\"I will ascend into heaven! I will exalt my throne above the stars of God!\"",
+   "ref": "Isaiah 14:13",
+   "seconds": 4.5,
+   "signals": [
+    "quote",
+    "king",
+    "person",
+    "quote"
+   ],
+   "role": "",
+   "ideas": [
+    "letter",
+    "seal",
+    "echo",
+    "context",
+    "verse",
+    "tablet"
+   ],
+   "meaning": "I will go up",
+   "feeling": "angry",
+   "shows": "rose page, the angel climbs",
+   "device": "verse",
+   "why": "exact words show the pride",
+   "moves": "words light up",
+   "sound": "page"
+  },
+  {
+   "n": 41,
+   "act": 3,
+   "text": "Five times he says, \"I will.\"",
+   "ref": null,
+   "seconds": 1.8,
+   "signals": [
+    "quote",
+    "number",
+    "proof",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "desk",
+    "file",
+    "truth",
+    "evidence",
+    "echo",
+    "context"
+   ],
+   "meaning": "five times I will",
+   "feeling": "angry",
+   "shows": "I WILL I WILL sounding again and again",
+   "device": "echo",
+   "why": "a word that repeats is an echo",
+   "moves": "rings and copies",
+   "sound": "deep hits"
+  },
+  {
+   "n": 42,
+   "act": 3,
+   "text": "Not once does he say, \"Thank you.\"",
+   "ref": null,
+   "seconds": 2.1,
+   "signals": [
+    "quote",
+    "contrast",
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "fork",
+    "mirror",
+    "echo",
+    "context",
+    "lids",
+    "verse"
+   ],
+   "meaning": "never thank you",
+   "feeling": "sad",
+   "shows": "THANK YOU alone, he walks off",
+   "device": "figure",
+   "why": "the missing word is shown, the person leaves",
+   "moves": "he walks out",
+   "sound": "wind"
+  },
+  {
+   "n": 43,
+   "act": 3,
+   "text": "And the last one is the worst.",
+   "ref": null,
+   "seconds": 2.1,
+   "signals": [
+    "number"
+   ],
+   "role": "",
+   "ideas": [
+    "multiply",
+    "ruler",
+    "meter"
+   ],
+   "meaning": "the worst comes",
+   "feeling": "tense",
+   "shows": "figure from behind in light beams",
+   "device": "laser",
+   "why": "a held breath before the big line",
+   "moves": "beams turn",
+   "sound": "riser"
+  },
+  {
+   "n": 44,
+   "act": 3,
+   "text": "\"I will make myself like the Most High!\"",
+   "ref": "Isaiah 14:14",
+   "seconds": 2.4,
+   "signals": [
+    "quote",
+    "person",
+    "quote"
+   ],
+   "role": "",
+   "ideas": [
+    "echo",
+    "context",
+    "verse",
+    "tablet",
+    "letter",
+    "seal"
+   ],
+   "meaning": "like the Most High",
+   "feeling": "shock",
+   "shows": "a ladder to the light, ME below, MOST HIGH above",
+   "device": "ladder",
+   "why": "he wants to climb to the top, that is a ladder",
+   "moves": "words appear, flash",
+   "sound": "thunder"
+  },
+  {
+   "n": 45,
+   "act": 3,
+   "text": "So that's clue one. God made him good. He made himself evil.",
+   "ref": null,
+   "seconds": 3.6,
+   "signals": [
+    "cause",
+    "number",
+    "sin",
+    "person",
+    "structure"
+   ],
+   "role": "",
+   "ideas": [
+    "domino",
+    "plumb",
+    "ledger",
+    "medal",
+    "rewind",
+    "chain"
+   ],
+   "meaning": "clue one in short",
+   "feeling": "serious",
+   "shows": "good mask falls, dark face behind",
+   "device": "mask",
+   "why": "made good, made himself evil: mask and face",
+   "moves": "mask drops",
+   "sound": "glass"
+  },
+  {
+   "n": 46,
+   "act": 3,
+   "text": "And most people stop right there. Case closed.",
+   "ref": null,
+   "seconds": 2.4,
+   "signals": [
+    "opinion",
+    "many",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "magnify",
+    "spread",
+    "slices",
+    "wall",
+    "crowd",
+    "truth"
+   ],
+   "meaning": "case closed",
+   "feeling": "calm",
+   "shows": "photo with note CASE CLOSED",
+   "device": "desk",
+   "why": "many people put the file away here",
+   "moves": "note falls",
+   "sound": "stamp"
+  },
+  {
+   "n": 47,
+   "act": 3,
+   "text": "But you're not satisfied. And you shouldn't be.",
+   "ref": null,
+   "seconds": 2.4,
+   "signals": [
+    "contrast",
+    "you"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "fork",
+    "lids",
+    "mirror",
+    "scale",
+    "xray",
+    "tug"
+   ],
+   "meaning": "not satisfied",
+   "feeling": "warm",
+   "shows": "the viewer with crossed arms",
+   "device": "figure",
+   "why": "the viewer sees himself",
+   "moves": "text struck out",
+   "sound": "boing"
+  },
+  {
+   "n": 48,
+   "act": 4,
+   "text": "Because there's a hole in that answer.",
+   "ref": null,
+   "seconds": 2.1,
+   "signals": [
+    "cause",
+    "person",
+    "answer"
+   ],
+   "role": "",
+   "ideas": [
+    "puzzle",
+    "bloom",
+    "veil",
+    "rewind"
+   ],
+   "meaning": "the hole",
+   "feeling": "tense",
+   "shows": "the wall THE ANSWER falls down",
+   "device": "wall2",
+   "why": "a weak answer breaks like a wall",
+   "moves": "bricks fall",
+   "sound": "stones"
+  },
+  {
+   "n": 49,
+   "act": 4,
+   "text": "God knew.",
+   "ref": null,
+   "seconds": 0.6,
+   "signals": [
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "God knew",
+   "feeling": "serious",
+   "shows": "GOD KNEW on black",
+   "device": "figure",
+   "why": "two words, nothing else",
+   "moves": "two slams",
+   "sound": "boom"
+  },
+  {
+   "n": 50,
+   "act": 4,
+   "text": "He says it himself. \"I declare the end from the beginning.\"",
+   "ref": "Isaiah 46:10",
+   "seconds": 3.3,
+   "signals": [
+    "quote",
+    "proof",
+    "person",
+    "quote"
+   ],
+   "role": "",
+   "ideas": [
+    "truth",
+    "evidence",
+    "verse",
+    "desk",
+    "tablet",
+    "redacted"
+   ],
+   "meaning": "from the beginning",
+   "feeling": "awe",
+   "shows": "blue page, hands of light",
+   "device": "verse",
+   "why": "exact words carry the problem",
+   "moves": "words light up",
+   "sound": "page"
+  },
+  {
+   "n": 51,
+   "act": 4,
+   "text": "So nothing surprised him. Not the pride. Not the war. Not the first lie.",
+   "ref": null,
+   "seconds": 4.2,
+   "signals": [
+    "contrast",
+    "cause",
+    "danger",
+    "lie",
+    "heart",
+    "person",
+    "structure"
+   ],
+   "role": "",
+   "ideas": [
+    "mask",
+    "xray",
+    "medal",
+    "storm",
+    "shadow",
+    "scale"
+   ],
+   "meaning": "no surprise",
+   "feeling": "serious",
+   "shows": "three panels: pride, war, lie",
+   "device": "three",
+   "why": "exactly three things are named",
+   "moves": "panel per word",
+   "sound": "thuds"
+  },
+  {
+   "n": 52,
+   "act": 4,
+   "text": "And if I build a bridge, and I know that it will fall, don't you blame me?",
+   "ref": null,
+   "seconds": 5.2,
+   "signals": [
+    "question",
+    "you"
+   ],
+   "role": "",
+   "ideas": [
+    "knock",
+    "depth",
+    "heart",
+    "window",
+    "step",
+    "lids"
+   ],
+   "meaning": "the bridge",
+   "feeling": "angry",
+   "shows": "a bridge breaks, MY FAULT?",
+   "device": "figure",
+   "why": "the picture of the script itself",
+   "moves": "bridge breaks",
+   "sound": "stones"
+  },
+  {
+   "n": 53,
+   "act": 4,
+   "text": "So let's take this seriously.",
+   "ref": null,
+   "seconds": 1.5,
+   "signals": [
+    "cause",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "rewind"
+   ],
+   "meaning": "take it seriously",
+   "feeling": "serious",
+   "shows": "the broken bridge stays",
+   "device": "=",
+   "why": "the hard question needs one more second",
+   "moves": "slow push",
+   "sound": "low drone"
+  },
+  {
+   "n": 54,
+   "act": 4,
+   "text": "Some people answer, \"Knowing isn't the same as causing.\"",
+   "ref": null,
+   "seconds": 2.7,
+   "signals": [
+    "quote",
+    "opinion",
+    "many",
+    "person",
+    "answer"
+   ],
+   "role": "",
+   "ideas": [
+    "slices",
+    "wall",
+    "verse",
+    "crowd",
+    "veil",
+    "tablet"
+   ],
+   "meaning": "knowing is not causing",
+   "feeling": "curious",
+   "shows": "two circles that do not meet",
+   "device": "venn",
+   "why": "two ideas that are not the same",
+   "moves": "circles stay apart",
+   "sound": "pop"
+  },
+  {
+   "n": 55,
+   "act": 4,
+   "text": "Watch a film for the second time.",
+   "ref": null,
+   "seconds": 2.1,
+   "signals": [
+    "person",
+    "structure"
+   ],
+   "role": "",
+   "ideas": [
+    "medal",
+    "journey"
+   ],
+   "meaning": "second time film",
+   "feeling": "funny",
+   "shows": "cinema, 2nd TIME in neon",
+   "device": "cinema",
+   "why": "the sentence is about watching a film",
+   "moves": "curtain opens",
+   "sound": "click"
+  },
+  {
+   "n": 56,
+   "act": 4,
+   "text": "You know who will lie. You know who will die. But you didn't make them do it.",
+   "ref": null,
+   "seconds": 5.2,
+   "signals": [
+    "contrast",
+    "you",
+    "danger",
+    "lie",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "mask",
+    "storm",
+    "shadow",
+    "mirror",
+    "scale",
+    "tug"
+   ],
+   "meaning": "who lies, who dies",
+   "feeling": "sad",
+   "shows": "three photos thrown down",
+   "device": "pile",
+   "why": "examples one after another",
+   "moves": "photos fall",
+   "sound": "paper"
+  },
+  {
+   "n": 57,
+   "act": 4,
+   "text": "That's true. But God isn't only watching. He made the one who lied.",
+   "ref": null,
+   "seconds": 3.9,
+   "signals": [
+    "contrast",
+    "number",
+    "lie",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "mask",
+    "scale",
+    "tug",
+    "peel",
+    "wipe",
+    "meter"
+   ],
+   "meaning": "he made the one who lied",
+   "feeling": "serious",
+   "shows": "hands and clay, ONLY WATCHING struck out",
+   "device": "figure",
+   "why": "back to the first picture, now heavy",
+   "moves": "line strikes",
+   "sound": "stamp"
+  },
+  {
+   "n": 58,
+   "act": 4,
+   "text": "So that answer helps, but it isn't enough.",
+   "ref": null,
+   "seconds": 2.4,
+   "signals": [
+    "contrast",
+    "cause",
+    "person",
+    "answer"
+   ],
+   "role": "",
+   "ideas": [
+    "veil",
+    "tug",
+    "puzzle",
+    "peel",
+    "bloom",
+    "wipe"
+   ],
+   "meaning": "helps but not enough",
+   "feeling": "calm",
+   "shows": "meter stops at 60 percent",
+   "device": "meter",
+   "why": "an answer that is not full",
+   "moves": "rises and stops",
+   "sound": "riser"
+  },
+  {
+   "n": 59,
+   "act": 4,
+   "text": "And here's something that most people won't tell you.",
+   "ref": null,
+   "seconds": 2.7,
+   "signals": [
+    "you",
+    "opinion",
+    "many"
+   ],
+   "role": "",
+   "ideas": [
+    "crowd",
+    "magnify",
+    "step",
+    "spread",
+    "slices",
+    "lids"
+   ],
+   "meaning": "what nobody tells",
+   "feeling": "tense",
+   "shows": "a padlock opens",
+   "device": "lock",
+   "why": "something closed is opened now",
+   "moves": "shakes, opens",
+   "sound": "click",
+   "say": "[whispers]"
+  },
+  {
+   "n": 60,
+   "act": 4,
+   "text": "The Bible never gives us one sentence that says, \"This is why I made him.\"",
+   "ref": null,
+   "seconds": 4.5,
+   "signals": [
+    "quote",
+    "number",
+    "you",
+    "proof",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "verse",
+    "desk",
+    "tablet",
+    "redacted",
+    "letter",
+    "file"
+   ],
+   "meaning": "no sentence in the Bible",
+   "feeling": "shock",
+   "shows": "paper: I MADE HIM BECAUSE, black bar stays, WE DON'T KNOW",
+   "device": "redacted + truth",
+   "why": "honest gap: the bar does not open",
+   "moves": "bar stays closed",
+   "sound": "paper, stamp"
+  },
+  {
+   "n": 61,
+   "act": 4,
+   "text": "Even Job, who lost almost everything because of Satan, was never told.",
+   "ref": null,
+   "seconds": 3.6,
+   "signals": [
+    "cause",
+    "satan",
+    "person",
+    "command",
+    "answer"
+   ],
+   "role": "",
+   "ideas": [
+    "phone",
+    "tablet",
+    "puzzle",
+    "chess",
+    "shadow",
+    "bloom"
+   ],
+   "meaning": "Job was never told",
+   "feeling": "sad",
+   "shows": "stones fall on Job: children, health, house",
+   "device": "burden",
+   "why": "he carries everything and gets no answer",
+   "moves": "stones land",
+   "sound": "heavy thuds"
+  },
+  {
+   "n": 62,
+   "act": 4,
+   "text": "On this channel, when the Bible is clear, we show you. When it isn't, we say so.",
+   "ref": null,
+   "seconds": 5.2,
+   "signals": [
+    "cause",
+    "you",
+    "proof",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "redacted",
+    "file",
+    "truth",
+    "step",
+    "evidence",
+    "lids"
+   ],
+   "meaning": "our promise",
+   "feeling": "warm",
+   "shows": "clear: we show, not clear: we say so",
+   "device": "boxes",
+   "why": "a promise with points",
+   "moves": "boxes ticked",
+   "sound": "clicks"
+  },
+  {
+   "n": 63,
+   "act": 4,
+   "text": "If that's what you've been looking for, subscribe, because now it gets harder.",
+   "ref": null,
+   "seconds": 3.9,
+   "signals": [
+    "cause",
+    "you",
+    "person",
+    "answer"
+   ],
+   "role": "",
+   "ideas": [
+    "puzzle",
+    "step",
+    "bloom",
+    "lids"
+   ],
+   "meaning": "subscribe",
+   "feeling": "warm",
+   "shows": "subscribe button, viewer",
+   "device": "figure",
+   "why": "one natural request at the right place",
+   "moves": "cursor clicks",
+   "sound": "ding"
+  },
+  {
+   "n": 64,
+   "act": 4,
+   "text": "The Bible does leave a second clue.",
+   "ref": null,
+   "seconds": 2.1,
+   "signals": [
+    "proof",
+    "person",
+    "structure"
+   ],
+   "role": "",
+   "ideas": [
+    "medal",
+    "truth",
+    "evidence"
+   ],
+   "meaning": "second clue comes",
+   "feeling": "curious",
+   "shows": "second piece locks",
+   "device": "window",
+   "why": "next piece of our window",
+   "moves": "piece flies in",
+   "sound": "glass note 2"
+  },
+  {
+   "n": 65,
+   "act": 4,
+   "text": "And it looks like a door.",
+   "ref": null,
+   "seconds": 1.8,
+   "signals": [],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "a door",
+   "feeling": "wonder",
+   "shows": "a tall door in heaven",
+   "device": "figure",
+   "why": "the door is the main picture of the film",
+   "moves": "push in",
+   "sound": "door"
+  },
+  {
+   "n": 66,
+   "act": 5,
+   "text": "Imagine that God makes an angel who can't leave.",
+   "ref": null,
+   "seconds": 2.7,
+   "signals": [
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "angel who cannot leave",
+   "feeling": "tense",
+   "shows": "chain with CAN'T LEAVE",
+   "device": "chain",
+   "why": "no freedom is a chain",
+   "moves": "chain shakes, holds",
+   "sound": "iron"
+  },
+  {
+   "n": 67,
+   "act": 5,
+   "text": "He sings, because he has to.",
+   "ref": null,
+   "seconds": 1.8,
+   "signals": [
+    "cause",
+    "person",
+    "answer"
+   ],
+   "role": "",
+   "ideas": [
+    "bloom"
+   ],
+   "meaning": "he has to sing",
+   "feeling": "funny",
+   "shows": "toy angel, HE SINGS BECAUSE HE HAS TO",
+   "device": "figure",
+   "why": "a machine shows forced praise",
+   "moves": "strips fly in",
+   "sound": "whip"
+  },
+  {
+   "n": 68,
+   "act": 5,
+   "text": "He bows, because he has to.",
+   "ref": null,
+   "seconds": 1.8,
+   "signals": [
+    "cause",
+    "person",
+    "answer"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "he has to bow",
+   "feeling": "sad",
+   "shows": "toy angel bows",
+   "device": "figure",
+   "why": "the same machine, second movement",
+   "moves": "body tips",
+   "sound": "creak"
+  },
+  {
+   "n": 69,
+   "act": 5,
+   "text": "He says, \"I love you,\" because he was built to say it.",
+   "ref": null,
+   "seconds": 3.6,
+   "signals": [
+    "quote",
+    "cause",
+    "you",
+    "heart",
+    "proof",
+    "person",
+    "answer"
+   ],
+   "role": "",
+   "ideas": [
+    "heart",
+    "letter",
+    "seal",
+    "evidence",
+    "echo",
+    "context"
+   ],
+   "meaning": "built to say it",
+   "feeling": "sad",
+   "shows": "phone full of the same message: I love you.",
+   "device": "phone",
+   "why": "copy and paste love, as we know it today",
+   "moves": "messages pop",
+   "sound": "pops"
+  },
+  {
+   "n": 70,
+   "act": 5,
+   "text": "Is that love?",
+   "ref": null,
+   "seconds": 0.9,
+   "signals": [
+    "question",
+    "heart",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "heart",
+    "window",
+    "depth"
+   ],
+   "meaning": "is that love",
+   "feeling": "serious",
+   "shows": "a heart opens: EMPTY",
+   "device": "heart",
+   "why": "the answer is inside the heart",
+   "moves": "doors open",
+   "sound": "creak"
+  },
+  {
+   "n": 71,
+   "act": 5,
+   "text": "You can buy a doll that says, \"I love you.\"",
+   "ref": null,
+   "seconds": 3.0,
+   "signals": [
+    "quote",
+    "you",
+    "heart",
+    "proof",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "seal",
+    "evidence",
+    "echo",
+    "context",
+    "lids"
+   ],
+   "meaning": "the doll",
+   "feeling": "funny",
+   "shows": "doll FOR SALE",
+   "device": "figure",
+   "why": "everybody knows this toy",
+   "moves": "bubble pops",
+   "sound": "coin"
+  },
+  {
+   "n": 72,
+   "act": 5,
+   "text": "Press the button, and it never says no.",
+   "ref": null,
+   "seconds": 2.4,
+   "signals": [
+    "proof",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "the button",
+   "feeling": "funny",
+   "shows": "red button on the doll, ring around it",
+   "device": "figure",
+   "why": "the button is the point",
+   "moves": "ring drawn",
+   "sound": "click"
+  },
+  {
+   "n": 73,
+   "act": 5,
+   "text": "But nobody was ever loved by a button.",
+   "ref": null,
+   "seconds": 2.4,
+   "signals": [
+    "contrast",
+    "hidden"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "peel",
+    "lamp",
+    "well",
+    "wipe"
+   ],
+   "meaning": "nobody is loved by a button",
+   "feeling": "sad",
+   "shows": "lonely viewer beside the doll",
+   "device": "figure",
+   "why": "we feel how empty it is",
+   "moves": "colour goes cold",
+   "sound": "wind"
+  },
+  {
+   "n": 74,
+   "act": 5,
+   "text": "Love needs a door. And a real door opens both ways.",
+   "ref": null,
+   "seconds": 3.3,
+   "signals": [
+    "heart",
+    "hidden",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "well",
+    "lamp",
+    "peel"
+   ],
+   "meaning": "love needs a door",
+   "feeling": "hope",
+   "shows": "a door, somebody knocks: LOVE",
+   "device": "knock",
+   "why": "love asks, it does not break in",
+   "moves": "rings on the door",
+   "sound": "knocks"
+  },
+  {
+   "n": 75,
+   "act": 5,
+   "text": "Maybe that's why there was a tree in the garden.",
+   "ref": null,
+   "seconds": 3.0,
+   "signals": [
+    "cause",
+    "person",
+    "answer"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "the tree",
+   "feeling": "calm",
+   "shows": "garden, the fruit in the hand",
+   "device": "figure",
+   "why": "the tree was the door of Eden",
+   "moves": "fruit comes in",
+   "sound": "sparkle"
+  },
+  {
+   "n": 76,
+   "act": 5,
+   "text": "And it's why Moses stood in front of a whole nation and said this.",
+   "ref": null,
+   "seconds": 4.2,
+   "signals": [
+    "proof",
+    "many",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "spread",
+    "slices"
+   ],
+   "meaning": "a whole nation",
+   "feeling": "awe",
+   "shows": "Moses in front of thousands",
+   "device": "crowd",
+   "why": "the size of the moment",
+   "moves": "people fill the place",
+   "sound": "crowd"
+  },
+  {
+   "n": 77,
+   "act": 5,
+   "text": "\"I have set before you life and death, the blessing and the curse. Therefore choose life.\"",
+   "ref": "Deuteronomy 30:19",
+   "seconds": 4.8,
+   "signals": [
+    "quote",
+    "cause",
+    "time",
+    "you",
+    "choice",
+    "danger",
+    "person",
+    "quote"
+   ],
+   "role": "",
+   "ideas": [
+    "compass",
+    "seed",
+    "sundial",
+    "rip",
+    "candle",
+    "timeline"
+   ],
+   "meaning": "choose life",
+   "feeling": "warm",
+   "shows": "green page, Moses",
+   "device": "verse",
+   "why": "exact words, the choice in person",
+   "moves": "words light up",
+   "sound": "page"
+  },
+  {
+   "n": 78,
+   "act": 5,
+   "text": "God doesn't lock the door. He tells you what's on the other side, and he asks you to choose life.",
+   "ref": null,
+   "seconds": 6.1,
+   "signals": [
+    "you",
+    "choice",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "compass",
+    "fork",
+    "lids"
+   ],
+   "meaning": "God does not lock the door",
+   "feeling": "hope",
+   "shows": "road splits: LIFE, DEATH, the viewer goes to life",
+   "device": "fork",
+   "why": "a free choice between two ways",
+   "moves": "viewer walks up",
+   "sound": "steps"
+  },
+  {
+   "n": 79,
+   "act": 5,
+   "text": "So put it on a scale.",
+   "ref": null,
+   "seconds": 1.8,
+   "signals": [
+    "cause",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "the scale",
+   "feeling": "calm",
+   "shows": "an empty scale",
+   "device": "scale",
+   "why": "two worlds are weighed against each other",
+   "moves": "scale swings",
+   "sound": "thud"
+  },
+  {
+   "n": 80,
+   "act": 5,
+   "text": "On one side, a world with no door. No rebel. No war. No tears.",
+   "ref": null,
+   "seconds": 4.2,
+   "signals": [
+    "number",
+    "danger",
+    "many",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "multiply",
+    "storm",
+    "meter"
+   ],
+   "meaning": "a world without door",
+   "feeling": "serious",
+   "shows": "NO REBEL, NO WAR, NO TEARS",
+   "device": "=",
+   "why": "the good side first, it looks heavy",
+   "moves": "weights fall",
+   "sound": "thuds"
+  },
+  {
+   "n": 81,
+   "act": 5,
+   "text": "And no love.",
+   "ref": null,
+   "seconds": 0.9,
+   "signals": [
+    "heart"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "no love",
+   "feeling": "shock",
+   "shows": "NO LOVE in red on black",
+   "device": "figure",
+   "why": "one weight changes everything",
+   "moves": "hard slam",
+   "sound": "boom"
+  },
+  {
+   "n": 82,
+   "act": 5,
+   "text": "On the other side, a world with a door, and everything that can walk through it.",
+   "ref": null,
+   "seconds": 4.8,
+   "signals": [
+    "list",
+    "journey",
+    "many",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "steps",
+    "pile",
+    "chips",
+    "boxes",
+    "scroll",
+    "maze"
+   ],
+   "meaning": "the open world",
+   "feeling": "tense",
+   "shows": "open door, people and a small shadow walk in",
+   "device": "figure",
+   "why": "freedom lets everything in",
+   "moves": "they come in",
+   "sound": "crowd"
+  },
+  {
+   "n": 83,
+   "act": 5,
+   "text": "God chose the world where love is possible.",
+   "ref": null,
+   "seconds": 2.4,
+   "signals": [
+    "heart",
+    "many",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "God chose love",
+   "feeling": "hope",
+   "shows": "needle searches and stops at LOVE",
+   "device": "compass",
+   "why": "a decision for a direction",
+   "moves": "needle stops hard",
+   "sound": "ding"
+  },
+  {
+   "n": 84,
+   "act": 5,
+   "text": "And now you may say, \"Fine. But why didn't he throw Satan away the moment he fell?\"",
+   "ref": null,
+   "seconds": 5.2,
+   "signals": [
+    "question",
+    "quote",
+    "contrast",
+    "you",
+    "run",
+    "satan",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "knock",
+    "mirror",
+    "chess",
+    "shadow",
+    "echo",
+    "depth"
+   ],
+   "meaning": "why not at once",
+   "feeling": "angry",
+   "shows": "viewer asks, then arrows at the falling angel",
+   "device": "figure + arrows",
+   "why": "the next question of every viewer",
+   "moves": "arrows shoot",
+   "sound": "whip"
+  },
+  {
+   "n": 85,
+   "act": 6,
+   "text": "Jesus once told a story about a farmer.",
+   "ref": null,
+   "seconds": 2.4,
+   "signals": [
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "a farmer",
+   "feeling": "calm",
+   "shows": "Jesus tells, the field opens in a circle",
+   "device": "portal",
+   "why": "a story inside the story",
+   "moves": "circle grows",
+   "sound": "magic"
+  },
+  {
+   "n": 86,
+   "act": 6,
+   "text": "He plants good wheat. And at night, an enemy plants weeds in the same field.",
+   "ref": null,
+   "seconds": 4.5,
+   "signals": [
+    "time",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "sundial",
+    "rip",
+    "candle",
+    "timeline",
+    "seed",
+    "hourglass"
+   ],
+   "meaning": "good wheat, night, enemy",
+   "feeling": "fear",
+   "shows": "farmer by day, dark sower at night",
+   "device": "figure",
+   "why": "day and night show the two sowers",
+   "moves": "light turns off",
+   "sound": "thunder"
+  },
+  {
+   "n": 87,
+   "act": 6,
+   "text": "The servants are angry. They want to pull them all out, right now.",
+   "ref": null,
+   "seconds": 3.9,
+   "signals": [
+    "heart",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "angry servants",
+   "feeling": "angry",
+   "shows": "three servants, Pull them out!",
+   "device": "figure",
+   "why": "we feel the same as they do",
+   "moves": "crowd shakes",
+   "sound": "shout"
+  },
+  {
+   "n": 88,
+   "act": 6,
+   "text": "And the farmer says no.",
+   "ref": null,
+   "seconds": 1.5,
+   "signals": [
+    "proof"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "he says no",
+   "feeling": "shock",
+   "shows": "NO. huge beside the farmer",
+   "device": "figure",
+   "why": "one hard word stops the whole anger",
+   "moves": "hard slam",
+   "sound": "hit"
+  },
+  {
+   "n": 89,
+   "act": 6,
+   "text": "\"No, lest perhaps while you gather up the darnel weeds, you root up the wheat with them.\"",
+   "ref": "Matthew 13:29",
+   "seconds": 5.2,
+   "signals": [
+    "quote",
+    "you",
+    "person",
+    "quote"
+   ],
+   "role": "",
+   "ideas": [
+    "echo",
+    "context",
+    "lids"
+   ],
+   "meaning": "the reason",
+   "feeling": "serious",
+   "shows": "orange page, wheat and weed",
+   "device": "verse",
+   "why": "exact words with the reason",
+   "moves": "words light up",
+   "sound": "page"
+  },
+  {
+   "n": 90,
+   "act": 6,
+   "text": "The roots are tangled together.",
+   "ref": null,
+   "seconds": 1.5,
+   "signals": [],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "roots tangled",
+   "feeling": "curious",
+   "shows": "scanner over the field shows the roots",
+   "device": "xray",
+   "why": "the reason is under the ground",
+   "moves": "scanner passes",
+   "sound": "scan"
+  },
+  {
+   "n": 91,
+   "act": 6,
+   "text": "So think about this.",
+   "ref": null,
+   "seconds": 1.2,
+   "signals": [
+    "cause",
+    "opinion",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "think",
+   "feeling": "calm",
+   "shows": "black, think about this",
+   "device": "figure",
+   "why": "one breath before the hard question",
+   "moves": "almost still",
+   "sound": "heartbeat",
+   "say": "[whispers]"
+  },
+  {
+   "n": 92,
+   "act": 6,
+   "text": "If God destroyed everything evil at midnight tonight, where would you be at one minute past?",
+   "ref": null,
+   "seconds": 4.8,
+   "signals": [
+    "question",
+    "time",
+    "number",
+    "you",
+    "sin",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "hourglass",
+    "ledger",
+    "candle",
+    "timeline",
+    "seed",
+    "plumb"
+   ],
+   "meaning": "midnight question",
+   "feeling": "fear",
+   "shows": "neon clock 12:00 to 12:01, the viewer fades",
+   "device": "=",
+   "why": "the viewer sees himself disappear",
+   "moves": "clock jumps",
+   "sound": "ticks, boom"
+  },
+  {
+   "n": 93,
+   "act": 6,
+   "text": "That's why he waits.",
+   "ref": null,
+   "seconds": 1.2,
+   "signals": [
+    "cause",
+    "person",
+    "answer"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "he waits",
+   "feeling": "hope",
+   "shows": "sand runs, HE WAITS",
+   "device": "hourglass",
+   "why": "patience is time that runs for us",
+   "moves": "sand runs",
+   "sound": "soft"
+  },
+  {
+   "n": 94,
+   "act": 6,
+   "text": "Peter says that God is patient with us, \"not wishing that any should perish, but that all should come to repentance.\"",
+   "ref": "2 Peter 3:9",
+   "seconds": 6.4,
+   "signals": [
+    "quote",
+    "contrast",
+    "you",
+    "proof",
+    "person",
+    "quote"
+   ],
+   "role": "",
+   "ideas": [
+    "wipe",
+    "lids"
+   ],
+   "meaning": "patience",
+   "feeling": "warm",
+   "shows": "purple page, Peter",
+   "device": "verse",
+   "why": "exact words of Peter",
+   "moves": "words light up",
+   "sound": "page"
+  },
+  {
+   "n": 95,
+   "act": 6,
+   "text": "If you're glad that he was patient with you, touch the like button. Just once, for that.",
+   "ref": null,
+   "seconds": 5.2,
+   "signals": [
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "like",
+   "feeling": "warm",
+   "shows": "like button, viewer walks",
+   "device": "figure",
+   "why": "the second natural request fits here",
+   "moves": "thumb turns blue",
+   "sound": "ding"
+  },
+  {
+   "n": 96,
+   "act": 6,
+   "text": "But don't confuse patience with weakness.",
+   "ref": null,
+   "seconds": 1.8,
+   "signals": [
+    "contrast"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "not weakness",
+   "feeling": "serious",
+   "shows": "shield PATIENCE, fire arrows bounce off",
+   "device": "shield",
+   "why": "patience that is strong like a shield",
+   "moves": "arrows bounce",
+   "sound": "hits"
+  },
+  {
+   "n": 97,
+   "act": 6,
+   "text": "Satan isn't the opposite of God. He's a creature on a leash.",
+   "ref": null,
+   "seconds": 3.6,
+   "signals": [
+    "satan",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "chess",
+    "shadow"
+   ],
+   "meaning": "on a leash",
+   "feeling": "shock",
+   "shows": "OPPOSITE OF GOD struck out, then the leash, stamp BIBLE SAYS",
+   "device": "figure + truth",
+   "why": "he is only a creature, this is clear in the Bible",
+   "moves": "leash pulls",
+   "sound": "iron, stamp"
+  },
+  {
+   "n": 98,
+   "act": 6,
+   "text": "In the book of Job, he can't touch one man without permission.",
+   "ref": null,
+   "seconds": 3.6,
+   "signals": [
+    "number",
+    "person",
+    "command"
+   ],
+   "role": "",
+   "ideas": [
+    "phone",
+    "tablet",
+    "meter"
+   ],
+   "meaning": "only with permission",
+   "feeling": "calm",
+   "shows": "Job, the shadow far away, sign ASK FIRST",
+   "device": "figure",
+   "why": "he has to ask, a sign says it",
+   "moves": "sign goes up",
+   "sound": "stamp"
+  },
+  {
+   "n": 99,
+   "act": 6,
+   "text": "And his last page is already written.",
+   "ref": null,
+   "seconds": 2.1,
+   "signals": [
+    "proof"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "the last page",
+   "feeling": "curious",
+   "shows": "scroll breaks open: THE LAST PAGE",
+   "device": "seal",
+   "why": "the end is already written and sealed",
+   "moves": "seal breaks",
+   "sound": "crack"
+  },
+  {
+   "n": 100,
+   "act": 6,
+   "text": "\"And the God of peace will quickly crush Satan under your feet.\"",
+   "ref": "Romans 16:20",
+   "seconds": 3.6,
+   "signals": [
+    "quote",
+    "you",
+    "satan",
+    "person",
+    "quote"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "crushed",
+   "feeling": "joy",
+   "shows": "page, foot on the snake",
+   "device": "verse",
+   "why": "exact words, the winner is clear",
+   "moves": "foot comes down",
+   "sound": "page, thud"
+  },
+  {
+   "n": 101,
+   "act": 6,
+   "text": "So that's clue two. Love needs a door, and God is patient at the door.",
+   "ref": null,
+   "seconds": 4.5,
+   "signals": [
+    "cause",
+    "number",
+    "heart",
+    "person",
+    "structure"
+   ],
+   "role": "",
+   "ideas": [
+    "meter"
+   ],
+   "meaning": "clue two in short",
+   "feeling": "calm",
+   "shows": "two pieces shine, one place is dark",
+   "device": "window",
+   "why": "we count what we have",
+   "moves": "two pieces glow",
+   "sound": "soft chime"
+  },
+  {
+   "n": 102,
+   "act": 6,
+   "text": "But something is still missing.",
+   "ref": null,
+   "seconds": 1.5,
+   "signals": [
+    "contrast"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "something is missing",
+   "feeling": "tense",
+   "shows": "ring around the dark place",
+   "device": "=",
+   "why": "the gap makes us wait",
+   "moves": "ring drawn",
+   "sound": "heartbeat",
+   "say": "[whispers]"
+  },
+  {
+   "n": 103,
+   "act": 6,
+   "text": "Because God didn't only know what Satan would do.",
+   "ref": null,
+   "seconds": 2.7,
+   "signals": [
+    "cause",
+    "satan",
+    "person",
+    "answer"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "not only what Satan does",
+   "feeling": "curious",
+   "shows": "picture with one missing part",
+   "device": "puzzle",
+   "why": "one part of the answer is not there",
+   "moves": "three parts click",
+   "sound": "clicks"
+  },
+  {
+   "n": 104,
+   "act": 6,
+   "text": "He knew what it would cost. And he knew who would pay.",
+   "ref": null,
+   "seconds": 3.6,
+   "signals": [
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "the cost",
+   "feeling": "sad",
+   "shows": "a long bill, black cross, WHO PAYS?",
+   "device": "figure",
+   "why": "cost and payer in one picture",
+   "moves": "cross appears",
+   "sound": "coin, boom"
+  },
+  {
+   "n": 105,
+   "act": 7,
+   "text": "Go back to the very beginning. Before the first star.",
+   "ref": null,
+   "seconds": 3.0,
+   "signals": [
+    "time",
+    "person",
+    "command",
+    "structure"
+   ],
+   "role": "",
+   "ideas": [
+    "candle",
+    "timeline",
+    "seed",
+    "sundial",
+    "rip",
+    "phone"
+   ],
+   "meaning": "back to the beginning",
+   "feeling": "wonder",
+   "shows": "film runs back: today, cross, Eden, light",
+   "device": "rewind",
+   "why": "we go back before time",
+   "moves": "pictures run back",
+   "sound": "tape"
+  },
+  {
+   "n": 106,
+   "act": 7,
+   "text": "Imagine there's a bill on the table.",
+   "ref": null,
+   "seconds": 2.1,
+   "signals": [
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "a bill",
+   "feeling": "curious",
+   "shows": "a list THE BILL",
+   "device": "ledger",
+   "why": "everything evil costs is a debt",
+   "moves": "paper slides in",
+   "sound": "paper"
+  },
+  {
+   "n": 107,
+   "act": 7,
+   "text": "Every tear is on it. Every coffin. Every child who was ever hurt.",
+   "ref": null,
+   "seconds": 3.9,
+   "signals": [
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "every tear",
+   "feeling": "sad",
+   "shows": "every tear, every coffin, every hurt child",
+   "device": "=",
+   "why": "the lines are written while he speaks",
+   "moves": "lines appear",
+   "sound": "pen"
+  },
+  {
+   "n": 108,
+   "act": 7,
+   "text": "And God doesn't hand that bill to you.",
+   "ref": null,
+   "seconds": 2.4,
+   "signals": [
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "not to you",
+   "feeling": "hope",
+   "shows": "the bill flies away from the viewer",
+   "device": "figure",
+   "why": "relief must be seen",
+   "moves": "bill flies off",
+   "sound": "whip"
+  },
+  {
+   "n": 109,
+   "act": 7,
+   "text": "Look at what Peter writes about Jesus.",
+   "ref": null,
+   "seconds": 2.1,
+   "signals": [
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "Peter writes",
+   "feeling": "calm",
+   "shows": "a letter from Peter",
+   "device": "letter",
+   "why": "he wrote it as a letter",
+   "moves": "letter comes out",
+   "sound": "paper"
+  },
+  {
+   "n": 110,
+   "act": 7,
+   "text": "\"Who was foreknown indeed before the foundation of the world.\"",
+   "ref": "1 Peter 1:20",
+   "seconds": 3.0,
+   "signals": [
+    "quote",
+    "time",
+    "many",
+    "person",
+    "quote"
+   ],
+   "role": "",
+   "ideas": [
+    "seed",
+    "sundial",
+    "rip",
+    "candle",
+    "timeline"
+   ],
+   "meaning": "before the world",
+   "feeling": "awe",
+   "shows": "blue page, the cross",
+   "device": "verse",
+   "why": "the strongest words of the film",
+   "moves": "words light up",
+   "sound": "page"
+  },
+  {
+   "n": 111,
+   "act": 7,
+   "text": "Read that slowly.",
+   "ref": null,
+   "seconds": 0.9,
+   "signals": [
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "slowly",
+   "feeling": "calm",
+   "shows": "black, read that slowly",
+   "device": "figure",
+   "why": "a breath for a big thought",
+   "moves": "almost still",
+   "sound": "heartbeat",
+   "say": "[whispers]"
+  },
+  {
+   "n": 112,
+   "act": 7,
+   "text": "Before there was a world, God already knew about the cross.",
+   "ref": null,
+   "seconds": 3.3,
+   "signals": [
+    "time",
+    "many",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "rip",
+    "candle",
+    "timeline"
+   ],
+   "meaning": "the cross before the world",
+   "feeling": "awe",
+   "shows": "stars join to a cross",
+   "device": "constel",
+   "why": "written before there was a world",
+   "moves": "lines join stars",
+   "sound": "chime"
+  },
+  {
+   "n": 113,
+   "act": 7,
+   "text": "He didn't say, \"Let them suffer, and I'll watch.\"",
+   "ref": null,
+   "seconds": 2.7,
+   "signals": [
+    "quote",
+    "list",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "chips",
+    "boxes",
+    "scroll",
+    "three",
+    "pile",
+    "ledger"
+   ],
+   "meaning": "he did not only watch",
+   "feeling": "angry",
+   "shows": "a TV with crying people, I'LL JUST WATCH struck out",
+   "device": "tv",
+   "why": "watching from far away is a TV",
+   "moves": "line strikes",
+   "sound": "stamp"
+  },
+  {
+   "n": 114,
+   "act": 7,
+   "text": "It's as if he said, \"I'll make them. And I'll go down there myself.\"",
+   "ref": null,
+   "seconds": 4.2,
+   "signals": [
+    "quote",
+    "proof",
+    "person",
+    "command"
+   ],
+   "role": "",
+   "ideas": [
+    "tablet",
+    "seal",
+    "phone"
+   ],
+   "meaning": "I go down myself",
+   "feeling": "warm",
+   "shows": "hands and clay of YOU, then a ladder down to earth",
+   "device": "figure + ladder",
+   "why": "coming down is a ladder",
+   "moves": "lights go down",
+   "sound": "choir"
+  },
+  {
+   "n": 115,
+   "act": 7,
+   "text": "So on the day when Jesus was nailed to that cross, Satan thought that he was winning.",
+   "ref": null,
+   "seconds": 5.2,
+   "signals": [
+    "cause",
+    "time",
+    "satan",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "timeline"
+   ],
+   "meaning": "Satan thinks he wins",
+   "feeling": "fear",
+   "shows": "the cross, and the living shadow beside it, sure of himself",
+   "device": "shadow",
+   "why": "he thinks he wins, we see him grow",
+   "moves": "shadow grows",
+   "sound": "thunder"
+  },
+  {
+   "n": 116,
+   "act": 7,
+   "text": "He was helping to build the one thing that would break him.",
+   "ref": null,
+   "seconds": 3.6,
+   "signals": [
+    "number",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "it breaks him",
+   "feeling": "joy",
+   "shows": "the dark king falls, CHECKMATE",
+   "device": "chess",
+   "why": "he helped his own defeat",
+   "moves": "king falls",
+   "sound": "hit"
+  },
+  {
+   "n": 117,
+   "act": 7,
+   "text": "It's like Joseph, who was sold by his own brothers. Years later, he looked at them and said this.",
+   "ref": null,
+   "seconds": 5.8,
+   "signals": [
+    "time",
+    "proof",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "Joseph sold",
+   "feeling": "sad",
+   "shows": "calendar SOLD, YEARS, LATER, then Egypt",
+   "device": "rip + curtain",
+   "why": "many years pass, then the meeting",
+   "moves": "pages fall",
+   "sound": "paper"
+  },
+  {
+   "n": 118,
+   "act": 7,
+   "text": "\"You meant evil against me, but God meant it for good.\"",
+   "ref": "Genesis 50:20",
+   "seconds": 3.3,
+   "signals": [
+    "quote",
+    "contrast",
+    "you",
+    "sin",
+    "person",
+    "quote"
+   ],
+   "role": "",
+   "ideas": [
+    "plumb",
+    "ledger",
+    "chain"
+   ],
+   "meaning": "meant for good",
+   "feeling": "warm",
+   "shows": "orange page, Joseph",
+   "device": "verse",
+   "why": "exact words, model of the answer",
+   "moves": "words light up",
+   "sound": "page"
+  },
+  {
+   "n": 119,
+   "act": 7,
+   "text": "God doesn't call evil good.",
+   "ref": null,
+   "seconds": 1.5,
+   "signals": [
+    "sin",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "chain"
+   ],
+   "meaning": "evil stays evil",
+   "feeling": "serious",
+   "shows": "plumb line beside a crooked wall EVIL",
+   "device": "plumb",
+   "why": "God measures, evil does not become straight",
+   "moves": "line swings, stops",
+   "sound": "stamp"
+  },
+  {
+   "n": 120,
+   "act": 7,
+   "text": "He takes the worst thing that evil can do, and he makes it serve love.",
+   "ref": null,
+   "seconds": 4.5,
+   "signals": [
+    "sin",
+    "heart",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "the worst serves love",
+   "feeling": "awe",
+   "shows": "thorns become a golden crown",
+   "device": "crown",
+   "why": "the worst thing becomes the best",
+   "moves": "thorns turn to gold",
+   "sound": "choir"
+  },
+  {
+   "n": 121,
+   "act": 8,
+   "text": "Now, I promised you that the third clue is about you. Here it is.",
+   "ref": null,
+   "seconds": 4.2,
+   "signals": [
+    "you",
+    "prophecy",
+    "person",
+    "structure"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "stitch",
+    "arrowshot",
+    "constel"
+   ],
+   "meaning": "the third clue",
+   "feeling": "tense",
+   "shows": "third piece locks",
+   "device": "window",
+   "why": "the promise from the start is kept",
+   "moves": "piece flies in",
+   "sound": "glass note 3"
+  },
+  {
+   "n": 122,
+   "act": 8,
+   "text": "One night, Jesus sat at a table with his friend Peter.",
+   "ref": null,
+   "seconds": 3.3,
+   "signals": [
+    "time",
+    "number",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "hourglass"
+   ],
+   "meaning": "the table",
+   "feeling": "calm",
+   "shows": "the viewer jumps through the frame to the table of Jesus",
+   "device": "step",
+   "why": "now the story is about the viewer, so he goes in",
+   "moves": "jump, frame grows",
+   "sound": "sparkle"
+  },
+  {
+   "n": 123,
+   "act": 8,
+   "text": "He knew that in a few hours, Peter would say, three times, \"I don't know him.\"",
+   "ref": null,
+   "seconds": 4.8,
+   "signals": [
+    "quote",
+    "number",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "three times no",
+   "feeling": "sad",
+   "shows": "Peter with raised hands, rooster",
+   "device": "figure",
+   "why": "we see the no before it happens",
+   "moves": "three lines grow",
+   "sound": "thuds"
+  },
+  {
+   "n": 124,
+   "act": 8,
+   "text": "He knew it. And he had chosen him anyway.",
+   "ref": null,
+   "seconds": 2.7,
+   "signals": [
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "chosen anyway",
+   "feeling": "hope",
+   "shows": "broken jar becomes whole with gold",
+   "device": "mend",
+   "why": "he knew the cracks and took him",
+   "moves": "gold runs",
+   "sound": "choir"
+  },
+  {
+   "n": 125,
+   "act": 8,
+   "text": "And he told him, \"I prayed for you, that your faith wouldn't fail.\"",
+   "ref": "Luke 22:32",
+   "seconds": 3.9,
+   "signals": [
+    "quote",
+    "you",
+    "prayer",
+    "quote"
+   ],
+   "role": "",
+   "ideas": [
+    "ladder"
+   ],
+   "meaning": "I prayed for you",
+   "feeling": "warm",
+   "shows": "green page, the table",
+   "device": "verse",
+   "why": "exact words, and they are personal",
+   "moves": "words light up",
+   "sound": "page"
+  },
+  {
+   "n": 126,
+   "act": 8,
+   "text": "Do you see it? It's the same question.",
+   "ref": null,
+   "seconds": 2.4,
+   "signals": [
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "the same question",
+   "feeling": "curious",
+   "shows": "we fall through: DO YOU SEE IT, THE SAME QUESTION",
+   "device": "depth",
+   "why": "one level deeper under the first question",
+   "moves": "fall to next level",
+   "sound": "boom"
+  },
+  {
+   "n": 127,
+   "act": 8,
+   "text": "Why did God make Lucifer, if he knew?",
+   "ref": null,
+   "seconds": 2.4,
+   "signals": [
+    "question",
+    "satan",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "depth"
+   ],
+   "meaning": "why Lucifer",
+   "feeling": "serious",
+   "shows": "three panels: Lucifer, Peter, you",
+   "device": "three",
+   "why": "three names, one question",
+   "moves": "first panel",
+   "sound": "thud"
+  },
+  {
+   "n": 128,
+   "act": 8,
+   "text": "Why did Jesus choose Peter, if he knew?",
+   "ref": null,
+   "seconds": 2.4,
+   "signals": [
+    "question",
+    "choice",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "compass"
+   ],
+   "meaning": "why Peter",
+   "feeling": "serious",
+   "shows": "second panel Peter",
+   "device": "=",
+   "why": "the line of names simply continues",
+   "moves": "second panel",
+   "sound": "thud"
+  },
+  {
+   "n": 129,
+   "act": 8,
+   "text": "And why did God make you?",
+   "ref": null,
+   "seconds": 1.8,
+   "signals": [
+    "question",
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "knock"
+   ],
+   "meaning": "why you",
+   "feeling": "shock",
+   "shows": "third panel YOU",
+   "device": "=",
+   "why": "the viewer is the third name",
+   "moves": "third panel",
+   "sound": "boom"
+  },
+  {
+   "n": 130,
+   "act": 8,
+   "text": "Because he knew you too.",
+   "ref": null,
+   "seconds": 1.5,
+   "signals": [
+    "cause",
+    "you",
+    "person",
+    "answer"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "he knew you",
+   "feeling": "awe",
+   "shows": "the viewer in night light",
+   "device": "figure",
+   "why": "we stay with the viewer",
+   "moves": "word fills",
+   "sound": "heartbeat"
+  },
+  {
+   "n": 131,
+   "act": 8,
+   "text": "He saw your worst day. The thing you did. The thing you've never told anyone.",
+   "ref": null,
+   "seconds": 4.5,
+   "signals": [
+    "time",
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "your worst day",
+   "feeling": "shame",
+   "shows": "through a keyhole: the viewer alone",
+   "device": "keyhole",
+   "why": "the thing nobody has seen, God saw it",
+   "moves": "we go through",
+   "sound": "soft wind",
+   "say": "[whispers]"
+  },
+  {
+   "n": 132,
+   "act": 8,
+   "text": "He could have stopped right there. He only had to do nothing.",
+   "ref": null,
+   "seconds": 3.6,
+   "signals": [
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "only do nothing",
+   "feeling": "tense",
+   "shows": "clay of YOU, just do nothing",
+   "device": "figure",
+   "why": "same picture as the start, now it is you",
+   "moves": "typing",
+   "sound": "typing"
+  },
+  {
+   "n": 133,
+   "act": 8,
+   "text": "He made you anyway.",
+   "ref": null,
+   "seconds": 1.2,
+   "signals": [
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "he made you",
+   "feeling": "joy",
+   "shows": "grey viewer gets colour, ANYWAY",
+   "device": "bloom",
+   "why": "love gives colour, the key word returns",
+   "moves": "colour runs out",
+   "sound": "choir, hit"
+  },
+  {
+   "n": 134,
+   "act": 8,
+   "text": "\"But God commends his own love toward us, in that while we were yet sinners, Christ died for us.\"",
+   "ref": "Romans 5:8",
+   "seconds": 5.8,
+   "signals": [
+    "quote",
+    "contrast",
+    "you",
+    "danger",
+    "heart",
+    "person",
+    "quote"
+   ],
+   "role": "",
+   "ideas": [
+    "xray"
+   ],
+   "meaning": "yet sinners",
+   "feeling": "awe",
+   "shows": "rose page, the cross",
+   "device": "verse",
+   "why": "exact words, the proof",
+   "moves": "words light up",
+   "sound": "page"
+  },
+  {
+   "n": 135,
+   "act": 8,
+   "text": "Lucifer fell. Peter fell too.",
+   "ref": null,
+   "seconds": 1.5,
+   "signals": [
+    "satan",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "both fell",
+   "feeling": "sad",
+   "shows": "two panels: Lucifer falls, Peter cries",
+   "device": "figure",
+   "why": "two falls side by side",
+   "moves": "panels rise",
+   "sound": "thuds"
+  },
+  {
+   "n": 136,
+   "act": 8,
+   "text": "One of them walked out of the door and never came back.",
+   "ref": null,
+   "seconds": 3.6,
+   "signals": [
+    "number",
+    "journey",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "maze",
+    "steps"
+   ],
+   "meaning": "one left",
+   "feeling": "fear",
+   "shows": "footprints go away from the door, GONE",
+   "device": "steps",
+   "why": "leaving is shown by steps",
+   "moves": "steps one by one",
+   "sound": "steps"
+  },
+  {
+   "n": 137,
+   "act": 8,
+   "text": "The other one ran out, wept bitterly, and came home.",
+   "ref": null,
+   "seconds": 3.0,
+   "signals": [
+    "list",
+    "number",
+    "run",
+    "journey"
+   ],
+   "role": "",
+   "ideas": [
+    "scroll",
+    "journey",
+    "three",
+    "pile",
+    "chips",
+    "boxes"
+   ],
+   "meaning": "one came home",
+   "feeling": "joy",
+   "shows": "Peter runs into open arms, HOME",
+   "device": "figure",
+   "why": "the best moment, no trick needed",
+   "moves": "he runs",
+   "sound": "choir"
+  },
+  {
+   "n": 138,
+   "act": 8,
+   "text": "So why did God create Lucifer, if he knew that he would rebel?",
+   "ref": null,
+   "seconds": 3.9,
+   "signals": [
+    "question",
+    "cause",
+    "satan",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "the question again",
+   "feeling": "curious",
+   "shows": "a big knot that unwinds",
+   "device": "tangle",
+   "why": "the problem gets smaller now",
+   "moves": "thread pulled",
+   "sound": "soft"
+  },
+  {
+   "n": 139,
+   "act": 8,
+   "text": "We don't have the whole answer. But we have enough to trust him.",
+   "ref": null,
+   "seconds": 3.9,
+   "signals": [
+    "contrast",
+    "you",
+    "many",
+    "person",
+    "answer"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "enough to trust",
+   "feeling": "calm",
+   "shows": "QUESTIONS against TRUST",
+   "device": "scale",
+   "why": "honest: both are on the scale",
+   "moves": "scale turns",
+   "sound": "thud"
+  },
+  {
+   "n": 140,
+   "act": 8,
+   "text": "He made him good. He left the door open. And he paid the bill himself.",
+   "ref": null,
+   "seconds": 4.5,
+   "signals": [
+    "journey",
+    "forgive",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "maze",
+    "steps"
+   ],
+   "meaning": "good, open, paid",
+   "feeling": "joy",
+   "shows": "three stops, then the bill is stamped PAID",
+   "device": "journey + ledger",
+   "why": "three clues, the last closes the bill",
+   "moves": "camera flies, stamp",
+   "sound": "stamp"
+  },
+  {
+   "n": 141,
+   "act": 8,
+   "text": "And tonight, your door is still open.",
+   "ref": null,
+   "seconds": 2.1,
+   "signals": [
+    "time",
+    "you"
+   ],
+   "role": "END",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "your door is open",
+   "feeling": "hope",
+   "shows": "last piece is YOU, the window glows",
+   "device": "window",
+   "why": "our promise in every film",
+   "moves": "dot flies in, light",
+   "sound": "note 4, chord"
+  },
+  {
+   "n": 142,
+   "act": 8,
+   "text": "So tell me. Which clue hit you the hardest? One, two, or three?",
+   "ref": null,
+   "seconds": 3.9,
+   "signals": [
+    "question",
+    "cause",
+    "number",
+    "you",
+    "choice",
+    "person",
+    "structure"
+   ],
+   "role": "END",
+   "ideas": [
+    "window"
+   ],
+   "meaning": "tell me",
+   "feeling": "warm",
+   "shows": "three chips around the presenter",
+   "device": "chips",
+   "why": "exactly three answers to choose",
+   "moves": "chips turn",
+   "sound": "clicks"
+  },
+  {
+   "n": 143,
+   "act": 8,
+   "text": "And if you know someone who has ever asked this question, send it to them. They may need it tonight.",
+   "ref": null,
+   "seconds": 6.1,
+   "signals": [
+    "time",
+    "you",
+    "person"
+   ],
+   "role": "END",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "share",
+   "feeling": "warm",
+   "shows": "you, a friend, family, tonight",
+   "device": "web",
+   "why": "one message goes from person to person",
+   "moves": "lines grow",
+   "sound": "pops"
+  },
+  {
+   "n": 144,
+   "act": 8,
+   "text": "But Satan's story doesn't end here. One day, he heard that a child was coming.",
+   "ref": null,
+   "seconds": 4.5,
+   "signals": [
+    "contrast",
+    "time",
+    "number",
+    "satan",
+    "person"
+   ],
+   "role": "END",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "the story goes on",
+   "feeling": "curious",
+   "shows": "the living shadow over Bethlehem, a light in the manger",
+   "device": "shadow",
+   "why": "the enemy of the next film is the same shadow",
+   "moves": "shadow grows, light",
+   "sound": "thunder"
+  },
+  {
+   "n": 145,
+   "act": 8,
+   "text": "And he did everything to stop him. That story is right here.",
+   "ref": null,
+   "seconds": 3.6,
+   "signals": [
+    "person"
+   ],
+   "role": "END",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "next film",
+   "feeling": "tense",
+   "shows": "a TV with the manger",
+   "device": "tv",
+   "why": "place for the next video",
+   "moves": "screen turns on",
+   "sound": "click"
+  }
+ ]
+}

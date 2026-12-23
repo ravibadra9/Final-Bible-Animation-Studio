@@ -72,6 +72,7 @@ def BA(a, b, at, bt, x=960, y=640): return dict(k="banner", text=" ", x=x, y=y, 
 def TH(t, sub, at=.2): return dict(k="third", text=t, sub=sub, at=at)
 def CTX(quote, vref, items, **k): return D("context", 0, quote=quote, vref=vref, items=items, **k)
 VIOLET, HID, IN = "#6a58c4", "adam-eve-hide", -9
+GRID = dict(k="grid", dur=.01)
 
 # ================================================================= times
 def main():

@@ -62,3 +62,8 @@
 - 2026-12-23 · At 1.2x the shots are shorter: texts near the edge get cut by the camera zoom. Keep `cam` z under 1.08 when a device fills the frame.
 - 2026-12-23 · Owner approved the Jonah demo: narration first at 1.2x, then **1.1x = final**, voice on top, ducked sounds, one meaningful device per sentence. Keep these exact settings (`projects/_template/`).
 - 2026-12-23 · Eleven v4 works over ElevenChime (`model_id: eleven_v4`) with Jonathon; emotion tags in [brackets] are followed, not read aloud. Same sentences: melody 3.1 → 5.7 semitones, pitch 128 → 156 Hz (sounds higher). Owner wants the full films of 2026-12-23 remade with v4 + emotion + speed 1.1; WAITS for which ones. Test: `projects/voice-v4-test/`.
+- 2026-12-23 · **Eleven v4 can SKIP words** (11 words were missing in one act). After every v4 order: `scripts/voice_words.py` (every word), `scripts/voice_check.py` (same person in every act), and `scripts/voice_patch.py` orders only the missing sentences again.
+- 2026-12-23 · Emotion tags: only where the feeling group changes (`TAG` in `make_voice.py`), special ones with the field `say` ([whispers]). A tag in every sentence would jump.
+- 2026-12-23 · OUR SATAN: `scripts/shadow_foe.py` turns all red hooded figures into the violet living shadow with white eyes. Run it after `prep.py`. Never use the red hood again.
+- 2026-12-23 · Faster narration = Spanish lines too fast to read: write them shorter (below 20 letters per second). New chapter times: `scripts/chapters.py`. Wrong time words all at once: `scripts/check_words.py`.
+- 2026-12-23 · Orange or red Anton words need a dark outline on light places (`st=1`). People have fixed colours (Mark red, Anna blue): check every device that shows both.

@@ -62,6 +62,8 @@ burden|our|guilt,free,feeling|guilt or fear is carried and dropped
 mend|our|heal,grace,change|something broken is made beautiful
 spread|our|many,mission,change,light|a message spreads from one to many
 letter|our|love,quote,personal|a personal message
+gift|our|structure,secret,reveal|the wrapped present that gets smaller, layer by layer (master picture of the first Christmas question film)
+score|our|judge,compare,structure|a score between two people or two sides
 medal|kit|structure,clue,person|small round pictures, where are we
 desk|kit|proof,case|a case is looked at like a file on a desk
 cinema|kit|story,again|we watch it like a film
@@ -102,7 +104,7 @@ verse|text|quote|a Bible verse, word by word, own colour and picture
 figure|text|person,place,feeling|a person in a place with one strong text look (stack, giant, hollow, banner, slam, neon, hand, dict, sign)"""
 BRAIN = {}
 for l in R.split("\n"): n, k, m, w = l.split("|"); BRAIN[n] = dict(kit=k, tags=m.split(","), when=w)
-FIXED = {"window", "truth", "candle", "verse", "figure", "ring", "step"}   # may come back
+FIXED = {"window", "truth", "candle", "verse", "figure", "ring", "step", "shadow", "gift", "score"}   # may come back
 FEEL = ["wonder", "curious", "tense", "fear", "sad", "angry", "shame", "calm", "hope", "joy", "awe", "warm", "funny", "shock", "serious"]
 # words in a sentence -> meanings
 SIG = [("question", r"\?\s*\W*$|^(why|how|who|what|where|when)\b"), ("quote", r"[\"“]"), ("contrast", r"\b(but|yet|instead|however|not)\b"), ("cause", r"\b(because|so|therefore|that's why|led to)\b"), ("list", r"(\w+\.\s+\w+\.\s+\w+\.)|, .*, and "),

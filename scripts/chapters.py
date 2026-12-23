@@ -1,0 +1,3 @@
+"""New chapter times after a re-cut: puts the starts of the acts (or given lines) into the TIMESTAMPS / CAPÍTULOS of a text file. usage: chapters.py projects/<slug> <file> line,line,..."""
+import sys,json,re; P,f,L=sys.argv[1],sys.argv[2],[int(x) for x in sys.argv[3].split(",")]; W=json.load(open(P+"/build/words.json",encoding="utf8"))["lines"]; t=[0 if i==0 else max(0,int(W[n]["s"]-.3)) for i,n in enumerate(L)]; s=open(f,encoding="utf8").read(); it=iter(t); n=len(re.findall(r"(?m)^\d+:\d\d ",s)); assert n==len(L),(n,len(L))
+s=re.sub(r"(?m)^\d+:\d\d ",lambda m:(lambda v:f"{v//60}:{v%60:02d} ")(next(it)),s); open(f,"w",encoding="utf8",newline="\n").write(s); print("\n".join(re.findall(r"(?m)^\d+:\d\d .*",s)))

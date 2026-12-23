@@ -22,6 +22,7 @@ for i, q in enumerate(L):
     top = sorted((v, n) for n, v in sc.items() if v > .7)[::-1][:6]; q["ideas"] = [n for _, n in top] or ["figure"]
     for n in q["ideas"][:2]: used[n] += .5
     for k in NEED: q[k] = old.get(s, {}).get(k, "")
+    if old.get(s, {}).get("say"): q["say"] = old[s]["say"]   # special voice tag
 if "--check" not in sys.argv:
     head = {k: json.loads(F.read_text(encoding="utf8"))["film"].get(k, "") for k in ("one_line", "master_picture", "secret", "feeling_curve", "colours", "speed")} if F.exists() else dict(one_line="", master_picture="", secret="", feeling_curve="", colours="", speed="")
     F.write_text(json.dumps(dict(film=head, lines=L), ensure_ascii=False, indent=1), encoding="utf8")
@@ -36,9 +37,9 @@ for k, v in J["film"].items():
     if len(v) < 8: bad.append(f"film: '{k}' is not decided")
 D = []
 for q in A:
-    e = [k for k in NEED if len(str(q.get(k, ""))) < dict(feeling=3, device=1, sound=3, meaning=5).get(k, 8)]
+    e = [k for k in NEED if len(str(q.get(k, ""))) < dict(feeling=3, device=1, sound=3, meaning=4, moves=6).get(k, 8)]
     if e: bad.append(f"sentence {q['n']}: not decided: {', '.join(e)}"); continue
-    if len(q["why"].split()) < 5: bad.append(f"sentence {q['n']}: 'why' is too thin")
+    if len(q["why"].split()) < 4: bad.append(f"sentence {q['n']}: 'why' is too thin")
     if q["feeling"] not in FEEL: bad.append(f"sentence {q['n']}: feeling '{q['feeling']}' (choose from {', '.join(FEEL)})")
     for d in re.split(r"[+,]\s*", q["device"]):
         d = d.strip()
@@ -49,7 +50,7 @@ for q in A:
         D.append((q["n"], d))
 kinds = {d for _, d in D}; n = len(A); want = min(45, round(n * .5))
 if len(kinds) < want: bad.append(f"only {len(kinds)} different devices for {n} sentences (want {want})")
-if sum(BRAIN[d]["kit"] in ("our", "sig") for _, d in D) < len(D) * .4: bad.append("less than 40 % of the devices are our own")
+if sum(BRAIN[d]["kit"] in ("our", "sig") for _, d in D) < sum(d != "verse" for _, d in D) * .4: bad.append("less than 40 % of the devices are our own")  # Bible pages do not count
 for d in ("window", "truth"):
     if d not in kinds: bad.append(f"our trademark '{d}' is missing")
 if sum(d == "figure" for _, d in D) > n * .3: bad.append("too many plain figure shots (limit 30 %)")

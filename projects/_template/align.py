@@ -20,6 +20,7 @@ for k in range(len(acts)):  # a skipped passage: listen again in other ways and 
         s=list(M.transcribe(str(H/f"voice/act{k+1}.wav"),word_timestamps=True,beam_size=5,**o)[0])
         if gap(k,s)<gap(k,HEARD[k]): HEARD[k]=s
     print("act",k+1,"longest unheard run",gap(k,HEARD[k]))
+    if gap(k,HEARD[k])>=4: print("  !!! WORDS MAY BE MISSING IN THE VOICE of act",k+1,": listen again, then scripts/voice_patch.py")
 out=[];lines=[];T=0.0;n=0;bad=[]
 def add(x): 
     global T; out.append(x); T+=len(x)/SR
