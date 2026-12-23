@@ -42,3 +42,4 @@
 - 2026-12-23 · Owner said yes to the flat matched style. Best image source: ElevenChime seedream-4-5 with the prompt in `projects/why-satan-stop-christmas/make_images.py` (white fill, one pinkish-grey shadow, very thick outline).
 - 2026-12-23 · Owner on the flat demo: "perfect". Wishes for full videos: NO captions at the bottom, as many devices as possible, very engaging, better than the competitor.
 - 2026-12-23 · Titles drawn with a clipped background sometimes became solid colour bars → draw them as SVG text. ElevenChime answers 429 when asked too fast → wait 35 s and ask again (nothing was ordered).
+- 2026-12-23 · Christmas film approved as final with Jonathon's voice. Test a new voice on our own script and let the owner compare it with the competitor BEFORE ordering the full voice (David cost about 9,350 credits and was rejected).
