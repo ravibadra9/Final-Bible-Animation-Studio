@@ -5,6 +5,7 @@ import { loadFont } from "@remotion/google-fonts/Montserrat";
 import { KitText, KitDev, KITTXT, KITDEV } from "./Kit";
 import { Kit2Text, Kit2Dev, KIT2TXT, KIT2DEV } from "./Kit2";
 import { Kit3Text, Kit3Dev, KIT3TXT, KIT3DEV } from "./Kit3";
+import { SigDev, SIGDEV, SHARDS } from "./Kit4";
 const FONT = loadFont("normal", { weights: ["600", "800", "900"], subsets: ["latin"] }).fontFamily;
 const C = { extrapolateLeft: "clamp" as const, extrapolateRight: "clamp" as const };
 const io = Easing.inOut(Easing.cubic), out = Easing.out(Easing.cubic), back = Easing.out(Easing.back(1.5));
@@ -160,6 +161,7 @@ const Dev: React.FC<{ d: any; t: number }> = ({ d, t }) => {
   const u = t - (d.at || 0), p = mix(u, 0, d.dur || 0.5), end = d.end !== undefined ? mix(t, d.end - 0.2, d.end, 1, 0) : 1;
   if (d.k === "calendar") return <Calendar d={d} t={t} />;
   if (KIT3DEV.includes(d.k)) return <Kit3Dev d={d} t={t} />;
+  if (SIGDEV.includes(d.k)) return <SigDev d={d} t={t} />;
   if (KIT2DEV.includes(d.k)) return <Kit2Dev d={d} t={t} />;
   if (KITDEV.includes(d.k)) return <KitDev d={d} t={t} />;
   if (d.k === "gift") return <Gift d={d} t={t} />;
@@ -224,6 +226,7 @@ export const Flat: React.FC<{ video: Video }> = ({ video }) => {
     <AbsoluteFill style={{ background: "#000" }}>
       {prev && <AbsoluteFill style={tr === "whip" ? { transform: `translateX(${-1920 * p}px)`, filter: `blur(${22 * Math.sin(p * Math.PI)}px)` } : tr === "through" ? { transform: `scale(${1 + 2.6 * p})`, opacity: 1 - p, filter: `blur(${14 * p}px)` } : undefined}><One s={prev} t={prev.d + t} /></AbsoluteFill>}
       <AbsoluteFill style={{ opacity: tr === "fade" ? p : tr === "through" ? mix(t, 0.12, 0.4) : 1, clipPath: tr === "iris" && t < 0.45 ? `circle(${115 * p}% at 50% 50%)` : tr === "tear" && t < 0.45 ? `polygon(${Array.from({ length: 13 }, (_, k) => `${100 - 112 * p + 6 * random("tr" + k)}% ${(k / 12) * 100}%`).join(",")},100% 100%,100% 0)` : undefined, transform: tr === "slide" && t < 0.45 ? `translateX(${1920 * (1 - p)}px)` : tr === "whip" && t < 0.45 ? `translateX(${1920 * (1 - p)}px)` : tr === "through" && t < 0.45 ? `scale(${0.72 + 0.28 * p})` : undefined, filter: tr === "blur" && t < 0.35 ? `blur(${26 * (1 - t / 0.35)}px)` : tr === "whip" && t < 0.45 ? `blur(${22 * Math.sin(p * Math.PI)}px)` : undefined }}><One s={s} t={t} /></AbsoluteFill>
+      {tr === "shatter" && i > 0 && t < 0.75 && SHARDS.map((q, k) => <AbsoluteFill key={k} style={{ clipPath: q.clip, transform: `translate(${q.dx * 26 * t * t * 2}px,${q.dy * 22 * t * t * 2 + 900 * t * t}px) rotate(${q.r * t * 1.6}deg) scale(${1 - 0.25 * t})`, transformOrigin: `${46 + q.dx}% ${44 + q.dy}%`, opacity: mix(t, 0.45, 0.75, 1, 0), filter: `brightness(${1 + 0.5 * Math.max(0, 1 - t * 6)}) drop-shadow(0 0 3px #fff)` }}><One s={video.scenes[i - 1]} t={video.scenes[i - 1].d} /></AbsoluteFill>)}
       {tr === "flash" && <AbsoluteFill style={{ background: "#fff", opacity: mix(t, 0, 0.3, 0.95, 0) }} />}
       {tr === "black" && <AbsoluteFill style={{ background: "#000", opacity: mix(t, 0, 0.4, 1, 0) }} />}
       {video.logo && <Img src={staticFile(video.logo)} style={{ position: "absolute", right: 30, top: 26, width: 270, opacity: 0.65 }} />}
