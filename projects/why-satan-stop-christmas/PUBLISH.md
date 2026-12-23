@@ -8,7 +8,7 @@ Other titles, for a later test:
 - Satan Tried to Stop Christmas 6 Times. Then Came Door 7
 
 ## 2. Thumbnail
-Main: `thumbnails/thumb_4.jpg`. For a test: `thumbnails/thumb_3.jpg`, then `thumbnails/thumb_2.jpg`.
+Main: `christmas_B_tree.jpg` ("HE WAS AFRAID"). Then test `christmas_C_door6.jpg` ("DON'T OPEN!") and `christmas_A_snowglobe.jpg` ("STOP CHRISTMAS"). All in `thumbnails/`.
 
 ## 3. Description with timestamps (copy all)
 Why did Satan try to stop Christmas? This animated Bible story follows the Christmas story from Genesis to Bethlehem, through seven doors, and shows why he was so afraid of a baby.
