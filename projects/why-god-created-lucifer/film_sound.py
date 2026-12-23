@@ -9,7 +9,7 @@ def pcm(f):
 v=pcm(H/"build/voice.wav"); N=len(v); W=json.loads((H/"build/words.json").read_text(encoding="utf8"))["lines"]; F=json.loads((H/"build/film_sfx.json").read_text()); acts=json.loads((H/"build/lines.json").read_text(encoding="utf8"))
 act=[np.abs(v).max(1)>.03][0]; vr=np.sqrt((v[act]**2).mean())
 # ===== MUSIC, LOCKED BY THE OWNER 2026-12-23: one calm flow. Few parts, minutes long, related soft tracks, slow blends, gentle ducking. =====
-BED=[(0.0,["mystery-01"])]; XF=10.0; UNDER=-21.0; DUCK=3.0
+BED=[(0.0,["mystery-01","mystery-02"]),(W[85]["s"]-1,["somber-02"]),(W[121]["s"]-2,["warm-01"])]; XF=10.0; UNDER=-21.0; DUCK=3.0
 STARTS=[b[0] for b in BED]+[N/SR]; assert len(BED)<=4 and all(b-a>=20 for a,b in zip(STARTS,STARTS[1:])), "music rule: at most 4 parts, each at least 1 minute"
 def ride(x,sec=8):  # slow level ride: the track itself never swells or drops
     e=(x.astype(np.float64)**2).mean(1); k=int(sec*SR); c=np.cumsum(np.insert(e,0,0)); o=np.sqrt(np.maximum(0,c[k:]-c[:-k])/k); o=np.concatenate([np.full(k//2,o[0]),o,np.full(len(e)-len(o)-k//2,o[-1])]); return x/np.maximum(o,o.max()*.12)[:,None]

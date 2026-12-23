@@ -8,6 +8,18 @@ def pcm(f): return np.frombuffer(subprocess.run(["ffmpeg","-v","error","-i",str(
 from concurrent.futures import ThreadPoolExecutor
 def hear(k): return list(M.transcribe(str(H/f"voice/act{k+1}.wav"),word_timestamps=True,beam_size=5)[0])
 with ThreadPoolExecutor(3) as X: HEARD=list(X.map(hear,range(len(acts))))
+def gap(k,s):  # longest run of script words the listener did not hear
+    P=[nz(w) for l in acts[k]["lines"] for w in l["text"].replace("—"," ").split() if nz(w)]; Q=[nz(w.word) for g in s for w in g.words]; m=set()
+    for b in difflib.SequenceMatcher(None,P,Q,autojunk=False).get_matching_blocks(): m|=set(range(b.a,b.a+b.size))
+    r=c=0
+    for i in range(len(P)): c=0 if i in m else c+1; r=max(r,c)
+    return r
+for k in range(len(acts)):  # a skipped passage: listen again in other ways and keep the best
+    for o in (dict(condition_on_previous_text=False),dict(vad_filter=True),dict(chunk_length=12,condition_on_previous_text=False)):
+        if gap(k,HEARD[k])<4: break
+        s=list(M.transcribe(str(H/f"voice/act{k+1}.wav"),word_timestamps=True,beam_size=5,**o)[0])
+        if gap(k,s)<gap(k,HEARD[k]): HEARD[k]=s
+    print("act",k+1,"longest unheard run",gap(k,HEARD[k]))
 out=[];lines=[];T=0.0;n=0;bad=[]
 def add(x): 
     global T; out.append(x); T+=len(x)/SR
