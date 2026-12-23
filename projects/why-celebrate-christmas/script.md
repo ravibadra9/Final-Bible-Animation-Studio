@@ -36,11 +36,8 @@ That one is in the Bible.
 === ACT 2 — THE EMPTY LINE ===
 [[MOOD: mystery]] First, let's be fair to Anna.
 Four books in the Bible tell the life of Jesus.
-Mark's book starts when Jesus is already a grown man.
-John's book starts before the world was made.
-Only Matthew and Luke tell us about the baby.
-They give us the town. They give us the king.
-They even tell us what the baby was wrapped in.
+Two of them skip his birth completely.
+The other two give us the town, the king, and even the cloth he was wrapped in.
 But the date? Nothing.
 Luke does leave one small clue.
 "There were shepherds in the same country staying in the field, and keeping watch by night over their flock." [[PILL: Luke 2:8]]
@@ -67,7 +64,6 @@ Imagine telling him about Christmas.
 Two points for Anna. Mark has nothing.
 For about three hundred years, we have no clear record of anyone keeping this feast.
 And then, suddenly, it's there.
-So what changed?
 That's the second layer. And this is the one people fight about.
 
 === ACT 4 — LAYER TWO: THE SUN GOD ===
@@ -111,19 +107,17 @@ December twenty-fifth.
 A church leader named Augustine wrote down both of those dates.
 And in the East, many Christians started from April sixth instead.
 Count nine months from there, and you get January sixth.
-That's the very day when Armenian Christians still celebrate his birth.
+That's when Armenian Christians still celebrate his birth.
 Does this prove the real birthday? No. It was an idea, not a birth certificate.
 But it means that the date may have come from the cross, and not from the sun.
 Mark is on the board. Two to one.
-Tell me in the comments. Had you ever heard that one before?
-So Mark is smiling now. But Anna has just found a verse about his tree.
+Mark is smiling now. But Anna has just found a verse about his tree.
 
 === ACT 6 — LAYER FOUR: THE TREE ===
 [[MOOD: tension]] The fourth layer is green, and it smells like a forest.
 Anna opens her Bible to Jeremiah, chapter ten.
 "For the customs of the peoples are vanity; for one cuts a tree out of the forest, the work of the hands of the workman with the ax. They deck it with silver and with gold." [[PILL: Jeremiah 10:3-4]]
-A tree. Silver. Gold.
-That sounds exactly like your living room.
+A tree. Silver. Gold. That sounds like your living room.
 But keep reading.
 "They must be carried, because they can't move. Don't be afraid of them." [[PILL: Jeremiah 10:5]]
 Nobody is afraid of a Christmas tree.
@@ -143,12 +137,12 @@ This is that layer, and it looks like a police notice.
 The year is sixteen forty-seven. The country is England.
 Parliament has ended Christmas.
 On December twenty-fifth, the shops are ordered to stay open.
-In some towns, people fight in the streets about it.
 Then it crosses the ocean.
 In sixteen fifty-nine, Massachusetts makes a law.
 If you're caught keeping Christmas, you pay five shillings.
-Now, who would do that? People who hated Jesus?
-No. They were Puritans, and they knew their Bibles better than almost anyone.
+Think about that. A law against being glad, on that day, that Jesus was born.
+Would you have paid the five shillings for him? Then touch the like button. That's yours.
+And the men who wrote that law were Puritans. They knew their Bibles better than almost anyone.
 You already know their first reason.
 But they had a second one. In those days, Christmas was often a week of heavy drinking and trouble.
 The law in Massachusetts lasted for twenty-two years.
@@ -166,13 +160,12 @@ It remembers the day when the temple was made clean again, about a hundred and s
 Now search the law of Moses for it.
 You won't find it. God never commanded that feast there.
 People started it, because they wanted to thank God for something he had done.
-And where is Jesus on that day? He's there, in the temple.
+And Jesus is right there.
 John doesn't tell us that he lit a lamp.
 But he also doesn't tell us that Jesus said, "Stop this. It isn't written."
 So a feast can be missing from God's commands, and still not be against God.
 Years later, Christians were fighting about special days, and Paul wrote to them.
 "One man esteems one day as more important. Another esteems every day alike. Let each man be fully assured in his own mind." [[PILL: Romans 14:5]]
-Read that again with Mark and Anna at the table.
 Mark keeps the day. Anna doesn't.
 And Paul doesn't tell either of them to leave.
 He says that the one who keeps the day should keep it for the Lord.
@@ -202,9 +195,8 @@ You're free to leave it, like Anna.
 But don't miss the one the party is for.
 Because at a lot of tables this year, there will be food, and lights, and presents.
 And one empty chair. [[PAUSE]]
-So I'm asking you again. Mark, or Anna? And are you still on the side you picked at the start?
-Tell me below.
+So I'm asking you again. Mark, or Anna? Are you still on the side you picked at the start?
+Tell me below. And if you're simply thankful that he came, write the angels' words. Glory to God.
 Be kind down there. Mark and Anna are still friends.
-And if this video made you think, subscribe. We open one hard question from the Bible at a time, and we're always fair to both sides.
 And long before that night in Bethlehem, someone was trying to make sure that this child was never born.
 That story is waiting for you right here.
