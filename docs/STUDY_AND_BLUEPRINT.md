@@ -187,7 +187,7 @@ Test: *Can I draw it with no text? Can it change 4–6 times? Does its last stat
 | sums up | the things that returned, all together |
 **If the WHY column is empty or says "looks nice", remove the picture.**
 
-**Step 7. Sound map.** One music mood per part. Choose only 2–4 silences in the whole video and write exactly where.
+**Step 7. Sound map.** One calm music flow, at most 4 long parts (locked rule in `docs/OWNER_RULES.md`). Choose only 2–4 silences in the whole video and write exactly where.
 
 **Step 8. First and last frame.** The last frame answers the first (same object, opposite state).
 

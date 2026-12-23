@@ -17,7 +17,8 @@
 
 **Sound**
 - Voice: David, ElevenChime (since 2026-12-23), natural pauses. Loud and clear.
-- One soft warm music bed, far under the voice. Every sound has a meaning. No repeated "bomb" on cuts. Deep boom at most 3 times.
+- **MUSIC, LOCKED (owner, 2026-12-23):** one calm flow. The same music for minutes, never a jump from sad to energetic. At most 4 parts in a film, each at least 1 minute, from soft tracks that belong together (tested chain: mystery → somber → warm; never epic or tension as a bed). 10-second blends, only at quiet story turns. Music about 19 dB under the voice; ducking gentle (3 dB, slow). No hard music stops; one soft dip at most. Model: `projects/why-satan-stop-christmas/film_sound.py` (it refuses a mix that breaks this). `scripts/music_match.py` shows which tracks fit together.
+- (older wording) One soft warm music bed, far under the voice. Every sound has a meaning. No repeated "bomb" on cuts. Deep boom at most 3 times.
 - The owner's last chosen mix is saved in `app_settings.json`.
 
 **Never again:** shofar logo · echo trails · black blob silhouettes · rows of objects with label boxes · generic pops · childish cartoon people ·

@@ -1,4 +1,4 @@
-"""David + music per mood + sounds -> build/public/film_mix.wav (free). Music sinks under the voice; three real silences."""
+"""Voice + ONE calm music flow + sounds -> build/public/film_mix.wav (free). See the locked music rule below."""
 import json, subprocess, wave, numpy as np
 from pathlib import Path
 H=Path(__file__).parent; L=H.parents[1]/"library"; SR=48000; C={}
@@ -8,24 +8,30 @@ def pcm(f):
     return C[f]
 v=pcm(H/"build/voice.wav"); N=len(v); W=json.loads((H/"build/words.json").read_text(encoding="utf8"))["lines"]; F=json.loads((H/"build/film_sfx.json").read_text()); acts=json.loads((H/"build/lines.json").read_text(encoding="utf8"))
 act=[np.abs(v).max(1)>.03][0]; vr=np.sqrt((v[act]**2).mean())
-# music: every MOOD in the script starts a new bed
-moods=[];n=0
-for a in acts:
-    for l in a["lines"]:
-        if l["mood"]: moods.append([W[n]["s"]-.4,l["mood"]])
-        n+=1
-# extra turns the story needs
-moods+= [[W[80]["s"]-.4,"mystery"],[W[101]["s"]-.2,"hopeful"],[W[117]["s"]-.2,"somber"],[W[137]["s"]-.2,"somber"],[W[143]["s"]-.2,"epic"],[W[146]["s"]-.2,"mystery"],[W[162]["s"]-.1,"tension"],[W[177]["s"]-.3,"epic"],[W[188]["s"]-.2,"tension"],[W[190]["s"]-.4,"hopeful"]]
-moods.sort(); moods[0][0]=0; M=np.zeros((N,2),np.float32); use={}
-SIL=[(W[8]["e"]+.1,W[9]["s"]),(W[93]["e"]-.1,W[94]["s"]+.6),(W[161]["e"]-.6,W[162]["s"]-.05)]
-for i,(t,m) in enumerate(moods):
-    e=moods[i+1][0] if i+1<len(moods) else N/SR; k=use.get(m,0); use[m]=k+1; f=sorted((L/"music").glob(f"{m}-*.mp3")); x=pcm(f[k%len(f)]); a,b=int(t*SR),min(N,int((e+.9)*SR)); n=b-a
-    y=np.concatenate([x]*(n//len(x)+1))[:n].copy(); y/=np.sqrt((y**2).mean())+1e-9; r=np.ones(n,np.float32); q=min(int(.9*SR),n//2); r[:q]=np.linspace(0,1,q); r[-q:]=np.linspace(1,0,q); M[a:b]+=y*r[:,None]
+# ===== MUSIC, LOCKED BY THE OWNER 2026-12-23: one calm flow. Few parts, minutes long, related soft tracks, slow blends, gentle ducking. =====
+BED=[(0.0,["mystery-01","mystery-02"]),(W[119]["s"],["somber-02"]),(W[177]["s"]-4,["warm-01"])]; XF=10.0; UNDER=-21.0; DUCK=3.0
+STARTS=[b[0] for b in BED]+[N/SR]; assert len(BED)<=4 and all(b-a>=60 for a,b in zip(STARTS,STARTS[1:])), "music rule: at most 4 parts, each at least 1 minute"
+def ride(x,sec=8):  # slow level ride: the track itself never swells or drops
+    e=(x.astype(np.float64)**2).mean(1); k=int(sec*SR); c=np.cumsum(np.insert(e,0,0)); o=np.sqrt(np.maximum(0,c[k:]-c[:-k])/k); o=np.concatenate([np.full(k//2,o[0]),o,np.full(len(e)-len(o)-k//2,o[-1])]); return x/np.maximum(o,o.max()*.12)[:,None]
+def fade(n,up): r=np.sin(np.linspace(0,np.pi/2,n)); return (r if up else r[::-1]).astype(np.float32)[:,None]
+def join(names,need):  # tracks of one family, blended into each other until the part is long enough
+    y=None;k=0;q=int(XF*SR)
+    while y is None or len(y)<need:
+        x=ride(pcm(L/"music"/f"{names[k%len(names)]}.mp3")).astype(np.float32); k+=1
+        if y is None: y=x
+        else: z=y[-q:]*fade(q,0)+x[:q]*fade(q,1); y=np.concatenate([y[:-q],z,x[q:]])
+    return y[:need].copy(),k
+M=np.zeros((N,2),np.float32); q=int(XF*SR); parts=[]
+for i,(t,names) in enumerate(BED):
+    a=int(t*SR); b=min(N,int(STARTS[i+1]*SR)+(q if i+1<len(BED) else 0)); y,k=join(names,b-a); parts.append((round(t),round(b/SR),names[0].split("-")[0],k))
+    if i: y[:q]*=fade(q,1)
+    else: y[:int(1.5*SR)]*=fade(int(1.5*SR),1)
+    e=q if i+1<len(BED) else int(4*SR); y[-e:]*=fade(e,0); M[a:b]+=y
 def env(x,s):
-    k=int(s*SR); c=np.cumsum(np.insert(x,0,0)); o=(c[k:]-c[:-k])/k; return np.concatenate([np.full(k//2,o[0]),o,np.full(len(x)-len(o)-k//2,o[-1])])
-talk=np.clip(env(act.astype(np.float32),.35)*2.2,0,1); g=vr*10**((-17-5*talk)/20)
-for a,b in SIL: a,b=int(a*SR),int(b*SR); g[a:b]*=.02
-M*=env(g,.12)[:,None]
+    k=int(s*SR); c=np.cumsum(np.insert(x.astype(np.float64),0,0)); o=(c[k:]-c[:-k])/k; return np.concatenate([np.full(k//2,o[0]),o,np.full(len(x)-len(o)-k//2,o[-1])])
+talk=np.clip(env(act.astype(np.float32),1.6)*1.6,0,1); d=UNDER+DUCK-DUCK*talk
+a,b=int((W[161]["e"]-.6)*SR),int((W[162]["s"]-.05)*SR); d[a:b]-=9  # the only near-silence: the cross
+M*=(vr*10**(env(d,3.0)/20)).astype(np.float32)[:,None]
 X=np.zeros((N,2),np.float32); LV={"whoosh_soft":-9,"whip":-9,"curtain_whoosh":-9,"swoosh_up":-9,"paper_snap":-8,"page_turn":-8,"click":-9,"pop":-8,"tick":-10,"ding":-10,"sparkle":-12,"magic":-11,"stamp":-6,"hit":-6,"boom_low":-3,"thud":-5,"thunder":-7,"riser":-13,"choir_swell":-13,"heartbeat":-5,"crowd_shout":-12,"wind_gust":-13,"typing":-13,"door_creak":-8,"glass":-9,"coin":-9,"boing":-10,"stone_roll":-7,"hammer_clang":-4,"flame_whoosh":-9,"rock_strike":-6,"sword_ring":-10}
 last={};booms=0;cnt=0; var={}
 for q in sorted(F["sfx"],key=lambda q:q[1]):
@@ -36,7 +42,15 @@ for q in sorted(F["sfx"],key=lambda q:q[1]):
     if t-last.get(n,-9)<.1: continue
     last[n]=t; vs=[L/"sfx"/f"{n}.mp3"]+sorted((L/"sfx/variants").glob(f"{n}_v*.wav")); k=var.get(n,0); var[n]=k+1; x=pcm(vs[k%len(vs)]); s=np.abs(x).max(1); on=np.argmax(s>.05*s.max()); x=x[on:on+int(3.2*SR)]
     p=np.sqrt((x[:int(.4*SR)]**2).mean())+1e-9; a=max(0,int(t*SR)); b=min(N,a+len(x)); y=x[:b-a]*(vr/p)*10**((LV.get(n,-8)-(4 if auto else 0))/20); f=min(len(y),int(.25*SR)); y=y.copy(); y[-f:]*=np.linspace(1,0,f)[:,None]; X[a:b]+=np.clip(y,-.9,.9); cnt+=1
-mix=v+M+X; mix/=max(1,np.abs(mix).max()/.98); raw=H/"build/raw.wav"
-w=wave.open(str(raw),"wb"); w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes((mix*32000).astype(np.int16).tobytes()); w.close()
-subprocess.run(["ffmpeg","-v","error","-y","-i",str(raw),"-af","acompressor=threshold=-16dB:ratio=2.2:attack=8:release=160,loudnorm=I=-14:TP=-1.5:LRA=9","-ar","48000",str(H/"build/public/film_mix.wav")],check=True); raw.unlink()
-print("sounds",cnt,"music parts",len(moods),"voice/music dB",round(20*np.log10(vr/np.sqrt((M[act]**2).mean())),1),{k:v for k,v in sorted(var.items(),key=lambda z:-z[1])[:8]})
+# voice + sounds are made even first; the music is added after that, so nothing pumps it
+def wav(x,p):
+    w=wave.open(str(p),"wb"); w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes((np.clip(x,-1,1)*32000).astype(np.int16).tobytes()); w.close()
+raw=H/"build/raw.wav"; f=v+X; pk=max(1,np.abs(f).max()/.98); wav(f/pk,raw)
+f=np.frombuffer(subprocess.run(["ffmpeg","-v","error","-i",str(raw),"-af","acompressor=threshold=-16dB:ratio=2.2:attack=8:release=160","-f","f32le","-"],capture_output=True,check=True).stdout,np.float32).reshape(-1,2)[:N]
+k=np.sqrt((f[act[:len(f)]]**2).mean())/vr; mix=f+M[:len(f)]*k; wav(mix/max(1,np.abs(mix).max()/.98),raw)
+import re
+I=float(re.findall(r"I:\s+(-?[\d.]+) LUFS",subprocess.run(["ffmpeg","-hide_banner","-nostats","-i",str(raw),"-af","ebur128=framelog=quiet","-f","null","-"],capture_output=True,text=True).stderr)[-1])
+subprocess.run(["ffmpeg","-v","error","-y","-i",str(raw),"-af",f"volume={-14-I:.2f}dB,alimiter=limit=0.8:attack=4:release=80:level=0","-ar","48000",str(H/"build/public/film_mix.wav")],check=True); raw.unlink()
+m=(M[:N//SR*SR]**2).mean(1).reshape(-1,SR); lv=10*np.log10(m.mean(1)/vr**2+1e-9); z=np.convolve(lv,np.ones(4)/4,"valid"); np.save(H/"build/music_level.npy",lv)
+ck=int((a/SR)); far=[i for i in range(4,len(z)-8) if abs(i-ck)>9]
+print("sounds",cnt,"music parts",parts,"voice/music dB",round(20*np.log10(vr/np.sqrt((M[act]**2).mean())),1),"biggest music change in 4 s:",round(max(abs(z[i+4]-z[i]) for i in far),1),"dB")

@@ -34,3 +34,5 @@ Update `HANDOFF.md`, run `.venv\Scripts\python -I scripts\make_handoff_pdf.py`, 
 | `docs/CAST.md` · `docs/IMAGE_STYLE.md` | our people · how to write image prompts |
 | `docs/SHOT_CARD_FORMAT.md` · `docs/DEVICE_MENU.md` · `docs/PLAN_FORMAT.md` | how the engine draws |
 | `docs/MEANING_PASS.md` · `docs/VOICE_RULES.md` · `docs/TOPICS.md` | sentence meaning · voice · topic list |
+
+**MUSIC, LOCKED (owner, 2026-12-23):** one calm flow. The same music for minutes, never a jump from sad to energetic. At most 4 parts in a film, each at least 1 minute, from soft tracks that belong together (tested chain: mystery → somber → warm; never epic or tension as a bed). 10-second blends, only at quiet story turns. Music about 19 dB under the voice; ducking gentle (3 dB, slow). No hard music stops; one soft dip at most. Model: `projects/why-satan-stop-christmas/film_sound.py` (it refuses a mix that breaks this). `scripts/music_match.py` shows which tracks fit together.

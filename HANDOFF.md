@@ -12,7 +12,7 @@
 - STYLE (owner, 2026-12-23): match the look of the reference Christmas video as closely as possible (thick black lines, white people, flat
   coloured backgrounds, red villain, orange / black-box Montserrat text), only with OUR characters. "One Flame" was rejected.
   How: `projects/why-satan-stop-christmas/match/flat.py` (turns our cut-outs into that look) + `frames.py` (4 test frames). WAITS for the owner's OK.
-- **FINISHED 2026-12-23: "Why Satan Tried to Stop Christmas"** (YouTube title: "Why Satan Tried to Stop Christmas Before Jesus Was Born", thumbnail A snow globe) (10:43, 1080p, 197 shots, voice Jonathon): `projects/why-satan-stop-christmas/out/`, copy in
+- **FINISHED 2026-12-23: "Why Satan Tried to Stop Christmas"** (YouTube title: "Why Satan Tried to Stop Christmas Before Jesus Was Born", thumbnail A snow globe) (10:43, 1080p, 197 shots, voice Jonathon, music redone as one calm flow): `projects/why-satan-stop-christmas/out/`, copy in
   `Videos\Bible Finished Videos`. Voice changed from David to Jonathon (owner picked it); **Owner: FINAL (2026-12-23).** Not uploaded by us; the owner uploads. PUBLISH.md + 3 thumbnails are ready. Measured: movement 4.4 (reference 5.3+), nothing still, brightness 111 (reference 122+), -14 LUFS.
   Method for the next video: `docs/MAKE_A_VIDEO.md`, "THE FLAT METHOD".
 - Voice service is now ElevenChime (`app/elevenchime.py`, also makes images). Key window: `scripts/save_ec_key.py`. ElevenLabsOfficial fell back to a Free plan.
