@@ -1,3 +1,5 @@
+**NEWEST (owner, 2026-12-23), wins over everything below: Jonathon (`oyxaSt75JW8l04MCJaSo`) over ElevenChime, played 1.2 times faster, gaps 0.34 s. David was rejected.**
+
 # Voice + pause rules — LOCKED (owner, 2026-12-09)
 
 Measured on 18 test clips.

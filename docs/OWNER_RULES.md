@@ -31,3 +31,5 @@ rendering without asking.
 **VOICE COST, STANDING YES (owner, by voice, 2026-12-23):** use as many ElevenChime voice credits as a script needs; do NOT ask each time. Order every act once only, and report what was used afterwards. Do not stop for step-by-step permissions while making a video. Still ask before: deleting the owner's files, publishing anything, paying for anything other than voice.
 
 **Working style:** simple English, short · report the voice cost afterwards · find your own mistakes first.
+
+**2026-12-23, LOCKED:** (1) our own style: trademark devices + our 50. (2) First a detailed script analysis, then editing. (3) Narration 1.2x, voice louder than everything, sounds duck under the voice. (4) Always more variation.

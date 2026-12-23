@@ -1,0 +1,614 @@
+{
+ "film": {
+  "one_line": "It looks like Jonah ran because he was scared, but really he ran because he knew God would forgive his enemies.",
+  "master_picture": "A black bar over the real reason. It is shown early (sentence 4) and opened late (sentence 13).",
+  "secret": "WHY he ran. Hidden at 4, first crack at 10, opened at 13 and 14, turned on the viewer at 19 and 20.",
+  "feeling_curve": "funny start, tense sea, calm at the bottom, joy in the city, shock at his anger, serious truth, warm question to you",
+  "colours": "mustard and blue at the start, dark sea, gold city, red anger, violet window at the end",
+  "speed": "short shots until the storm, one long quiet shot at the prayer, fast again at the anger, slow at the end"
+ },
+ "lines": [
+  {
+   "n": 0,
+   "act": 1,
+   "text": "God gave Jonah one simple job.",
+   "ref": null,
+   "seconds": 1.8,
+   "signals": [
+    "number",
+    "person",
+    "command"
+   ],
+   "role": "HOOK",
+   "ideas": [
+    "tablet",
+    "phone",
+    "multiply",
+    "reveal",
+    "file",
+    "figure"
+   ],
+   "meaning": "An order from God, simple and clear",
+   "feeling": "funny",
+   "shows": "a phone gets one new job",
+   "device": "phone",
+   "why": "told like today, so everybody understands the order at once",
+   "moves": "phone swings in, message pops",
+   "sound": "pop, ding"
+  },
+  {
+   "n": 1,
+   "act": 1,
+   "text": "\"Arise, go to Nineveh, that great city.\"",
+   "ref": "Jonah 1:2",
+   "seconds": 2.1,
+   "signals": [
+    "quote",
+    "many",
+    "person",
+    "command",
+    "quote"
+   ],
+   "role": "HOOK",
+   "ideas": [
+    "seal",
+    "tablet",
+    "spread",
+    "echo",
+    "context",
+    "wall"
+   ],
+   "meaning": "God names the city",
+   "feeling": "serious",
+   "shows": "the order appears as the second message",
+   "device": "=",
+   "why": "the same phone goes on, the order is the punch line",
+   "moves": "second bubble grows",
+   "sound": "ding"
+  },
+  {
+   "n": 2,
+   "act": 1,
+   "text": "And Jonah ran the other way.",
+   "ref": null,
+   "seconds": 1.8,
+   "signals": [
+    "run",
+    "person"
+   ],
+   "role": "HOOK",
+   "ideas": [
+    "reveal",
+    "file",
+    "figure",
+    "compass",
+    "medal"
+   ],
+   "meaning": "He does the opposite",
+   "feeling": "funny",
+   "shows": "the needle should point to Nineveh, it spins and stops at Tarshish, Jonah races past",
+   "device": "compass",
+   "why": "running the wrong way is a matter of direction, a compass shows it without words",
+   "moves": "needle spins wild then stops hard",
+   "sound": "whip, stamp"
+  },
+  {
+   "n": 3,
+   "act": 1,
+   "text": "Everybody says that he was afraid.",
+   "ref": null,
+   "seconds": 1.8,
+   "signals": [
+    "heart",
+    "proof",
+    "opinion",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "truth",
+    "file",
+    "heart",
+    "evidence",
+    "figure",
+    "desk"
+   ],
+   "meaning": "The common opinion",
+   "feeling": "curious",
+   "shows": "the sentence HE WAS AFRAID, a glass comes closer and finds a doubt",
+   "device": "magnify",
+   "why": "we check what everybody believes, one word is not right",
+   "moves": "glass slides in, word flips",
+   "sound": "whoosh, pop"
+  },
+  {
+   "n": 4,
+   "act": 1,
+   "text": "But the Bible gives another reason. And it's an ugly one.",
+   "ref": null,
+   "seconds": 3.3,
+   "signals": [
+    "contrast",
+    "number",
+    "hidden",
+    "proof",
+    "person"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "peel",
+    "redacted",
+    "multiply",
+    "evidence",
+    "scale",
+    "figure"
+   ],
+   "meaning": "The Bible knows another reason, we hide it",
+   "feeling": "curious",
+   "shows": "a paper: He ran because of ..., black bar stays closed, stamp BIBLE SAYS",
+   "device": "redacted + truth",
+   "why": "a hidden word makes people stay until it is opened",
+   "moves": "bar shakes but stays",
+   "sound": "paper, stamp"
+  },
+  {
+   "n": 5,
+   "act": 1,
+   "text": "He got on a ship, and God sent a storm.",
+   "ref": null,
+   "seconds": 3.0,
+   "signals": [
+    "journey",
+    "danger",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "storm",
+    "steps",
+    "journey",
+    "figure",
+    "shadow",
+    "maze"
+   ],
+   "meaning": "God answers with a storm",
+   "feeling": "fear",
+   "shows": "boat between high waves, rain, lightning",
+   "device": "storm",
+   "why": "the sentence is the storm, we must feel it and not read it",
+   "moves": "boat rocks hard",
+   "sound": "thunder, wind"
+  },
+  {
+   "n": 6,
+   "act": 1,
+   "text": "One man ran, and a whole crew almost died.",
+   "ref": null,
+   "seconds": 2.7,
+   "signals": [
+    "number",
+    "run",
+    "danger",
+    "many",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "multiply",
+    "spread",
+    "wall",
+    "figure",
+    "crowd",
+    "shadow"
+   ],
+   "meaning": "One man's sin hits others",
+   "feeling": "tense",
+   "shows": "four dominoes: HE RAN, SHIP, STORM, CREW",
+   "device": "domino",
+   "why": "one step pushes the next, that is exactly how guilt spreads here",
+   "moves": "each falls on its word",
+   "sound": "thuds in a row"
+  },
+  {
+   "n": 7,
+   "act": 1,
+   "text": "Then came the fish. Three days in the dark.",
+   "ref": null,
+   "seconds": 2.7,
+   "signals": [
+    "time",
+    "number",
+    "journey",
+    "deep",
+    "miracle",
+    "person"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "hourglass",
+    "multiply",
+    "well",
+    "sundial",
+    "rip",
+    "candle"
+   ],
+   "meaning": "Caught in the fish, time stands still",
+   "feeling": "tense",
+   "shows": "the giant fish opens its mouth, sand runs: 3 DAYS",
+   "device": "hourglass",
+   "why": "the number of days matters, sand makes waiting visible",
+   "moves": "fish slides in, sand runs",
+   "sound": "boom, soft wind"
+  },
+  {
+   "n": 8,
+   "act": 1,
+   "text": "And there, at the very bottom, Jonah prayed.",
+   "ref": null,
+   "seconds": 2.4,
+   "signals": [
+    "prayer",
+    "deep",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "well",
+    "figure",
+    "ladder",
+    "medal",
+    "reveal"
+   ],
+   "meaning": "The lowest point becomes a prayer",
+   "feeling": "calm",
+   "shows": "a well, out of the dark comes a prayer",
+   "device": "well",
+   "why": "at the very bottom is a picture of depth, and something good comes up from it",
+   "moves": "slow pull upward",
+   "sound": "quiet, one chime"
+  },
+  {
+   "n": 9,
+   "act": 1,
+   "text": "So he went. He preached. And the whole city turned back to God.",
+   "ref": null,
+   "seconds": 3.9,
+   "signals": [
+    "cause",
+    "journey",
+    "many",
+    "change",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "spread",
+    "flap",
+    "domino",
+    "wipe",
+    "wall",
+    "portal"
+   ],
+   "meaning": "The message spreads through the city",
+   "feeling": "joy",
+   "shows": "one light lights the next until everything shines",
+   "device": "spread",
+   "why": "one voice reaches a whole city, light shows it in two seconds",
+   "moves": "light runs outward",
+   "sound": "sparkle, choir"
+  },
+  {
+   "n": 10,
+   "act": 1,
+   "text": "It should have been the best day of his life. But Jonah was furious.",
+   "ref": null,
+   "seconds": 4.2,
+   "signals": [
+    "contrast",
+    "time",
+    "heart",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "xray",
+    "sundial",
+    "rip",
+    "heart",
+    "candle",
+    "scale"
+   ],
+   "meaning": "He should be happy, he is furious",
+   "feeling": "shock",
+   "shows": "a smiling mask falls, behind it a dark angry face",
+   "device": "mask",
+   "why": "his happy face is what we expect, the truth is behind it",
+   "moves": "mask drops",
+   "sound": "glass, boom"
+  },
+  {
+   "n": 11,
+   "act": 1,
+   "text": "Why? Listen to his own words.",
+   "ref": null,
+   "seconds": 1.8,
+   "signals": [
+    "question",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "window",
+    "depth",
+    "knock",
+    "heart",
+    "medal",
+    "reveal"
+   ],
+   "meaning": "We need his own words",
+   "feeling": "curious",
+   "shows": "a sealed scroll breaks open",
+   "device": "seal",
+   "why": "a statement in his own words deserves the opening of a seal",
+   "moves": "seal breaks, scroll rolls open",
+   "sound": "crack, page"
+  },
+  {
+   "n": 12,
+   "act": 1,
+   "text": "\"I knew that you are a gracious God, and merciful, slow to anger.\"",
+   "ref": "Jonah 4:2",
+   "seconds": 3.9,
+   "signals": [
+    "quote",
+    "you",
+    "forgive",
+    "person",
+    "quote"
+   ],
+   "role": "",
+   "ideas": [
+    "step",
+    "mirror",
+    "echo",
+    "context",
+    "verse",
+    "letter"
+   ],
+   "meaning": "He knew God's heart",
+   "feeling": "awe",
+   "shows": "Bible page, every word lights up, Jonah prays beside it",
+   "device": "verse",
+   "why": "the exact words are the proof, nothing may distract",
+   "moves": "words light up as spoken",
+   "sound": "page turn"
+  },
+  {
+   "n": 13,
+   "act": 1,
+   "text": "That's why he ran. He wasn't afraid that God would punish them.",
+   "ref": null,
+   "seconds": 3.6,
+   "signals": [
+    "cause",
+    "run",
+    "heart",
+    "person",
+    "answer"
+   ],
+   "role": "",
+   "ideas": [
+    "heart",
+    "domino",
+    "bloom",
+    "veil",
+    "rewind",
+    "puzzle"
+   ],
+   "meaning": "The real reason, first half",
+   "feeling": "serious",
+   "shows": "the top layer AFRAID OF THE CITY is peeled off, under it AFRAID OF MERCY",
+   "device": "peel",
+   "why": "the first reason was only the top layer, now we open the real one",
+   "moves": "corner peels away",
+   "sound": "paper, hit"
+  },
+  {
+   "n": 14,
+   "act": 1,
+   "text": "He was afraid that God would forgive them.",
+   "ref": null,
+   "seconds": 2.4,
+   "signals": [
+    "forgive",
+    "heart",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "ledger",
+    "heart",
+    "medal",
+    "reveal",
+    "figure",
+    "xray"
+   ],
+   "meaning": "The real reason, second half",
+   "feeling": "shock",
+   "shows": "the list of Nineveh's guilt, struck out: FORGIVEN",
+   "device": "ledger",
+   "why": "he could not stand that this list was cancelled, so we see it cancelled",
+   "moves": "lines struck, stamp lands",
+   "sound": "stamp, chord"
+  },
+  {
+   "n": 15,
+   "act": 1,
+   "text": "He wanted mercy for himself, and justice for everyone else.",
+   "ref": null,
+   "seconds": 3.0,
+   "signals": [
+    "forgive",
+    "many",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "wall",
+    "crowd",
+    "slices",
+    "medal",
+    "reveal",
+    "figure"
+   ],
+   "meaning": "A double standard",
+   "feeling": "shame",
+   "shows": "two words pull at the rope: MERCY and JUSTICE",
+   "device": "tug",
+   "why": "he pulls mercy to himself and justice to the others",
+   "moves": "rope jerks to both sides",
+   "sound": "creak, whip"
+  },
+  {
+   "n": 16,
+   "act": 1,
+   "text": "And then the book ends, with a question.",
+   "ref": null,
+   "seconds": 2.4,
+   "signals": [
+    "time",
+    "structure"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "rip",
+    "candle",
+    "medal",
+    "board",
+    "seed",
+    "sundial"
+   ],
+   "meaning": "The book stops with a question",
+   "feeling": "curious",
+   "shows": "the Why Window gets its third piece",
+   "device": "window",
+   "why": "the biggest question of the book belongs to our trademark",
+   "moves": "third piece flies in",
+   "sound": "glass chime"
+  },
+  {
+   "n": 17,
+   "act": 1,
+   "text": "\"Shouldn't I be concerned for Nineveh?\"",
+   "ref": "Jonah 4:11",
+   "seconds": 1.8,
+   "signals": [
+    "question",
+    "quote",
+    "person",
+    "quote"
+   ],
+   "role": "",
+   "ideas": [
+    "echo",
+    "context",
+    "verse",
+    "letter",
+    "knock",
+    "window"
+   ],
+   "meaning": "God's last words in the book",
+   "feeling": "warm",
+   "shows": "Bible page with the city beside it",
+   "device": "verse",
+   "why": "the exact question must be readable, it is the heart of the film",
+   "moves": "words light up",
+   "sound": "page turn"
+  },
+  {
+   "n": 18,
+   "act": 1,
+   "text": "There's no answer. The page just stops.",
+   "ref": null,
+   "seconds": 2.1,
+   "signals": [
+    "person",
+    "answer"
+   ],
+   "role": "",
+   "ideas": [
+    "bloom",
+    "veil",
+    "puzzle",
+    "medal",
+    "reveal",
+    "figure"
+   ],
+   "meaning": "Silence",
+   "feeling": "sad",
+   "shows": "an open empty Bible, NO ANSWER",
+   "device": "figure",
+   "why": "emptiness is best shown by an empty page and nothing else",
+   "moves": "slow push in, almost still",
+   "sound": "one heartbeat"
+  },
+  {
+   "n": 19,
+   "act": 1,
+   "text": "Maybe because the answer has to come from you.",
+   "ref": null,
+   "seconds": 2.7,
+   "signals": [
+    "cause",
+    "you",
+    "person",
+    "answer"
+   ],
+   "role": "END",
+   "ideas": [
+    "rewind",
+    "puzzle",
+    "knock",
+    "fork",
+    "step",
+    "mirror"
+   ],
+   "meaning": "The answer is you",
+   "feeling": "awe",
+   "shows": "the last piece is the dot, the viewer's face appears in it, everything glows",
+   "device": "window",
+   "why": "the missing piece was always the viewer, our promise in every film",
+   "moves": "dot flies in, light explodes",
+   "sound": "last note, full chord"
+  },
+  {
+   "n": 20,
+   "act": 1,
+   "text": "So, who is your Nineveh?",
+   "ref": null,
+   "seconds": 1.5,
+   "signals": [
+    "question",
+    "cause",
+    "you",
+    "person"
+   ],
+   "role": "END",
+   "ideas": [
+    "knock",
+    "fork",
+    "window",
+    "step",
+    "mirror",
+    "domino"
+   ],
+   "meaning": "A question to the heart",
+   "feeling": "warm",
+   "shows": "a heart opens its two doors, inside: WHO?",
+   "device": "heart",
+   "why": "the film ends inside the viewer, not in Nineveh",
+   "moves": "doors open slowly",
+   "sound": "knock, warm end"
+  }
+ ]
+}

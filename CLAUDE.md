@@ -35,9 +35,15 @@ Update `HANDOFF.md`, run `.venv\Scripts\python -I scripts\make_handoff_pdf.py`, 
 | `docs/SHOT_CARD_FORMAT.md` · `docs/DEVICE_MENU.md` · `docs/PLAN_FORMAT.md` | how the engine draws |
 | `docs/MEANING_PASS.md` · `docs/VOICE_RULES.md` · `docs/TOPICS.md` | sentence meaning · voice · topic list |
 
-**MUSIC, LOCKED (owner, 2026-12-23):** one calm flow. The same music for minutes, never a jump from sad to energetic. At most 4 parts in a film, each at least 1 minute, from soft tracks that belong together (tested chain: mystery → somber → warm; never epic or tension as a bed). 10-second blends, only at quiet story turns. Music about 19 dB under the voice; ducking gentle (3 dB, slow). No hard music stops; one soft dip at most. Model: `projects/why-satan-stop-christmas/film_sound.py` (it refuses a mix that breaks this). `scripts/music_match.py` shows which tracks fit together.
+**MUSIC, LOCKED (owner, 2026-12-23):** one calm flow. The same music for minutes, never a jump from sad to energetic. At most 4 parts in a film, each at least 1 minute, from soft tracks that belong together (tested chain: mystery → somber → warm; never epic or tension as a bed). 10-second blends, only at quiet story turns. Music about 21 dB under the voice; ducking gentle (3 dB, slow). No hard music stops; one soft dip at most. Model: `projects/why-satan-stop-christmas/film_sound.py` (it refuses a mix that breaks this). `scripts/music_match.py` shows which tracks fit together.
 
 **VOICE COST, STANDING YES (owner, by voice, 2026-12-23):** use as many ElevenChime voice credits as a script needs; do NOT ask each time. Order every act once only, and report what was used afterwards. Do not stop for step-by-step permissions while making a video. Still ask before: deleting the owner's files, publishing anything, paying for anything other than voice.
+
+**ANALYSIS FIRST, LOCKED (owner, 2026-12-23):** no editing before the script is analysed sentence by sentence: `docs/SCRIPT_ANALYSIS.md`, `scripts/analyse_script.py`. The render refuses a film without it.
+
+**OUR OWN STYLE, LOCKED (owner, 2026-12-23):** `docs/OUR_DEVICES.md` (12 trademark devices + our 50 + the kit) and `docs/SIGNATURE_KIT.md`. The Why Window and the Truth Stamp are in every film. New films start from `projects/_template/` (shared tools: `scripts/filmlib.py`).
+
+**VOICE AND SOUND, LOCKED (owner, 2026-12-23):** narration 1.2 times faster (`align.py` SLOW=1.2), voice clearly on top: music 22.5 dB under it, sound effects go 6 dB down while he speaks and are full in the gaps.
 
 **EDITING, LOCKED (owner, 2026-12-23): never repetitive.** Read `docs/EXCITEMENT_KIT.md` before writing shots. Use the kit (stack, giant, hollow, slam, hand, type, define, sign, chapter, pixel, rank, whisper, neon, tiles, banner, dict, third; medal, desk, cinema, journey, lids, wipe, boxes, crowd, note, ring, pile, pen, scale, three, heads, laser, slices, swap, tv, web, armies, wall, meter, timeline, lock, tangle, ruler, chips, venn, file, portal, rain, arrows, curtain, board, reveal; iris, whip, through, tear). `scripts/variety.py projects/<slug>` must say VARIETY OK before a render.
 

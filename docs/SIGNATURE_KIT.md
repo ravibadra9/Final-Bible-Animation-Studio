@@ -1,4 +1,4 @@
-# THE SIGNATURE KIT: what belongs only to "Why In The Bible" (TEST, 2026-12-23, waits for the owner's word)
+# THE SIGNATURE KIT: what belongs only to "Why In The Bible" (LOCKED by the owner, 2026-12-23)
 Owner: "until now we copied the competitor, now our own animation style and devices." Code: `engine/src/flat/Kit4.tsx`. Demo: `projects/signature-demo/` (73 s).
 
 | Device | Tool | Meaning, when to use |

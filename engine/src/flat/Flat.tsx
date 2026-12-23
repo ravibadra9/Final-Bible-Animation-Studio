@@ -6,6 +6,10 @@ import { KitText, KitDev, KITTXT, KITDEV } from "./Kit";
 import { Kit2Text, Kit2Dev, KIT2TXT, KIT2DEV } from "./Kit2";
 import { Kit3Text, Kit3Dev, KIT3TXT, KIT3DEV } from "./Kit3";
 import { SigDev, SIGDEV, SHARDS } from "./Kit4";
+import { DEV5 } from "./Kit5";
+import { DEV6 } from "./Kit6";
+const OUR: any = { ...DEV5, ...DEV6 };
+const OurDev: React.FC<{ d: any; t: number }> = ({ d, t }) => { const e = d.end !== undefined ? mix(t, d.end - 0.25, d.end, 1, 0) : 1; return e > 0 && t >= (d.at || 0) - 0.001 ? <div style={{ position: "absolute", inset: 0, opacity: e * (d.at ? mix(t, d.at, d.at + 0.2) : 1) }}>{OUR[d.k](d, t)}</div> : null; };
 const FONT = loadFont("normal", { weights: ["600", "800", "900"], subsets: ["latin"] }).fontFamily;
 const C = { extrapolateLeft: "clamp" as const, extrapolateRight: "clamp" as const };
 const io = Easing.inOut(Easing.cubic), out = Easing.out(Easing.cubic), back = Easing.out(Easing.back(1.5));
@@ -162,6 +166,7 @@ const Dev: React.FC<{ d: any; t: number }> = ({ d, t }) => {
   if (d.k === "calendar") return <Calendar d={d} t={t} />;
   if (KIT3DEV.includes(d.k)) return <Kit3Dev d={d} t={t} />;
   if (SIGDEV.includes(d.k)) return <SigDev d={d} t={t} />;
+  if (OUR[d.k]) return <OurDev d={d} t={t} />;
   if (KIT2DEV.includes(d.k)) return <Kit2Dev d={d} t={t} />;
   if (KITDEV.includes(d.k)) return <KitDev d={d} t={t} />;
   if (d.k === "gift") return <Gift d={d} t={t} />;

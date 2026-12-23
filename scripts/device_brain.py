@@ -1,0 +1,112 @@
+"""THE DEVICE BRAIN: what every device MEANS. The analyser suggests from here, the gate only accepts names from here.
+name | kit | meanings | use it when the sentence ..."""
+R = """window|sig|question,clue,answer,structure|opens the big question, gives a clue, or gives the final answer. Fixed in every film
+truth|sig|proof,honesty,opinion|says how sure we are: Bible says, Christians believe, we don't know. Fixed in every film
+step|sig|you,invite,enter|invites the viewer into the scene. Fixed: once per film
+shadow|sig|satan,lie,temptation,danger|has Satan, a lie or a temptation in it
+bloom|sig|answer,change,joy|a truth is found and everything looks different
+geode|sig|word,language,hidden|explains a Hebrew, Greek or Latin word
+lamp|sig|search,hidden,dark|looks for somebody or something in the dark
+stitch|sig|prophecy,link,testament|links the Old and the New Testament
+scroll|sig|again,list,history|the same thing happened again and again
+depth|sig|question,deeper|asks a deeper why
+context|sig|quote,who,background|needs who speaks, to whom, when
+candle|sig|time,progress|runs small through the whole film
+magnify|our|detail,hidden,correction,opinion|corrects what everybody thinks, or finds one small word
+maze|our|search,confusion,journey|somebody is lost or looks for the way
+keyhole|our|secret,look,private|shows something private or secret
+puzzle|our|link,answer,parts|several facts make one picture
+compass|our|choice,priority,direction,run|is about direction, what comes first, or running the wrong way
+steps|our|journey,follow,history|somebody walks, follows, leaves
+well|our|deep,prayer,hidden,grace|something good comes out of the deep
+peel|our|hidden,correction,contrast,reason|the first reason is not the real reason
+sundial|our|time,hour|the hour has come, a day passes
+hourglass|our|time,wait,number|time runs out, days are counted
+rip|our|time,years,list|days or years go by one after another
+rings|our|history,years,generations|generations, layers of history
+rewind|our|past,cause,return|goes back in time to the cause
+arrowshot|our|prophecy,years,link|a prophecy hits its goal after many years
+tug|our|conflict,contrast,choice|two forces pull at one person
+fork|our|choice,contrast,you|a choice between two ways
+domino|our|cause,sequence,sin|one thing leads to the next
+chain|our|free,sin,change|somebody is set free
+wall2|our|fall,victory,surprise|something strong falls and shows what is behind it
+mask|our|lie,contrast,surprise,feeling|somebody is not what he seems, or shows another face
+chess|our|victory,plan,satan|the enemy thought he won and lost
+shield|our|protect,faith,attack|protection against attack
+echo|our|quote,name,again,loud|one word that keeps sounding
+knock|our|invite,you,question|God or a question knocks at the door
+redacted|our|secret,hidden,list,proof|a secret that is opened word by word
+xray|our|inside,heart,contrast|what is really inside a person
+evidence|our|proof,list|proofs are laid out
+plumb|our|judge,sin,measure|God measures and something is crooked
+ledger|our|debt,forgive,list,sin|debts and guilt, forgiven or counted
+flap|our|change,name,number|a name, a word or a number changes
+ladder|our|heaven,link,prayer|heaven and earth meet
+veil|our|temple,open,answer|the way to God opens
+seal|our|quote,command,open|a letter, a decree, words that are opened
+tablet|our|command,law,quote|commandments, words that stay
+dove|our|spirit,peace,hope|peace, the Spirit, good news
+rainbow|our|promise,hope|God promises something
+crown|our|king,contrast,suffer|shame becomes glory
+multiply|our|number,miracle,many|little becomes much, big numbers
+constel|our|sign,promise,prophecy|a sign in the stars, written in advance
+fireword|our|holy,name,power|God's name, holy fire
+sea|our|rescue,way,miracle|a way where there was no way
+seed|our|grow,small,time|something small grows
+storm|our|danger,judge,peace,change|trouble comes, or it becomes calm
+heart|our|heart,you,inside,question|asks what is in the heart
+mirror|our|you,contrast,identity,hypocrisy|somebody has to see himself
+phone|our|command,talk,humour,today|a short talk, told as if it were today
+burden|our|guilt,free,feeling|guilt or fear is carried and dropped
+mend|our|heal,grace,change|something broken is made beautiful
+spread|our|many,mission,change,light|a message spreads from one to many
+letter|our|love,quote,personal|a personal message
+medal|kit|structure,clue,person|small round pictures, where are we
+desk|kit|proof,case|a case is looked at like a file on a desk
+cinema|kit|story,again|we watch it like a film
+lids|kit|wake,you|we open our eyes
+wipe|kit|change,contrast|one world pushes the other away
+ring|kit|detail,mark|one thing must be marked
+journey|kit|journey,list,structure|several stops, the camera flies
+boxes|kit|list,check|things are ticked off
+crowd|kit|many,people|a mass of people
+note|kit|detail,plan|a short written note
+pile|kit|list,example|examples, one after another
+pen|kit|plan,write|something is written down
+scale|kit|contrast,judge,choice|two sides are weighed
+three|kit|list,compare|exactly three things
+heads|kit|people,joy|people cheer or watch
+laser|kit|mystery,tension|before a big moment
+slices|kit|compare,many|several worlds at once
+swap|kit|history,again|same person, other places
+tv|kit|story,next|shown on a screen
+web|kit|link,family|who belongs to whom
+armies|kit|war,conflict|two armies
+wall|kit|many,overview|many scenes at once
+meter|kit|feeling,number,pride|a feeling grows
+timeline|kit|history,time|where are we in the story
+lock|kit|secret,open|something closed opens
+tangle|kit|problem,confusion|a knot, a hard problem
+ruler|kit|distance,number|how far
+chips|kit|list,options|several answers are possible
+venn|kit|link,compare|two things belong together or not
+file|kit|person,proof|facts about one person
+portal|kit|change,enter|a second world opens
+rain|kit|mystery,word|words fall, a secret
+arrows|kit|attack,pressure|all are against one
+curtain|kit|reveal,years|the stage opens, years later
+board|kit|structure,preview|the whole map of the film
+reveal|kit|person,mystery|a dark figure is shown
+verse|text|quote|a Bible verse, word by word, own colour and picture
+figure|text|person,place,feeling|a person in a place with one strong text look (stack, giant, hollow, banner, slam, neon, hand, dict, sign)"""
+BRAIN = {}
+for l in R.split("\n"): n, k, m, w = l.split("|"); BRAIN[n] = dict(kit=k, tags=m.split(","), when=w)
+FIXED = {"window", "truth", "candle", "verse", "figure", "ring", "step"}   # may come back
+FEEL = ["wonder", "curious", "tense", "fear", "sad", "angry", "shame", "calm", "hope", "joy", "awe", "warm", "funny", "shock", "serious"]
+# words in a sentence -> meanings
+SIG = [("question", r"\?\s*\W*$|^(why|how|who|what|where|when)\b"), ("quote", r"[\"“]"), ("contrast", r"\b(but|yet|instead|however|not)\b"), ("cause", r"\b(because|so|therefore|that's why|led to)\b"), ("list", r"(\w+\.\s+\w+\.\s+\w+\.)|, .*, and "),
+ ("time", r"\b(day|days|night|year|years|century|hour|later|then|before|after|morning|today|tonight)\b"), ("number", r"\b(\d[\d,]*|one|two|three|four|five|seven|ten|twelve|forty|hundred|thousand)\b"), ("again", r"\b(again|every time|each time|always|over and over)\b"),
+ ("you", r"\b(you|your|we|us|our)\b"), ("choice", r"\b(choose|choice|decide|or)\b"), ("run", r"\b(ran|run|runs|flee|fled|escape|other way|away)\b"), ("journey", r"\b(went|walk|walked|road|travel|ship|left|came)\b"), ("prayer", r"\b(pray|prayed|prayer)\b"), ("danger", r"\b(storm|sea|fire|war|sword|die|died|death|kill|killed)\b"),
+ ("satan", r"\b(satan|devil|serpent|snake|demon|lucifer)\b"), ("lie", r"\b(lie|lied|lies|deceive|false)\b"), ("forgive", r"\b(forgive|forgiven|mercy|merciful|grace|gracious|paid|debt)\b"), ("sin", r"\b(sin|guilt|shame|evil|wicked)\b"), ("heart", r"\b(heart|pride|love|hate|angry|furious|afraid|fear|jealous)\b"), ("hidden", r"\b(hidden|hide|secret|nobody|reason|really|real)\b"),
+ ("proof", r"\b(bible|proof|evidence|history|says|said|written)\b"), ("opinion", r"\b(everybody|most people|some people|people say|many christians|think|believe)\b"), ("prophecy", r"\b(prophet|prophecy|promise|promised|foretold)\b"), ("king", r"\b(king|queen|throne|crown)\b"), ("many", r"\b(city|crowd|nation|nations|people|whole|everyone|world)\b"), ("deep", r"\b(bottom|deep|dark|pit|grave)\b"), ("miracle", r"\b(miracle|healed|raised|fish|bread)\b"), ("change", r"\b(turned|became|changed|new|suddenly)\b"), ("word", r"\b(hebrew|greek|latin|word|means)\b"), ("person", r"\b[A-Z][a-z]+(?<!The)(?<!And)(?<!But)\b"), ("command", r"\b(arise|go|must|shall|command|job)\b"), ("structure", r"\b(clue|part|first|second|third|finally|ends)\b"), ("answer", r"\b(answer|that's why|because)\b")]
