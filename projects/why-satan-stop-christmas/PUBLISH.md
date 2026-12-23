@@ -1,17 +1,17 @@
 # YouTube SEO package (final, for the STOP CHRISTMAS thumbnail)
 
 ## 1. Title (copy this)
-Why Was Satan So Afraid of a Baby? | The Christmas Story Explained
+Why Satan Tried to Stop Christmas Before Jesus Was Born
 
 Other titles, for a later test:
-- Why Satan Feared This Baby | The Christmas Story Explained
-- Satan Tried 6 Times. Then Jesus Was Born. | Christmas Story Explained
+- Why Satan Tried to Stop Christmas (And Why He Failed)
+- Why Satan Tried to Stop Christmas (The Bible Story Explained)
 
 ## 2. Thumbnail
 Main: `Christmas_THUMBNAIL_A_snowglobe.jpg` (STOP CHRISTMAS)
 
 ## 3. Description with timestamps (copy all)
-Why was Satan so afraid of a baby? The Christmas story explained from Genesis to Bethlehem: how Satan tried to stop Christmas again and again, and why he failed.
+Why did Satan try to stop Christmas before Jesus was born? This is the Christmas story explained from Genesis to Bethlehem, and why one baby made him so afraid.
 
 Silent night... but it was not silent for everyone. In Genesis 3:15, God promises that a child will crush the serpent's head. This animated Bible story follows that promise through seven doors: Cain and Abel, Pharaoh and baby Moses, Queen Athaliah, Haman and Esther, King Herod and Bethlehem. Then comes door seven, the only plan Satan thought had worked.
 
@@ -37,8 +37,8 @@ Subscribe to Why In The Bible for more "why" questions from Scripture, told as a
 
 #Christmas #ChristmasStory #BibleStories
 
-## 4. Tags (copy all, 466 of 500 characters)
-christmas story explained, why was satan afraid of a baby, why satan tried to stop christmas, christmas bible story, christmas story in the bible, the real christmas story, birth of jesus explained, birth of jesus animated story, why was jesus born, why did herod want to kill jesus, revelation 12 explained, genesis 3 15 explained, athaliah and joash, haman and esther, bible stories animated, bible stories animated for adults, satan in the bible, why in the bible
+## 4. Tags (copy all, 468 of 500 characters)
+why satan tried to stop christmas, satan tried to stop christmas, before jesus was born, christmas story explained, christmas bible story, christmas story in the bible, the real christmas story, birth of jesus explained, birth of jesus animated story, why was jesus born, why did herod want to kill jesus, revelation 12 explained, genesis 3 15 explained, athaliah and joash, haman and esther, bible stories animated, bible stories animated for adults, why in the bible
 
 ## 5. Pinned comment
 Which door surprised you most: 1, 2, 3, 4, 5, 6 or 7?
