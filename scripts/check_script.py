@@ -1,7 +1,7 @@
 """Length, voice cost and exact WEB verses of a script. Free. usage: check_script.py projects/<slug>"""
 import re, sys, json, urllib.request, urllib.parse
 s = open(sys.argv[1] + "/script.md", encoding="utf8").read(); acts = re.split(r"(?m)^=== ", "===" + s.split("===", 1)[1])[1:]; tw = tc = tl = 0; Q = []
-nz = lambda x: " ".join(re.sub(r"[^a-z0-9 ]", "", x.lower().replace("\u2019", "").replace("'", "")).split())
+nz = lambda x: " ".join(re.sub(r"[^a-z0-9\s]", "", x.lower().replace("\u2019", "").replace("'", "")).split())
 for a in acts:
     h, t = a.split("\n", 1); L = []
     for l in t.splitlines():
