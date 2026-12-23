@@ -1,0 +1,4 @@
+# scripts for Linux must keep Linux line ends, also when saved on Windows
+*.sh text eol=lf
+*.py text eol=lf
+*.bat text eol=crlf

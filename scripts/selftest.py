@@ -7,7 +7,10 @@ for m in ("cv2", "numpy", "scipy", "PIL", "requests", "keyring", "faster_whisper
     try: importlib.import_module(m); v = True
     except Exception: v = False
     ok("python package " + m, v, f"run {SETUP} again")
-ok("render engine", (R / "engine/node_modules/remotion").exists(), f"run {SETUP} again"); A = R / "projects/why-god-created-lucifer/build"; ok("our cast", (A / "art.json").exists() and len(list((A / "public/art").glob("*"))) > 150, "scripts/build_cast.py")
+try:
+    from faster_whisper import decode_audio; v = len(decode_audio(str(R / "library/sfx/ding.mp3"))) > 1000
+except Exception: v = False
+ok("reads sound (word timing)", v, f"run {SETUP} again"); ok("render engine", (R / "engine/node_modules/remotion").exists(), f"run {SETUP} again"); A = R / "projects/why-god-created-lucifer/build"; ok("our cast", (A / "art.json").exists() and len(list((A / "public/art").glob("*"))) > 150, "scripts/build_cast.py")
 sys.path.insert(0, str(R / "app"))
 try:
     import elevenchime; key = bool(elevenchime.get_key())

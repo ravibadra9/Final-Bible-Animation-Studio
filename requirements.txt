@@ -5,6 +5,7 @@ opencv-python-headless>=4.10     # cutouts (green screen) + scripts/render_qa.py
 reportlab>=4.0                   # prompt PDFs
 requests>=2.31                   # ai33pro API
 faster-whisper>=1.1              # word timing of the voice (downloads a small model on first use)
+av>=14,<19                       # newer versions break faster-whisper 1.2 (found by the Linux test, 2026-12-24)
 keyring>=25.0                    # stores the ai33pro key on a desktop (headless: use the AI33_API_KEY env var)
 customtkinter>=5.2               # only for the desktop apps (app/studio.py, app/render_tool.py); not needed on a server
 psutil>=5.9                      # Render Tool: live CPU / RAM usage
