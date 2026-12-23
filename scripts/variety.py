@@ -1,7 +1,7 @@
 """LOCKED (owner, 2026-12-23): no repetitive films. Reads build/film.json, lists every broken rule. usage: variety.py projects/<slug>"""
 import json, sys, collections
 S = json.load(open(sys.argv[1] + "/build/film.json", encoding="utf8"))["video"]["scenes"]; n = len(S); bad = []; Cn = collections.Counter
-OLD = {"key", "red", "box", "quiet"}; NEWDEV = {"medal", "desk", "cinema", "lids", "wipe", "journey", "boxes", "crowd", "note", "ring", "pile", "pen", "scale", "three", "heads", "laser", "slices", "swap", "tv", "web", "armies", "wall"}
+OLD = {"key", "red", "box", "quiet"}; NEWDEV = {"medal", "desk", "cinema", "lids", "wipe", "journey", "boxes", "crowd", "note", "ring", "pile", "pen", "scale", "three", "heads", "laser", "slices", "swap", "tv", "web", "armies", "wall", "meter", "timeline", "lock", "tangle", "ruler", "chips", "venn", "file", "portal", "rain", "arrows", "curtain", "board", "reveal"}
 tx = Cn(x["k"] for s in S for x in s["texts"]); tot = max(1, sum(tx.values())); old = sum(tx[k] for k in OLD) / tot
 def look(s): return (s.get("bg") or s.get("color"), tuple(sorted(x["k"] for x in s["texts"])), tuple(sorted(d["k"] for d in s["dev"])), len(s["layers"]))
 def shape(s): return (tuple(sorted({x["k"] for x in s["texts"]})), tuple(sorted({d["k"] for d in s["dev"]})), min(3, len(s["layers"])))

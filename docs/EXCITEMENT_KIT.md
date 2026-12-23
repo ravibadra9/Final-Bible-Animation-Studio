@@ -75,3 +75,40 @@ Character analysis and Nephilim. Sound was not studied.
 ![Part 2, page 1](kit/part2_1.jpg)
 ![Part 2, page 2](kit/part2_2.jpg)
 ![Part 2, page 3](kit/part2_3.jpg)
+
+# PART 3: videos 17 to 26 (studied 2026-12-23)
+King David dilemma · Crazy Jesus theory (683K) · God created a super human (Samson) · Real reason God allows suffering · Jonah paradox · Darkest book in the Bible (Judges) ·
+Most underrated story · Secret meaning of Solomon · **Entire Bible, every book (2.1M)** · Temptation (659K).
+How: 48 frames spread over every video, and the first 8 minutes every 10 s for all except David and Underrated story (Suffering: complete, every 10 s). No frame-by-frame look this time (the
+video player did not run), so entrances and speeds here are our own. Sound was not studied.
+
+| Idea | Where | Our tool |
+|---|---|---|
+| Headline strips, black and orange, slide in from both sides around a person | Jonah 0:10, 5:40, Samson 26:40 | text `banner` |
+| Letter blocks spell a word, every letter opens its own meaning | Suffering 8:30 S-A-F-E | text `tiles` |
+| Dictionary entry | Samson 4:10 "Naz·i·rite" | text `dict` |
+| Cut-corner info strip low left | Solomon 5:00 | text `third` |
+| Power meter fills or empties | Jesus theory 1:10 | `meter` (`bad=1`: full is red) |
+| Coloured bar of the whole story, the current part jumps up | Entire Bible 0:00 | `timeline` |
+| Padlock on the secret | Jonah 1:00 | `lock` |
+| Huge ball of tangled string = the problem | Suffering 9:40 | `tangle` (`pull` unwinds it) |
+| Distance line, the person walks the wrong way, miles count | Jonah 4:20, 5:10 | `ruler` |
+| #1 to #4 chips around the hero, opened one by one | Suffering 0:10 | `chips` |
+| Two circles that belong together | Temptation 2:10 | `venn` |
+| Picture left, facts right, one more per sentence | Jonah 7:00 to 7:30 | `file` (case file, stamp at the end) |
+| Second world grows out of a circle | Temptation 1:00 to 1:20 | `portal` |
+| Falling code behind "SECRET" | Judges 0:50 | `rain` (our words fall, not numbers) |
+| Arrows attack from all sides | Suffering 12:20 | `arrows` |
+| Theatre curtain opens | Solomon 5:10 | `curtain` |
+| Four chapters as a board, dark until reached | Jonah 1:10 | `board` |
+| **Black figure with "?" for every coming story, opened when it starts** | Judges 0:40, 1:30 | `reveal` |
+
+## The lesson of part 3
+- **Show the whole map early (board, timeline, road), keep the parts dark, light them one by one.** The viewer sees how much is still coming.
+- **One picture = one problem** (knot, lock, distance). Bring it back at the end: the knot unwinds, the lock falls.
+- Their words are short: 1 to 4 per strip.
+
+![Part 3, page 1](kit/part3_1.jpg)
+![Part 3, page 2](kit/part3_2.jpg)
+![Part 3, page 3](kit/part3_3.jpg)
+![Part 3, page 4](kit/part3_4.jpg)
