@@ -1,0 +1,36 @@
+# Does "only the link" work on an empty Linux? Uses no keys and no paid service.
+name: linux-setup-test
+on:
+  workflow_dispatch:
+  push:
+    paths: [SETUP_LINUX.sh, requirements.txt, scripts/selftest.py, scripts/build_cast.py, engine/package-lock.json, .github/workflows/linux-setup-test.yml]
+permissions:
+  contents: read
+jobs:
+  empty-ubuntu:
+    runs-on: ubuntu-latest
+    container: ubuntu:24.04
+    timeout-minutes: 40
+    defaults: {run: {shell: bash}}
+    steps:
+      - name: Get the studio like the README says
+        run: |
+          apt-get update -qq && apt-get install -y -qq git ca-certificates >/dev/null
+          git clone -q --depth 1 https://github.com/ravibadra9/Final-Bible-Animation-Studio.git studio
+      - name: One command setup
+        run: cd studio && bash SETUP_LINUX.sh
+      - name: All 50 own devices draw on Linux
+        run: |
+          cd studio && source .venv/bin/activate && mkdir -p projects/signature-kit/build && (cd projects/signature-kit && python -X utf8 reel50.py)
+          cd engine && time npx remotion render src/flat/index.tsx Sheet ../projects/_selftest/s.mp4 --props=../projects/signature-kit/build/reel50.json --public-dir=../projects/why-god-created-lucifer/build/public --scale=0.4 --muted --gl=swangle --log=error
+          ffmpeg -v error -y -i ../projects/_selftest/s.mp4 -vf "scale=384:-2,tile=8x14:padding=4" -frames:v 1 ../projects/_selftest/devices.jpg
+      - name: Word timing works, commands of the notes work
+        run: |
+          cd studio && source .venv/bin/activate && cp -r projects/_template projects/zz && python -X utf8 scripts/analyse_script.py projects/zz --show && .venv/Scripts/python -X utf8 scripts/check_script.py projects/zz
+          (cd projects/zz && mkdir -p new && python -X utf8 prep.py && python ../../scripts/shadow_foe.py build/public/art)
+          python -c "
+          from faster_whisper import WhisperModel
+          s,_=WhisperModel('base.en',compute_type='int8').transcribe('projects/why-satan-stop-christmas/voice_david/test_david.mp3',word_timestamps=True); w=[x.word for q in s for x in q.words]; print(len(w),'words heard'); assert len(w)>5"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: linux-test, path: studio/projects/_selftest/*.*, if-no-files-found: warn}

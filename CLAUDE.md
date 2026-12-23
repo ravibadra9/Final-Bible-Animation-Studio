@@ -6,14 +6,14 @@ YouTube channel **"Why In The Bible"**. A topic goes in, a finished animated vid
 small outputs.
 
 ## Start of every chat
-1. `git pull`. 2. Read `HANDOFF.md` ("Status now"). 3. If `.venv` or `engine/node_modules` is missing, follow `NEW_PC.md`.
+1. `git pull`. 2. Read `HANDOFF.md` ("Status now"). 3. If `.venv` or `engine/node_modules` is missing: Linux `bash SETUP_LINUX.sh`, Windows `NEW_PC.md`. 4. The exact commands of a film are in `MUSE_AI_HANDOFF.md` section 3 (for every AI).
 
 ## The owner gives a topic (or a script): start at once
 Follow **`docs/MAKE_A_VIDEO.md`** step by step. Do not ask how to begin. Your first result is the **visual blueprint** (rooprekha).
 No topic given? Suggest 3 from `docs/TOPICS.md`.
 
 ## Never without a clear yes from the owner
-- anything paid (voice, new music, new sounds): show the exact cost first · any render · deleting files
+- anything paid except the voice (standing yes, see below) · publishing · deleting files
 - Never type, print, save or commit an API key. Only the owner enters keys.
 
 ## Always
@@ -47,4 +47,4 @@ Update `HANDOFF.md`, run `.venv\Scripts\python -I scripts\make_handoff_pdf.py`, 
 
 **EDITING, LOCKED (owner, 2026-12-23): never repetitive.** Read `docs/EXCITEMENT_KIT.md` before writing shots. Use the kit (stack, giant, hollow, slam, hand, type, define, sign, chapter, pixel, rank, whisper, neon, tiles, banner, dict, third; medal, desk, cinema, journey, lids, wipe, boxes, crowd, note, ring, pile, pen, scale, three, heads, laser, slices, swap, tv, web, armies, wall, meter, timeline, lock, tangle, ruler, chips, venn, file, portal, rain, arrows, curtain, board, reveal; iris, whip, through, tear). `scripts/variety.py projects/<slug>` must say VARIETY OK before a render.
 
-**GITHUB, STANDING RULE (owner, 2026-12-23):** after every piece of work commit and push to the private repo by yourself, and end the message to the owner with the repo link (and the link of the most useful changed page).
+**GITHUB, STANDING RULE (owner, 2026-12-23):** after every piece of work commit and push to the studio repo by yourself (PUBLIC since 2026-12-24: never commit keys, emails or private things), and end the message to the owner with the repo link (and the link of the most useful changed page).

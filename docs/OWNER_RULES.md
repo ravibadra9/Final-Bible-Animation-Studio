@@ -11,7 +11,7 @@
 
 **Excited, catchy editing (2026-12-23):** never the same text look or the same build again and again. Rules and tools: `docs/EXCITEMENT_KIT.md`, checked by `scripts/variety.py`.
 
-**GITHUB, STANDING RULE (owner, 2026-12-23):** after every piece of work commit and push to the private repo by yourself, and end the message to the owner with the repo link (and the link of the most useful changed page).
+**GITHUB, STANDING RULE (owner, 2026-12-23):** after every piece of work commit and push to the studio repo by yourself (PUBLIC since 2026-12-24), and end the message to the owner with the repo link (and the link of the most useful changed page).
 
 **Clean frame**
 - Nothing outside the frame. No overlaps. No text on faces. People look at the thing they talk about.

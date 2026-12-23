@@ -1,6 +1,6 @@
 # Use the studio on another PC
 
-**You need:** Windows, about 8 GB free space, good internet, and your GitHub account (the studio is private).
+**You need:** Windows, about 8 GB free space, good internet, and your GitHub account. Linux: `bash SETUP_LINUX.sh` instead of this page.
 
 1. Open PowerShell. Install the two starters (once): `winget install Git.Git GitHub.cli`, then close PowerShell and open it again.
 2. Sign in to GitHub: `gh auth login` (GitHub.com, HTTPS, browser).

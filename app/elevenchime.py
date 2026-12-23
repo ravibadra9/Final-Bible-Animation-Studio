@@ -23,7 +23,14 @@ def get_key():
         k = keyring.get_password(*KEYRING) or ""
     except Exception:  # noqa: BLE001
         k = ""
-    return (k or os.environ.get(ENV_KEY, "")).strip()
+    if not k:
+        k = os.environ.get(ENV_KEY, "")
+    if not k:  # Linux: private file made by the owner with scripts/set_key.sh
+        f = os.path.join(os.environ.get("XDG_CONFIG_HOME") or os.path.expanduser("~/.config"), "why-in-the-bible", "elevenchime.key")
+        if os.path.isfile(f):
+            with open(f, encoding="utf8") as h:
+                k = h.read()
+    return k.strip()
 
 
 def set_key(k):
