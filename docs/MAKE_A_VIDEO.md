@@ -10,6 +10,7 @@ Copy the folder `projects/why-satan-stop-christmas` as the model. Steps 1 to 3 (
 4. `film.py`: the film as shots. Times are words (`"24:bite"`). A new shot about every 3 seconds, a new thing inside it on the spoken word. Devices: calendar, check, count, map, photo, x, arrow, spot, flame, lights, clock, comment, qs, dawn, crack, line, panels, strings, verse pages.
 5. `sheet.sh`: two moments of every shot on 7 pages. LOOK at all pages, fix, repeat. No text on faces.
 6. `film_sound.py` (voice, music per mood, sounds), then `render.sh` (1080p). No captions at the bottom (owner).
+7. Spanish subtitles for YouTube (a separate file, not in the picture): write `subtitles/es.txt` (one natural Spanish line per spoken line), run `subtitles/make_srt.py`.
 
 ## The older pipeline (kept for its checks)
 | # | Step | Result | Cost |
