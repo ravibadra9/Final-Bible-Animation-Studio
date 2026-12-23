@@ -9,6 +9,8 @@
 - Verses always complete, never cut with "…". Quotes checked against the Bible text.
 - No two videos open the same way. About one viewer question every 2 minutes, never in the first 30 seconds, never crammed.
 
+**Excited, catchy editing (2026-12-23):** never the same text look or the same build again and again. Rules and tools: `docs/EXCITEMENT_KIT.md`, checked by `scripts/variety.py`.
+
 **Clean frame**
 - Nothing outside the frame. No overlaps. No text on faces. People look at the thing they talk about.
 - Default: hero left, text right, but change it. Top text at y 0.21 or lower. The hero is on screen from the first frame of a shot.

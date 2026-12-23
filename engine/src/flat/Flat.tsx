@@ -2,13 +2,14 @@
 import React from "react";
 import { AbsoluteFill, Audio, Easing, Img, interpolate, random, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { loadFont } from "@remotion/google-fonts/Montserrat";
+import { KitText, KitDev, KITTXT, KITDEV } from "./Kit";
 const FONT = loadFont("normal", { weights: ["600", "800", "900"], subsets: ["latin"] }).fontFamily;
 const C = { extrapolateLeft: "clamp" as const, extrapolateRight: "clamp" as const };
 const io = Easing.inOut(Easing.cubic), out = Easing.out(Easing.cubic), back = Easing.out(Easing.back(1.5));
 const mix = (t: number, a: number, b: number, x = 0, y = 1, e = io) => (b <= a ? (t >= b ? y : x) : interpolate(t, [a, b], [x, y], { ...C, easing: e }));
 type KF = { t: number; x?: number; y?: number; h?: number; op?: number; rot?: number; blur?: number; bright?: number };
 export type Layer = { img: string; ar: number; x: number; y: number; h: number; enter?: string; at?: number; out?: number; flip?: boolean; idle?: string; kf?: KF[]; blur?: number; bright?: number; depth?: number; shadow?: boolean; op?: number; cloth?: number; sil?: boolean; tint?: string; pivot?: string; go?: [number, number]; clip?: [number, number]; top?: boolean };
-export type Txt = { k: "key" | "box" | "red" | "tag" | "bubble" | "quiet"; text: string; x: number; y: number; s: number; at: number; end?: number; rot?: number; behind?: boolean; typed?: boolean };
+export type Txt = { k: string; text: string; x: number; y: number; s: number; at: number; end?: number; rot?: number; behind?: boolean; typed?: boolean };
 export type Scene = { d: number; bg?: string; color?: string; bgBlur?: number; bgBright?: number[]; cam?: { z?: number[]; x?: number[]; y?: number[]; e?: string }; layers?: Layer[]; texts?: Txt[]; fx?: any[]; verse?: any; calendar?: any; dev?: any[]; panels?: any[]; shake?: number[]; bw?: number; trans?: string; sub?: [number, number, string][] };
 
 const at = (l: Layer, t: number, key: keyof KF, base: number) => {
@@ -54,6 +55,7 @@ const Cloth: React.FC<{ src: string; w: number; h: number; t: number; s: number;
   const N = 44; return <>{Array.from({ length: N }, (_, i) => { const y0 = Math.floor((i * h) / N), y1 = Math.min(h, Math.floor(((i + 1) * h) / N) + 3), k = i / N, g = Math.max(0, k - 0.34) / 0.66; return <div key={i} style={{ position: "absolute", left: -60, right: -60, top: y0, height: y1 - y0, overflow: "hidden" }}><Img src={src} style={{ position: "absolute", left: 60 + amp * g * g * Math.sin(t * 2.7 - k * 5 + s) + amp * 0.35 * g * Math.sin(t * 5.3 - k * 11 + s), top: -y0, width: w, height: h }} /></div>; })}</>;
 };
 const Word: React.FC<{ x: Txt; t: number }> = ({ x, t }) => {
+  if (KITTXT.includes(x.k)) return <KitText x={x} t={t} />;
   const u = t - x.at; if (u < 0 || (x.end !== undefined && t > x.end)) return null;
   const p = mix(u, 0, 0.26, 0, 1, back), op = Math.min(1, u / 0.1) * (x.end !== undefined ? mix(t, x.end - 0.18, x.end, 1, 0) : 1), str = x.typed ? x.text.slice(0, Math.ceil(u * 26)) : x.text;
   const base: React.CSSProperties = { position: "absolute", left: x.x, top: x.y, whiteSpace: "nowrap", fontFamily: FONT, fontWeight: 900, fontSize: x.s, lineHeight: 1, opacity: op, transform: `translate(-50%,-50%) rotate(${x.rot || 0}deg) scale(${0.6 + 0.4 * p + 0.012 * u})` };
@@ -71,6 +73,8 @@ const Fx: React.FC<{ f: any; t: number }> = ({ f, t }) => {
   const o = mix(t, f.at || 0, (f.at || 0) + (f.dur || 0.6)) * (f.end ? mix(t, f.end, f.end + 0.5, 1, 0) : 1);
   if (f.k === "glow") { const k = 1 + 0.05 * Math.sin(t * 9) + 0.03 * Math.sin(t * 21); return <div style={{ position: "absolute", left: f.x - f.r * k, top: f.y - f.r * k * 0.8, width: 2 * f.r * k, height: 1.6 * f.r * k, borderRadius: "50%", background: `radial-gradient(closest-side,${f.c || "rgba(255,214,120,.9)"},rgba(255,170,60,.35) 50%,transparent)`, opacity: o * (f.op ?? 1) }} />; }
   if (f.k === "dark") return <div style={{ position: "absolute", inset: -900, background: f.c || "#0a0d24", opacity: o * (f.op ?? 0.7) }} />;
+  if (f.k === "grade") return <div style={{ position: "absolute", inset: -900, background: f.c, mixBlendMode: "multiply", opacity: o * (f.op ?? 0.75) }} />;
+  if (f.k === "grid") return <div style={{ position: "absolute", inset: -400, background: "#f3efe6", backgroundImage: "linear-gradient(#c9c3b6 3px,transparent 3px),linear-gradient(90deg,#c9c3b6 3px,transparent 3px)", backgroundSize: "92px 92px", backgroundPosition: `${t * 14}px ${t * 9}px` }} />;
   if (f.k === "motes") return <>{Array.from({ length: f.n || 40 }, (_, i) => { const r = (k: string) => random(k + i + (f.seed || "")), l = (r("l") + t * 0.1) % 1; return <div key={i} style={{ position: "absolute", left: r("x") * 1920 + 40 * Math.sin(t + i), top: 1100 - l * 1200, width: 3 + 7 * r("s"), height: 3 + 7 * r("s"), borderRadius: 9, background: f.c || "#ffd98a", opacity: o * Math.sin(l * Math.PI) * 0.85 }} />; })}</>;
   if (f.k === "stars") return <>{Array.from({ length: 120 }, (_, i) => <div key={i} style={{ position: "absolute", left: random("a" + i) * 2300 - 190 - t * 5, top: random("b" + i) * 1200 - 60, width: 2 + 3 * random("c" + i), height: 2 + 3 * random("c" + i), borderRadius: 5, background: "#fff", opacity: 0.25 + 0.6 * Math.abs(Math.sin(t * 0.8 + i)) }} />)}</>;
   if (f.k === "rays") return <svg viewBox="0 0 1920 1080" style={{ position: "absolute", inset: 0, opacity: o * (f.op ?? 0.3) }}>{Array.from({ length: 20 }, (_, i) => <path key={i} transform={`rotate(${i * 18 + t * 6} ${f.x} ${f.y})`} d={`M${f.x},${f.y} l-90,-2000 h180Z`} fill={f.c || "#fff3c8"} />)}</svg>;
@@ -151,6 +155,7 @@ const Btn: React.FC<{ d: any; t: number }> = ({ d, t }) => { const u = t - (d.at
 const Dev: React.FC<{ d: any; t: number }> = ({ d, t }) => {
   const u = t - (d.at || 0), p = mix(u, 0, d.dur || 0.5), end = d.end !== undefined ? mix(t, d.end - 0.2, d.end, 1, 0) : 1;
   if (d.k === "calendar") return <Calendar d={d} t={t} />;
+  if (KITDEV.includes(d.k)) return <KitDev d={d} t={t} />;
   if (d.k === "gift") return <Gift d={d} t={t} />;
   if (d.k === "score") return <Score d={d} t={t} />;
   if (d.k === "btn") return <Btn d={d} t={t} />;
@@ -208,11 +213,11 @@ export const Flat: React.FC<{ video: Video }> = ({ video }) => {
   const f = useCurrentFrame(), { fps } = useVideoConfig(), T = f / fps; let a = 0, i = 0;
   while (i < video.scenes.length - 1 && T >= a + video.scenes[i].d - 1e-6) a += video.scenes[i++].d;
   const s = video.scenes[i], t = T - a, tr = s.trans || "cut";
-  const prev = i > 0 && (tr === "fade" || tr === "slide") && t < 0.45 ? video.scenes[i - 1] : null, p = mix(t, 0, 0.45);
+  const prev = i > 0 && ["fade", "slide", "iris", "whip", "through", "tear"].includes(tr) && t < 0.45 ? video.scenes[i - 1] : null, p = mix(t, 0, 0.45);
   return (
     <AbsoluteFill style={{ background: "#000" }}>
-      {prev && <One s={prev} t={prev.d + t} />}
-      <AbsoluteFill style={{ opacity: tr === "fade" ? p : 1, transform: tr === "slide" && t < 0.45 ? `translateX(${1920 * (1 - p)}px)` : undefined, filter: tr === "blur" && t < 0.35 ? `blur(${26 * (1 - t / 0.35)}px)` : undefined }}><One s={s} t={t} /></AbsoluteFill>
+      {prev && <AbsoluteFill style={tr === "whip" ? { transform: `translateX(${-1920 * p}px)`, filter: `blur(${22 * Math.sin(p * Math.PI)}px)` } : tr === "through" ? { transform: `scale(${1 + 2.6 * p})`, opacity: 1 - p, filter: `blur(${14 * p}px)` } : undefined}><One s={prev} t={prev.d + t} /></AbsoluteFill>}
+      <AbsoluteFill style={{ opacity: tr === "fade" ? p : tr === "through" ? mix(t, 0.12, 0.4) : 1, clipPath: tr === "iris" && t < 0.45 ? `circle(${115 * p}% at 50% 50%)` : tr === "tear" && t < 0.45 ? `polygon(${Array.from({ length: 13 }, (_, k) => `${100 - 112 * p + 6 * random("tr" + k)}% ${(k / 12) * 100}%`).join(",")},100% 100%,100% 0)` : undefined, transform: tr === "slide" && t < 0.45 ? `translateX(${1920 * (1 - p)}px)` : tr === "whip" && t < 0.45 ? `translateX(${1920 * (1 - p)}px)` : tr === "through" && t < 0.45 ? `scale(${0.72 + 0.28 * p})` : undefined, filter: tr === "blur" && t < 0.35 ? `blur(${26 * (1 - t / 0.35)}px)` : tr === "whip" && t < 0.45 ? `blur(${22 * Math.sin(p * Math.PI)}px)` : undefined }}><One s={s} t={t} /></AbsoluteFill>
       {tr === "flash" && <AbsoluteFill style={{ background: "#fff", opacity: mix(t, 0, 0.3, 0.95, 0) }} />}
       {tr === "black" && <AbsoluteFill style={{ background: "#000", opacity: mix(t, 0, 0.4, 1, 0) }} />}
       {video.logo && <Img src={staticFile(video.logo)} style={{ position: "absolute", right: 30, top: 26, width: 270, opacity: 0.65 }} />}

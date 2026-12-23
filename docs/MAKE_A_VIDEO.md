@@ -7,7 +7,7 @@ Copy the folder `projects/why-celebrate-christmas` as the model (newest, best nu
 1. `make_images.py`: people, things and backgrounds in our flat style (ElevenChime, 0 credits, 200 a day). The two style texts in it are the look. Then `prep.py sheet` and LOOK at `build/sheet.jpg`.
 2. `make_voice.py`: Jonathon, one job per act (PAID, 1 credit per character: show the cost, wait for a yes). Never orders an act twice.
 3. `align.py`: exact time of every word, a little slower (0.95), at least 0.5 s between lines, real silences (`HOLD`).
-4. `film.py`: the film as shots. Times are words (`"24:bite"`). A new shot about every 3 seconds, a new thing inside it on the spoken word. Devices: calendar, check, count, map, photo, x, arrow, spot, flame, lights, clock, comment, qs, dawn, crack, line, panels, strings, verse pages.
+4. FIRST read `docs/EXCITEMENT_KIT.md` (locked: no repeating style; `scripts/variety.py` must pass). `film.py`: the film as shots. Times are words (`"24:bite"`). A new shot about every 3 seconds, a new thing inside it on the spoken word. Devices: calendar, check, count, map, photo, x, arrow, spot, flame, lights, clock, comment, qs, dawn, crack, line, panels, strings, verse pages.
 5. `sheet.sh`: two moments of every shot on 7 pages. LOOK at all pages, fix, repeat. No text on faces.
 6. `film_sound.py` (voice, ONE calm music flow in at most 4 long parts, see the locked music rule in `docs/OWNER_RULES.md`; sounds), then `render.sh` (1080p). No captions at the bottom (owner).
 7. Spanish subtitles for YouTube (a separate file, not in the picture): write `subtitles/es.txt` (one natural Spanish line per spoken line), run `subtitles/make_srt.py`.
