@@ -76,6 +76,8 @@ GRID = dict(k="grid", dur=.01)
 
 # ================================================================= times
 def main():
+    import subprocess; sys.path.insert(0, str(Path(__file__).parent)); from edit_checklist import OLDFILMS
+    if H.name not in OLDFILMS and subprocess.run([sys.executable, "-X", "utf8", str(Path(__file__).parent / "edit_checklist.py"), str(H), "--check"]).returncode: sys.exit("STOP: first the editor's checklist, then the shots (locked, owner 2026-12-24)")
     TOT = W["total"]; st = [max(0, T(s["at"]) - (0 if i == 0 else .07)) for i, s in enumerate(SH)]; st[0] = 0; out = []; sfx = []
     for i in range(len(st) - 1): assert st[i + 1] > st[i] + .45, (SH[i]["at"], SH[i + 1]["at"], st[i + 1] - st[i])
     TIMEKEY = {"at", "end", "out", "x_at", "mark", "rattle", "crossAt", "bw", "tear", "open", "hit", "fill", "strike", "hud", "cross", "tick", "mean", "clear", "join", "show", "pull", "flip", "close", "pick", "starsAt", "crack", "go", "grow", "brk", "lit", "times", "shapes", "keys", "fly", "paid", "drop", "t"}

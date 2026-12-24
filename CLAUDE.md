@@ -31,6 +31,7 @@ Update `HANDOFF.md`, run `.venv\Scripts\python -I scripts\make_handoff_pdf.py`, 
 | `docs/MAKE_A_VIDEO.md` | the only pipeline |
 | `docs/STUDY_AND_BLUEPRINT.md` | why and how great videos work + the blueprint form |
 | `docs/OWNER_RULES.md` · `docs/LESSONS.md` | what the owner likes, dislikes, and past mistakes |
+| `docs/EDIT_CHECKLIST.md` | **the first step after every script: plan all locked styles** |
 | `docs/CINEMA_KIT.md` | **the 300 real-motion devices (use these first)** |
 | `docs/CAST.md` · `docs/IMAGE_STYLE.md` | our people · how to write image prompts |
 | `docs/SHOT_CARD_FORMAT.md` · `docs/DEVICE_MENU.md` · `docs/PLAN_FORMAT.md` | how the engine draws |
@@ -49,6 +50,8 @@ Update `HANDOFF.md`, run `.venv\Scripts\python -I scripts\make_handoff_pdf.py`, 
 **EDITING, LOCKED (owner, 2026-12-23): never repetitive.** Read `docs/EXCITEMENT_KIT.md` before writing shots. Use the kit (stack, giant, hollow, slam, hand, type, define, sign, chapter, pixel, rank, whisper, neon, tiles, banner, dict, third; medal, desk, cinema, journey, lids, wipe, boxes, crowd, note, ring, pile, pen, scale, three, heads, laser, slices, swap, tv, web, armies, wall, meter, timeline, lock, tangle, ruler, chips, venn, file, portal, rain, arrows, curtain, board, reveal; iris, whip, through, tear). `scripts/variety.py projects/<slug>` must say VARIETY OK before a render.
 
 **SCRIPT FIRST + MAXIMUM VARIETY, LOCKED (owner, 2026-12-24):** (1) Voice stays Jonathon (settings above), never another voice. (2) The script decides the editing: every device is chosen from the meaning of its sentence, timed on the spoken word. (3) Inside that rule use as many DIFFERENT devices, text looks, colours and transitions as possible, so that it is catchy and keeps people watching. The gate wants different devices for at least 70 % of the sentences (up to 45). A device without a reason in the sentence is still wrong.
+
+**EDITOR'S CHECKLIST FIRST, LOCKED (owner, 2026-12-24):** right after the script, before voice, pictures and shots, run `scripts/edit_checklist.py projects/<slug>` (guide: `docs/EDIT_CHECKLIST.md`). It goes through ALL locked styles (300 cinema devices, 102 older ones, 17 text looks, 11 transitions, camera, light, sound) and plans every sentence: which style, when, why. Read the script and decide like a professional editor; the program only proposes. Nothing repetitive: the gate blocks the voice, the shots and the render until it says CHECKLIST OK.
 
 **CINEMA KIT, LOCKED (owner, 2026-12-24): the leading look of every new film.** 300 devices with real motion (rain, thunderstorm, fire, water, light that falls on our people): `docs/CINEMA_KIT.md` (meanings + one working line each), code `engine/src/flat/CineGL*.ts`. The older devices were not good enough for the owner: use them only as support (trademarks `window`, `truth`, `step` stay). At least half of the sentences use a cinema device (gate in `scripts/analyse_script.py`), chosen by meaning. Nature sounds: `amb_*` in `library/sfx`. Model: `projects/cinema-demo`.
 

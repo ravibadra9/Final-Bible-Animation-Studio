@@ -1,6 +1,7 @@
 """Jonathon's voice (owner's choice 2026-12-23), one job per act. Job numbers are kept in voice/jobs.json: an act is never ordered twice."""
-import json, re, sys, concurrent.futures as cf, threading
+import json, re, sys, concurrent.futures as cf, threading, subprocess
 from pathlib import Path
+if "--show" not in sys.argv and subprocess.run([sys.executable,"-X","utf8",str(Path(__file__).resolve().parents[2]/"scripts/edit_checklist.py"),str(Path(__file__).resolve().parent),"--check"]).returncode: sys.exit("STOP: first the editor's checklist, then the voice (locked, owner 2026-12-24)")
 H=Path(__file__).parent; sys.path.insert(0,str(H.parents[1]/"app")); import elevenchime as e
 V=H/"voice"; J=V/"jobs.json"; jobs=json.loads(J.read_text()) if J.exists() else {}; lock=threading.Lock()
 src=(H/"script.md").read_text(encoding="utf8"); body="==="+src.split("===",1)[1]; acts=[]
