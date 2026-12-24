@@ -1,0 +1,4578 @@
+{
+ "made": 1798127602,
+ "lines": [
+  {
+   "n": 0,
+   "text": "On the night Jesus was born, an angel said the date out loud.",
+   "device": "skyrift",
+   "family": "sky",
+   "light": "middle",
+   "look": "stack",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "wind_gust, choir_swell, why_note1",
+   "ideas": [
+    "moonwater",
+    "moonclouds",
+    "starwheel",
+    "torchline"
+   ]
+  },
+  {
+   "n": 1,
+   "text": "It's in your Bible. And almost everybody reads right past it.",
+   "device": "bookopen",
+   "family": "edit",
+   "light": "middle",
+   "look": "inside",
+   "trans": "fade",
+   "cam": "push",
+   "sound": "page_turn",
+   "ideas": [
+    "woodcut",
+    "pixelsort",
+    "bookopen",
+    "page"
+   ]
+  },
+  {
+   "n": 2,
+   "text": "It wasn't December twenty-fifth.",
+   "device": "wordburn",
+   "family": "fire",
+   "light": "dark",
+   "look": "inside",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "hit, flame_whoosh",
+   "ideas": [
+    "pointers",
+    "wordcloud",
+    "bubblepic",
+    "puddlerain"
+   ]
+  },
+  {
+   "n": 3,
+   "text": "So who put his birthday there?",
+   "device": "searchbeam",
+   "family": "light",
+   "light": "dark",
+   "look": "hollow",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "boom_low",
+   "ideas": [
+    "fuse",
+    "sunface",
+    "pause",
+    "pointers"
+   ]
+  },
+  {
+   "n": 4,
+   "text": "And why do millions of Christians still wait until January?",
+   "device": "candlerow",
+   "family": "fire",
+   "light": "middle",
+   "look": "hand",
+   "trans": "slide",
+   "cam": "rise",
+   "sound": "choir_swell",
+   "ideas": [
+    "roofdrip",
+    "smolder",
+    "calmsea",
+    "claybody"
+   ]
+  },
+  {
+   "n": 5,
+   "text": "Tonight, we open the oldest cold case of Christmas.",
+   "device": "rec",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "click, why_shadow",
+   "ideas": [
+    "scrollopen",
+    "blizzard",
+    "coldbreath",
+    "firewings"
+   ]
+  },
+  {
+   "n": 6,
+   "text": "There's a witness who suddenly can't speak.",
+   "device": "outline",
+   "family": "light",
+   "light": "dark",
+   "look": "slam",
+   "trans": "whip",
+   "cam": "pull",
+   "sound": "boom_low",
+   "ideas": [
+    "pointers",
+    "boltstrike",
+    "cloudburst",
+    "sheetlight"
+   ]
+  },
+  {
+   "n": 7,
+   "text": "There's a king who died too early.",
+   "device": "strobe",
+   "family": "light",
+   "light": "dark",
+   "look": "rank",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "thunder",
+   "ideas": [
+    "towercloud",
+    "firewheel",
+    "brandmark",
+    "hillmist"
+   ]
+  },
+  {
+   "n": 8,
+   "text": "And there's a clue that thousands of videos repeat, and it's broken.",
+   "device": "crackword",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "iris",
+   "cam": "travel",
+   "sound": "stamp, glass",
+   "ideas": [
+    "mirrorcrack",
+    "arches",
+    "shelf",
+    "chiasm"
+   ]
+  },
+  {
+   "n": 9,
+   "text": "But first, choose your suspect.",
+   "device": "arches",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "boom_low",
+   "ideas": [
+    "mosaic",
+    "upsidedown",
+    "reasons",
+    "whippan"
+   ]
+  },
+  {
+   "n": 10,
+   "text": "December, spring, or September?",
+   "device": "=",
+   "family": "",
+   "light": "",
+   "look": "none",
+   "trans": "cut",
+   "cam": "still",
+   "sound": "stone_roll, stone_roll, stone_roll",
+   "ideas": [
+    "blossoms",
+    "fuse",
+    "sunface",
+    "furnace"
+   ]
+  },
+  {
+   "n": 11,
+   "text": "Write it in the comments now, before you see the evidence.",
+   "device": "poll",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "through",
+   "cam": "push",
+   "sound": "pop, typing",
+   "ideas": [
+    "lightwrite",
+    "newsprint",
+    "fireflies",
+    "lightrain"
+   ]
+  },
+  {
+   "n": 12,
+   "text": "And here's my deal with you.",
+   "device": "campfire",
+   "family": "fire",
+   "light": "dark",
+   "look": "hollow",
+   "trans": "black",
+   "cam": "slide",
+   "sound": "flame_whoosh, coin",
+   "ideas": [
+    "footprints",
+    "dustdevil",
+    "rainshafts",
+    "featherfall"
+   ]
+  },
+  {
+   "n": 13,
+   "text": "If I show you something about that night that you never knew, you subscribe.",
+   "device": "btn",
+   "family": "old",
+   "light": "?",
+   "look": "sign",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "pop, pop",
+   "ideas": [
+    "firepillar",
+    "nightvision",
+    "mirrorlake",
+    "moonclouds"
+   ]
+  },
+  {
+   "n": 14,
+   "text": "If I don't, you owe me nothing.",
+   "device": "=",
+   "family": "",
+   "light": "",
+   "look": "hand",
+   "trans": "cut",
+   "cam": "still",
+   "sound": "pop",
+   "ideas": [
+    "dustdevil",
+    "lavafall",
+    "quietline",
+    "hurricane"
+   ]
+  },
+  {
+   "n": 15,
+   "text": "Deal? Then come with me, because it's getting dark in Bethlehem.",
+   "device": "step",
+   "family": "sig",
+   "light": "?",
+   "look": "none",
+   "trans": "iris",
+   "cam": "pull",
+   "sound": "whoosh_soft, crickets_night",
+   "ideas": [
+    "crosslight",
+    "fireflies",
+    "blackhole",
+    "eclipse"
+   ]
+  },
+  {
+   "n": 16,
+   "text": "Two billion people celebrate this birthday.",
+   "device": "disc",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "black",
+   "cam": "pull",
+   "sound": "crowd_shout",
+   "ideas": [
+    "disc",
+    "tidalwave",
+    "bonfire",
+    "poollight"
+   ]
+  },
+  {
+   "n": 17,
+   "text": "So somebody must have written it down, right?",
+   "device": "sketchin",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "blur",
+   "cam": "rise",
+   "sound": "typing",
+   "ideas": [
+    "fogmirror",
+    "wetglass",
+    "bubblepic",
+    "furnace"
+   ]
+  },
+  {
+   "n": 18,
+   "text": "Matthew tells us about a star, a king, and a dream.",
+   "device": "cards",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "paper_snap, paper_snap, paper_snap",
+   "ideas": [
+    "fireflies",
+    "clothwave",
+    "towercloud",
+    "matchstrike"
+   ]
+  },
+  {
+   "n": 19,
+   "text": "But no date.",
+   "device": "=",
+   "family": "",
+   "light": "",
+   "look": "slam",
+   "trans": "cut",
+   "cam": "still",
+   "sound": "stamp",
+   "ideas": [
+    "whippan",
+    "crashzoom",
+    "splitscreen",
+    "filmstrip"
+   ]
+  },
+  {
+   "n": 20,
+   "text": "Luke asked the eyewitnesses. He tells us about the emperor, the road, and the cloth around the baby.",
+   "device": "strips",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "whip",
+   "cam": "push",
+   "sound": "whip, whip, whip",
+   "ideas": [
+    "speedramp",
+    "firering",
+    "fishschool",
+    "dustroad"
+   ]
+  },
+  {
+   "n": 21,
+   "text": "But no date.",
+   "device": "=",
+   "family": "",
+   "light": "",
+   "look": "pixel",
+   "trans": "cut",
+   "cam": "still",
+   "sound": "stamp",
+   "ideas": [
+    "whippan",
+    "crashzoom",
+    "splitscreen",
+    "filmstrip"
+   ]
+  },
+  {
+   "n": 22,
+   "text": "Mark and John don't even tell the story of that night.",
+   "device": "fogmirror",
+   "family": "water",
+   "light": "bright",
+   "look": "inside",
+   "trans": "fade",
+   "cam": "pull",
+   "sound": "wind_gust",
+   "ideas": [
+    "torchline",
+    "moonclouds",
+    "starwheel",
+    "skyfire"
+   ]
+  },
+  {
+   "n": 23,
+   "text": "Four books about one life, and the first day is missing.",
+   "device": "bookstacks",
+   "family": "old",
+   "light": "?",
+   "look": "hand",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "thud, thud, thud, thud",
+   "ideas": [
+    "projector",
+    "supernova",
+    "reasons",
+    "firstlight"
+   ]
+  },
+  {
+   "n": 24,
+   "text": "And it gets stranger.",
+   "device": "=",
+   "family": "",
+   "light": "",
+   "look": "none",
+   "trans": "cut",
+   "cam": "still",
+   "sound": "riser",
+   "ideas": [
+    "cage",
+    "puddlerain",
+    "cloudburst",
+    "stormfront"
+   ]
+  },
+  {
+   "n": 25,
+   "text": "For about two hundred years, we find no Christmas at all.",
+   "device": "drought",
+   "family": "earth",
+   "light": "bright",
+   "look": "stack",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "wind_gust",
+   "ideas": [
+    "woodcut",
+    "daynight",
+    "starwheel",
+    "dunewind"
+   ]
+  },
+  {
+   "n": 26,
+   "text": "No feast. No song. No candle.",
+   "device": "candleglow",
+   "family": "fire",
+   "light": "dark",
+   "look": "none",
+   "trans": "slide",
+   "cam": "slide",
+   "sound": "flame_whoosh, wind_gust",
+   "ideas": [
+    "bonfire",
+    "moonphases",
+    "grapes",
+    "notes"
+   ]
+  },
+  {
+   "n": 27,
+   "text": "One famous teacher, Origen, didn't even like birthdays.",
+   "device": "oilpaint",
+   "family": "edit",
+   "light": "middle",
+   "look": "third",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "page_turn",
+   "ideas": [
+    "skyfire",
+    "oilpaint",
+    "chalkboard",
+    "pointers"
+   ]
+  },
+  {
+   "n": 28,
+   "text": "He said that in the Bible, only bad kings throw a birthday party.",
+   "device": "goldbody",
+   "family": "earth",
+   "light": "middle",
+   "look": "hand",
+   "trans": "whip",
+   "cam": "rise",
+   "sound": "boom_low",
+   "ideas": [
+    "page",
+    "towercloud",
+    "firewheel",
+    "seabed"
+   ]
+  },
+  {
+   "n": 29,
+   "text": "Pharaoh had one, and a man was hanged.",
+   "device": "oldfilm",
+   "family": "edit",
+   "light": "middle",
+   "look": "inside",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "why_shadow, thud",
+   "ideas": [
+    "tidalwave",
+    "pointers",
+    "timer",
+    "wordcloud"
+   ]
+  },
+  {
+   "n": 30,
+   "text": "Herod had one, and John the Baptist lost his head.",
+   "device": "torchlight",
+   "family": "fire",
+   "light": "dark",
+   "look": "none",
+   "trans": "iris",
+   "cam": "pull",
+   "sound": "flame_whoosh, boom_low",
+   "ideas": [
+    "coalbed",
+    "blizzard",
+    "windlines",
+    "torchline"
+   ]
+  },
+  {
+   "n": 31,
+   "text": "But people were already curious, just like you.",
+   "device": "fireflies",
+   "family": "light",
+   "light": "dark",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "sparkle",
+   "ideas": [
+    "tidalwave",
+    "bonfire",
+    "burnedge",
+    "poollight"
+   ]
+  },
+  {
+   "n": 32,
+   "text": "Around the year two hundred, a man named Clement wrote down what they were guessing.",
+   "device": "scrollopen",
+   "family": "edit",
+   "light": "bright",
+   "look": "third",
+   "trans": "through",
+   "cam": "push",
+   "sound": "page_turn",
+   "ideas": [
+    "starwheel",
+    "worlds",
+    "timer",
+    "dunewind"
+   ]
+  },
+  {
+   "n": 33,
+   "text": "Some said the twentieth of May. Some said a day around the twentieth of April.",
+   "device": "blossoms",
+   "family": "earth",
+   "light": "bright",
+   "look": "stack",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "ding, ding",
+   "ideas": [
+    "starwheel",
+    "bubblepic",
+    "worlds",
+    "shadowpass"
+   ]
+  },
+  {
+   "n": 34,
+   "text": "Now look for December twenty-fifth on his list.",
+   "device": "sonarping",
+   "family": "edit",
+   "light": "dark",
+   "look": "none",
+   "trans": "blur",
+   "cam": "pull",
+   "sound": "tick, tick",
+   "ideas": [
+    "smolder",
+    "wellshaft",
+    "projector",
+    "wallshadow"
+   ]
+  },
+  {
+   "n": 35,
+   "text": "It isn't there.",
+   "device": "=",
+   "family": "",
+   "light": "",
+   "look": "slam",
+   "trans": "cut",
+   "cam": "still",
+   "sound": "why_break",
+   "ideas": [
+    "pointers",
+    "wordcloud",
+    "bubblepic",
+    "puddlerain"
+   ]
+  },
+  {
+   "n": 36,
+   "text": "So the first Christians didn't know.",
+   "device": "hillmist",
+   "family": "sky",
+   "light": "bright",
+   "look": "whisper",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "wind_gust",
+   "ideas": [
+    "reasons",
+    "mistwalk",
+    "mosaic",
+    "upsidedown"
+   ]
+  },
+  {
+   "n": 37,
+   "text": "But maybe Luke knew more than he said.",
+   "device": "crashzoom",
+   "family": "edit",
+   "light": "middle",
+   "look": "none",
+   "trans": "fade",
+   "cam": "push",
+   "sound": "whip, why_note2",
+   "ideas": [
+    "lightrain",
+    "serpentcoil",
+    "joyburst",
+    "emberheart"
+   ]
+  },
+  {
+   "n": 38,
+   "text": "Let's start with the clue that everybody shares.",
+   "device": "vhs",
+   "family": "edit",
+   "light": "bright",
+   "look": "third",
+   "trans": "black",
+   "cam": "pull",
+   "sound": "click",
+   "ideas": [
+    "matchstrike",
+    "pointers",
+    "shelf",
+    "wordcloud"
+   ]
+  },
+  {
+   "n": 39,
+   "text": "\"There were shepherds in the same country staying in the field, and keeping watch by night over their flock.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "page_turn",
+   "ideas": [
+    "verse",
+    "moonclouds",
+    "starwheel",
+    "torchline"
+   ]
+  },
+  {
+   "n": 40,
+   "text": "Outside. At night. With their sheep.",
+   "device": "moonclouds",
+   "family": "sky",
+   "light": "dark",
+   "look": "stack",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "crickets_night",
+   "ideas": [
+    "moonclouds",
+    "starwheel",
+    "torchline",
+    "inferno"
+   ]
+  },
+  {
+   "n": 41,
+   "text": "Now feel December in Bethlehem.",
+   "device": "hurricane",
+   "family": "sky",
+   "light": "middle",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "wind_gust, thunder",
+   "ideas": [
+    "bethstar",
+    "pointers",
+    "wordcloud",
+    "bubblepic"
+   ]
+  },
+  {
+   "n": 42,
+   "text": "The town sits high in the hills. The nights go down to six or seven degrees, and it's the season of rain.",
+   "device": "mountainrise+rainfall",
+   "family": "earth",
+   "light": "bright",
+   "look": "rank",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "stone_roll, thunder",
+   "ideas": [
+    "sparkshower",
+    "timer",
+    "firetongues",
+    "volcano"
+   ]
+  },
+  {
+   "n": 43,
+   "text": "Your cloak is wet. Your hands are stiff. And you have to stay awake until morning.",
+   "device": "wetglass",
+   "family": "sky",
+   "light": "middle",
+   "look": "hand",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "wind_gust",
+   "ideas": [
+    "progress",
+    "morningroom",
+    "worlds",
+    "sunriser"
+   ]
+  },
+  {
+   "n": 44,
+   "text": "The Bible shows us a crowd in Jerusalem, in that same season.",
+   "device": "woodcut",
+   "family": "edit",
+   "light": "bright",
+   "look": "third",
+   "trans": "iris",
+   "cam": "push",
+   "sound": "page_turn",
+   "ideas": [
+    "stampede",
+    "splitscreen",
+    "woodcut",
+    "cubeturn"
+   ]
+  },
+  {
+   "n": 45,
+   "text": "They sat in the open, \"trembling because of this matter, and because of the great rain.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "tear",
+   "cam": "push",
+   "sound": "thunder",
+   "ideas": [
+    "verse",
+    "goldshine",
+    "puddlerain",
+    "cloudburst"
+   ]
+  },
+  {
+   "n": 46,
+   "text": "So no shepherd would sleep outside in December.",
+   "device": "coldbreath",
+   "family": "sky",
+   "light": "dark",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "wind_gust",
+   "ideas": [
+    "moonroom",
+    "pointers",
+    "wordcloud",
+    "bubblepic"
+   ]
+  },
+  {
+   "n": 47,
+   "text": "Case closed. Not December.",
+   "device": "gavel",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "through",
+   "cam": "slide",
+   "sound": "hammer_clang",
+   "ideas": [
+    "firesword",
+    "whippan",
+    "splitscreen",
+    "filmstrip"
+   ]
+  },
+  {
+   "n": 48,
+   "text": "And this is where most videos stop.",
+   "device": "pause",
+   "family": "old",
+   "light": "?",
+   "look": "sign",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "why_break",
+   "ideas": [
+    "windlines",
+    "glowsea",
+    "poollight",
+    "rockspring"
+   ]
+  },
+  {
+   "n": 49,
+   "text": "But a good detective asks one more question.",
+   "device": "matchstrike",
+   "family": "fire",
+   "light": "middle",
+   "look": "none",
+   "trans": "black",
+   "cam": "slide",
+   "sound": "flame_whoosh",
+   "ideas": [
+    "mirrorworld",
+    "bokehfade",
+    "fuse",
+    "lightrain"
+   ]
+  },
+  {
+   "n": 50,
+   "text": "Whose sheep were they?",
+   "device": "hologram",
+   "family": "edit",
+   "light": "dark",
+   "look": "hollow",
+   "trans": "blur",
+   "cam": "pull",
+   "sound": "tick",
+   "ideas": [
+    "fuse",
+    "sunface",
+    "pointers",
+    "quietline"
+   ]
+  },
+  {
+   "n": 51,
+   "text": "The old Jewish teachers argued about exactly this.",
+   "device": "bonfire",
+   "family": "fire",
+   "light": "dark",
+   "look": "none",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "flame_whoosh",
+   "ideas": [
+    "chalkboard",
+    "contourmap",
+    "pointers",
+    "wordcloud"
+   ]
+  },
+  {
+   "n": 52,
+   "text": "Some flocks, they said, went out in spring, and came home when the first rain fell.",
+   "device": "duel",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "whoosh_soft, whip",
+   "ideas": [
+    "bloodriver",
+    "shelf",
+    "smokecolumn",
+    "bigfish"
+   ]
+  },
+  {
+   "n": 53,
+   "text": "Others stayed out in the pasture, in summer and in winter.",
+   "device": "=",
+   "family": "",
+   "light": "",
+   "look": "none",
+   "trans": "cut",
+   "cam": "still",
+   "sound": "pop",
+   "ideas": [
+    "icemelt",
+    "grassgrow",
+    "pointers",
+    "wordcloud"
+   ]
+  },
+  {
+   "n": 54,
+   "text": "And Bethlehem is only a short walk from Jerusalem, where the temple needed lambs every single day.",
+   "device": "stops+altarfire",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "fade",
+   "cam": "pull",
+   "sound": "whoosh_soft, flame_whoosh",
+   "ideas": [
+    "moonwater",
+    "glowsea",
+    "bethstar",
+    "poollight"
+   ]
+  },
+  {
+   "n": 55,
+   "text": "So some people think these were temple sheep, out in every season.",
+   "device": "goldenfield",
+   "family": "earth",
+   "light": "bright",
+   "look": "hand",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "whoosh_soft",
+   "ideas": [
+    "tidalwave",
+    "mistwalk",
+    "windlines",
+    "cloudshape"
+   ]
+  },
+  {
+   "n": 56,
+   "text": "Can we prove that? No. Luke never says it.",
+   "device": "truth",
+   "family": "sig",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "stamp",
+   "ideas": [
+    "bubblepic",
+    "joyburst",
+    "emberheart",
+    "fishschool"
+   ]
+  },
+  {
+   "n": 57,
+   "text": "But now the famous clue has a hole in it.",
+   "device": "glassbreak",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "whip",
+   "cam": "pull",
+   "sound": "glass",
+   "ideas": [
+    "whippan",
+    "splitscreen",
+    "filmstrip",
+    "polaroid"
+   ]
+  },
+  {
+   "n": 58,
+   "text": "The sheep can't prove December. And they can't rule it out.",
+   "device": "splitscreen",
+   "family": "edit",
+   "light": "middle",
+   "look": "banner",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "pop, pop",
+   "ideas": [
+    "pointers",
+    "wordcloud",
+    "bubblepic",
+    "puddlerain"
+   ]
+  },
+  {
+   "n": 59,
+   "text": "So put that clue down. It's broken.",
+   "device": "potshatter",
+   "family": "earth",
+   "light": "middle",
+   "look": "none",
+   "trans": "iris",
+   "cam": "push",
+   "sound": "glass",
+   "ideas": [
+    "puddlerain",
+    "sparkshower",
+    "firetongues",
+    "volcano"
+   ]
+  },
+  {
+   "n": 60,
+   "text": "We need a witness who was counting the months.",
+   "device": "aurora",
+   "family": "sky",
+   "light": "dark",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "why_note2",
+   "ideas": [
+    "zoomthrough",
+    "pointers",
+    "oillamp",
+    "forge"
+   ]
+  },
+  {
+   "n": 61,
+   "text": "And Luke hides one, right on his first page.",
+   "device": "page",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "through",
+   "cam": "travel",
+   "sound": "page_turn, sparkle",
+   "ideas": [
+    "reasons",
+    "joyburst",
+    "emberheart",
+    "fishschool"
+   ]
+  },
+  {
+   "n": 62,
+   "text": "But wait. Before we open that page, many people have a second clue for you.",
+   "device": "tileflip",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "black",
+   "cam": "slide",
+   "sound": "why_break, paper_snap",
+   "ideas": [
+    "heartbeat",
+    "pagefold",
+    "tidalwave",
+    "prism"
+   ]
+  },
+  {
+   "n": 63,
+   "text": "The road.",
+   "device": "=",
+   "family": "",
+   "light": "",
+   "look": "rank",
+   "trans": "cut",
+   "cam": "still",
+   "sound": "stamp",
+   "ideas": [
+    "dustroad",
+    "speedramp",
+    "firering",
+    "firesword"
+   ]
+  },
+  {
+   "n": 64,
+   "text": "\"Now in those days, a decree went out from Caesar Augustus that all the world should be enrolled.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "page_turn",
+   "ideas": [
+    "verse",
+    "flood",
+    "waterline",
+    "skylanterns"
+   ]
+  },
+  {
+   "n": 65,
+   "text": "Everybody had to go and write down his name.",
+   "device": "newsprint",
+   "family": "edit",
+   "light": "middle",
+   "look": "type",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "typing",
+   "ideas": [
+    "lightwrite",
+    "pointers",
+    "puddlerain",
+    "sparkshower"
+   ]
+  },
+  {
+   "n": 66,
+   "text": "So Joseph takes Mary, and they walk for days, up into the hills.",
+   "device": "cloudrace",
+   "family": "sky",
+   "light": "bright",
+   "look": "none",
+   "trans": "blur",
+   "cam": "slide",
+   "sound": "whoosh_soft",
+   "ideas": [
+    "flood",
+    "moonwater",
+    "prisonbars",
+    "leaflight"
+   ]
+  },
+  {
+   "n": 67,
+   "text": "Now people say that no emperor would be so crazy.",
+   "device": "puppeteer",
+   "family": "old",
+   "light": "?",
+   "look": "hand",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "boing",
+   "ideas": [
+    "tidalwave",
+    "poollight",
+    "notes",
+    "torchline"
+   ]
+  },
+  {
+   "n": 68,
+   "text": "He wouldn't send a whole country onto the road in the season of rain.",
+   "device": "puddlerain",
+   "family": "sky",
+   "light": "middle",
+   "look": "none",
+   "trans": "fade",
+   "cam": "pull",
+   "sound": "thunder",
+   "ideas": [
+    "dustroad",
+    "speedramp",
+    "tiltshift",
+    "puddlerain"
+   ]
+  },
+  {
+   "n": 69,
+   "text": "It sounds smart, doesn't it?",
+   "device": "mosaic",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "pop",
+   "ideas": [
+    "fuse",
+    "sunface",
+    "pointers",
+    "quietline"
+   ]
+  },
+  {
+   "n": 70,
+   "text": "But the Bible has a surprise for us.",
+   "device": "clothwave",
+   "family": "edit",
+   "light": "bright",
+   "look": "hollow",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "riser",
+   "ideas": [
+    "whippan",
+    "filmstrip",
+    "polaroid",
+    "comicpop"
+   ]
+  },
+  {
+   "n": 71,
+   "text": "Years later, there's a feast in Jerusalem, and somebody has come to the temple.",
+   "device": "snowfall",
+   "family": "sky",
+   "light": "middle",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "choir_swell",
+   "ideas": [
+    "starwheel",
+    "moonphases",
+    "dunewind",
+    "treegrow"
+   ]
+  },
+  {
+   "n": 72,
+   "text": "\"It was winter, and Jesus was walking in the temple, in Solomon's porch.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "tear",
+   "cam": "push",
+   "sound": "page_turn, sparkle@72:winter",
+   "ideas": [
+    "verse",
+    "icemelt",
+    "blueprint",
+    "bubblepic"
+   ]
+  },
+  {
+   "n": 73,
+   "text": "So people did travel in winter. And he was one of them.",
+   "device": "deepcamera",
+   "family": "edit",
+   "light": "bright",
+   "look": "giant",
+   "trans": "whip",
+   "cam": "slide",
+   "sound": "ding",
+   "ideas": [
+    "tidalwave",
+    "icemelt",
+    "poollight",
+    "notes"
+   ]
+  },
+  {
+   "n": 74,
+   "text": "And did Rome care if your feet were wet? Probably not.",
+   "device": "roofdrip",
+   "family": "sky",
+   "light": "middle",
+   "look": "hand",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "tick",
+   "ideas": [
+    "icecrack",
+    "waterpour",
+    "whippan",
+    "filmstrip"
+   ]
+  },
+  {
+   "n": 75,
+   "text": "So the road can't prove September, and it can't kill December.",
+   "device": "tug",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "iris",
+   "cam": "slide",
+   "sound": "door_creak, door_creak",
+   "ideas": [
+    "dustroad",
+    "speedramp",
+    "firering",
+    "firesword"
+   ]
+  },
+  {
+   "n": 76,
+   "text": "That's two famous clues, and two big holes.",
+   "device": "cubeturn",
+   "family": "edit",
+   "light": "bright",
+   "look": "slam",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "whip, glass",
+   "ideas": [
+    "pointers",
+    "timer",
+    "wordcloud",
+    "stairs"
+   ]
+  },
+  {
+   "n": 77,
+   "text": "Are you still sure about your suspect? If you want to change him, do it now.",
+   "device": "hexes",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "through",
+   "cam": "rise",
+   "sound": "pop, pop, pop, click",
+   "ideas": [
+    "thermal",
+    "filmburn",
+    "windlines",
+    "starwheel"
+   ]
+  },
+  {
+   "n": 78,
+   "text": "Because now the silent man comes in.",
+   "device": "bokehfade",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "riser, boom_low",
+   "ideas": [
+    "windowbeam",
+    "goldshine",
+    "cloudburst",
+    "stormfront"
+   ]
+  },
+  {
+   "n": 79,
+   "text": "An old man walks into the temple, all alone.",
+   "device": "incense",
+   "family": "fire",
+   "light": "middle",
+   "look": "none",
+   "trans": "black",
+   "cam": "pull",
+   "sound": "wind_gust",
+   "ideas": [
+    "wordcloud",
+    "leaflight",
+    "blueprint",
+    "underwater"
+   ]
+  },
+  {
+   "n": 80,
+   "text": "Outside, the people are praying. Inside, there's only smoke, and gold, and silence.",
+   "device": "sunshower+godrays",
+   "family": "sky",
+   "light": "bright",
+   "look": "none",
+   "trans": "fade",
+   "cam": "slide",
+   "sound": "whoosh_soft, choir_swell",
+   "ideas": [
+    "tidalwave",
+    "sheetlight",
+    "moltenpour",
+    "smolder"
+   ]
+  },
+  {
+   "n": 81,
+   "text": "His name is Zacharias. He's a priest, and he and his wife never had a child.",
+   "device": "wordcloud",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "pop, pop, pop, thud",
+   "ideas": [
+    "pointers",
+    "ashword",
+    "lightwrite",
+    "goldshine"
+   ]
+  },
+  {
+   "n": 82,
+   "text": "He has asked God for so many years that he has probably stopped asking.",
+   "device": "leavesfall",
+   "family": "earth",
+   "light": "bright",
+   "look": "whisper",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "wind_gust",
+   "ideas": [
+    "starwheel",
+    "prism",
+    "dunewind",
+    "treegrow"
+   ]
+  },
+  {
+   "n": 83,
+   "text": "He puts the incense on the fire.",
+   "device": "emberfall",
+   "family": "fire",
+   "light": "dark",
+   "look": "none",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "flame_whoosh",
+   "ideas": [
+    "firering",
+    "moltenpour",
+    "coalbed",
+    "fireeyes"
+   ]
+  },
+  {
+   "n": 84,
+   "text": "And then he sees that he isn't alone.",
+   "device": "halospin",
+   "family": "light",
+   "light": "middle",
+   "look": "none",
+   "trans": "black",
+   "cam": "push",
+   "sound": "riser, choir_swell",
+   "ideas": [
+    "shadowpass",
+    "tidalwave",
+    "spiderweb",
+    "thermal"
+   ]
+  },
+  {
+   "n": 85,
+   "text": "\"Don't be afraid, Zacharias, because your request has been heard.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "choir_swell",
+   "ideas": [
+    "verse",
+    "forge",
+    "lightrain",
+    "planetrise"
+   ]
+  },
+  {
+   "n": 86,
+   "text": "A son. At his age.",
+   "device": "seedsprout",
+   "family": "earth",
+   "light": "bright",
+   "look": "hand",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "sparkle",
+   "ideas": [
+    "pointers",
+    "bubblepic",
+    "cloudburst",
+    "stormfront"
+   ]
+  },
+  {
+   "n": 87,
+   "text": "And Zacharias does what you and I would do. He asks for proof.",
+   "device": "eyereflect",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "heartbeat",
+   "ideas": [
+    "eyereflect",
+    "stage",
+    "starwheel",
+    "holyfire"
+   ]
+  },
+  {
+   "n": 88,
+   "text": "The angel answers, \"I am Gabriel, who stands in the presence of God.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "flash",
+   "cam": "push",
+   "sound": "thunder",
+   "ideas": [
+    "verse",
+    "featherfall",
+    "popupbook",
+    "pixelsort"
+   ]
+  },
+  {
+   "n": 89,
+   "text": "And from that second, the old man can't say a word.",
+   "device": "heartbeat",
+   "family": "edit",
+   "light": "middle",
+   "look": "slam",
+   "trans": "whip",
+   "cam": "push",
+   "sound": "heartbeat, boom_low",
+   "ideas": [
+    "orbit",
+    "oillamp",
+    "waterword",
+    "woodcarve"
+   ]
+  },
+  {
+   "n": 90,
+   "text": "Outside, the people are waiting. Why is he taking so long?",
+   "device": "longshadow",
+   "family": "light",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "tick, tick, tick",
+   "ideas": [
+    "tidalwave",
+    "riverbend",
+    "poollight",
+    "mountainpass"
+   ]
+  },
+  {
+   "n": 91,
+   "text": "The door opens. He moves his hands. His lips move. But nothing comes out.",
+   "device": "doorlight+smokebody",
+   "family": "light",
+   "light": "dark",
+   "look": "none",
+   "trans": "iris",
+   "cam": "pull",
+   "sound": "door_creak, wind_gust",
+   "ideas": [
+    "stormfront",
+    "windlines",
+    "brushpaint",
+    "cloudburst"
+   ]
+  },
+  {
+   "n": 92,
+   "text": "Our best witness has just lost his voice.",
+   "device": "ashword",
+   "family": "fire",
+   "light": "dark",
+   "look": "inside",
+   "trans": "through",
+   "cam": "push",
+   "sound": "wind_gust",
+   "ideas": [
+    "pointers",
+    "blizzard",
+    "oillamp",
+    "forge"
+   ]
+  },
+  {
+   "n": 93,
+   "text": "So how can a silent man tell us a birthday?",
+   "device": "comicpop",
+   "family": "edit",
+   "light": "middle",
+   "look": "hollow",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "boing",
+   "ideas": [
+    "bubblepic",
+    "oillamp",
+    "forge",
+    "fuse"
+   ]
+  },
+  {
+   "n": 94,
+   "text": "Because Luke tells us where he worked.",
+   "device": "windowbeam",
+   "family": "light",
+   "light": "dark",
+   "look": "none",
+   "trans": "blur",
+   "cam": "slide",
+   "sound": "sparkle",
+   "ideas": [
+    "thermal",
+    "contourmap",
+    "bubblepic",
+    "windlines"
+   ]
+  },
+  {
+   "n": 95,
+   "text": "He was a priest \"of the priestly division of Abijah.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "page_turn",
+   "ideas": [
+    "verse",
+    "bubblepic",
+    "forge",
+    "lightwrite"
+   ]
+  },
+  {
+   "n": 96,
+   "text": "You've read that line. And you've never stopped there.",
+   "device": "whippan",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "whip",
+   "ideas": [
+    "stampede",
+    "oillamp",
+    "forge",
+    "wellshaft"
+   ]
+  },
+  {
+   "n": 97,
+   "text": "But that line is a clock.",
+   "device": "dial",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "fade",
+   "cam": "slide",
+   "sound": "tick, tick, ding",
+   "ideas": [
+    "filmstrip",
+    "polaroid",
+    "watercolour",
+    "stainedglass"
+   ]
+  },
+  {
+   "n": 98,
+   "text": "There were thousands of priests, and only one temple.",
+   "device": "disc",
+   "family": "old",
+   "light": "?",
+   "look": "stack",
+   "trans": "black",
+   "cam": "pull",
+   "sound": "crowd_shout",
+   "ideas": [
+    "blueprint",
+    "veiltear",
+    "pointers",
+    "timer"
+   ]
+  },
+  {
+   "n": 99,
+   "text": "So a thousand years before, King David had put them into teams.",
+   "device": "goldleaf",
+   "family": "edit",
+   "light": "bright",
+   "look": "third",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "choir_swell",
+   "ideas": [
+    "goldshine",
+    "daynight",
+    "towercloud",
+    "starwheel"
+   ]
+  },
+  {
+   "n": 100,
+   "text": "Twenty-four teams. Every team served for one week, and then went home.",
+   "device": "roadmap",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "slide",
+   "cam": "still",
+   "sound": "pop, pop, door_creak",
+   "ideas": [
+    "joyburst",
+    "glowsea",
+    "dunewind",
+    "timer"
+   ]
+  },
+  {
+   "n": 101,
+   "text": "And the list is still in your Bible, name by name.",
+   "device": "lightwrite",
+   "family": "light",
+   "light": "dark",
+   "look": "inside",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "typing",
+   "ideas": [
+    "thermal",
+    "pointers",
+    "smolder",
+    "calmsea"
+   ]
+  },
+  {
+   "n": 102,
+   "text": "One. Two. Three. Four. Five. Six. Seven.",
+   "device": "stairs",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "whip",
+   "cam": "pull",
+   "sound": "tick, tick, tick, tick, tick, tick, tick",
+   "ideas": [
+    "reasons",
+    "pointers",
+    "pills",
+    "timer"
+   ]
+  },
+  {
+   "n": 103,
+   "text": "\"The eighth to Abijah.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "ding",
+   "ideas": [
+    "verse",
+    "bubblepic",
+    "forge",
+    "starword"
+   ]
+  },
+  {
+   "n": 104,
+   "text": "Number eight. That's his team.",
+   "device": "goldshine",
+   "family": "light",
+   "light": "dark",
+   "look": "inside",
+   "trans": "flash",
+   "cam": "slide",
+   "sound": "hit, sparkle",
+   "ideas": [
+    "groundsplit",
+    "locusts",
+    "multiply",
+    "pointers"
+   ]
+  },
+  {
+   "n": 105,
+   "text": "So if we know when team one started, we can find his week.",
+   "device": "footprints",
+   "family": "earth",
+   "light": "bright",
+   "look": "hand",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "whoosh_soft",
+   "ideas": [
+    "mistwalk",
+    "reasons",
+    "oillamp",
+    "forge"
+   ]
+  },
+  {
+   "n": 106,
+   "text": "And if we find his week, we can count to Jesus.",
+   "device": "progress",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "iris",
+   "cam": "slide",
+   "sound": "ding",
+   "ideas": [
+    "speedramp",
+    "reasons",
+    "moonwater",
+    "silhouette"
+   ]
+  },
+  {
+   "n": 107,
+   "text": "Ready? Use your fingers.",
+   "device": "freezeframe",
+   "family": "edit",
+   "light": "bright",
+   "look": "inside",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "pop, click",
+   "ideas": [
+    "oillamp",
+    "forge",
+    "wellshaft",
+    "anointoil"
+   ]
+  },
+  {
+   "n": 108,
+   "text": "The Jewish year begins in spring. Let team one start there.",
+   "device": "desertbloom",
+   "family": "earth",
+   "light": "bright",
+   "look": "stack",
+   "trans": "through",
+   "cam": "rise",
+   "sound": "sparkle",
+   "ideas": [
+    "redsky",
+    "starwheel",
+    "dunewind",
+    "treegrow"
+   ]
+  },
+  {
+   "n": 109,
+   "text": "Count to team eight, and add the big feasts, when all the teams came together.",
+   "device": "skylanterns",
+   "family": "light",
+   "light": "dark",
+   "look": "hand",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "crowd_shout",
+   "ideas": [
+    "speedramp",
+    "drybones",
+    "sliceslide",
+    "embroidery"
+   ]
+  },
+  {
+   "n": 110,
+   "text": "We land around June.",
+   "device": "sunriser",
+   "family": "light",
+   "light": "bright",
+   "look": "inside",
+   "trans": "blur",
+   "cam": "pull",
+   "sound": "ding",
+   "ideas": [
+    "stormfront",
+    "dustdevil",
+    "rainshafts",
+    "starwheel"
+   ]
+  },
+  {
+   "n": 111,
+   "text": "Zacharias goes home, still silent.",
+   "device": "mistwalk",
+   "family": "sky",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "whoosh_soft",
+   "ideas": [
+    "smolder",
+    "joyburst",
+    "brandmark",
+    "sinking"
+   ]
+  },
+  {
+   "n": 112,
+   "text": "\"After these days Elizabeth, his wife, conceived.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "page_turn",
+   "ideas": [
+    "verse",
+    "flood",
+    "daynight",
+    "saltpillar"
+   ]
+  },
+  {
+   "n": 113,
+   "text": "So a little boy named John begins in June.",
+   "device": "butterflies",
+   "family": "earth",
+   "light": "bright",
+   "look": "giant",
+   "trans": "fade",
+   "cam": "push",
+   "sound": "sparkle",
+   "ideas": [
+    "windlines",
+    "towercloud",
+    "redsky",
+    "coalbed"
+   ]
+  },
+  {
+   "n": 114,
+   "text": "And for five months, she hides at home, and tells nobody.",
+   "device": "moonroom",
+   "family": "light",
+   "light": "dark",
+   "look": "whisper",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "crickets_night",
+   "ideas": [
+    "fogbank",
+    "fireball",
+    "firelake",
+    "joyburst"
+   ]
+  },
+  {
+   "n": 115,
+   "text": "And then Luke gives us the next number.",
+   "device": "sliceslide",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "slide",
+   "cam": "pull",
+   "sound": "whip",
+   "ideas": [
+    "deepfall",
+    "timer",
+    "pagefold",
+    "joyburst"
+   ]
+  },
+  {
+   "n": 116,
+   "text": "\"Now in the sixth month, the angel Gabriel was sent from God to a city of Galilee, named Nazareth.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "tear",
+   "cam": "push",
+   "sound": "page_turn",
+   "ideas": [
+    "verse",
+    "woodcarve",
+    "featherfall",
+    "cityfire"
+   ]
+  },
+  {
+   "n": 117,
+   "text": "The sixth month of what? Of Elizabeth's baby.",
+   "device": "thermal",
+   "family": "edit",
+   "light": "dark",
+   "look": "rank",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "heartbeat",
+   "ideas": [
+    "cityfire",
+    "moonphases",
+    "neonword",
+    "pointers"
+   ]
+  },
+  {
+   "n": 118,
+   "text": "June, and six months. That's December.",
+   "device": "pagefold",
+   "family": "edit",
+   "light": "bright",
+   "look": "banner",
+   "trans": "whip",
+   "cam": "push",
+   "sound": "page_turn, stamp",
+   "ideas": [
+    "pointers",
+    "bubblepic",
+    "cloudburst",
+    "stormfront"
+   ]
+  },
+  {
+   "n": 119,
+   "text": "And who is standing in front of Mary in December? Gabriel.",
+   "device": "glory",
+   "family": "light",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "choir_swell",
+   "ideas": [
+    "stormfront",
+    "pointers",
+    "bubblepic",
+    "cloudburst"
+   ]
+  },
+  {
+   "n": 120,
+   "text": "Wait. Did you see that?",
+   "device": "pause",
+   "family": "old",
+   "light": "?",
+   "look": "pixel",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "why_break",
+   "ideas": [
+    "oillamp",
+    "forge",
+    "fuse",
+    "wellshaft"
+   ]
+  },
+  {
+   "n": 121,
+   "text": "December was in the story the whole time.",
+   "device": "window",
+   "family": "sig",
+   "light": "?",
+   "look": "hand",
+   "trans": "iris",
+   "cam": "push",
+   "sound": "glass, why_note3",
+   "ideas": [
+    "tiltshift",
+    "cityfire",
+    "fuse",
+    "projector"
+   ]
+  },
+  {
+   "n": 122,
+   "text": "But in this count, it isn't the night when he was born.",
+   "device": "strikeout",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "whip",
+   "ideas": [
+    "nightvision",
+    "starwheel",
+    "torchline",
+    "inferno"
+   ]
+  },
+  {
+   "n": 123,
+   "text": "It's the moment when his life began.",
+   "device": "firstlight",
+   "family": "light",
+   "light": "bright",
+   "look": "none",
+   "trans": "through",
+   "cam": "pull",
+   "sound": "choir_swell",
+   "ideas": [
+    "filmstrip",
+    "dropcrown",
+    "waterline",
+    "fountain"
+   ]
+  },
+  {
+   "n": 124,
+   "text": "And Mary doesn't wait. She hurries into the hills, to the old woman who can't have a baby.",
+   "device": "dustroad",
+   "family": "earth",
+   "light": "bright",
+   "look": "sign",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "whoosh_soft",
+   "ideas": [
+    "pointers",
+    "cityfire",
+    "neonword",
+    "bubblepic"
+   ]
+  },
+  {
+   "n": 125,
+   "text": "She knocks, she says hello, and before anyone can explain anything, little John jumps inside his mother.",
+   "device": "leaflight+heartbeat",
+   "family": "light",
+   "light": "middle",
+   "look": "hand",
+   "trans": "blur",
+   "cam": "push",
+   "sound": "thud, pop, heartbeat",
+   "ideas": [
+    "torchline",
+    "planetrise",
+    "ophanim",
+    "bubblepic"
+   ]
+  },
+  {
+   "n": 126,
+   "text": "Two impossible babies, six months apart. Luke wants us to count that.",
+   "device": "circles",
+   "family": "old",
+   "light": "?",
+   "look": "type",
+   "trans": "fade",
+   "cam": "slide",
+   "sound": "ding",
+   "ideas": [
+    "pixelsort",
+    "reasons",
+    "speedramp",
+    "windlines"
+   ]
+  },
+  {
+   "n": 127,
+   "text": "Now nine more months.",
+   "device": "moonphases",
+   "family": "light",
+   "light": "dark",
+   "look": "stack",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "why_note2",
+   "ideas": [
+    "lightrain",
+    "serpentcoil",
+    "pointers",
+    "bubblepic"
+   ]
+  },
+  {
+   "n": 128,
+   "text": "January. February. March. April. May. June. July. August.",
+   "device": "rip",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "paper_snap, paper_snap, paper_snap, paper_snap, paper_snap, paper_snap, paper_snap",
+   "ideas": [
+    "pointers",
+    "pills",
+    "shelf",
+    "bubblepic"
+   ]
+  },
+  {
+   "n": 129,
+   "text": "September.",
+   "device": "leavesfall",
+   "family": "earth",
+   "light": "bright",
+   "look": "inside",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "choir_swell, ding",
+   "ideas": [
+    "pointers",
+    "bubblepic",
+    "cloudburst",
+    "stormfront"
+   ]
+  },
+  {
+   "n": 130,
+   "text": "A birthday, hidden in an old man's work plan.",
+   "device": "blueprint",
+   "family": "edit",
+   "light": "dark",
+   "look": "hand",
+   "trans": "slide",
+   "cam": "pull",
+   "sound": "typing",
+   "ideas": [
+    "seabed",
+    "sparkshower",
+    "fuse",
+    "treegrow"
+   ]
+  },
+  {
+   "n": 131,
+   "text": "Did you know that this morning?",
+   "device": "bubblepic",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "pop",
+   "ideas": [
+    "morningroom",
+    "dewdrops",
+    "lightrain",
+    "sunface"
+   ]
+  },
+  {
+   "n": 132,
+   "text": "If you didn't, then I kept my side of the deal.",
+   "device": "=",
+   "family": "",
+   "light": "",
+   "look": "slam",
+   "trans": "cut",
+   "cam": "still",
+   "sound": "stamp",
+   "ideas": [
+    "mirrorworld",
+    "cardflip",
+    "netcast",
+    "shelf"
+   ]
+  },
+  {
+   "n": 133,
+   "text": "So keep yours. Subscribe, and write in the comments: \"Yes, I subscribed.\"",
+   "device": "btn",
+   "family": "old",
+   "light": "?",
+   "look": "type",
+   "trans": "whip",
+   "cam": "push",
+   "sound": "click, ding, typing",
+   "ideas": [
+    "oillamp",
+    "wellshaft",
+    "polaroid",
+    "forge"
+   ]
+  },
+  {
+   "n": 134,
+   "text": "And hold on tight, because September is about to become beautiful.",
+   "device": "goldenhour",
+   "family": "light",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "choir_swell",
+   "ideas": [
+    "lightrain",
+    "goldenhour",
+    "stainedlight",
+    "towercloud"
+   ]
+  },
+  {
+   "n": 135,
+   "text": "And then I have to break it.",
+   "device": "fuse",
+   "family": "fire",
+   "light": "dark",
+   "look": "none",
+   "trans": "iris",
+   "cam": "slide",
+   "sound": "flame_whoosh, boom_low",
+   "ideas": [
+    "sparkshower",
+    "icecrack",
+    "fishschool",
+    "cloudburst"
+   ]
+  },
+  {
+   "n": 136,
+   "text": "In early autumn, Jewish families leave their houses.",
+   "device": "windlines",
+   "family": "sky",
+   "light": "bright",
+   "look": "none",
+   "trans": "fade",
+   "cam": "push",
+   "sound": "whoosh_soft",
+   "ideas": [
+    "flamewipe",
+    "pointers",
+    "cloudburst",
+    "stormfront"
+   ]
+  },
+  {
+   "n": 137,
+   "text": "They build little huts from branches, and for seven days they eat and sing under the stars.",
+   "device": "papercut+starfall",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "paper_snap, sparkle",
+   "ideas": [
+    "starword",
+    "flood",
+    "daynight",
+    "galaxy"
+   ]
+  },
+  {
+   "n": 138,
+   "text": "It's called the Feast of Tents.",
+   "device": "=",
+   "family": "",
+   "light": "",
+   "look": "sign",
+   "trans": "cut",
+   "cam": "still",
+   "sound": "pop",
+   "ideas": [
+    "grapes",
+    "notes",
+    "pointers",
+    "cloudburst"
+   ]
+  },
+  {
+   "n": 139,
+   "text": "It reminds them of the desert, when they had no home.",
+   "device": "sandstorm",
+   "family": "sky",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "wind_gust",
+   "ideas": [
+    "joyburst",
+    "dunewind",
+    "sandstorm",
+    "mirage"
+   ]
+  },
+  {
+   "n": 140,
+   "text": "And God didn't watch them from far away.",
+   "device": "cloudbreak",
+   "family": "sky",
+   "light": "middle",
+   "look": "none",
+   "trans": "blur",
+   "cam": "push",
+   "sound": "choir_swell",
+   "ideas": [
+    "fireeyes",
+    "smokecolumn",
+    "brandmark",
+    "sinking"
+   ]
+  },
+  {
+   "n": 141,
+   "text": "He told them to build him a tent too, right in the middle of the camp.",
+   "device": "firepillar",
+   "family": "fire",
+   "light": "middle",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "flame_whoosh",
+   "ideas": [
+    "netcast",
+    "chiasm",
+    "pointers",
+    "oillamp"
+   ]
+  },
+  {
+   "n": 142,
+   "text": "A cloud by day. A fire by night. God, living next door.",
+   "device": "daynight+holyfire",
+   "family": "light",
+   "light": "middle",
+   "look": "hand",
+   "trans": "fade",
+   "cam": "slide",
+   "sound": "wind_gust, flame_whoosh",
+   "ideas": [
+    "inferno",
+    "starwheel",
+    "torchline",
+    "sheetlight"
+   ]
+  },
+  {
+   "n": 143,
+   "text": "Now listen to how John tells the Christmas story, in one line.",
+   "device": "quietline",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "slide",
+   "cam": "slide",
+   "sound": "page_turn",
+   "ideas": [
+    "coalbed",
+    "torchline",
+    "netcast",
+    "wellshaft"
+   ]
+  },
+  {
+   "n": 144,
+   "text": "\"The Word became flesh, and lived among us.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "tear",
+   "cam": "push",
+   "sound": "page_turn",
+   "ideas": [
+    "verse",
+    "woodcarve",
+    "oillamp",
+    "grassgrow"
+   ]
+  },
+  {
+   "n": 145,
+   "text": "That word \"lived\" is a tent word in Greek.",
+   "device": "chalkboard",
+   "family": "edit",
+   "light": "dark",
+   "look": "inside",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "typing",
+   "ideas": [
+    "woodcarve",
+    "orbit",
+    "oillamp",
+    "waterword"
+   ]
+  },
+  {
+   "n": 146,
+   "text": "It says that he put up his tent among us.",
+   "device": "worlds",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "whip",
+   "cam": "rise",
+   "sound": "whoosh_soft",
+   "ideas": [
+    "oillamp",
+    "forge",
+    "wellshaft",
+    "anointoil"
+   ]
+  },
+  {
+   "n": 147,
+   "text": "So was he born in the week when everybody lived in tents?",
+   "device": "doublexposure",
+   "family": "edit",
+   "light": "bright",
+   "look": "hollow",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "why_note3",
+   "ideas": [
+    "sunface",
+    "pointers",
+    "reasons",
+    "furnace"
+   ]
+  },
+  {
+   "n": 148,
+   "text": "Imagine it. The whole land is full of little lights.",
+   "device": "fireflies",
+   "family": "light",
+   "light": "dark",
+   "look": "none",
+   "trans": "iris",
+   "cam": "pull",
+   "sound": "sparkle",
+   "ideas": [
+    "tiltshift",
+    "stormfront",
+    "sheetlight",
+    "dustdevil"
+   ]
+  },
+  {
+   "n": 149,
+   "text": "The roads are full. The houses are full. And there's no room.",
+   "device": "stampede+figure",
+   "family": "earth",
+   "light": "bright",
+   "look": "sign",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "crowd_shout, door_creak, thud",
+   "ideas": [
+    "wavecrash",
+    "fishschool",
+    "crosslight",
+    "ophanim"
+   ]
+  },
+  {
+   "n": 150,
+   "text": "It fits so well that it gives you goosebumps.",
+   "device": "kaleido",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "choir_swell",
+   "ideas": [
+    "wellshaft",
+    "timer",
+    "oillamp",
+    "forge"
+   ]
+  },
+  {
+   "n": 151,
+   "text": "But does John ever say it? No.",
+   "device": "strikeout",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "blur",
+   "cam": "pull",
+   "sound": "whip, stamp",
+   "ideas": [
+    "vinegrow",
+    "boltfield",
+    "starwheel",
+    "coalbed"
+   ]
+  },
+  {
+   "n": 152,
+   "text": "And a beautiful idea is still not a proof.",
+   "device": "glassword",
+   "family": "light",
+   "light": "bright",
+   "look": "inside",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "glass",
+   "ideas": [
+    "paintmelt",
+    "smolder",
+    "calmsea",
+    "claybody"
+   ]
+  },
+  {
+   "n": 153,
+   "text": "So let's be fair, and test our best clue as hard as we can.",
+   "device": "forge",
+   "family": "fire",
+   "light": "dark",
+   "look": "none",
+   "trans": "fade",
+   "cam": "push",
+   "sound": "hammer_clang, hammer_clang, hammer_clang",
+   "ideas": [
+    "furnace",
+    "hailstorm",
+    "summit",
+    "lavaflow"
+   ]
+  },
+  {
+   "n": 154,
+   "text": "There are twenty-four teams. But a year has more than fifty weeks.",
+   "device": "rails",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "black",
+   "cam": "pull",
+   "sound": "ding, ding",
+   "ideas": [
+    "lightrain",
+    "serpentcoil",
+    "starwheel",
+    "wallshadow"
+   ]
+  },
+  {
+   "n": 155,
+   "text": "Do you see the problem?",
+   "device": "=",
+   "family": "",
+   "light": "",
+   "look": "hand",
+   "trans": "cut",
+   "cam": "still",
+   "sound": "pop",
+   "ideas": [
+    "oillamp",
+    "wellshaft",
+    "anointoil",
+    "lightrain"
+   ]
+  },
+  {
+   "n": 156,
+   "text": "Every team had to serve twice.",
+   "device": "mirrorworld",
+   "family": "edit",
+   "light": "bright",
+   "look": "rank",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "hit",
+   "ideas": [
+    "pointers",
+    "cloudburst",
+    "stormfront",
+    "sheetlight"
+   ]
+  },
+  {
+   "n": 157,
+   "text": "So which week was it, the first or the second?",
+   "device": "fork",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "whip",
+   "ideas": [
+    "reasons",
+    "upsidedown",
+    "bloodriver",
+    "surfacing"
+   ]
+  },
+  {
+   "n": 158,
+   "text": "Luke doesn't tell us.",
+   "device": "=",
+   "family": "",
+   "light": "",
+   "look": "hand",
+   "trans": "cut",
+   "cam": "still",
+   "sound": "thud",
+   "ideas": [
+    "joyburst",
+    "emberheart",
+    "fishschool",
+    "breadbreak"
+   ]
+  },
+  {
+   "n": 159,
+   "text": "If it was the second one, Jesus is born in spring.",
+   "device": "vinegrow",
+   "family": "earth",
+   "light": "bright",
+   "look": "giant",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "sparkle",
+   "ideas": [
+    "reasons",
+    "moonwater",
+    "pointers",
+    "timer"
+   ]
+  },
+  {
+   "n": 160,
+   "text": "And now another suspect is smiling.",
+   "device": "=",
+   "family": "",
+   "light": "",
+   "look": "none",
+   "trans": "cut",
+   "cam": "still",
+   "sound": "boing",
+   "ideas": [
+    "hailstorm",
+    "burnpaper",
+    "liquidmorph",
+    "timetunnel"
+   ]
+  },
+  {
+   "n": 161,
+   "text": "It gets worse.",
+   "device": "stormfront",
+   "family": "sky",
+   "light": "bright",
+   "look": "none",
+   "trans": "whip",
+   "cam": "pull",
+   "sound": "thunder",
+   "ideas": [
+    "cage",
+    "pointers",
+    "cloudburst",
+    "stormfront"
+   ]
+  },
+  {
+   "n": 162,
+   "text": "Did team one start in spring, or in autumn? The experts don't agree.",
+   "device": "liquidmorph",
+   "family": "edit",
+   "light": "bright",
+   "look": "slam",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "whoosh_soft",
+   "ideas": [
+    "pointers",
+    "stage",
+    "timer",
+    "columns"
+   ]
+  },
+  {
+   "n": 163,
+   "text": "And sixteen hundred years ago, the greatest preacher of his time stood up in Antioch.",
+   "device": "stainedlight",
+   "family": "light",
+   "light": "middle",
+   "look": "third",
+   "trans": "iris",
+   "cam": "push",
+   "sound": "choir_swell",
+   "ideas": [
+    "timer",
+    "starwheel",
+    "dunewind",
+    "treegrow"
+   ]
+  },
+  {
+   "n": 164,
+   "text": "His name was John Chrysostom, and he used the very same priest.",
+   "device": "stainedglass",
+   "family": "edit",
+   "light": "middle",
+   "look": "sign",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "glass",
+   "ideas": [
+    "pointers",
+    "coalbed",
+    "torchline",
+    "netcast"
+   ]
+  },
+  {
+   "n": 165,
+   "text": "He thought that Zacharias met the angel in autumn, on the holiest day of the year.",
+   "device": "emberfall",
+   "family": "fire",
+   "light": "dark",
+   "look": "none",
+   "trans": "through",
+   "cam": "slide",
+   "sound": "flame_whoosh",
+   "ideas": [
+    "starwheel",
+    "dunewind",
+    "treegrow",
+    "featherfall"
+   ]
+  },
+  {
+   "n": 166,
+   "text": "He counted six months. He counted nine more.",
+   "device": "reasons",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "ding, ding",
+   "ideas": [
+    "lightrain",
+    "serpentcoil",
+    "pointers",
+    "cloudburst"
+   ]
+  },
+  {
+   "n": 167,
+   "text": "And he landed on December twenty-fifth.",
+   "device": "firetext",
+   "family": "fire",
+   "light": "middle",
+   "look": "inside",
+   "trans": "blur",
+   "cam": "slide",
+   "sound": "flame_whoosh, hit",
+   "ideas": [
+    "pointers",
+    "cloudburst",
+    "sheetlight",
+    "boltfield"
+   ]
+  },
+  {
+   "n": 168,
+   "text": "One silent priest, and three different birthdays.",
+   "device": "pointers",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "pop, pop, pop",
+   "ideas": [
+    "wavecrash",
+    "pointers",
+    "timer",
+    "cloudburst"
+   ]
+  },
+  {
+   "n": 169,
+   "text": "So is Luke wrong?",
+   "device": "shadowpass",
+   "family": "light",
+   "light": "middle",
+   "look": "hollow",
+   "trans": "fade",
+   "cam": "rise",
+   "sound": "why_shadow",
+   "ideas": [
+    "joyburst",
+    "emberheart",
+    "fishschool",
+    "icewalk"
+   ]
+  },
+  {
+   "n": 170,
+   "text": "No. Luke never wrote, \"Count with me.\" We did that.",
+   "device": "pixelsort",
+   "family": "edit",
+   "light": "middle",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "boing",
+   "ideas": [
+    "sandwriting",
+    "speedramp",
+    "joyburst",
+    "emberheart"
+   ]
+  },
+  {
+   "n": 171,
+   "text": "He gave us the name of a team, so we know that this was a real man, in a real week.",
+   "device": "marblebody",
+   "family": "earth",
+   "light": "middle",
+   "look": "stack",
+   "trans": "slide",
+   "cam": "pull",
+   "sound": "stone_roll, stamp",
+   "ideas": [
+    "starword",
+    "nightvision",
+    "mirrorlake",
+    "mirage"
+   ]
+  },
+  {
+   "n": 172,
+   "text": "So if anybody tells you that they can prove the day, be careful.",
+   "device": "spiderweb",
+   "family": "earth",
+   "light": "dark",
+   "look": "sign",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "why_shadow",
+   "ideas": [
+    "lightrain",
+    "nightvision",
+    "timetunnel",
+    "cloudburst"
+   ]
+  },
+  {
+   "n": 173,
+   "text": "Hit like if you'd rather have an honest \"we don't know\" than a perfect lie.",
+   "device": "figure",
+   "family": "text",
+   "light": "?",
+   "look": "stack",
+   "trans": "whip",
+   "cam": "push",
+   "sound": "pop, ding",
+   "ideas": [
+    "lightrain",
+    "wallshadow",
+    "giants",
+    "glitch"
+   ]
+  },
+  {
+   "n": 174,
+   "text": "Because now we follow the strangest trail of all, and it goes through an emperor, a sun, and a cross.",
+   "device": "timetunnel",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "riser, whoosh_soft",
+   "ideas": [
+    "crosslight",
+    "lightpulse",
+    "flutedglass",
+    "starflight"
+   ]
+  },
+  {
+   "n": 175,
+   "text": "How did December win?",
+   "device": "quietline",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "iris",
+   "cam": "pull",
+   "sound": "why_note4",
+   "ideas": [
+    "sunface",
+    "furnace",
+    "cloudburst",
+    "sheetlight"
+   ]
+  },
+  {
+   "n": 176,
+   "text": "Come with me to Rome, in the year two hundred seventy-four.",
+   "device": "oldfilm",
+   "family": "edit",
+   "light": "middle",
+   "look": "inside",
+   "trans": "black",
+   "cam": "rise",
+   "sound": "click, crowd_shout",
+   "ideas": [
+    "starwheel",
+    "dunewind",
+    "treegrow",
+    "timer"
+   ]
+  },
+  {
+   "n": 177,
+   "text": "The emperor Aurelian opens a huge temple for the sun. They call him the unconquered.",
+   "device": "sunface+supernova",
+   "family": "light",
+   "light": "bright",
+   "look": "giant",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "boom_low, hit",
+   "ideas": [
+    "bigfish",
+    "starword",
+    "firewall",
+    "oceanwaves"
+   ]
+  },
+  {
+   "n": 178,
+   "text": "And many people say that his feast was on December twenty-fifth.",
+   "device": "embroidery",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "tick",
+   "ideas": [
+    "notes",
+    "tidalwave",
+    "poollight",
+    "prism"
+   ]
+  },
+  {
+   "n": 179,
+   "text": "So did the Christians just steal a pagan party?",
+   "device": "mask",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "blur",
+   "cam": "push",
+   "sound": "whip",
+   "ideas": [
+    "furnace",
+    "cloudburst",
+    "sheetlight",
+    "boltfield"
+   ]
+  },
+  {
+   "n": 180,
+   "text": "You've heard that a hundred times. But is it proven?",
+   "device": "sandwriting",
+   "family": "earth",
+   "light": "bright",
+   "look": "inside",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "wind_gust",
+   "ideas": [
+    "filmstrip",
+    "polaroid",
+    "watercolour",
+    "popupbook"
+   ]
+  },
+  {
+   "n": 181,
+   "text": "Here's what most people never hear.",
+   "device": "matchstrike",
+   "family": "fire",
+   "light": "middle",
+   "look": "whisper",
+   "trans": "fade",
+   "cam": "pull",
+   "sound": "flame_whoosh",
+   "ideas": [
+    "tidalwave",
+    "dustdevil",
+    "rainshafts",
+    "featherfall"
+   ]
+  },
+  {
+   "n": 182,
+   "text": "The first calendar that shows a feast of the unconquered on that day is from the year three fifty-four.",
+   "device": "figure",
+   "family": "text",
+   "light": "?",
+   "look": "rank",
+   "trans": "cut",
+   "cam": "travel",
+   "sound": "page_turn, ding",
+   "ideas": [
+    "starwheel",
+    "dunewind",
+    "treegrow",
+    "grapes"
+   ]
+  },
+  {
+   "n": 183,
+   "text": "And the very same book also shows the birthday of Christ.",
+   "device": "=",
+   "family": "",
+   "light": "",
+   "look": "none",
+   "trans": "cut",
+   "cam": "still",
+   "sound": "pop, sparkle",
+   "ideas": [
+    "ravens",
+    "popupbook",
+    "mirrorlake",
+    "glitch"
+   ]
+  },
+  {
+   "n": 184,
+   "text": "So who copied whom? Nobody can say.",
+   "device": "loop",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "slide",
+   "cam": "rise",
+   "sound": "whoosh_soft, whoosh_soft",
+   "ideas": [
+    "fogbank",
+    "fireball",
+    "firelake",
+    "glowsea"
+   ]
+  },
+  {
+   "n": 185,
+   "text": "And the first note that says, \"They took it from the sun,\" was written about eight hundred years later.",
+   "device": "scrollopen",
+   "family": "edit",
+   "light": "bright",
+   "look": "pixel",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "page_turn, hit",
+   "ideas": [
+    "starword",
+    "note",
+    "starwheel",
+    "dunewind"
+   ]
+  },
+  {
+   "n": 186,
+   "text": "That's like you writing about a party from the time of the knights.",
+   "device": "woodcut",
+   "family": "edit",
+   "light": "bright",
+   "look": "hand",
+   "trans": "whip",
+   "cam": "pull",
+   "sound": "sword_ring",
+   "ideas": [
+    "popupbook",
+    "filmburn",
+    "sandpour",
+    "timer"
+   ]
+  },
+  {
+   "n": 187,
+   "text": "So let's look at the other suspect behind December.",
+   "device": "wallshadow",
+   "family": "light",
+   "light": "dark",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "why_shadow",
+   "ideas": [
+    "smolder",
+    "wellshaft",
+    "projector",
+    "wallshadow"
+   ]
+  },
+  {
+   "n": 188,
+   "text": "Long before that temple, Christians were already looking at another day.",
+   "device": "hillmist",
+   "family": "sky",
+   "light": "bright",
+   "look": "none",
+   "trans": "iris",
+   "cam": "push",
+   "sound": "wind_gust",
+   "ideas": [
+    "hailstorm",
+    "burnedge",
+    "riverbend",
+    "mountainpass"
+   ]
+  },
+  {
+   "n": 189,
+   "text": "The twenty-fifth of March.",
+   "device": "waterword",
+   "family": "water",
+   "light": "middle",
+   "look": "inside",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "sparkle",
+   "ideas": [
+    "cloudburst",
+    "sheetlight",
+    "boltfield",
+    "hailstorm"
+   ]
+  },
+  {
+   "n": 190,
+   "text": "Around the year two hundred, a writer named Tertullian gives that date for the cross.",
+   "device": "eclipse",
+   "family": "light",
+   "light": "dark",
+   "look": "third",
+   "trans": "through",
+   "cam": "pull",
+   "sound": "thunder",
+   "ideas": [
+    "starwheel",
+    "timer",
+    "crosslight",
+    "dunewind"
+   ]
+  },
+  {
+   "n": 191,
+   "text": "And some believed that a perfect life makes a perfect circle.",
+   "device": "ophanim",
+   "family": "light",
+   "light": "middle",
+   "look": "hollow",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "sparkle",
+   "ideas": [
+    "cloudshape",
+    "fireeyes",
+    "smokecolumn",
+    "firebody"
+   ]
+  },
+  {
+   "n": 192,
+   "text": "That Jesus came into Mary on the same day of the year on which he died.",
+   "device": "splitscreen",
+   "family": "edit",
+   "light": "middle",
+   "look": "banner",
+   "trans": "blur",
+   "cam": "push",
+   "sound": "choir_swell, boom_low",
+   "ideas": [
+    "starwheel",
+    "dunewind",
+    "moonwater",
+    "treegrow"
+   ]
+  },
+  {
+   "n": 193,
+   "text": "Now count nine months from the twenty-fifth of March.",
+   "device": "starwheel",
+   "family": "sky",
+   "light": "dark",
+   "look": "giant",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "riser",
+   "ideas": [
+    "silhouette",
+    "speedramp",
+    "cloudburst",
+    "sheetlight"
+   ]
+  },
+  {
+   "n": 194,
+   "text": "April. May. June. July. August. September. October. November.",
+   "device": "rip",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "paper_snap, paper_snap, paper_snap, paper_snap, paper_snap, paper_snap, paper_snap",
+   "ideas": [
+    "pills",
+    "shelf",
+    "cloudburst",
+    "sheetlight"
+   ]
+  },
+  {
+   "n": 195,
+   "text": "December twenty-fifth.",
+   "device": "goldshine",
+   "family": "light",
+   "light": "dark",
+   "look": "inside",
+   "trans": "flash",
+   "cam": "slide",
+   "sound": "hit, why_chord",
+   "ideas": [
+    "cloudburst",
+    "sheetlight",
+    "boltfield",
+    "hailstorm"
+   ]
+  },
+  {
+   "n": 196,
+   "text": "So December may not come from a sun god.",
+   "device": "burnpaper",
+   "family": "fire",
+   "light": "bright",
+   "look": "none",
+   "trans": "fade",
+   "cam": "push",
+   "sound": "flame_whoosh",
+   "ideas": [
+    "filmstrip",
+    "polaroid",
+    "watercolour",
+    "popupbook"
+   ]
+  },
+  {
+   "n": 197,
+   "text": "It may come from the cross.",
+   "device": "=",
+   "family": "",
+   "light": "",
+   "look": "giant",
+   "trans": "cut",
+   "cam": "still",
+   "sound": "choir_swell",
+   "ideas": [
+    "crosslight",
+    "woodcarve",
+    "earthquake",
+    "groundsplit"
+   ]
+  },
+  {
+   "n": 198,
+   "text": "And here's a detail that gives this idea some weight.",
+   "device": "prism",
+   "family": "light",
+   "light": "dark",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "sparkle",
+   "ideas": [
+    "dustdevil",
+    "cloudshape",
+    "rainshafts",
+    "featherfall"
+   ]
+  },
+  {
+   "n": 199,
+   "text": "In the east, some Christians put the cross on the sixth of April.",
+   "device": "contourmap",
+   "family": "edit",
+   "light": "bright",
+   "look": "stack",
+   "trans": "slide",
+   "cam": "pull",
+   "sound": "whoosh_soft, ding",
+   "ideas": [
+    "cloudshape",
+    "fireeyes",
+    "smokecolumn",
+    "firebody"
+   ]
+  },
+  {
+   "n": 200,
+   "text": "Add nine months, and you get the sixth of January.",
+   "device": "flap",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "tick, tick, ding",
+   "ideas": [
+    "oillamp",
+    "wellshaft",
+    "anointoil",
+    "lightrain"
+   ]
+  },
+  {
+   "n": 201,
+   "text": "And on the sixth of January, the Armenian church still celebrates his birth today.",
+   "device": "candlerow",
+   "family": "fire",
+   "light": "middle",
+   "look": "third",
+   "trans": "whip",
+   "cam": "push",
+   "sound": "choir_swell",
+   "ideas": [
+    "neonword",
+    "lighthouse",
+    "smolder",
+    "calmsea"
+   ]
+  },
+  {
+   "n": 202,
+   "text": "Same idea. Another start. Another Christmas.",
+   "device": "columns",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "pop, pop, pop, pop",
+   "ideas": [
+    "hailstorm",
+    "swap",
+    "matchstrike",
+    "cubeturn"
+   ]
+  },
+  {
+   "n": 203,
+   "text": "But is it proven? No. It's a theory. A good one, but a theory.",
+   "device": "fogmirror",
+   "family": "water",
+   "light": "bright",
+   "look": "inside",
+   "trans": "iris",
+   "cam": "slide",
+   "sound": "stamp",
+   "ideas": [
+    "thorncreep",
+    "grapes",
+    "bloodriver",
+    "filmstrip"
+   ]
+  },
+  {
+   "n": 204,
+   "text": "What we know for sure is much smaller.",
+   "device": "tiltshift",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "whoosh_soft",
+   "ideas": [
+    "neonword",
+    "giants",
+    "multiply",
+    "oillamp"
+   ]
+  },
+  {
+   "n": 205,
+   "text": "It's that Roman book, from the year three fifty-four.",
+   "device": "oillamp",
+   "family": "fire",
+   "light": "dark",
+   "look": "none",
+   "trans": "through",
+   "cam": "slide",
+   "sound": "flame_whoosh",
+   "ideas": [
+    "dunewind",
+    "treegrow",
+    "popupbook",
+    "timer"
+   ]
+  },
+  {
+   "n": 206,
+   "text": "One short line, on the twenty-fifth of December: Christ, born in Bethlehem of Judea.",
+   "device": "stonecarve",
+   "family": "earth",
+   "light": "middle",
+   "look": "hand",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "stone_roll, sparkle",
+   "ideas": [
+    "timer",
+    "bethstar",
+    "note",
+    "cloudburst"
+   ]
+  },
+  {
+   "n": 207,
+   "text": "It's the oldest clear record of Christmas that we have.",
+   "device": "glory",
+   "family": "light",
+   "light": "bright",
+   "look": "sign",
+   "trans": "blur",
+   "cam": "rise",
+   "sound": "choir_swell",
+   "ideas": [
+    "smokereveal",
+    "wellshaft",
+    "anointoil",
+    "lightrain"
+   ]
+  },
+  {
+   "n": 208,
+   "text": "More than three hundred years after that night.",
+   "device": "rootspread",
+   "family": "earth",
+   "light": "middle",
+   "look": "stack",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "stone_roll",
+   "ideas": [
+    "lightrain",
+    "serpentcoil",
+    "torchline",
+    "inferno"
+   ]
+  },
+  {
+   "n": 209,
+   "text": "So the day isn't safe. But at least we know the year, don't we?",
+   "device": "icecrack",
+   "family": "water",
+   "light": "bright",
+   "look": "hand",
+   "trans": "fade",
+   "cam": "pull",
+   "sound": "glass",
+   "ideas": [
+    "dunewind",
+    "treegrow",
+    "nightvision",
+    "icecrack"
+   ]
+  },
+  {
+   "n": 210,
+   "text": "Jesus was born in the year one. That's how the calendar works.",
+   "device": "freezeframe",
+   "family": "edit",
+   "light": "bright",
+   "look": "inside",
+   "trans": "black",
+   "cam": "slide",
+   "sound": "click",
+   "ideas": [
+    "dunewind",
+    "treegrow",
+    "moonwater",
+    "claybody"
+   ]
+  },
+  {
+   "n": 211,
+   "text": "Then we have a serious problem.",
+   "device": "earthquake",
+   "family": "earth",
+   "light": "bright",
+   "look": "slam",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "boom_low",
+   "ideas": [
+    "lightrain",
+    "nightvision",
+    "cloudburst",
+    "redsky"
+   ]
+  },
+  {
+   "n": 212,
+   "text": "Because in Matthew's story, there's a king who wants to kill the baby.",
+   "device": "silhouette",
+   "family": "light",
+   "light": "bright",
+   "look": "inside",
+   "trans": "slide",
+   "cam": "slide",
+   "sound": "why_shadow",
+   "ideas": [
+    "towercloud",
+    "firewheel",
+    "cityfire",
+    "brandmark"
+   ]
+  },
+  {
+   "n": 213,
+   "text": "Herod. Old, sick, and afraid of a child.",
+   "device": "wordcloud",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "thud, thud, thud",
+   "ideas": [
+    "burnedge",
+    "smolder",
+    "emberheart",
+    "icemelt"
+   ]
+  },
+  {
+   "n": 214,
+   "text": "And most historians say that Herod died in the year four, before Christ.",
+   "device": "gravesealed",
+   "family": "earth",
+   "light": "dark",
+   "look": "stack",
+   "trans": "whip",
+   "cam": "rise",
+   "sound": "stone_roll",
+   "ideas": [
+    "dunewind",
+    "treegrow",
+    "cloudburst",
+    "redsky"
+   ]
+  },
+  {
+   "n": 215,
+   "text": "So how can a dead king hunt a baby?",
+   "device": "smokebody",
+   "family": "fire",
+   "light": "dark",
+   "look": "hollow",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "why_break",
+   "ideas": [
+    "towercloud",
+    "smolder",
+    "firewheel",
+    "cityfire"
+   ]
+  },
+  {
+   "n": 216,
+   "text": "He can't. Something is wrong, and it isn't the Bible.",
+   "device": "glitch",
+   "family": "edit",
+   "light": "middle",
+   "look": "none",
+   "trans": "iris",
+   "cam": "pull",
+   "sound": "why_break",
+   "ideas": [
+    "fireeyes",
+    "smokecolumn",
+    "bigfish",
+    "waterpour"
+   ]
+  },
+  {
+   "n": 217,
+   "text": "It's the calendar.",
+   "device": "wallcrumble",
+   "family": "earth",
+   "light": "bright",
+   "look": "inside",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "rock_strike",
+   "ideas": [
+    "cloudburst",
+    "sheetlight",
+    "boltfield",
+    "hailstorm"
+   ]
+  },
+  {
+   "n": 218,
+   "text": "About five hundred years after Jesus, a monk named Dionysius sat down to count the years.",
+   "device": "candleglow",
+   "family": "fire",
+   "light": "dark",
+   "look": "third",
+   "trans": "through",
+   "cam": "push",
+   "sound": "flame_whoosh",
+   "ideas": [
+    "timer",
+    "dunewind",
+    "treegrow",
+    "moonwater"
+   ]
+  },
+  {
+   "n": 219,
+   "text": "He wanted to count from the birth of Christ, and not from a cruel emperor.",
+   "device": "brushpaint",
+   "family": "edit",
+   "light": "bright",
+   "look": "hand",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "whoosh_soft",
+   "ideas": [
+    "speedramp",
+    "filmstrip",
+    "polaroid",
+    "watercolour"
+   ]
+  },
+  {
+   "n": 220,
+   "text": "It was a beautiful idea. But he missed by a few years.",
+   "device": "cometpass",
+   "family": "sky",
+   "light": "dark",
+   "look": "pixel",
+   "trans": "blur",
+   "cam": "pull",
+   "sound": "whip",
+   "ideas": [
+    "dunewind",
+    "treegrow",
+    "paintmelt",
+    "nightvision"
+   ]
+  },
+  {
+   "n": 221,
+   "text": "So Jesus was probably born between six and four years before Christ.",
+   "device": "rails",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "ding, ding",
+   "ideas": [
+    "dunewind",
+    "treegrow",
+    "moonwater",
+    "waterline"
+   ]
+  },
+  {
+   "n": 222,
+   "text": "Read that again in your head. It sounds crazy, and it's true.",
+   "device": "upsidedown",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "fade",
+   "cam": "push",
+   "sound": "boing",
+   "ideas": [
+    "anointoil",
+    "popupbook",
+    "zoomthrough",
+    "pulse"
+   ]
+  },
+  {
+   "n": 223,
+   "text": "Even the year on your phone is a little bit wrong.",
+   "device": "phone",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "pop, pop",
+   "ideas": [
+    "skyfire",
+    "dunewind",
+    "treegrow",
+    "towercloud"
+   ]
+  },
+  {
+   "n": 224,
+   "text": "So we've lost the day. And we've lost the year.",
+   "device": "sinking",
+   "family": "water",
+   "light": "dark",
+   "look": "stack",
+   "trans": "slide",
+   "cam": "slide",
+   "sound": "boom_low",
+   "ideas": [
+    "lighthouse",
+    "dunewind",
+    "treegrow",
+    "blizzard"
+   ]
+  },
+  {
+   "n": 225,
+   "text": "Is that an accident?",
+   "device": "=",
+   "family": "",
+   "light": "",
+   "look": "whisper",
+   "trans": "cut",
+   "cam": "still",
+   "sound": "why_note4",
+   "ideas": [
+    "furnace",
+    "cloudburst",
+    "sheetlight",
+    "boltfield"
+   ]
+  },
+  {
+   "n": 226,
+   "text": "Think about how careful Luke is.",
+   "device": "sketchin",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "black",
+   "cam": "push",
+   "sound": "typing",
+   "ideas": [
+    "joyburst",
+    "emberheart",
+    "fishschool",
+    "breadbreak"
+   ]
+  },
+  {
+   "n": 227,
+   "text": "He names the emperor. He names the governor. He names the town, and the team of a priest.",
+   "device": "cards",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "paper_snap, paper_snap, paper_snap, paper_snap",
+   "ideas": [
+    "cloudburst",
+    "sheetlight",
+    "boltfield",
+    "hailstorm"
+   ]
+  },
+  {
+   "n": 228,
+   "text": "And then he comes to the most important birth in the world, and he leaves the square empty.",
+   "device": "windowbeam",
+   "family": "light",
+   "light": "dark",
+   "look": "hollow",
+   "trans": "whip",
+   "cam": "pull",
+   "sound": "choir_swell, thud",
+   "ideas": [
+    "cloudburst",
+    "planetrise",
+    "dustdevil",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 229,
+   "text": "Now look at the other end of that life.",
+   "device": "zoomthrough",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "whoosh_soft",
+   "ideas": [
+    "projector",
+    "smolder",
+    "waterline",
+    "wellshaft"
+   ]
+  },
+  {
+   "n": 230,
+   "text": "Do we know when Jesus died? Yes. It was at Passover.",
+   "device": "bloodmoon",
+   "family": "light",
+   "light": "dark",
+   "look": "third",
+   "trans": "iris",
+   "cam": "push",
+   "sound": "why_note1",
+   "ideas": [
+    "moonwater",
+    "filmburn",
+    "cloudburst",
+    "sheetlight"
+   ]
+  },
+  {
+   "n": 231,
+   "text": "And the night before, he took bread, and broke it, and said, \"Do this in memory of me.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "page_turn",
+   "ideas": [
+    "verse",
+    "breadbreak",
+    "glowsea",
+    "moonwater"
+   ]
+  },
+  {
+   "n": 232,
+   "text": "He gave us a table to remember. He never gave us a birthday.",
+   "device": "breadbreak",
+   "family": "earth",
+   "light": "middle",
+   "look": "banner",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "thud",
+   "ideas": [
+    "wellshaft",
+    "anointoil",
+    "lightrain",
+    "potterwheel"
+   ]
+  },
+  {
+   "n": 233,
+   "text": "Why? The Bible doesn't tell us.",
+   "device": "fogbank",
+   "family": "sky",
+   "light": "bright",
+   "look": "none",
+   "trans": "through",
+   "cam": "slide",
+   "sound": "wind_gust",
+   "ideas": [
+    "wellshaft",
+    "anointoil",
+    "lightrain",
+    "potterwheel"
+   ]
+  },
+  {
+   "n": 234,
+   "text": "Some people took that empty square very seriously.",
+   "device": "woodcarve",
+   "family": "earth",
+   "light": "middle",
+   "look": "inside",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "hammer_clang",
+   "ideas": [
+    "tidalwave",
+    "dustdevil",
+    "cloudshape",
+    "fireeyes"
+   ]
+  },
+  {
+   "n": 235,
+   "text": "In the year sixteen fifty-nine, in Massachusetts, Christians made Christmas a crime.",
+   "device": "blizzard",
+   "family": "sky",
+   "light": "bright",
+   "look": "third",
+   "trans": "blur",
+   "cam": "slide",
+   "sound": "wind_gust, thud",
+   "ideas": [
+    "dunewind",
+    "treegrow",
+    "firebody",
+    "cloudburst"
+   ]
+  },
+  {
+   "n": 236,
+   "text": "If they caught you with a feast on that day, you paid five shillings.",
+   "device": "gavel",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "hammer_clang, coin",
+   "ideas": [
+    "grapes",
+    "notes",
+    "lightrain",
+    "nightvision"
+   ]
+  },
+  {
+   "n": 237,
+   "text": "Because God, they said, never gave us that date. And that part is true.",
+   "device": "crosslight",
+   "family": "light",
+   "light": "middle",
+   "look": "none",
+   "trans": "fade",
+   "cam": "rise",
+   "sound": "choir_swell",
+   "ideas": [
+    "popupbook",
+    "shelf",
+    "rainshafts",
+    "lightrain"
+   ]
+  },
+  {
+   "n": 238,
+   "text": "But is an empty square a wall, or is it an open door?",
+   "device": "doorlight",
+   "family": "light",
+   "light": "dark",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "door_creak, choir_swell",
+   "ideas": [
+    "cloudburst",
+    "dustdevil",
+    "firering",
+    "firewings"
+   ]
+  },
+  {
+   "n": 239,
+   "text": "Before you answer, remember: I promised you an angel, and I promised you a date.",
+   "device": "progress",
+   "family": "old",
+   "light": "?",
+   "look": "hand",
+   "trans": "slide",
+   "cam": "pull",
+   "sound": "ding, ding",
+   "ideas": [
+    "featherfall",
+    "nightvision",
+    "whirlwind",
+    "cloudburst"
+   ]
+  },
+  {
+   "n": 240,
+   "text": "So go back with me one last time.",
+   "device": "timetunnel",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "riser",
+   "ideas": [
+    "timer",
+    "firesword",
+    "tidalwave",
+    "floodgates"
+   ]
+  },
+  {
+   "n": 241,
+   "text": "It's dark. It's cold, or maybe it's warm. We don't know.",
+   "device": "moonclouds",
+   "family": "sky",
+   "light": "dark",
+   "look": "none",
+   "trans": "fade",
+   "cam": "push",
+   "sound": "crickets_night",
+   "ideas": [
+    "icemelt",
+    "blackhole",
+    "frostover",
+    "filmburn"
+   ]
+  },
+  {
+   "n": 242,
+   "text": "A few tired men are sitting around a fire.",
+   "device": "campfire",
+   "family": "fire",
+   "light": "dark",
+   "look": "none",
+   "trans": "whip",
+   "cam": "slide",
+   "sound": "flame_whoosh",
+   "ideas": [
+    "firering",
+    "moltenpour",
+    "coalbed",
+    "fireeyes"
+   ]
+  },
+  {
+   "n": 243,
+   "text": "Nobody important. Nobody famous. Nobody that anyone would invite.",
+   "device": "outline",
+   "family": "light",
+   "light": "dark",
+   "look": "slam",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "thud, thud",
+   "ideas": [
+    "fireball",
+    "firelake",
+    "glowsea",
+    "rockspring"
+   ]
+  },
+  {
+   "n": 244,
+   "text": "And suddenly, the night is gone.",
+   "device": "skyrift",
+   "family": "sky",
+   "light": "middle",
+   "look": "none",
+   "trans": "black",
+   "cam": "rise",
+   "sound": "riser, choir_swell, why_chord",
+   "ideas": [
+    "cloudburst",
+    "inferno",
+    "neonword",
+    "nightvision"
+   ]
+  },
+  {
+   "n": 245,
+   "text": "\"Don't be afraid, for behold, I bring you good news of great joy which will be to all the people.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "choir_swell",
+   "ideas": [
+    "verse",
+    "tidalwave",
+    "dove",
+    "cloudburst"
+   ]
+  },
+  {
+   "n": 246,
+   "text": "Now listen. Here comes the date.",
+   "device": "galaxy",
+   "family": "light",
+   "light": "dark",
+   "look": "whisper",
+   "trans": "iris",
+   "cam": "slide",
+   "sound": "why_note4",
+   "ideas": [
+    "cloudburst",
+    "dustdevil",
+    "rainshafts",
+    "featherfall"
+   ]
+  },
+  {
+   "n": 247,
+   "text": "\"For there is born to you today, in David's city, a Savior, who is Christ the Lord.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "flash",
+   "cam": "push",
+   "sound": "choir_swell",
+   "ideas": [
+    "verse",
+    "neonword",
+    "skyfire",
+    "anointoil"
+   ]
+  },
+  {
+   "n": 248,
+   "text": "Did you hear it?",
+   "device": "=",
+   "family": "",
+   "light": "",
+   "look": "none",
+   "trans": "cut",
+   "cam": "still",
+   "sound": "heartbeat",
+   "ideas": [
+    "emberheart",
+    "icemelt",
+    "pulse",
+    "lavaflow"
+   ]
+  },
+  {
+   "n": 249,
+   "text": "Not December. Not spring. Not September.",
+   "device": "dissolvedust",
+   "family": "earth",
+   "light": "middle",
+   "look": "slam",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "wind_gust, stamp, stamp, stamp",
+   "ideas": [
+    "filmstrip",
+    "polaroid",
+    "watercolour",
+    "popupbook"
+   ]
+  },
+  {
+   "n": 250,
+   "text": "Today.",
+   "device": "firstlight",
+   "family": "light",
+   "light": "bright",
+   "look": "inside",
+   "trans": "black",
+   "cam": "pull",
+   "sound": "why_chord, choir_swell",
+   "ideas": [
+    "neonword",
+    "cloudburst",
+    "redsky",
+    "manna"
+   ]
+  },
+  {
+   "n": 251,
+   "text": "That's the only date that heaven ever gave.",
+   "device": "=",
+   "family": "",
+   "light": "",
+   "look": "none",
+   "trans": "cut",
+   "cam": "still",
+   "sound": "sparkle",
+   "ideas": [
+    "boltfield",
+    "thunder",
+    "manna",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 252,
+   "text": "And look at the two words before it.",
+   "device": "page",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "through",
+   "cam": "travel",
+   "sound": "page_turn, sparkle",
+   "ideas": [
+    "projector",
+    "nightvision",
+    "lensflare",
+    "smolder"
+   ]
+  },
+  {
+   "n": 253,
+   "text": "Not \"born to the king.\" Not \"born to the priests.\"",
+   "device": "figure",
+   "family": "text",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "stamp, stamp",
+   "ideas": [
+    "towercloud",
+    "firewheel",
+    "brandmark",
+    "bouldercrush"
+   ]
+  },
+  {
+   "n": 254,
+   "text": "Born to you.",
+   "device": "lightrain",
+   "family": "light",
+   "light": "middle",
+   "look": "giant",
+   "trans": "blur",
+   "cam": "push",
+   "sound": "choir_swell",
+   "ideas": [
+    "wellshaft",
+    "anointoil",
+    "lightrain",
+    "potterwheel"
+   ]
+  },
+  {
+   "n": 255,
+   "text": "To men who smelled like sheep, and worked the night shift.",
+   "device": "rainfall",
+   "family": "sky",
+   "light": "middle",
+   "look": "hand",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "thunder",
+   "ideas": [
+    "torchline",
+    "inferno",
+    "glowsea",
+    "neonword"
+   ]
+  },
+  {
+   "n": 256,
+   "text": "They didn't ask, \"Which day is it?\" They ran.",
+   "device": "speedramp",
+   "family": "edit",
+   "light": "middle",
+   "look": "slam",
+   "trans": "fade",
+   "cam": "pull",
+   "sound": "whip",
+   "ideas": [
+    "starword",
+    "cloudburst",
+    "redsky",
+    "manna"
+   ]
+  },
+  {
+   "n": 257,
+   "text": "Over the stones, past the sleeping houses, from door to door.",
+   "device": "figure",
+   "family": "text",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "travel",
+   "sound": "whoosh_soft, thud",
+   "ideas": [
+    "grassgrow",
+    "cloudburst",
+    "sheetlight",
+    "boltfield"
+   ]
+  },
+  {
+   "n": 258,
+   "text": "And in a dark corner, they found a tired girl, a quiet man, and a baby who was sleeping where the animals ate.",
+   "device": "oillamp+godrays",
+   "family": "fire",
+   "light": "dark",
+   "look": "none",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "flame_whoosh, choir_swell",
+   "ideas": [
+    "glowsea",
+    "poollight",
+    "rockspring",
+    "blackhole"
+   ]
+  },
+  {
+   "n": 259,
+   "text": "So keep December, if it helps you to remember him.",
+   "device": "bokehfade",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "sparkle",
+   "ideas": [
+    "polaroid",
+    "wellshaft",
+    "anointoil",
+    "potterwheel"
+   ]
+  },
+  {
+   "n": 260,
+   "text": "And if you don't keep it, you haven't lost him.",
+   "device": "featherfall",
+   "family": "sky",
+   "light": "middle",
+   "look": "whisper",
+   "trans": "whip",
+   "cam": "slide",
+   "sound": "whoosh_soft",
+   "ideas": [
+    "polaroid",
+    "lighthouse",
+    "wellshaft",
+    "anointoil"
+   ]
+  },
+  {
+   "n": 261,
+   "text": "A wrong date can't cancel a real birth.",
+   "device": "wordburn",
+   "family": "fire",
+   "light": "dark",
+   "look": "inside",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "flame_whoosh, choir_swell",
+   "ideas": [
+    "icewalk",
+    "mirrorlake",
+    "mirage",
+    "sheetlight"
+   ]
+  },
+  {
+   "n": 262,
+   "text": "We forgot the day. But that day never forgot us.",
+   "device": "footprints",
+   "family": "earth",
+   "light": "bright",
+   "look": "stack",
+   "trans": "iris",
+   "cam": "slide",
+   "sound": "whoosh_soft",
+   "ideas": [
+    "nightvision",
+    "filmstrip",
+    "polaroid",
+    "watercolour"
+   ]
+  },
+  {
+   "n": 263,
+   "text": "So, detective, who was your suspect? Did you change your mind?",
+   "device": "stage",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "click, click, click, click",
+   "ideas": [
+    "polaroid",
+    "filmburn",
+    "boltstrike",
+    "wellshaft"
+   ]
+  },
+  {
+   "n": 264,
+   "text": "And if you believe that he came for you, whatever the day was, write one word under this video.",
+   "device": "leaflight",
+   "family": "light",
+   "light": "middle",
+   "look": "type",
+   "trans": "through",
+   "cam": "rise",
+   "sound": "choir_swell, typing",
+   "ideas": [
+    "dollyzoom",
+    "waterline",
+    "orbit",
+    "glowsea"
+   ]
+  },
+  {
+   "n": 265,
+   "text": "Amen.",
+   "device": "starword",
+   "family": "light",
+   "light": "dark",
+   "look": "inside",
+   "trans": "black",
+   "cam": "push",
+   "sound": "choir_swell, why_chord",
+   "ideas": [
+    "cloudburst",
+    "sheetlight",
+    "boltfield",
+    "hailstorm"
+   ]
+  },
+  {
+   "n": 266,
+   "text": "If we still have a deal, subscribe, because one question is still open.",
+   "device": "gift",
+   "family": "our",
+   "light": "?",
+   "look": "sign",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "pop, ding, paper_snap",
+   "ideas": [
+    "smolder",
+    "firewings",
+    "floodgates",
+    "calmsea"
+   ]
+  },
+  {
+   "n": 267,
+   "text": "If the Bible never gives us this date, then why do Christians celebrate Christmas at all?",
+   "device": "projector",
+   "family": "light",
+   "light": "dark",
+   "look": "hollow",
+   "trans": "blur",
+   "cam": "slide",
+   "sound": "click, riser",
+   "ideas": [
+    "timer",
+    "nightvision",
+    "cloudburst",
+    "redsky"
+   ]
+  },
+  {
+   "n": 268,
+   "text": "The answer is waiting for you, right here.",
+   "device": "gift",
+   "family": "our",
+   "light": "?",
+   "look": "hand",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "paper_snap, sparkle, why_chord",
+   "ideas": [
+    "dustdevil",
+    "rainshafts",
+    "netcast",
+    "rackfocus"
+   ]
+  }
+ ]
+}

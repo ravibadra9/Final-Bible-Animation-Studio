@@ -90,3 +90,9 @@
 - Tall films: `1920` or `1080` written as a number in the engine is a bug there. Use `VP.w`, `VP.h` (found: swipe left a black gap, first cinema frame was half black).
 - A GTX 1660 SUPER can run out of room with 10 browser windows ("CINE ...:" with an empty error). `render_gpu.py` now halves the windows and goes on.
 - Git Bash changes `FORMAT=9:16`: use `FORMAT=tall`.
+
+## 2026-12-24: the 15-minute December 25 film
+- A `#` comment in the middle of a packed line switches off the rest of the line (it happened in `align.py`, also in the template). Comments go at the END of a line.
+- `variety.py` said "same place in 186 shots": cinema devices carry their place inside. The check now reads the place of the device.
+- Look at the shots with `sheets.py` (3 moments per shot, 24 shots on a page; `sheets.py 3,17,40` draws only these). The first look found about 35 faults, the second 14: text on a face or a hand, cut words, dark words on a dark picture. No number check finds these.
+- A line on screen must not come before the voice says it: start texts with ":word".

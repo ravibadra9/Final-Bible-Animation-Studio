@@ -47,7 +47,7 @@ for k,a in enumerate(acts):
         h=HOLD.get(n,.9 if a["lines"][i]["pause"] else .7 if i+1==len(L) else max(0,GAP-natural))
         if h: add(np.zeros(int(h*SR),np.float32))
         n+=1
-add(np.zeros(int((.75 if re.search(r"(?im)^\W*format:\s*9:16",(H/"script.md").read_text(encoding="utf8")) else 3.2)*SR),np.float32))  # a Short runs into its beginning again; y=np.concatenate(out); y/=max(1e-6,np.abs(y).max())/.89
+add(np.zeros(int((.75 if re.search(r"(?im)^\W*format:\s*9:16",(H/"script.md").read_text(encoding="utf8")) else 3.2)*SR),np.float32)); y=np.concatenate(out); y/=max(1e-6,np.abs(y).max())/.89
 w=wave.open(str(H/"build/voice.wav"),"wb"); w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((y*32767).astype(np.int16).tobytes()); w.close()
 (H/"build/words.json").write_text(json.dumps(dict(total=round(T,3),lines=lines),ensure_ascii=False),encoding="utf8"); print("total",round(T/60,2),"min, matched",bad)
 g=[round(lines[i+1]["s"]-lines[i]["e"],2) for i in range(len(lines)-1)]; print("gaps median",np.median(g),"max",max(g),"min",min(g)); print([ (l["n"],round(l["s"],1)) for l in lines if l["n"] in (22,36,56,80,107,121,148,178,192)])

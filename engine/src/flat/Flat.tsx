@@ -253,3 +253,5 @@ export const Flat: React.FC<{ video: Video }> = ({ video }) => {
 };
 /** check sheet: two moments of every shot, one per frame */
 export const Sheet: React.FC<{ video: Video }> = ({ video }) => { const f = useCurrentFrame(), c = useVideoConfig(); VP.w = c.width; VP.h = c.height; const s = video.scenes[Math.min(video.scenes.length - 1, f >> 1)]; return <One s={s} t={s.d * (f % 2 ? 0.9 : 0.42)} />; };
+/** three moments of every shot, for looking at the whole film */
+export const Sheet3: React.FC<{ video: Video }> = ({ video }) => { const f = useCurrentFrame(), c = useVideoConfig(); VP.w = c.width; VP.h = c.height; const s = video.scenes[Math.min(video.scenes.length - 1, Math.floor(f / 3))]; return <One s={s} t={s.d * [0.22, 0.55, 0.93][f % 3]} />; };
