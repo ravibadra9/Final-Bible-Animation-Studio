@@ -1,0 +1,260 @@
+{
+ "made": 1798125855,
+ "lines": [
+  {
+   "n": 0,
+   "text": "The innkeeper who turned Mary away? He's not in the Bible.",
+   "device": "dissolvedust",
+   "family": "earth",
+   "light": "middle",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "knock, wind takes him",
+   "ideas": [
+    "sandpour",
+    "woodcut",
+    "wipefog",
+    "paintmelt"
+   ]
+  },
+  {
+   "n": 1,
+   "text": "Not one word.",
+   "device": "searchbeam",
+   "family": "light",
+   "light": "dark",
+   "look": "slam",
+   "trans": "cut",
+   "cam": "shake",
+   "sound": "three hits",
+   "ideas": [
+    "wordcloud",
+    "orbit",
+    "strikeout",
+    "oillamp"
+   ]
+  },
+  {
+   "n": 2,
+   "text": "So who closed the door?",
+   "device": "doorlight",
+   "family": "light",
+   "light": "dark",
+   "look": "hollow",
+   "trans": "black",
+   "cam": "pull",
+   "sound": "low boom",
+   "ideas": [
+    "firesword",
+    "doorlight",
+    "gravesealed",
+    "arches"
+   ]
+  },
+  {
+   "n": 3,
+   "text": "Luke only says, \"there was no room for them in the inn.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "slide",
+   "cam": "slide",
+   "sound": "page turn",
+   "ideas": [
+    "verse",
+    "bubblepic",
+    "joyburst",
+    "emberheart"
+   ]
+  },
+  {
+   "n": 4,
+   "text": "But look at his Greek word. Kataluma.",
+   "device": "stonecarve",
+   "family": "earth",
+   "light": "middle",
+   "look": "inside",
+   "trans": "through",
+   "cam": "push",
+   "sound": "stone",
+   "ideas": [
+    "nightvision",
+    "sonarping",
+    "wordcloud",
+    "orbit"
+   ]
+  },
+  {
+   "n": 5,
+   "text": "Luke uses it one more time, and there, it's not a hotel.",
+   "device": "strikeout",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "shake",
+   "sound": "whip, stamp",
+   "ideas": [
+    "popupbook",
+    "timer",
+    "stairs",
+    "filmburn"
+   ]
+  },
+  {
+   "n": 6,
+   "text": "It's the guest room where Jesus ate his last supper.",
+   "device": "candleglow",
+   "family": "fire",
+   "light": "dark",
+   "look": "sign",
+   "trans": "fade",
+   "cam": "pull",
+   "sound": "soft fire, choir",
+   "ideas": [
+    "moonwater",
+    "windlines",
+    "glowsea",
+    "poollight"
+   ]
+  },
+  {
+   "n": 7,
+   "text": "But when Luke means a real inn, with a real innkeeper, he picks a different word.",
+   "device": "duel",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "whip",
+   "cam": "travel",
+   "sound": "whip, two stamps",
+   "ideas": [
+    "wordcloud",
+    "orbit",
+    "oldfilm",
+    "sketchin"
+   ]
+  },
+  {
+   "n": 8,
+   "text": "So maybe nobody slammed a door.",
+   "device": "wipefog",
+   "family": "edit",
+   "light": "bright",
+   "look": "hand",
+   "trans": "blur",
+   "cam": "push",
+   "sound": "soft wind",
+   "ideas": [
+    "fogbank",
+    "mistwalk",
+    "fireball",
+    "firelake"
+   ]
+  },
+  {
+   "n": 9,
+   "text": "Maybe the guest room was full, and Mary was with family, down where the animals slept.",
+   "device": "strips",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "tear",
+   "cam": "slide",
+   "sound": "crowd, then sheep",
+   "ideas": [
+    "puddlerain",
+    "windlines",
+    "moonclouds",
+    "sparkshower"
+   ]
+  },
+  {
+   "n": 10,
+   "text": "Christians still debate that.",
+   "device": "rackfocus",
+   "family": "edit",
+   "light": "middle",
+   "look": "none",
+   "trans": "cut",
+   "cam": "still",
+   "sound": "soft whoosh",
+   "ideas": [
+    "smolder",
+    "calmsea",
+    "claybody",
+    "thermal"
+   ]
+  },
+  {
+   "n": 11,
+   "text": "But Luke is sure of one thing: the King of heaven was laid where animals eat.",
+   "device": "godrays",
+   "family": "light",
+   "light": "bright",
+   "look": "giant",
+   "trans": "iris",
+   "cam": "rise",
+   "sound": "choir",
+   "ideas": [
+    "joyburst",
+    "clothwave",
+    "towercloud",
+    "firewheel"
+   ]
+  },
+  {
+   "n": 12,
+   "text": "There was no room for him. And he came anyway.",
+   "device": "cloudbreak",
+   "family": "sky",
+   "light": "middle",
+   "look": "none",
+   "trans": "flash",
+   "cam": "pull",
+   "sound": "swell",
+   "ideas": [
+    "windowbeam",
+    "crosslight",
+    "firering",
+    "wordburn"
+   ]
+  },
+  {
+   "n": 13,
+   "text": "If that changed your picture of Christmas, subscribe, because the wise men are next.",
+   "device": "cometpass+btn",
+   "family": "sky",
+   "light": "dark",
+   "look": "none",
+   "trans": "cut",
+   "cam": "still",
+   "sound": "click, bell",
+   "ideas": [
+    "bokehfade",
+    "deepcamera",
+    "filmburn",
+    "pagefold"
+   ]
+  },
+  {
+   "n": 14,
+   "text": "And when you see that innkeeper in a play, ask: who closed the door?",
+   "device": "shadowtheatre+doorlight",
+   "family": "edit",
+   "light": "middle",
+   "look": "type",
+   "trans": "black",
+   "cam": "push",
+   "sound": "door, chord",
+   "ideas": [
+    "shadowtheatre",
+    "firesword",
+    "gravesealed",
+    "arches"
+   ]
+  }
+ ]
+}

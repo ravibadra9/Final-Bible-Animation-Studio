@@ -1,0 +1,433 @@
+{
+ "film": {
+  "one_line": "The innkeeper is not in the Bible: maybe nobody closed the door, but the King still got no room.",
+  "master_picture": "One closed wooden door in the night. At the end light comes out of it.",
+  "secret": "Luke's word for 'inn' is the word for the Last Supper room.",
+  "feeling_curve": "shock, curious, proof, calm, awe, warm, curious again",
+  "colours": "cold night blue at the door, warm gold in the house",
+  "speed": "fast proof, one quiet moment at the manger"
+ },
+ "lines": [
+  {
+   "n": 0,
+   "act": 1,
+   "text": "The innkeeper who turned Mary away? He's not in the Bible.",
+   "ref": null,
+   "seconds": 3.1,
+   "signals": [
+    "contrast",
+    "run",
+    "proof",
+    "change",
+    "person"
+   ],
+   "role": "HOOK",
+   "ideas": [
+    "tileflip",
+    "sketchin",
+    "pagefold",
+    "goldbody",
+    "dustbreath",
+    "deepcamera"
+   ],
+   "meaning": "The man everybody knows from the Christmas play does not exist in the text",
+   "feeling": "shock",
+   "shows": "innkeeper sends Mary and Joseph away, then he turns to dust",
+   "device": "dissolvedust",
+   "why": "the innkeeper is lost like dust: he was never in the Bible",
+   "moves": "he dissolves on 'not in the Bible'",
+   "sound": "knock, wind takes him"
+  },
+  {
+   "n": 1,
+   "act": 1,
+   "text": "Not one word.",
+   "ref": null,
+   "seconds": 0.8,
+   "signals": [
+    "contrast",
+    "number",
+    "word",
+    "person"
+   ],
+   "role": "HOOK",
+   "ideas": [
+    "zoomthrough",
+    "wordcloud",
+    "woodcut",
+    "wipefog",
+    "whippan",
+    "watercolour"
+   ],
+   "meaning": "There is really nothing about him",
+   "feeling": "shock",
+   "shows": "a beam searches the open Bible, three hard words",
+   "device": "searchbeam",
+   "why": "the light searches his page for one word and finds not one",
+   "moves": "the beam moves, each word hits",
+   "sound": "three hits"
+  },
+  {
+   "n": 2,
+   "act": 1,
+   "text": "So who closed the door?",
+   "ref": null,
+   "seconds": 1.3,
+   "signals": [
+    "question",
+    "cause",
+    "person"
+   ],
+   "role": "HOOK",
+   "ideas": [
+    "sunface",
+    "fuse",
+    "furnace",
+    "quietline",
+    "pointers",
+    "figure"
+   ],
+   "meaning": "If he is not there, who sent them away?",
+   "feeling": "curious",
+   "shows": "a dark closed door, only a line of light under it",
+   "device": "doorlight",
+   "why": "the question is about a door, so we stand in front of the closed door",
+   "moves": "the door stays closed, light trembles",
+   "sound": "low boom"
+  },
+  {
+   "n": 3,
+   "act": 1,
+   "text": "Luke only says, \"there was no room for them in the inn.\"",
+   "ref": "Luke 2:7",
+   "seconds": 2.5,
+   "signals": [
+    "quote",
+    "proof",
+    "person",
+    "quote"
+   ],
+   "role": "",
+   "ideas": [
+    "page",
+    "bubblepic",
+    "bookstacks",
+    "woodcarve",
+    "stonecarve",
+    "scrollopen"
+   ],
+   "meaning": "The only sentence that Luke gives us",
+   "feeling": "serious",
+   "shows": "Bible page, the words light up",
+   "device": "verse",
+   "why": "Luke's exact words are the proof, so we read them",
+   "moves": "words light up with the voice",
+   "sound": "page turn"
+  },
+  {
+   "n": 4,
+   "act": 1,
+   "text": "But look at his Greek word. Kataluma.",
+   "ref": null,
+   "seconds": 2.0,
+   "signals": [
+    "contrast",
+    "word",
+    "person"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "woodcut",
+    "wipefog",
+    "whippan",
+    "watercolour",
+    "vhs",
+    "veiltear"
+   ],
+   "meaning": "The word under the English word 'inn'",
+   "feeling": "curious",
+   "shows": "the Greek word is cut into stone",
+   "device": "stonecarve",
+   "why": "a word that stays for ever, his Greek word carved in stone",
+   "moves": "light walks over the letters",
+   "sound": "stone"
+  },
+  {
+   "n": 5,
+   "act": 1,
+   "text": "Luke uses it one more time, and there, it's not a hotel.",
+   "ref": null,
+   "seconds": 2.8,
+   "signals": [
+    "contrast",
+    "number",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "whippan",
+    "watercolour",
+    "vhs",
+    "veiltear",
+    "timetunnel",
+    "tiltshift"
+   ],
+   "meaning": "The same word does not mean a hotel there",
+   "feeling": "curious",
+   "shows": "HOTEL is crossed out",
+   "device": "strikeout",
+   "why": "not this but that: the hotel is wrong and gets crossed out",
+   "moves": "red line on 'not'",
+   "sound": "whip, stamp"
+  },
+  {
+   "n": 6,
+   "act": 1,
+   "text": "It's the guest room where Jesus ate his last supper.",
+   "ref": null,
+   "seconds": 2.2,
+   "signals": [
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "pointers",
+    "figure",
+    "wordcloud",
+    "wordburn",
+    "woodcarve",
+    "witheredtree"
+   ],
+   "meaning": "It is the room of the Last Supper",
+   "feeling": "wonder",
+   "shows": "Jesus at the table by candlelight",
+   "device": "candleglow",
+   "why": "a quiet guest room, a candle, his last supper",
+   "moves": "the flame moves, the light falls on them",
+   "sound": "soft fire, choir"
+  },
+  {
+   "n": 7,
+   "act": 1,
+   "text": "But when Luke means a real inn, with a real innkeeper, he picks a different word.",
+   "ref": null,
+   "seconds": 3.7,
+   "signals": [
+    "contrast",
+    "hidden",
+    "word",
+    "person"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "nightvision",
+    "glassbreak",
+    "doublexposure",
+    "stainedlight",
+    "smolder",
+    "smokereveal"
+   ],
+   "meaning": "Luke knew the real word for inn and used it elsewhere",
+   "feeling": "curious",
+   "shows": "left the guest room, right a real inn with a real innkeeper",
+   "device": "duel",
+   "why": "two words, two houses side by side: guest room and real inn",
+   "moves": "second half flies in on 'different'",
+   "sound": "whip, two stamps"
+  },
+  {
+   "n": 8,
+   "act": 1,
+   "text": "So maybe nobody slammed a door.",
+   "ref": null,
+   "seconds": 1.7,
+   "signals": [
+    "cause",
+    "hidden",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "stainedlight",
+    "smolder",
+    "smokereveal",
+    "sheetlight",
+    "seabed",
+    "roofdrip"
+   ],
+   "meaning": "So the famous scene may never have happened",
+   "feeling": "calm",
+   "shows": "fog on the glass is wiped away, the family stands in front of the house",
+   "device": "wipefog",
+   "why": "maybe we saw the door through fog, now we see it clear",
+   "moves": "a hand wipes the fog",
+   "sound": "soft wind",
+   "say": "[softly]"
+  },
+  {
+   "n": 9,
+   "act": 1,
+   "text": "Maybe the guest room was full, and Mary was with family, down where the animals slept.",
+   "ref": null,
+   "seconds": 4.1,
+   "signals": [
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "wordcloud",
+    "pointers",
+    "figure",
+    "wordburn",
+    "woodcarve",
+    "witheredtree"
+   ],
+   "meaning": "The family house was full, so they slept below with the animals",
+   "feeling": "warm",
+   "shows": "above the full guest room, below Mary with the child and the sheep",
+   "device": "strips",
+   "why": "two rooms of one house at the same time: the guest room was full, the animals slept below",
+   "moves": "upper room comes first, lower room on 'Mary'",
+   "sound": "crowd, then sheep"
+  },
+  {
+   "n": 10,
+   "act": 1,
+   "text": "Christians still debate that.",
+   "ref": null,
+   "seconds": 0.8,
+   "signals": [
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "figure",
+    "wordburn",
+    "woodcarve",
+    "witheredtree",
+    "wineturn",
+    "windowbeam"
+   ],
+   "meaning": "We are honest: scholars do not agree",
+   "feeling": "serious",
+   "shows": "Anna and Mark argue, then the picture becomes sharp",
+   "device": "rackfocus",
+   "why": "Christians debate and argue: the focus jumps from one side to the other",
+   "moves": "focus jumps on 'debate'",
+   "sound": "soft whoosh"
+  },
+  {
+   "n": 11,
+   "act": 1,
+   "text": "But Luke is sure of one thing: the King of heaven was laid where animals eat.",
+   "ref": null,
+   "seconds": 3.8,
+   "signals": [
+    "contrast",
+    "number",
+    "king",
+    "person"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "nebula",
+    "goldshine",
+    "glory",
+    "firewheel",
+    "clothwave",
+    "halospin"
+   ],
+   "meaning": "The greatest one lies in the lowest place",
+   "feeling": "awe",
+   "shows": "light falls into the feeding trough",
+   "device": "godrays",
+   "why": "holy light streams down on the place where animals eat, the King of heaven lies there",
+   "moves": "rays move, the word KING rises",
+   "sound": "choir"
+  },
+  {
+   "n": 12,
+   "act": 1,
+   "text": "There was no room for him. And he came anyway.",
+   "ref": null,
+   "seconds": 2.1,
+   "signals": [
+    "journey",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "underwater",
+    "sinking",
+    "riverbend",
+    "partedsea",
+    "oceanwaves",
+    "wavecrash"
+   ],
+   "meaning": "He was not welcome and still came",
+   "feeling": "warm",
+   "shows": "the clouds open over mother and child",
+   "device": "cloudbreak",
+   "why": "hope breaks in although there was no room: he came",
+   "moves": "the beam falls on 'came'",
+   "sound": "swell"
+  },
+  {
+   "n": 13,
+   "act": 1,
+   "text": "If that changed your picture of Christmas, subscribe, because the wise men are next.",
+   "ref": null,
+   "seconds": 3.6,
+   "signals": [
+    "cause",
+    "you",
+    "change",
+    "person",
+    "answer"
+   ],
+   "role": "END",
+   "ideas": [
+    "searchbeam",
+    "rackfocus",
+    "potterwheel",
+    "potshatter",
+    "pagefold",
+    "outline"
+   ],
+   "meaning": "Subscribe, because the next question follows",
+   "feeling": "joy",
+   "shows": "the wise men ride under a comet, the button is pressed",
+   "device": "cometpass+btn",
+   "why": "the wise men are next: we see them already on the way under a rare sign",
+   "moves": "button is pressed on 'subscribe'",
+   "sound": "click, bell"
+  },
+  {
+   "n": 14,
+   "act": 1,
+   "text": "And when you see that innkeeper in a play, ask: who closed the door?",
+   "ref": null,
+   "seconds": 3.8,
+   "signals": [
+    "question",
+    "you"
+   ],
+   "role": "END",
+   "ideas": [
+    "hologram",
+    "freezeframe",
+    "poll",
+    "doublexposure",
+    "rackfocus",
+    "wellshaft"
+   ],
+   "meaning": "Next Christmas you will see the play with other eyes",
+   "feeling": "curious",
+   "shows": "a shadow play of the innkeeper, then the door again, now it opens",
+   "device": "shadowtheatre+doorlight",
+   "why": "the innkeeper lives only in a play of shadows, and the closed door is the question again",
+   "moves": "door opens on the last word",
+   "sound": "door, chord"
+  }
+ ]
+}
