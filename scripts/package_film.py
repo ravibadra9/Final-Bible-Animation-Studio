@@ -1,7 +1,7 @@
 """Folder + ZIP for the owner. usage: package_film.py projects/<slug> "<Folder name>" <File_Name> thumb1.jpg,thumb2.jpg,thumb3.jpg   (needs out/film_1080p.mp4, seo/, subtitles/*_ES.srt, thumbnails/)"""
 import sys, shutil, zipfile; from pathlib import Path
 P, name, fn = Path(sys.argv[1]).resolve(), sys.argv[2], sys.argv[3]; T = sys.argv[4].split(","); B = Path.home() / "Videos/Bible Finished Videos"; D = B / name; D.mkdir(parents=True, exist_ok=True); Z = B / "ZIP PACKAGES"; Z.mkdir(exist_ok=True)
-C = [(P / "out/film_1080p.mp4", f"{fn}_1080p.mp4", "1 VIDEO")] + [(P / "thumbnails" / t, f"THUMBNAIL_{'ABCDEF'[i]}_{t[2:] if t[1] == '_' else t}", "2 THUMBNAILS") for i, t in enumerate(T)] + [(P / "seo/SEO_PACKAGE.txt", "SEO_PACKAGE.txt", "3 SEO"), (next((P / "subtitles").glob("*_ES.srt")), f"{fn}_ES.srt", "4 SPANISH"), (P / "seo/SPANISH_TITLE_DESCRIPTION.txt", "SPANISH_TITLE_DESCRIPTION.txt", "4 SPANISH")]
+C = [(P / "out/film_1080p.mp4", f"{fn}_1080p.mp4", "1 VIDEO")] + [(P / "thumbnails" / t, f"THUMBNAIL_{'ABCDEFGHIJKL'[i]}_{t[2:] if t[1] == '_' else t}", "2 THUMBNAILS") for i, t in enumerate(T)] + [(P / "seo/SEO_PACKAGE.txt", "SEO_PACKAGE.txt", "3 SEO"), (next((P / "subtitles").glob("*_ES.srt")), f"{fn}_ES.srt", "4 SPANISH"), (P / "seo/SPANISH_TITLE_DESCRIPTION.txt", "SPANISH_TITLE_DESCRIPTION.txt", "4 SPANISH")]
 G = f"""{name}
 
 1 VIDEO        upload this file

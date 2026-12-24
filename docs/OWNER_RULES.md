@@ -42,4 +42,4 @@ rendering without asking.
 
 **2026-12-23, LOCKED:** (1) our own style: trademark devices + our 50. (2) First a detailed script analysis, then editing. (3) Narration 1.1x (final), voice louder than everything, sounds duck under the voice. (4) Always more variation.
 
-- **Thumbnails look like the film (owner, 2026-12-24):** white people, thick black lines, flat colours, made with the ChatGPT image model. Colourful comic-book art with skin colours was rejected. The style text is in `projects/_template/thumbnails/gpt.py`.
+- **Thumbnails (owner, 2026-12-24, newest word):** SHOCKING, in the colourful look with real skin colours, 10 ideas in 10 different art styles, plus a shocking title and SEO pack. Shocking, but true to the film. Model: `projects/_template/thumbnails/shock.py`. The white film look (`gpt.py`) stays as a second choice.
