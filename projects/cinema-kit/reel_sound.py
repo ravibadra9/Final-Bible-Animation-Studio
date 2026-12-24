@@ -6,7 +6,7 @@ def pcm(f):
     if f not in C: C[f] = np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", f, "-ac", "2", "-ar", str(SR), "-f", "f32le", "-"], capture_output=True, check=True).stdout, np.float32).reshape(-1, 2)
     return C[f]
 MAP = {k: ("amb_" + k, v) for k, v in dict(rain=-9, rain_soft=-13, storm=-7, wind=-12, fire=-8, fire_soft=-11, deep=-9, quake=-5, stone=-7, swarm=-10, leaves=-13, flag=-10, wings=-10, scan=-14, film=-11, crowd=-13, pencil=-11, ice=-10).items()}
-MAP |= dict(ocean=("amb_sea", -8), water=("amb_sea", -11), whoosh=("curtain_whoosh", -9), boom=("boom_low", -3), choir=("choir_swell", -11), shimmer=("sparkle", -13), thunder=("thunder", -2), glass=("why_break", -5), hit=("hit", -6), dark=("why_shadow", -8), drop=("pop", -9), splash=("amb_sea", -4), page=("page_turn", -6), rip=("paper_snap", -5), shutter=("click", -5), glitch=("typing", -10), )
+MAP |= dict(heart=("heartbeat", -5), ocean=("amb_sea", -8), water=("amb_sea", -11), whoosh=("curtain_whoosh", -9), boom=("boom_low", -3), choir=("choir_swell", -11), shimmer=("sparkle", -13), thunder=("thunder", -2), glass=("why_break", -5), hit=("hit", -6), dark=("why_shadow", -8), drop=("pop", -9), splash=("amb_sea", -4), page=("page_turn", -6), rip=("paper_snap", -5), shutter=("click", -5), glitch=("typing", -10), )
 X = np.zeros((N, 2), np.float32); BUS = 10 ** (-16 / 20)
 for i, (n, at, d) in enumerate(J["ev"]):
     f, lv = MAP[n]; x = pcm(L / "sfx" / f"{f}.mp3"); x = x[int(np.argmax(np.abs(x).max(1) > .03 * np.abs(x).max())):]; amb = f.startswith("amb_")

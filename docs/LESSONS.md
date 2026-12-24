@@ -80,3 +80,4 @@
 - 2026-12-24 · Bright scenes burn out to white when light is added to a light background. Darken the place first (0.4 to 0.7), then add the light. Check the last frame of every bright shot.
 - 2026-12-24 · `--gl=angle` used the weak Intel card and needed 1 to 8 s to build one shader; `--gl=vulkan` uses the NVIDIA card (about 15 ms). Both cards together were slower than NVIDIA alone (they share the processor).
 - 2026-12-24 · A figure must fit the sentence: ship for Noah, bush for Moses, three men for the furnace. Missing picture = make it (0 credits) and do not take "something similar".
+- 2026-12-24 · Owner: "double the numbers, lock 200 more" → 300 cinema devices. Traps found while looking at all of them: noise around a circle needs `af()` (else a line on the left side), a figure needs its own light or it disappears, soft circles must be smaller than their cell (else square edges), a long exposure of white backgrounds burns out.

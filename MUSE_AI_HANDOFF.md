@@ -15,7 +15,7 @@ Without the key you can still do the setup, script, analysis, SEO and Spanish te
 1. `CLAUDE.md` (locked rules) and `docs/OWNER_RULES.md`
 2. `docs/LESSONS.md` (mistakes that must not come back)
 3. `docs/SCRIPT_ANALYSIS.md` (the gate before any editing)
-4. **`docs/CINEMA_KIT.md` (100 real-motion devices, use these first)**, then `docs/OUR_DEVICES.md`, `docs/SIGNATURE_KIT.md`, `docs/EXCITEMENT_KIT.md` (our own animation style)
+4. **`docs/CINEMA_KIT.md` (300 real-motion devices, use these first)**, then `docs/OUR_DEVICES.md`, `docs/SIGNATURE_KIT.md`, `docs/EXCITEMENT_KIT.md` (our own animation style)
 5. `docs/DEVICE_EXAMPLES.md` (one working line of code for the devices and text looks)
 6. `docs/CAST_LIST.md` (pictures we already have, with their names)
 7. A finished film as the model: `projects/why-god-created-lucifer-v2/` (`script.md`, `ANALYSIS.md`, `film.py`)

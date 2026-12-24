@@ -1,6 +1,6 @@
 # OUR DEVICES, LOCKED (owner, 2026-12-23)
 
-**Since 2026-12-24 the leading look is the CINEMA KIT (100 real-motion devices): `docs/CINEMA_KIT.md`. This page is the support.**
+**Since 2026-12-24 the leading look is the CINEMA KIT (300 real-motion devices): `docs/CINEMA_KIT.md`. This page is the support.**
 
 98 devices + verse page + figure shot. The meaning list is `scripts/device_brain.py`; the analyser suggests from it, the gate accepts only names from it.
 See them move: `projects/signature-kit/reel50.py` + `reel.sh reel50`. Code: `Kit4.tsx` (trademark), `Kit5.tsx`, `Kit6.tsx` (our 50), `Kit.tsx` to `Kit3.tsx` (excitement kit).

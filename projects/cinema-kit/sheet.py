@@ -1,6 +1,6 @@
-"""Pictures of every device (two moments each) -> build/s_1.jpg ... usage: sheet.py [device names]   (FILM=cinema-demo in front: the shots of that film)   Draws on the NVIDIA card (--gl=vulkan)."""
+"""Pictures of every device (two moments each) -> build/s_1.jpg ... usage: sheet.py [device names]   (FILM=cinema-demo: the shots of that film; REEL=reel200: the 200 newer devices)   Draws on the NVIDIA card (--gl=vulkan)."""
 import json, subprocess, sys, cv2, numpy as np, shutil, os; from pathlib import Path
-H = Path(__file__).parent; B = H / "build"; R = H.parents[1]; FILM = os.environ.get("FILM"); PUB = R / f"projects/{FILM or 'why-jesus-chose-peter'}/build/public"; V = json.loads((R / f"projects/{FILM}/build/film.json" if FILM else B / "reel100.json").read_text()); S = V["video"]["scenes"]; V["video"].pop("audio", None)
+H = Path(__file__).parent; B = H / "build"; R = H.parents[1]; FILM = os.environ.get("FILM"); PUB = R / f"projects/{FILM or 'cinema-demo'}/build/public"; V = json.loads((R / f"projects/{FILM}/build/film.json" if FILM else B / (os.environ.get("REEL", "reel100") + ".json")).read_text()); S = V["video"]["scenes"]; V["video"].pop("audio", None)
 if sys.argv[1:]: S = [s for s in S if s["dev"][0]["k"] in sys.argv[1:]]
 V["video"]["scenes"] = S; (B / "sheet.json").write_text(json.dumps(V)); shutil.rmtree(B / "fr", ignore_errors=True)
 r = subprocess.run(f'npx remotion render src/flat/index.tsx Sheet "{B / "fr"}" --sequence --image-format=jpeg --props="{B / "sheet.json"}" --public-dir="{PUB}" --scale=0.334 --muted --gl={os.environ.get("GL", "vulkan")} --concurrency=6 --log=error', cwd=R / "engine", shell=True, capture_output=True, text=True, encoding="utf8", errors="replace"); print((r.stdout + r.stderr)[-1500:])
