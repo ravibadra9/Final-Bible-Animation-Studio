@@ -1,0 +1,665 @@
+{
+ "film": {
+  "one_line": "It looks like Jesus chose the wrong friend, but he already knew how he would bring him back.",
+  "master_picture": "A fire of coals. It burns where Peter falls, and it burns again where he is healed.",
+  "secret": "The second fire. The word is hidden at 10, opened at 11, the second fire appears at 14, and at 22 it is the viewer's fire.",
+  "feeling_curve": "shock, question, cold fear, shame, curiosity, wonder, warmth, honest pause, hope, a question to you",
+  "colours": "red and night blue in the first half, violet for the clue, sunrise gold and pink in the second half",
+  "speed": "very fast until the rooster, a short stop at the look, medium for the clue, slow and warm at the end"
+ },
+ "lines": [
+  {
+   "n": 0,
+   "act": 1,
+   "text": "Three times, Peter said he never knew Jesus.",
+   "ref": null,
+   "seconds": 2.4,
+   "signals": [
+    "number",
+    "proof",
+    "person"
+   ],
+   "role": "HOOK",
+   "ideas": [
+    "file",
+    "truth",
+    "multiply",
+    "evidence",
+    "reveal",
+    "figure"
+   ],
+   "meaning": "he denied him completely",
+   "feeling": "shock",
+   "shows": "three panels slam in, in each one Peter lifts his hands and says NO",
+   "device": "three",
+   "why": "three denials are three pictures, the eye counts them before the voice explains",
+   "moves": "a panel lands on Three, on times and on said",
+   "sound": "three hits"
+  },
+  {
+   "n": 1,
+   "act": 1,
+   "text": "\"I don't know the man!\"",
+   "ref": "Matthew 26:74",
+   "seconds": 1.5,
+   "signals": [
+    "quote",
+    "quote"
+   ],
+   "role": "HOOK",
+   "ideas": [
+    "seal",
+    "echo",
+    "context",
+    "verse",
+    "tablet",
+    "letter"
+   ],
+   "meaning": "his own words, a curse and a lie",
+   "feeling": "shock",
+   "shows": "a red Bible page, every word lights up while Peter lifts his hands",
+   "device": "verse",
+   "why": "his exact words are the shock and need no decoration",
+   "moves": "words light up as he speaks",
+   "sound": "page turn, hit"
+  },
+  {
+   "n": 2,
+   "act": 1,
+   "text": "And Jesus knew it was coming.",
+   "ref": null,
+   "seconds": 1.8,
+   "signals": [
+    "person"
+   ],
+   "role": "HOOK",
+   "ideas": [
+    "reveal",
+    "figure",
+    "medal",
+    "file"
+   ],
+   "meaning": "it was no surprise for Jesus",
+   "feeling": "curious",
+   "shows": "a paper from the night before: PETER WILL ..., the black bar opens",
+   "device": "redacted",
+   "why": "Jesus wrote the ending before it happened, so we open a hidden line",
+   "moves": "the bar slides away on knew",
+   "sound": "paper, typing"
+  },
+  {
+   "n": 3,
+   "act": 1,
+   "text": "So why choose a friend who would break?",
+   "ref": null,
+   "seconds": 2.4,
+   "signals": [
+    "question",
+    "cause",
+    "choice",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "window",
+    "fork",
+    "domino",
+    "depth",
+    "compass",
+    "tug"
+   ],
+   "meaning": "the big question of the film",
+   "feeling": "curious",
+   "shows": "the Why Window breaks into its pieces",
+   "device": "window",
+   "why": "this is the big question of the film and our trademark carries it",
+   "moves": "the glass breaks on why",
+   "sound": "glass break"
+  },
+  {
+   "n": 4,
+   "act": 1,
+   "text": "Go back to that night. It's cold, and Peter stands by a fire.",
+   "ref": null,
+   "seconds": 3.9,
+   "signals": [
+    "time",
+    "danger",
+    "person",
+    "command"
+   ],
+   "role": "",
+   "ideas": [
+    "tablet",
+    "sundial",
+    "storm",
+    "rip",
+    "phone",
+    "hourglass"
+   ],
+   "meaning": "we go back and stand there with him",
+   "feeling": "tense",
+   "shows": "time runs back, then the viewer walks into the cold courtyard with the fire",
+   "device": "rewind + step",
+   "why": "the sentence sends us back and wants us to stand in the cold with him",
+   "moves": "tape rewinds, the viewer jumps into the picture on cold",
+   "sound": "whoosh, wind, small flames"
+  },
+  {
+   "n": 5,
+   "act": 1,
+   "text": "A servant girl asks one question. And the brave man falls apart.",
+   "ref": null,
+   "seconds": 3.6,
+   "signals": [
+    "number"
+   ],
+   "role": "",
+   "ideas": [
+    "multiply",
+    "hourglass",
+    "flap",
+    "ruler",
+    "meter"
+   ],
+   "meaning": "a small question breaks a big man",
+   "feeling": "fear",
+   "shows": "the servant girl points, then the mask THE BRAVE ONE drops, behind it AFRAID",
+   "device": "figure + mask",
+   "why": "he looked brave and one small question takes the mask away",
+   "moves": "she slides in on servant, the mask falls on falls",
+   "sound": "pop, glass"
+  },
+  {
+   "n": 6,
+   "act": 1,
+   "text": "Once. Twice. Three times.",
+   "ref": null,
+   "seconds": 1.2,
+   "signals": [
+    "number",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "flap",
+    "multiply",
+    "ruler",
+    "meter",
+    "medal",
+    "reveal"
+   ],
+   "meaning": "the counting of the failure",
+   "feeling": "fear",
+   "shows": "three boxes are ticked with NO, one per word",
+   "device": "boxes",
+   "why": "the voice is counting so we tick one box on every number",
+   "moves": "one tick on every number",
+   "sound": "three stamps"
+  },
+  {
+   "n": 7,
+   "act": 1,
+   "text": "Then a rooster crows. And Jesus turns, and looks at him.",
+   "ref": null,
+   "seconds": 3.3,
+   "signals": [
+    "time",
+    "person"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "rip",
+    "candle",
+    "seed",
+    "sundial",
+    "hourglass",
+    "timeline"
+   ],
+   "meaning": "the most painful look in the Bible",
+   "feeling": "shame",
+   "shows": "the rooster screams, then through Peter's wet eyes we see Jesus looking",
+   "device": "figure + lids",
+   "why": "the look only hurts when we see it with the eyes of Peter",
+   "moves": "rooster pops in, eyes blink open on turns",
+   "sound": "crow like shout, heartbeat"
+  },
+  {
+   "n": 8,
+   "act": 1,
+   "text": "Peter runs out, and cries.",
+   "ref": null,
+   "seconds": 1.5,
+   "signals": [
+    "run",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "compass",
+    "medal",
+    "reveal",
+    "file",
+    "figure"
+   ],
+   "meaning": "he cannot carry it",
+   "feeling": "sad",
+   "shows": "Peter cries under a heavy load with the word SHAME",
+   "device": "burden",
+   "why": "crying is the weight of what he did, so we see the weight",
+   "moves": "the load lands on runs and on cries",
+   "sound": "thud, wind"
+  },
+  {
+   "n": 9,
+   "act": 1,
+   "text": "Most people think it ends there, in shame.",
+   "ref": null,
+   "seconds": 2.4,
+   "signals": [
+    "sin",
+    "opinion",
+    "many",
+    "person",
+    "structure"
+   ],
+   "role": "",
+   "ideas": [
+    "medal",
+    "spread",
+    "gift",
+    "wall",
+    "crowd",
+    "board"
+   ],
+   "meaning": "the wrong ending everybody believes",
+   "feeling": "sad",
+   "shows": "the page THE END is peeled away, under it NOT YET",
+   "device": "peel",
+   "why": "people believe the first layer, the real end is under it",
+   "moves": "corner peels off on there",
+   "sound": "paper"
+  },
+  {
+   "n": 10,
+   "act": 1,
+   "text": "But the Bible hides a clue. One Greek word.",
+   "ref": null,
+   "seconds": 2.7,
+   "signals": [
+    "contrast",
+    "number",
+    "proof",
+    "word",
+    "person",
+    "structure"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "file",
+    "gift",
+    "geode",
+    "evidence",
+    "scale",
+    "desk"
+   ],
+   "meaning": "there is something hidden here",
+   "feeling": "curious",
+   "shows": "a lamp searches the dark library and finds the open Bible",
+   "device": "lamp",
+   "why": "a hidden clue must be searched with a light",
+   "moves": "the light wanders and stops on clue",
+   "sound": "flame, sparkle"
+  },
+  {
+   "n": 11,
+   "act": 1,
+   "text": "Anthrakia. A fire of coals.",
+   "ref": null,
+   "seconds": 1.5,
+   "signals": [
+    "danger",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "storm",
+    "shadow",
+    "reveal",
+    "figure"
+   ],
+   "meaning": "the word means a fire of coals",
+   "feeling": "awe",
+   "shows": "the stone ANTHRAKIA cracks, inside shines FIRE OF COALS",
+   "device": "geode",
+   "why": "a foreign word is a closed stone, its meaning shines inside",
+   "moves": "it cracks open on fire",
+   "sound": "rock, sparkle"
+  },
+  {
+   "n": 12,
+   "act": 1,
+   "text": "In the whole New Testament, it appears only twice.",
+   "ref": null,
+   "seconds": 2.7,
+   "signals": [
+    "many",
+    "change",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "spread",
+    "wipe",
+    "wall",
+    "portal",
+    "crowd",
+    "mend"
+   ],
+   "meaning": "the word is very rare, so it is a signal",
+   "feeling": "curious",
+   "shows": "a flap board turns from WHOLE BOOK to ONLY TWICE",
+   "device": "flap",
+   "why": "the surprise is a number and a turning board makes us wait for it",
+   "moves": "the letters rattle and stop on only",
+   "sound": "typing, stamp"
+  },
+  {
+   "n": 13,
+   "act": 1,
+   "text": "The first fire is where Peter said no.",
+   "ref": null,
+   "seconds": 2.4,
+   "signals": [
+    "danger",
+    "proof",
+    "person",
+    "structure"
+   ],
+   "role": "",
+   "ideas": [
+    "evidence",
+    "desk",
+    "board",
+    "score",
+    "redacted",
+    "medal"
+   ],
+   "meaning": "fire one is the place of failure",
+   "feeling": "serious",
+   "shows": "a round picture FIRE 1: Peter with lifted hands beside the coals",
+   "device": "medal",
+   "why": "the first place must be remembered, a medal pins it down",
+   "moves": "the medal pops in on first",
+   "sound": "pop"
+  },
+  {
+   "n": 14,
+   "act": 1,
+   "text": "The second is on a beach, after the cross. And Jesus is waiting there.",
+   "ref": null,
+   "seconds": 4.2,
+   "signals": [
+    "time",
+    "person",
+    "structure"
+   ],
+   "role": "",
+   "ideas": [
+    "board",
+    "seed",
+    "score",
+    "medal",
+    "sundial",
+    "rip"
+   ],
+   "meaning": "fire two is the place of meeting",
+   "feeling": "hope",
+   "shows": "out of the night a bright circle grows: the beach, the coals, Jesus",
+   "device": "portal",
+   "why": "a second world opens in the middle of the dark one",
+   "moves": "the circle opens on second and fills the frame on beach",
+   "sound": "riser, choir"
+  },
+  {
+   "n": 15,
+   "act": 1,
+   "text": "Same fire. Same friend. And now, three questions.",
+   "ref": null,
+   "seconds": 2.4,
+   "signals": [
+    "number",
+    "danger",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "storm",
+    "ruler",
+    "meter",
+    "reveal",
+    "figure",
+    "shadow"
+   ],
+   "meaning": "the scene is built again on purpose",
+   "feeling": "warm",
+   "shows": "a golden needle sews the dark fire and the bright fire together",
+   "device": "stitch",
+   "why": "same fire and same friend means both scenes belong together",
+   "moves": "the thread pulls both pictures together on Same",
+   "sound": "whoosh, chime"
+  },
+  {
+   "n": 16,
+   "act": 1,
+   "text": "\"Do you love me?\"",
+   "ref": "John 21:16",
+   "seconds": 1.2,
+   "signals": [
+    "question",
+    "quote",
+    "you",
+    "heart",
+    "person",
+    "quote"
+   ],
+   "role": "",
+   "ideas": [
+    "heart",
+    "knock",
+    "step",
+    "mirror",
+    "depth",
+    "context"
+   ],
+   "meaning": "not a reproach but love",
+   "feeling": "warm",
+   "shows": "a peach page, Peter kneels beside the four words",
+   "device": "verse",
+   "why": "the question is the heart of the film and must stand alone",
+   "moves": "the words light up slowly",
+   "sound": "one chime"
+  },
+  {
+   "n": 17,
+   "act": 1,
+   "text": "One question, for every time he said no.",
+   "ref": null,
+   "seconds": 2.4,
+   "signals": [
+    "number",
+    "again",
+    "proof",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "scroll",
+    "redacted",
+    "file",
+    "truth",
+    "evidence",
+    "swap"
+   ],
+   "meaning": "every no gets its own chance",
+   "feeling": "awe",
+   "shows": "three times NO on one side, three times LOVE on the other, it becomes level",
+   "device": "scale",
+   "why": "one question against every no is exactly a balance",
+   "moves": "weights drop word by word until it is level",
+   "sound": "coins"
+  },
+  {
+   "n": 18,
+   "act": 1,
+   "text": "He wasn't opening the wound. He was healing it.",
+   "ref": null,
+   "seconds": 2.7,
+   "signals": [
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "reveal",
+    "figure"
+   ],
+   "meaning": "pain opened only to heal it",
+   "feeling": "hope",
+   "shows": "the broken word WOUND joins with gold and becomes HEALED",
+   "device": "mend",
+   "why": "healing is a broken thing made whole and the crack stays golden",
+   "moves": "the pieces join on healing",
+   "sound": "glass, chord"
+  },
+  {
+   "n": 19,
+   "act": 1,
+   "text": "The Bible never explains that fire. But it's hard to miss.",
+   "ref": null,
+   "seconds": 3.3,
+   "signals": [
+    "contrast",
+    "danger",
+    "proof",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "scale",
+    "xray",
+    "tug",
+    "peel",
+    "mirror",
+    "mask"
+   ],
+   "meaning": "we say honestly what we do not know",
+   "feeling": "serious",
+   "shows": "the coals burn alone, stamp: WE DON'T KNOW why",
+   "device": "truth",
+   "why": "we are honest that the Bible gives no reason for the fire",
+   "moves": "stamp lands on never, the fire keeps burning",
+   "sound": "stamp, flames"
+  },
+  {
+   "n": 20,
+   "act": 1,
+   "text": "Jesus didn't choose Peter because he would never fall.",
+   "ref": null,
+   "seconds": 2.7,
+   "signals": [
+    "cause",
+    "choice",
+    "person",
+    "answer"
+   ],
+   "role": "",
+   "ideas": [
+    "domino",
+    "bloom",
+    "veil",
+    "tug",
+    "rewind",
+    "puzzle"
+   ],
+   "meaning": "God does not choose the perfect ones",
+   "feeling": "serious",
+   "shows": "a glass checks the sentence HE NEVER FALLS and finds: HE FELL",
+   "device": "magnify",
+   "why": "everybody thinks God chooses the strong and the glass corrects one word",
+   "moves": "the glass slides over on never",
+   "sound": "whoosh, pop"
+  },
+  {
+   "n": 21,
+   "act": 1,
+   "text": "He chose him, knowing how he would bring him back.",
+   "ref": null,
+   "seconds": 3.0,
+   "signals": [
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "he had the way back ready",
+   "feeling": "joy",
+   "shows": "grey courtyard, colour runs out from the hug: Jesus and Peter on the beach",
+   "device": "bloom",
+   "why": "when he comes back the whole world gets its colour back",
+   "moves": "the colour spreads on back",
+   "sound": "choir, sparkle"
+  },
+  {
+   "n": 22,
+   "act": 1,
+   "text": "So, where is your fire?",
+   "ref": null,
+   "seconds": 1.5,
+   "signals": [
+    "question",
+    "cause",
+    "you",
+    "danger",
+    "person"
+   ],
+   "role": "END",
+   "ideas": [
+    "step",
+    "mirror",
+    "depth",
+    "knock",
+    "heart",
+    "rewind"
+   ],
+   "meaning": "now it is about the viewer",
+   "feeling": "warm",
+   "shows": "the last piece flies in, the glass shows the fire and the viewer",
+   "device": "window",
+   "why": "the missing piece was always the viewer, our promise in every film",
+   "moves": "the dot lands on your",
+   "sound": "last note, full chord"
+  },
+  {
+   "n": 23,
+   "act": 1,
+   "text": "Maybe he's already waiting there.",
+   "ref": null,
+   "seconds": 1.5,
+   "signals": [
+    "person"
+   ],
+   "role": "END",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "the invitation stays open",
+   "feeling": "hope",
+   "shows": "sunrise, Jesus sits by nothing but the coals, the viewer walks to him",
+   "device": "figure",
+   "why": "the film must end with a place that is still free for you",
+   "moves": "the viewer walks in slowly on waiting",
+   "sound": "soft flames, warm end"
+  }
+ ]
+}

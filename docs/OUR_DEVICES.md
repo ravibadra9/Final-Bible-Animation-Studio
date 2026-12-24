@@ -6,7 +6,7 @@ See them move: `projects/signature-kit/reel50.py` + `reel.sh reel50`. Code: `Kit
 ## How variety works (locked)
 1. `window` and `truth` come in EVERY film. `step` once. Nothing else is a must.
 2. Every other device at most twice in a film, at least 12 sentences apart.
-3. At least half as many different devices as sentences (up to 45). At least 40 % of the devices are our own.
+3. Different devices for at least 70 % of the sentences (up to 45; owner, 2026-12-24, was half). At least 40 % of the devices are our own.
 4. A device is chosen for the MEANING of the sentence, never because it looks nice.
 5. In a device `s` is the size and `k` is the name: never use `k` as a parameter for something else (it broke the footprints once).
 

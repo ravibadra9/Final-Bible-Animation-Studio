@@ -48,7 +48,7 @@ for q in A:
         p = [m for m, n in D if n == d]
         if d not in FIXED and p and (len(p) > 1 or q["n"] - p[-1] < 12): bad.append(f"sentence {q['n']}: '{d}' comes back too soon or too often (before: {p})")
         D.append((q["n"], d))
-kinds = {d for _, d in D}; n = len(A); want = min(45, round(n * .5))
+kinds = {d for _, d in D}; n = len(A); want = min(45, round(n * .7))  # owner 2026-12-24: maximum variety (was .5)
 if len(kinds) < want: bad.append(f"only {len(kinds)} different devices for {n} sentences (want {want})")
 if sum(BRAIN[d]["kit"] in ("our", "sig") for _, d in D) < sum(d != "verse" for _, d in D) * .4: bad.append("less than 40 % of the devices are our own")  # Bible pages do not count
 for d in ("window", "truth"):
