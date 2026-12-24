@@ -100,6 +100,18 @@ arrows|kit|attack,pressure|all are against one
 curtain|kit|reveal,years|the stage opens, years later
 board|kit|structure,preview|the whole map of the film
 reveal|kit|person,mystery|a dark figure is shown
+pause|old|surprise,question,correction|everything stops at once: something we always do or believe is wrong
+disc|old|many,number,overview|speaks about everybody on earth, millions or billions of people
+pointers|old|person,witness|names the witnesses and helpers in a picture, one arrow for each man or woman
+duel|old|contrast,compare,choice|puts two men, two books or two worlds side by side: either this or that
+pills|old|list,options,correction|makes a list, and one thing is thrown out of it
+arches|old|choice,structure,preview|shows three possible answers, one door opens after the other
+stage|old|choice,you,options|asks the viewer to pick one of several things
+timer|old|time,number,wait|gives an exact short time, a deadline, minutes run down
+page|old|quote,proof,detail|points at one line inside a real Bible page
+crackword|old|correction,surprise,fall|a famous idea or a claim breaks to pieces
+quietline|old|question,deeper,quiet|one short quiet question, nothing else
+notes|old|joy,worship|people sing, music, a happy feast
 verse|text|quote|a Bible verse, word by word, own colour and picture
 figure|text|person,place,feeling|a person in a place with one strong text look (stack, giant, hollow, banner, slam, neon, hand, dict, sign)"""
 BRAIN = {}

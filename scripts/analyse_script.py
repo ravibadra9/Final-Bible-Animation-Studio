@@ -18,7 +18,7 @@ used = collections.Counter(); OLD = {"why-satan-stop-christmas", "why-celebrate-
 for i, q in enumerate(L):
     s = q["text"]; q["seconds"] = round(T.get(q["n"], len(s.split()) / 3.3), 1); q["signals"] = [k for k, r in SIG if re.search(r, s if k == "person" else s.lower())] + (["quote"] if q["ref"] else [])
     q["role"] = "HOOK" if i < max(3, len(L) * .06) else "END" if i >= len(L) - max(2, len(L) * .04) else "TURN" if re.match(r"(But|And then|Then|Until|Now)\b", s) else ""
-    sc = {n: sum((3 if j == 0 else 2) for j, t in enumerate(b["tags"]) if t in q["signals"]) - 2.5 * used[n] + (1.6 if b["kit"] == "cine" else .6 if b["kit"] in ("our", "sig") else 0) for n, b in BRAIN.items()}
+    sc = {n: sum((3 if j == 0 else 2) for j, t in enumerate(b["tags"]) if t in q["signals"]) - 2.5 * used[n] + (1.6 if b["kit"] == "cine" else .6 if b["kit"] in ("our", "sig", "old") else 0) for n, b in BRAIN.items()}
     top = sorted((v, n) for n, v in sc.items() if v > .7)[::-1][:6]; q["ideas"] = [n for _, n in top] or ["figure"]
     for n in q["ideas"][:2]: used[n] += .5
     for k in NEED: q[k] = old.get(s, {}).get(k, "")

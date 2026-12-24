@@ -1,5 +1,5 @@
 """THE EDITOR'S CHECKLIST, LOCKED (owner, 2026-12-24): the FIRST thing after the script. Before voice, before any shot: for every sentence decide, like a professional editor, which locked style is used when:
-device (300 cinema + 102 older), text look, transition, camera, light, sound. Nothing may repeat until it is boring.
+device (300 cinema + 114 older), text look, transition, camera, light, sound. Nothing may repeat until it is boring.
   python scripts/edit_checklist.py projects/<slug>           -> checklist.json + CHECKLIST.md: 4 fitting devices per sentence (least used first, never the same family again and again) and a proposal for text look, transition, camera
   python scripts/edit_checklist.py projects/<slug> --fill    -> takes the best proposal for every device that is still empty. A start only: read the script and change what does not fit the MEANING, and write `why` in analysis.json
   python scripts/edit_checklist.py projects/<slug> --check   -> the gate. make_voice.py, filmlib.main() and render.sh stop without it
@@ -37,7 +37,7 @@ def main():
             o = O.get(q["text"], {}); s = q["text"].lower(); sig = set(q.get("signals", [])) | ({"quote"} if q.get("ref") else set()); wd = set(re.findall(r"[a-z]{4,}", s)) - set("that this with from they them have were what when then only just into your like will over very about because could would there their said come came went after before every never always".split())
             g2 = [group(d) for d in hist[-2:]]; li = [light(d) for d in hist[-3:]]
             def score(d):
-                w = BRAIN[d]["when"].lower(); v = 3.2 * sum(bool(re.search(r"\b" + re.escape(x[:6]), w)) for x in wd) + 1.3 * len(sig & set(BRAIN[d]["tags"])) + (1.5 if d in CINE else 0) - 1.2 * use[d] - (3 if d in last else 0)
+                w = BRAIN[d]["when"].lower(); v = 3.2 * sum(bool(re.search(r"\b" + re.escape(x[:6]), w)) for x in wd) + 1.3 * len(sig & set(BRAIN[d]["tags"])) + (1.5 if d in CINE else 1 if BRAIN[d]["kit"] == "old" else 0) - 1.2 * use[d] - (3 if d in last else 0)
                 if d in when and (d not in FIXED or i - when[d] < 6): v -= 30 if i - when[d] < 12 or d in FIXED else 6
                 if len(g2) == 2 and g2[0] == g2[1] == group(d): v -= 9
                 if len(li) == 3 and set(li) == {"dark"} and light(d) == "dark": v -= 7
