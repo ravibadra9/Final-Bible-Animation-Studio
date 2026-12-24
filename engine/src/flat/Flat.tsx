@@ -8,7 +8,8 @@ import { Kit3Text, Kit3Dev, KIT3TXT, KIT3DEV } from "./Kit3";
 import { SigDev, SIGDEV, SHARDS } from "./Kit4";
 import { DEV5 } from "./Kit5";
 import { DEV6 } from "./Kit6";
-const OUR: any = { ...DEV5, ...DEV6 };
+import { DEV7 } from "./Kit7";
+const OUR: any = { ...DEV5, ...DEV6, ...DEV7 };
 const OurDev: React.FC<{ d: any; t: number }> = ({ d, t }) => { const e = d.end !== undefined ? mix(t, d.end - 0.25, d.end, 1, 0) : 1; return e > 0 && t >= (d.at || 0) - 0.001 ? <div style={{ position: "absolute", inset: 0, opacity: e * (d.at ? mix(t, d.at, d.at + 0.2) : 1) }}>{OUR[d.k](d, t)}</div> : null; };
 const FONT = loadFont("normal", { weights: ["600", "800", "900"], subsets: ["latin"] }).fontFamily;
 const C = { extrapolateLeft: "clamp" as const, extrapolateRight: "clamp" as const };
@@ -17,7 +18,7 @@ const mix = (t: number, a: number, b: number, x = 0, y = 1, e = io) => (b <= a ?
 type KF = { t: number; x?: number; y?: number; h?: number; op?: number; rot?: number; blur?: number; bright?: number };
 export type Layer = { img: string; ar: number; x: number; y: number; h: number; enter?: string; at?: number; out?: number; flip?: boolean; idle?: string; kf?: KF[]; blur?: number; bright?: number; depth?: number; shadow?: boolean; op?: number; cloth?: number; sil?: boolean; tint?: string; pivot?: string; go?: [number, number]; clip?: [number, number]; top?: boolean };
 export type Txt = { k: string; text: string; x: number; y: number; s: number; at: number; end?: number; rot?: number; behind?: boolean; typed?: boolean };
-export type Scene = { d: number; bg?: string; color?: string; bgBlur?: number; bgBright?: number[]; cam?: { z?: number[]; x?: number[]; y?: number[]; e?: string }; layers?: Layer[]; texts?: Txt[]; fx?: any[]; verse?: any; calendar?: any; dev?: any[]; panels?: any[]; shake?: number[]; bw?: number; trans?: string; sub?: [number, number, string][] };
+export type Scene = { d: number; bg?: string; color?: string; bgBlur?: number; bgBright?: number[]; cam?: { z?: number[]; x?: number[]; y?: number[]; e?: string; k?: any[] }; freeze?: number; layers?: Layer[]; texts?: Txt[]; fx?: any[]; verse?: any; calendar?: any; dev?: any[]; panels?: any[]; shake?: number[]; bw?: number; trans?: string; sub?: [number, number, string][] };
 
 const at = (l: Layer, t: number, key: keyof KF, base: number) => {
   let v = base, pt = 0;
@@ -196,21 +197,24 @@ export type Video = { fps: number; scenes: Scene[]; audio?: string; logo?: strin
 const One: React.FC<{ s: Scene; t: number }> = ({ s, t }) => {
   const c = s.cam || {}, e = c.e === "lin" ? Easing.linear : io, g = (a: number[] | undefined, d: number) => (a ? mix(t, 0, s.d, a[0], a[1] ?? a[0], e) : d);
   const sd = (s.d * 97) % 6.28, z0 = c.z ? [1 + (c.z[0] - 1) * 1.25 + 0.03, 1 + ((c.z[1] ?? c.z[0]) - 1) * 1.45 + 0.03] : [1.03, 1.12], z = g(z0, 1.05), cam = { x: g(c.x, 0) * 1.5 + 15 * Math.sin(t * 0.9 + sd), y: g(c.y, 0) + 9 * Math.sin(t * 1.25 + sd * 2) }, bb = s.bgBright ? mix(t, s.bgBright[2] ?? 0, (s.bgBright[2] ?? 0) + 0.5, s.bgBright[0], s.bgBright[1]) : 1;
+  // cam.k = [{t, x, y, z, d, cut}]: the camera travels inside one picture (old device A1): x, y = the point in the middle of the screen, z = how close, d = seconds of the move
+  let zz = z; if (c.k) { let q = [c.k[0].x ?? 960, c.k[0].y ?? 540, c.k[0].z ?? 1]; for (const f of c.k.slice(1)) { const n = [f.x ?? 960, f.y ?? 540, f.z ?? 1], m = f.cut ? (t >= f.t ? 1 : 0) : mix(t, f.t, f.t + (f.d || 0.8)); q = q.map((v, i) => v + (n[i] - v) * m); } zz = q[2] + 0.035 * Math.min(1, t / Math.max(1, s.d)) + 0.02; const cl = (v: number, a: number, b: number) => Math.max(a, Math.min(b, v)); cam.x = 960 - cl(q[0] + 10 * Math.sin(t * 0.9 + sd), 960 / zz - 128, 2048 - 960 / zz); cam.y = 540 - cl(q[1] + 6 * Math.sin(t * 1.2 + sd), 540 / zz - 71, 1151 - 540 / zz); }
+  const tl = s.freeze !== undefined ? Math.min(t, s.freeze) : t;
   const sh = (s.shake || []).find((q) => t >= q && t < q + 0.45), sk = sh !== undefined ? [26 * Math.sin(t * 90) * (1 - (t - sh) / 0.45), 18 * Math.cos(t * 77) * (1 - (t - sh) / 0.45)] : [0, 0];
   const T = (b: boolean) => (s.texts || []).filter((x) => !!x.behind === b).map((x, i) => <Word key={i} x={x} t={t} />);
   return (
     <AbsoluteFill style={{ background: s.color || "#0a0c18", overflow: "hidden" }}>
-      <AbsoluteFill style={{ transform: `translate(${sk[0]}px,${sk[1]}px) scale(${z}) translate(${cam.x}px,${cam.y}px)`, filter: s.bw !== undefined ? `grayscale(${mix(t, s.bw, s.bw + 0.4)})` : undefined }}>
-        {s.bg && <Img src={staticFile(s.bg)} style={{ position: "absolute", left: -130 - cam.x * 0.55, top: -73 - cam.y * 0.45, width: 2180, height: 1226, objectFit: "cover", filter: `blur(${s.bgBlur ?? 3}px) brightness(${bb})` }} />}
+      <AbsoluteFill style={{ transform: `translate(${sk[0]}px,${sk[1]}px) scale(${zz}) translate(${cam.x}px,${cam.y}px)`, filter: s.bw !== undefined ? `grayscale(${mix(t, s.bw, s.bw + 0.4)})` : undefined }}>
+        {s.bg && <Img src={staticFile(s.bg)} style={{ position: "absolute", left: -130 - (c.k ? 0 : cam.x * 0.55), top: -73 - (c.k ? 0 : cam.y * 0.45), width: 2180, height: 1226, objectFit: "cover", filter: `blur(${s.bgBlur ?? 3}px) brightness(${bb})` }} />}
         {(s.fx || []).filter((f) => !f.front).map((f, i) => <Fx key={i} f={f} t={t} />)}
         {!s.bg && !s.panels && s.color && (() => { const pale = s.color === "#e9e2d2", dark = s.color === "#050509" || s.color === "#020208"; return dark ? null : <svg viewBox="0 0 1920 1080" style={{ position: "absolute", left: -200, top: -120, width: 2320, height: 1320 }}>{Array.from({ length: 12 }, (_, i) => <path key={i} transform={`rotate(${i * 30 + t * 11} 960 560)`} d="M960,560 L650,-1200 L1270,-1200Z" fill={pale ? "#cfc3a8" : "#ffffff"} opacity={pale ? 0.34 : 0.075} />)}{Array.from({ length: 16 }, (_, i) => <circle key={i} cx={((random("dx" + i) * 2200 + t * (40 + 60 * random("dv" + i))) % 2200) - 140} cy={random("dy" + i) * 1080 + 26 * Math.sin(t * 1.3 + i)} r={8 + 26 * random("dr" + i)} fill={pale ? "#b9aa88" : "#ffffff"} opacity={pale ? 0.26 : 0.08} />)}</svg>; })()}
         {(s.panels || []).map((q: any, i: number) => { const a = mix(t, q.at || 0, (q.at || 0) + 0.45, 0, 1, out); return <div key={i} style={{ position: "absolute", left: q.x0, width: q.x1 - q.x0, top: q.up ? -1080 * (1 - a) : 1080 * (1 - a), height: 1080, overflow: "hidden", borderLeft: i ? "12px solid #fff" : undefined }}>{q.color && <div style={{ position: "absolute", inset: 0, background: q.color }} />}{q.bg && <Img src={staticFile(q.bg)} style={{ position: "absolute", left: (q.x1 - q.x0) / 2 - 1020 + (q.dx || 0), top: -34, width: 2040, height: 1148, objectFit: "cover", filter: `blur(4px) ${q.f || ""}` }} />}</div>; })}
         {(s.dev || []).filter((d) => d.z === "back").map((d, i) => <Dev key={i} d={d} t={t} />)}
         {T(true)}
-        {(s.layers || []).filter((l) => !l.top).map((l, i) => <Fig key={i} l={l} t={t} cam={cam} />)}
+        {(s.layers || []).filter((l) => !l.top).map((l, i) => <Fig key={i} l={l} t={tl} cam={cam} />)}
         {(s.fx || []).filter((f) => f.front === "in").map((f, i) => <Fx key={i} f={f} t={t} />)}
         {(s.dev || []).filter((d) => !d.z).map((d, i) => <Dev key={i} d={d} t={t} />)}
-        {(s.layers || []).filter((l) => l.top).map((l, i) => <Fig key={i} l={l} t={t} cam={cam} />)}
+        {(s.layers || []).filter((l) => l.top).map((l, i) => <Fig key={i} l={l} t={tl} cam={cam} />)}
       </AbsoluteFill>
       {(s.fx || []).filter((f) => f.front === true).map((f, i) => <Fx key={i} f={f} t={t} />)}
       {s.verse && <Verse v={s.verse} t={t} />}

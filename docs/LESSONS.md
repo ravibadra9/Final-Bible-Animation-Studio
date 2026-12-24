@@ -74,3 +74,8 @@
 - 2026-12-24 · Owner: the script must make viewers like and subscribe early. Recipe: a real BET in the first 45 seconds ("If I change your mind, you subscribe. If I can't, you hit like"), checked in the middle, settled at the end. Not begging, part of the story. Model: `projects/why-not-born-december-25/script.md`. Find a new kind of game for every film.
 - 2026-12-24 · Device traps: `crown` starts as a crown of thorns (only for Jesus), `storm` shows a boat at sea, `giant` text hides behind full-screen devices (use `ST`), black title words with an outline are unreadable (use white), calendars are 1.2 times wider than high.
 - 2026-12-24 · Pixel text (`PI`) stays scrambled for ever without `clear=` (a time). Always look at the LAST frame of a call to action, not only at the shot sheet.
+
+## 2026-12-24: films looked the same (owner's complaint)
+- Measured on the first minute of the birthday film: 18 of 26 shots were one object on a plain colour with rays; the last three films used only the 98 new devices, because our own gate accepts only names from `device_brain.py`. Changing the device is NOT variation when place, camera and build stay the same.
+- Test `projects/mix-test` (first minute, same voice): 12 devices from the old collection in `engine/src/flat/Kit7.tsx`, real places, people in 17 of 18 shots, a travelling camera (`cam=dict(k=[...])`), `freeze`. Not a rule yet: wait for the owner's verdict, then change `device_brain.py` and `variety.py`.
+- `cam.k` moves devices and figures, but texts stay on the screen: end a title before the camera travels.
