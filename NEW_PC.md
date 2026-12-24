@@ -1,10 +1,13 @@
 # Use the studio on another PC
 
-**You need:** Windows, about 8 GB free space, good internet, and your GitHub account. Linux: `bash SETUP_LINUX.sh` instead of this page.
+**You need:** Windows, about 8 GB free space, good internet (a GitHub account only to save work back). Linux: `bash SETUP_LINUX.sh` instead of this page.
 
-1. Open PowerShell. Install the two starters (once): `winget install Git.Git GitHub.cli`, then close PowerShell and open it again.
-2. Sign in to GitHub: `gh auth login` (GitHub.com, HTTPS, browser).
-3. Download the studio: `gh repo clone ravibadra9/Final-Bible-Animation-Studio "$HOME\Desktop\Final Bible Animation Studio"`
+**Easiest:** open Claude Code on the new PC and paste: "Open https://github.com/ravibadra9/Final-Bible-Animation-Studio, read README.md and do what it says. Topic: ..." It does everything below by itself.
+
+**By hand:**
+1. Open PowerShell. Install Git (once): `winget install Git.Git`, then close PowerShell and open it again.
+2. Download the studio (no sign-in needed): `git clone https://github.com/ravibadra9/Final-Bible-Animation-Studio.git "$HOME\Desktop\Final Bible Animation Studio"`
+3. Only to SAVE work back to GitHub from that PC: `winget install GitHub.cli`, then `gh auth login`.
 4. Open that folder and double-click **`SETUP_NEW_PC.bat`**. It installs everything, builds our characters, and makes a test video. If it says "double-click one more time", do that. Wait for **THIS PC IS READY**.
 5. A small window opens at the end: type your ElevenChime key there. Only you, never in a chat.
 6. Open the folder in Claude Code and write your topic, for example: **"Topic: Why did God harden Pharaoh's heart?"**
