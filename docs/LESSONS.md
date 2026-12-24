@@ -103,3 +103,4 @@
 - December 25 topic: a channel with 684 subscribers got 135,000 views with the plain search question as its title; the biggest one (1.6 million in 5 days) promised the true date from Luke. Winning pictures: the baby in the manger, a readable "25", 3 to 5 words.
 - A title starts with the words that people type, then the controversy.
 - Scores: a face with a strong feeling (WRONG DAY?) 100, book + crossed 25 94, split picture with two figures (IS IT PAGAN?) 51: too full, calm faces.
+- Best way to a strong thumbnail (2026-12-24): first our own quick design with `epic_html.py` (0 credits, many tries), the owner picks one, then the ChatGPT model redraws exactly that picture (vidIQ `refine_thumbnail`, model gpt_image_2_6, 22 credits, ask the owner first). Layout and words stay, faces and light get strong.
