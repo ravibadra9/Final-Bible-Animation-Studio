@@ -32,6 +32,8 @@ rendering without asking.
 
 **Working style:** simple English, short · report the voice cost afterwards · find your own mistakes first.
 
+**2026-12-24, LOCKED:** at the start of a chat first check GitHub and update (or clone); at the end changes are pushed. Both automatic: `scripts/sync.sh`.
+
 **2026-12-24, LOCKED:** after the script the editor's checklist runs first: which visual style, text style, everything that is locked, at which moment, all planned together. A repetitive style is boring; edit like a professional (`docs/EDIT_CHECKLIST.md`).
 
 **2026-12-24, LOCKED:** the picture must feel REAL: rain, thunderstorm, fire, water, light, always in motion (`docs/CINEMA_KIT.md`, 300 devices, the leading look). The flat look alone is "nothing special". · Always render on the graphics card (`scripts/render_gpu.py`). · A demo needs voice and music too, silent reels are no fun to watch.

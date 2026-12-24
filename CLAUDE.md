@@ -6,7 +6,7 @@ YouTube channel **"Why In The Bible"**. A topic goes in, a finished animated vid
 small outputs.
 
 ## Start of every chat
-1. `git pull`. 2. Read `HANDOFF.md` ("Status now"). 3. If `.venv` or `engine/node_modules` is missing: Linux `bash SETUP_LINUX.sh`, Windows `NEW_PC.md`. 4. The exact commands of a film are in `MUSE_AI_HANDOFF.md` section 3 (for every AI).
+1. The newest version comes by itself (no "GitHub sync" message? run `bash scripts/sync.sh start`). 2. Read `HANDOFF.md` ("Status now"). 3. If `.venv` or `engine/node_modules` is missing: Linux `bash SETUP_LINUX.sh`, Windows `NEW_PC.md`. 4. The exact commands of a film are in `MUSE_AI_HANDOFF.md` section 3 (for every AI).
 
 ## The owner gives a topic (or a script): start at once
 Follow **`docs/MAKE_A_VIDEO.md`** step by step. Do not ask how to begin. Your first result is the **visual blueprint** (rooprekha).
@@ -23,7 +23,7 @@ No topic given? Suggest 3 from `docs/TOPICS.md`.
 - New wish or complaint from the owner → one line in `docs/LESSONS.md` the same day.
 
 ## End of every work session
-Update `HANDOFF.md`, run `.venv\Scripts\python -I scripts\make_handoff_pdf.py`, commit, `git push`. One PC at a time.
+Update `HANDOFF.md`, run `.venv\Scripts\python -I scripts\make_handoff_pdf.py`, commit, `git push` (`scripts/sync.sh end` pushes what was forgotten). One PC at a time.
 
 ## Files
 | File | What |
@@ -52,6 +52,8 @@ Update `HANDOFF.md`, run `.venv\Scripts\python -I scripts\make_handoff_pdf.py`, 
 **SCRIPT FIRST + MAXIMUM VARIETY, LOCKED (owner, 2026-12-24):** (1) Voice stays Jonathon (settings above), never another voice. (2) The script decides the editing: every device is chosen from the meaning of its sentence, timed on the spoken word. (3) Inside that rule use as many DIFFERENT devices, text looks, colours and transitions as possible, so that it is catchy and keeps people watching. The gate wants different devices for at least 70 % of the sentences (up to 45). A device without a reason in the sentence is still wrong.
 
 **EDITOR'S CHECKLIST FIRST, LOCKED (owner, 2026-12-24):** right after the script, before voice, pictures and shots, run `scripts/edit_checklist.py projects/<slug>` (guide: `docs/EDIT_CHECKLIST.md`). It goes through ALL locked styles (300 cinema devices, 146 others: our own, the kits and the WHOLE old collection, 17 text looks, 11 transitions, camera, light, sound) and plans every sentence: which style, when, why. Read the script and decide like a professional editor; the program only proposes. Nothing repetitive: the gate blocks the voice, the shots and the render until it says CHECKLIST OK.
+
+**GITHUB BY ITSELF, LOCKED (owner, 2026-12-24):** when a chat starts, the repo is checked and updated first; when Claude finishes, changes of rules and files are pushed. `scripts/sync.sh` does it, started by `.claude/settings.json` (SessionStart and Stop). (1) No studio folder on this PC? `git clone https://github.com/ravibadra9/Final-Bible-Animation-Studio.git`, then `NEW_PC.md`. (2) No hooks (another AI, or a chat opened in another folder)? Run `bash scripts/sync.sh start` first and `bash scripts/sync.sh end` last. (3) The message says NOT pushed? Read the reason and solve it, never go around it: the repo is public. (4) A commit by hand with a clear text is still better. Test: `bash tests/test_sync.sh`.
 
 **OLD + NEW, CROSS-CHECK, TWO FORMATS (owner, 2026-12-24):** (1) The whole old collection (318 entries, 43 devices with their own drawing) is in the checklist: `docs/OLD_DEVICES.md`. At least 12 % of the sentences use an old device (they explain), at least half a cinema device (they make us feel). (2) A second filter checks every plan and every finished film: `docs/CROSS_CHECK.md`. (3) Every film can be 16:9 or a Short 9:16: `docs/SHORTS_9x16.md`.
 

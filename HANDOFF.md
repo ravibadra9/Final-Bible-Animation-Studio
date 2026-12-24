@@ -35,6 +35,7 @@
 - Second filter `scripts/cross_check.py` (fit, pull, earned subscribe, real places, people, camera, rhythm). Shorts 9:16: `docs/SHORTS_9x16.md`.
 - Test in both formats: `projects/format-test` (41 s, 0 credits). Tests: `tests/test_edit_checklist.py` (all OK).
 - The render tool tries again with fewer windows when the graphics card is full.
+- **GitHub sync by itself** (chat start: update, chat end: push): `scripts/sync.sh`, `.claude/settings.json`, test `tests/test_sync.sh`. Works for chats opened in the studio folder.
 - **First Short made with it (2026-12-24):** `projects/short-no-innkeeper`, 48 s, 16 devices, cross-check 100/100, 903 voice credits. Waits for the owner's verdict. It promises "the wise men are next": the next Short is about the wise men.
 - **Next:** the verdict, then the wise men Short or a full film.
 

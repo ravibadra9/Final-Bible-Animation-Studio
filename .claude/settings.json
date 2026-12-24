@@ -1,0 +1,10 @@
+{
+  "hooks": {
+    "SessionStart": [
+      { "matcher": "startup|resume", "hooks": [ { "type": "command", "command": "bash \"$CLAUDE_PROJECT_DIR/scripts/sync.sh\" start", "timeout": 150, "statusMessage": "Getting the newest studio from GitHub" } ] }
+    ],
+    "Stop": [
+      { "hooks": [ { "type": "command", "command": "bash \"$CLAUDE_PROJECT_DIR/scripts/sync.sh\" end", "timeout": 240, "statusMessage": "Saving the studio to GitHub" } ] }
+    ]
+  }
+}

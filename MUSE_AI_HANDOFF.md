@@ -1,5 +1,7 @@
 # HANDOFF: make videos with this studio (Claude Code on the Muse AI Linux system, or any other PC)
 
+**First and last command of every chat (locked):** `bash scripts/sync.sh start` and `bash scripts/sync.sh end`. Claude Code does both by itself when the chat is opened in this folder.
+
 **Repo:** https://github.com/ravibadra9/Final-Bible-Animation-Studio
 **Owner:** a beginner who writes Hinglish. Answer in simple English, short steps, short messages. Be honest: say what you did not test.
 
