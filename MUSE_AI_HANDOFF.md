@@ -61,7 +61,7 @@ Fix the film, never the check.
 - **No Christmas things** (snow, tree, Mark and Anna) in other films.
 
 ## 5. Package for the owner
-Put everything in `projects/<slug>/PACKAGE/` and one ZIP of it. Tell the owner the full path.
+`scripts/package_film.py projects/<slug> "Folder name" File_Name thumb1.jpg,thumb2.jpg,thumb3.jpg` makes the folder and the ZIP in `Videos/Bible Finished Videos`. Tell the owner the full path.
 - 1080p film.
 - 3 thumbnails (`thumbnails/gpt.py`, then `finish.py`). **The picture alone must show the topic:** Jesus or the main person + the thing it is about + the question in 2 to 4 words. Model: `projects/why-celebrate-christmas-v2/thumbnails/gpt2.py`, picture 1.
 - SEO text: title, description, chapters (`scripts/chapters.py`), tags, pinned comment.
