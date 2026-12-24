@@ -97,3 +97,9 @@
 - Look at the shots with `sheets.py` (3 moments per shot, 24 shots on a page; `sheets.py 3,17,40` draws only these). The first look found about 35 faults, the second 14: text on a face or a hand, cut words, dark words on a dark picture. No number check finds these.
 - A line on screen must not come before the voice says it: start texts with ":word".
 - Our logo sits in the top right corner (x over 1600, y under 190). `sheets.py` does not draw it, so labels under it were seen only in the finished film. Keep texts out of that corner; check it with one crop per second. Repair with `scripts/patch_film.py`, no full render.
+
+## 2026-12-24: vidIQ decides title and thumbnail (owner)
+- Do not guess what ranks. For every film: keyword research, outliers of the topic, then score titles and thumbnails (5 credits each).
+- December 25 topic: a channel with 684 subscribers got 135,000 views with the plain search question as its title; the biggest one (1.6 million in 5 days) promised the true date from Luke. Winning pictures: the baby in the manger, a readable "25", 3 to 5 words.
+- A title starts with the words that people type, then the controversy.
+- Scores: a face with a strong feeling (WRONG DAY?) 100, book + crossed 25 94, split picture with two figures (IS IT PAGAN?) 51: too full, calm faces.
