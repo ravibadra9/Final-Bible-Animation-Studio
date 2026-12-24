@@ -84,7 +84,7 @@ def main():
     def R(v, t0, key=None):  # "12:word+.3" anywhere = a time; "12" alone only in time fields
         if isinstance(v, str) and (re.match(r"^\d+:[A-Za-z][\w']*([+-][\d.]+)?$", v) or (key in TIMEKEY and key != "t" and re.match(r"^\d+([+-][\d.]+)?$", v))): return round((T(v) - t0) if key == "lit" else max(0, T(v) - t0), 3)
         if isinstance(v, dict): return {k: R(q, t0, k) for k, q in v.items()}
-        if isinstance(v, list) and key in ("fly", "keys", "go", "shapes") : return [[round(max(0, T(a[0]) - t0), 3) if isinstance(a[0], str) else a[0], *a[1:]] for a in v]
+        if isinstance(v, list) and key in ("fly", "keys", "go", "shapes") and v and isinstance(v[0], list): return [[round(max(0, T(a[0]) - t0), 3) if isinstance(a[0], str) else a[0], *a[1:]] for a in v]
         if isinstance(v, list): return [R(q, t0, key if key in ("shake", "lit", "times") else None) for q in v]
         return v
     for i, s in enumerate(SH):

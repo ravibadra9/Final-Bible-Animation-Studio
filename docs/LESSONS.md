@@ -82,3 +82,8 @@
 - 2026-12-24 · A figure must fit the sentence: ship for Noah, bush for Moses, three men for the furnace. Missing picture = make it (0 credits) and do not take "something similar".
 - 2026-12-24 · Owner: "double the numbers, lock 200 more" → 300 cinema devices. Traps found while looking at all of them: noise around a circle needs `af()` (else a line on the left side), a figure needs its own light or it disappears, soft circles must be smaller than their cell (else square edges), a long exposure of white backgrounds burns out.
 - 2026-12-24 · Owner: "a repetitive style is boring, after the script the first thing is a checklist of everything that is locked" → `scripts/edit_checklist.py`: plans device, text look, transition, camera, light per sentence, compares with the last film (at most 40 % the same devices), blocks voice, shots and render.
+
+## 2026-12-24: films looked the same (owner's complaint)
+- Measured on the first minute of the birthday film: 18 of 26 shots were one object on a plain colour with rays; the last three films used only the 98 new devices, because our own gate accepts only names from `device_brain.py`. Changing the device is NOT variation when place, camera and build stay the same.
+- Test `projects/mix-test` (first minute, same voice): 12 devices from the old collection in `engine/src/flat/Kit7.tsx`, real places, people in 17 of 18 shots, a travelling camera (`cam=dict(k=[...])`), `freeze`. Not a rule yet: wait for the owner's verdict, then change `device_brain.py` and `variety.py`.
+- `cam.k` moves devices and figures, but texts stay on the screen: end a title before the camera travels.

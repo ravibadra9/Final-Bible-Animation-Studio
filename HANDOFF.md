@@ -30,6 +30,9 @@
 - Voice service is now ElevenChime (`app/elevenchime.py`, also makes images). Key window: `scripts/save_ec_key.py`. ElevenLabsOfficial fell back to a Free plan.
 - **Next:** the owner gives a topic. A test blueprint exists: `docs/blueprints/why-did-god-strike-uzzah.md`.
 
+## NOW (2026-12-24, evening): style test waits for the owner
+Owner: films look the same, mix OLD and new devices. 1-minute test is ready: `projects/mix-test` (0 credits). If yes: add the 12 old devices of `Kit7.tsx` to `device_brain.py`, bring about 20 more, and tighten `variety.py` (plain colour, camera, people, repeats from the last film). Until then nothing locked has changed.
+
 ## Videos made before this studio (do not repeat their opening or main picture)
 | Video | Main idea | Opening | Owner said |
 |---|---|---|---|
