@@ -27,3 +27,8 @@ script → **CHECKLIST** → voice → pictures → word times → shots → sou
 | Voice, sound, render | Jonathon, Eleven v4, 1.1x, music 22.5 dB under the voice, at most 4 music parts, graphics card |
 
 Films made before 2026-12-24 are not checked. **Fix the plan, never the check.**
+
+## New (2026-12-24, late)
+- The whole old collection is in it (`--old` lists all 318 entries). At least 12 % of the sentences use an old device.
+- A second filter looks again: `docs/CROSS_CHECK.md`.
+- 16:9 and Shorts 9:16: `docs/SHORTS_9x16.md`.

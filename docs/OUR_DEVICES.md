@@ -2,7 +2,7 @@
 
 **Since 2026-12-24 the leading look is the CINEMA KIT (300 real-motion devices): `docs/CINEMA_KIT.md`. This page is the support.**
 
-98 devices + the 12 old ones (end of this page) + verse page + figure shot. The meaning list is `scripts/device_brain.py`; the analyser suggests from it, the gate accepts only names from it.
+98 devices + 43 old ones (`docs/OLD_DEVICES.md`) + verse page + figure shot. The meaning list is `scripts/device_brain.py`; the analyser suggests from it, the gate accepts only names from it.
 See them move: `projects/signature-kit/reel50.py` + `reel.sh reel50`. Code: `Kit4.tsx` (trademark), `Kit5.tsx`, `Kit6.tsx` (our 50), `Kit.tsx` to `Kit3.tsx` (excitement kit).
 
 ## How variety works (locked)
@@ -133,20 +133,5 @@ See them move: `projects/signature-kit/reel50.py` + `reel.sh reel50`. Code: `Kit
 ![Our 50, page 2](kit/our50_2.jpg)
 ![Our 50, page 3](kit/our50_3.jpg)
 
-## The old collection, back again (12, owner 2026-12-24: "mix old and new")
-They come from the catalogue `docs/reference/DEVICE_CATALOG.md`, drawn new with our people (`Kit7.tsx`). They EXPLAIN facts (list, number, choice, page); the cinema devices give the FEELING. Use both kinds in every film. See them all in `projects/mix-test/film.py`. Together with them: `cam=dict(k=[dict(t=0, x=960, y=540, z=1), dict(t="4:made", x=480, y=700, z=1.7, d=.8)])` lets the camera travel inside one picture, and `freeze="0:wrong", bw="0:wrong"` stops the people and makes the shot grey.
-
-| Device | Use it when the sentence ... | Example |
-|---|---|---|
-| `pause` | everything stops at once: something we always do or believe is wrong | `D("pause", "0:wrong", z="top", x=215, y=430, s=.9)` |
-| `disc` | speaks about everybody on earth, millions or billions of people | `D("disc", 0, x=960, y=800, w=1480, imgs=[art("people"), art("friends-table"), art("shepherds"), art("people"), art("anna-happy"), art("mark-happy")], num=[2000000000, 1.2], ng=0, ny=120, ns=165)` |
-| `pointers` | names the witnesses and helpers in a picture, one arrow for each man or woman | `D("pointers", 0, items=[dict(t="NO DATE", x=330, y=250, tx=610, ty=400, at="2:nobody", c="r"), dict(t="NO DATE", x=960, y=170, tx=960, ty=440, at="2:there", c="r", bend=80), dict(t="NO DATE", x=1600, y=290, tx=1480, ty=560, at="2:wrote", c="r")])` |
-| `duel` | puts two men, two books or two worlds side by side: either this or that | `D("duel", 0, stamp="NO DATE", a=dict(sc("library"), figs2=[dict(img=art("scribe"), h=640, x=430)], t="MATTHEW", at=0, no="3:Matthew+.25", tint="#5a86d8"), b=dict(sc("upper-room"), figs2=[dict(img=art("tertullian"), h=640, x=1450, flip=True)], t="LUKE", at="3:Luke-.35", no="3:Luke+.2", tint="#f0a04a"))` |
-| `pills` | makes a list, and one thing is thrown out of it | `D("pills", 0, x=1240, y=190, s=66, items=[dict(t="A DAY IN APRIL?", at="4:list"), dict(t="ANOTHER IN APRIL?", at="4:possible"), dict(t="A DAY IN MAY?", at="4:birthdays"), dict(t="DECEMBER 25", at="4:December", rej="4:wasn't+.1")])` |
-| `arches` | shows three possible answers, one door opens after the other | `D("arches", 0, items=[dict(sc("forest", fig("cal-december", 50, 52, 12)), t="DECEMBER", at="7:December-.25"), dict(sc("garden", fig("cal-spring", 50, 52, 12)), t="SPRING", at="8:spring-.3"), dict(sc("autumn", fig("cal-september", 50, 52, 12)), t="SEPTEMBER", at="9:September-.25")])` |
-| `stage` | asks the viewer to pick one of several things | `D("stage", 0, y=750, hops=[0, "10:one", "10:Right", "10:now", "10:Say", "10:it"], items=[dict(img=CAL[k], h=350) for k in CAL])` |
-| `timer` | gives an exact short time, a deadline, minutes run down | `D("timer", "12:have", **{"from": 480}, x=960, y=230, go="12:eight", spd=1.6)` |
-| `page` | points at one line inside a real Bible page | `D("page", 0, x=930, y=530, w=1500, fs=52, ref="LUKE 1", lines=["There was in the days of Herod, the king of Judea,", "a certain priest named Zacharias,", "of the priestly division of Abijah.", "He had a wife of the daughters of Aaron,", "and her name was Elizabeth.", "They were both righteous before God,"], hl=[2, "17:job-.1"], rot=-1)` |
-| `crackword` | a famous idea or a claim breaks to pieces | `D("crackword", "18:famous", t="THE FAMOUS CLUE", y=250, fs=165, go="18:broken")` |
-| `quietline` | one short quiet question, nothing else | `D("quietline", 0, z="top", t="Deal?", y=190, fs=120)` |
-| `notes` | people sing, music, a happy feast | `D("notes", 0, **{"from": [[830, 480], [1180, 480], [560, 520]]}, end="0:wrong")` |
+## The old collection (43 devices, all 318 entries)
+Own page: `docs/OLD_DEVICES.md`.

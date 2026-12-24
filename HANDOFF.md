@@ -30,8 +30,12 @@
 - Voice service is now ElevenChime (`app/elevenchime.py`, also makes images). Key window: `scripts/save_ec_key.py`. ElevenLabsOfficial fell back to a Free plan.
 - **Next:** the owner gives a topic. A test blueprint exists: `docs/blueprints/why-did-god-strike-uzzah.md`.
 
-## NOW (2026-12-24, night): old + new devices are both in the checklist
-Owner said yes: the 12 old-collection devices (`Kit7.tsx`) are now in `device_brain.py`, so the editor's checklist can choose them next to the 300 cinema devices. No full film has been made with this yet: the next film is the first one.
+## NOW (2026-12-24, late night): one checklist for everything, wide and tall
+- 445 devices (300 cinema, 43 old, the rest our own and the kits). All 318 old catalogue entries are mapped (`data/old_devices.txt`, `edit_checklist.py --old`).
+- Second filter `scripts/cross_check.py` (fit, pull, earned subscribe, real places, people, camera, rhythm). Shorts 9:16: `docs/SHORTS_9x16.md`.
+- Test in both formats: `projects/format-test` (41 s, 0 credits). Tests: `tests/test_edit_checklist.py` (all OK).
+- The render tool tries again with fewer windows when the graphics card is full.
+- **Next:** no full film was made with this yet. The owner gives a topic (long film or Short).
 
 ## Videos made before this studio (do not repeat their opening or main picture)
 | Video | Main idea | Opening | Owner said |

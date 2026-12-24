@@ -2,7 +2,8 @@
 import React from "react";
 import { AbsoluteFill, Audio, Easing, Img, interpolate, random, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { loadFont } from "@remotion/google-fonts/Montserrat";
-import { KitText, KitDev, KITTXT, KITDEV } from "./Kit";
+import { KitText, KitDev, KITTXT, KITDEV, VP, Stage, Svg as KSvg } from "./Kit";
+import { DEV8 } from "./Kit8";
 import { Kit2Text, Kit2Dev, KIT2TXT, KIT2DEV } from "./Kit2";
 import { Kit3Text, Kit3Dev, KIT3TXT, KIT3DEV } from "./Kit3";
 import { SigDev, SIGDEV, SHARDS } from "./Kit4";
@@ -10,7 +11,7 @@ import { CineDev, CINEDEV } from "./Cine";
 import { DEV5 } from "./Kit5";
 import { DEV6 } from "./Kit6";
 import { DEV7 } from "./Kit7";
-const OUR: any = { ...DEV5, ...DEV6, ...DEV7 };
+const OUR: any = { ...DEV5, ...DEV6, ...DEV7, ...DEV8 };
 const OurDev: React.FC<{ d: any; t: number }> = ({ d, t }) => { const e = d.end !== undefined ? mix(t, d.end - 0.25, d.end, 1, 0) : 1; return e > 0 && t >= (d.at || 0) - 0.001 ? <div style={{ position: "absolute", inset: 0, opacity: e * (d.at ? mix(t, d.at, d.at + 0.2) : 1) }}>{OUR[d.k](d, t)}</div> : null; };
 const FONT = loadFont("normal", { weights: ["600", "800", "900"], subsets: ["latin"] }).fontFamily;
 const C = { extrapolateLeft: "clamp" as const, extrapolateRight: "clamp" as const };
@@ -86,26 +87,26 @@ const Fx: React.FC<{ f: any; t: number }> = ({ f, t }) => {
   if (f.k === "dark") return <div style={{ position: "absolute", inset: -900, background: f.c || "#0a0d24", opacity: o * (f.op ?? 0.7) }} />;
   if (f.k === "grade") return <div style={{ position: "absolute", inset: -900, background: f.c, mixBlendMode: "multiply", opacity: o * (f.op ?? 0.75) }} />;
   if (f.k === "grid") return <div style={{ position: "absolute", inset: -400, background: "#f3efe6", backgroundImage: "linear-gradient(#c9c3b6 3px,transparent 3px),linear-gradient(90deg,#c9c3b6 3px,transparent 3px)", backgroundSize: "92px 92px", backgroundPosition: `${t * 14}px ${t * 9}px` }} />;
-  if (f.k === "motes") return <>{Array.from({ length: f.n || 40 }, (_, i) => { const r = (k: string) => random(k + i + (f.seed || "")), l = (r("l") + t * 0.1) % 1; return <div key={i} style={{ position: "absolute", left: r("x") * 1920 + 40 * Math.sin(t + i), top: 1100 - l * 1200, width: 3 + 7 * r("s"), height: 3 + 7 * r("s"), borderRadius: 9, background: f.c || "#ffd98a", opacity: o * Math.sin(l * Math.PI) * 0.85 }} />; })}</>;
-  if (f.k === "stars") return <>{Array.from({ length: 120 }, (_, i) => <div key={i} style={{ position: "absolute", left: random("a" + i) * 2300 - 190 - t * 5, top: random("b" + i) * 1200 - 60, width: 2 + 3 * random("c" + i), height: 2 + 3 * random("c" + i), borderRadius: 5, background: "#fff", opacity: 0.25 + 0.6 * Math.abs(Math.sin(t * 0.8 + i)) }} />)}</>;
-  if (f.k === "rays") return <svg viewBox="0 0 1920 1080" style={{ position: "absolute", inset: 0, opacity: o * (f.op ?? 0.3) }}>{Array.from({ length: 20 }, (_, i) => <path key={i} transform={`rotate(${i * 18 + t * 6} ${f.x} ${f.y})`} d={`M${f.x},${f.y} l-90,-2000 h180Z`} fill={f.c || "#fff3c8"} />)}</svg>;
+  if (f.k === "motes") return <>{Array.from({ length: f.n || 40 }, (_, i) => { const r = (k: string) => random(k + i + (f.seed || "")), l = (r("l") + t * 0.1) % 1; return <div key={i} style={{ position: "absolute", left: r("x") * VP.w + 40 * Math.sin(t + i), top: (VP.h + 20) - l * (VP.h + 120), width: 3 + 7 * r("s"), height: 3 + 7 * r("s"), borderRadius: 9, background: f.c || "#ffd98a", opacity: o * Math.sin(l * Math.PI) * 0.85 }} />; })}</>;
+  if (f.k === "stars") return <>{Array.from({ length: 120 }, (_, i) => <div key={i} style={{ position: "absolute", left: random("a" + i) * (VP.w + 380) - 190 - t * 5, top: random("b" + i) * (VP.h + 120) - 60, width: 2 + 3 * random("c" + i), height: 2 + 3 * random("c" + i), borderRadius: 5, background: "#fff", opacity: 0.25 + 0.6 * Math.abs(Math.sin(t * 0.8 + i)) }} />)}</>;
+  if (f.k === "rays") return <svg viewBox={`0 0 ${VP.w} ${VP.h}`} style={{ position: "absolute", inset: 0, opacity: o * (f.op ?? 0.3) }}>{Array.from({ length: 20 }, (_, i) => <path key={i} transform={`rotate(${i * 18 + t * 6} ${f.x} ${f.y})`} d={`M${f.x},${f.y} l-90,-2000 h180Z`} fill={f.c || "#fff3c8"} />)}</svg>;
   if (f.k === "earth") return <svg viewBox="0 0 1920 1080" style={{ position: "absolute", inset: 0, overflow: "visible" }}><defs><clipPath id="e"><circle cx={f.x} cy={f.y} r={f.r} /></clipPath></defs><circle cx={f.x} cy={f.y} r={f.r} fill="#1f4f74" stroke="#0b0d14" strokeWidth={12} /><g clipPath="url(#e)"><g transform={`translate(${-((t * 40) % 900)},0)`}>{[0, 900, 1800].map((q) => <g key={q} fill="#56a350" transform={`translate(${q},0)`}><path d={`M${f.x - 700},${f.y - 330} q120,-90 230,-20 q90,90 20,210 q-60,150 -150,90 q-110,-120 -100,-280Z`} /><path d={`M${f.x - 330},${f.y - 420} q190,-70 300,40 q60,140 -70,190 q-140,40 -220,-60Z`} /><path d={`M${f.x - 270},${f.y - 60} q160,-60 230,60 q10,180 -110,230 q-120,-90 -120,-290Z`} /></g>)}</g><circle cx={f.x + f.r * 0.35} cy={f.y + f.r * 0.1} r={f.r * 1.05} fill="none" stroke="#000" strokeWidth={f.r * 0.5} opacity={0.22} /></g></svg>;
   if (f.k === "strings") return <svg viewBox="0 0 1920 1080" style={{ position: "absolute", inset: 0 }}>{f.to.map((q: number[], i: number) => <path key={i} d={`M${q[0]},${q[1]} Q${(q[0] + q[2]) / 2 + 14 * Math.sin(t * 3 + i)},${(q[1] + q[3]) / 2 + 40} ${q[2]},${q[3] - 14 * Math.abs(Math.sin(t * 3))}`} stroke="#14100c" strokeWidth={5} fill="none" opacity={o} />)}</svg>;
   if (f.k === "eyes") { const op = mix(t, f.at, f.at + 0.25), bk = (t - f.at) % 2.7 > 2.55 ? 0.1 : 1; return <svg viewBox="0 0 1920 1080" style={{ position: "absolute", inset: 0 }}>{[-1, 1].map((d) => <g key={d} transform={`translate(${f.x + d * f.s},${f.y}) scale(${d * f.s / 60},${(op * bk * f.s) / 60})`}><ellipse rx={60} ry={34} fill="#ff2b1a" opacity={0.5} style={{ filter: "blur(16px)" }} /><path d="M-42,14 C-10,22 30,8 46,-24 C10,-20 -24,-10 -42,14Z" fill="#fff" stroke="#ff4a33" strokeWidth={5} /></g>)}</svg>; }
   return null;
 };
 const Verse: React.FC<{ v: any; t: number }> = ({ v, t }) => {
-  const words = v.text.split(" "), rows: string[][] = [[]]; words.forEach((w: string) => { if ([...rows[rows.length - 1], w].join(" ").length > (v.cols || 40)) rows.push([]); rows[rows.length - 1].push(w); });
+  const words = v.text.split(" "), rows: string[][] = [[]]; words.forEach((w: string) => { if ([...rows[rows.length - 1], w].join(" ").length > (v.cols || (VP.h > VP.w ? 20 : 40))) rows.push([]); rows[rows.length - 1].push(w); });
   let n = 0; const hl = v.hl, start = v.at || 0.4, per = v.dur / words.length;
   return (
-    <div style={{ position: "absolute", left: v.x ?? 960, top: v.y ?? 400, transform: "translate(-50%,-50%)", textAlign: "center", fontFamily: FONT, color: "#1b191a" }}>
+    <div style={{ position: "absolute", left: v.x ?? VP.w / 2, top: v.y ?? (VP.h > VP.w ? 760 : 400), transform: "translate(-50%,-50%)", textAlign: "center", fontFamily: FONT, color: "#1b191a" }}>
       <div style={{ fontWeight: 900, fontSize: 72, borderBottom: "8px solid #1b191a", display: "inline-block", padding: "0 14px 6px", marginBottom: 34 }}>{v.ref}</div>
-      {rows.map((r, i) => <div key={i} style={{ fontWeight: 600, fontSize: v.s || 54, lineHeight: 1.42, whiteSpace: "nowrap" }}>{r.map((w) => { const k = n++, s = v.times ? v.times[k] : start + k * per, on = k >= hl[0] && k <= hl[1]; return <span key={k} style={{ opacity: mix(t, s, s + 0.2, 0.12, 1), fontWeight: on ? 800 : 600, padding: "0 .13em", background: on ? `linear-gradient(90deg,#ffe22e ${mix(t, s, s + 0.25, 0, 100)}%,transparent 0)` : undefined }}>{w}</span>; })}</div>)}
+      {rows.map((r, i) => <div key={i} style={{ fontWeight: 600, fontSize: v.s || (VP.h > VP.w ? 76 : 54), lineHeight: 1.42, whiteSpace: "nowrap" }}>{r.map((w) => { const k = n++, s = v.times ? v.times[k] : start + k * per, on = k >= hl[0] && k <= hl[1]; return <span key={k} style={{ opacity: mix(t, s, s + 0.2, 0.12, 1), fontWeight: on ? 800 : 600, padding: "0 .13em", background: on ? `linear-gradient(90deg,#ffe22e ${mix(t, s, s + 0.25, 0, 100)}%,transparent 0)` : undefined }}>{w}</span>; })}</div>)}
     </div>
   );
 };
 const OUTL = { stroke: "#14100c", strokeWidth: 9, strokeLinejoin: "round" as const, strokeLinecap: "round" as const };
-const Svg: React.FC<{ children: any; o?: number }> = ({ children, o = 1 }) => <svg viewBox="0 0 1920 1080" style={{ position: "absolute", inset: 0, opacity: o, overflow: "visible" }}>{children}</svg>;
+const Svg = KSvg;
 const Tick: React.FC<{ ok: boolean; x: number; y: number; s: number; p: number }> = ({ ok, x, y, s, p }) => <g transform={`translate(${x},${y}) scale(${s})`}>{[13, 0].map((q) => <path key={q} pathLength={1} strokeDasharray={`${p} 2`} d={ok ? "M-24,0 L-6,20 L28,-24" : "M-22,-22 L22,22 M22,-22 L-22,22"} stroke={q ? "#14100c" : ok ? "#39c25a" : "#f0301f"} strokeWidth={13 + q} fill="none" strokeLinecap="round" strokeLinejoin="round" />)}</g>;
 const FlameP = ({ t, s = 1 }: any) => <g transform={`scale(${s * (1 + 0.05 * Math.sin(t * 11))},${s * (1 + 0.09 * Math.sin(t * 14))}) skewX(${4 * Math.sin(t * 6)})`}><path d="M0,0 C-34,-10 -40,-52 -16,-84 C-10,-62 0,-66 2,-126 C30,-96 48,-52 30,-18 C24,-6 12,0 0,0Z" fill="#ff9a1f" {...OUTL} strokeWidth={7} /><path d="M2,-6 C-16,-14 -14,-38 2,-62 C18,-38 20,-14 2,-6Z" fill="#ffe98a" /></g>;
 const DOORS = [[640, 700], [960, 700], [1280, 700], [640, 445], [960, 445], [1280, 445], [960, 190]];
@@ -163,7 +164,12 @@ const Score: React.FC<{ d: any; t: number }> = ({ d, t }) => { const s = d.s || 
 const Btn: React.FC<{ d: any; t: number }> = ({ d, t }) => { const u = t - (d.at || 0), p = mix(u, 0, 0.35, 0, 1, back), h = d.hit ?? 1e9, on = t >= h, pr = on ? 1 - 0.12 * Math.exp(-(t - h) * 7) * Math.cos((t - h) * 20) : 1; if (u < 0) return null;
   return <Svg><g transform={`translate(${d.x},${d.y}) scale(${(d.s || 1) * p * pr})`} stroke="#14100c" strokeWidth={11} strokeLinejoin="round" strokeLinecap="round">{d.kind === "sub" ? <><rect x={-330} y={-85} width={660} height={170} rx={34} fill={on ? "#5b5f69" : "#e3211b"} /><text y={28} textAnchor="middle" fontFamily={FONT} fontWeight={900} fontSize={82} fill="#fff" stroke="none">{on ? "SUBSCRIBED" : "SUBSCRIBE"}</text></> : <><circle r={170} fill={on ? "#2c5fa8" : "#fffaf0"} /><path d="M-78,-8 H-36 V88 H-78Z M-24,86 V-6 L16,-96 C44,-100 48,-74 40,-50 L30,-14 H78 C98,-12 100,12 88,22 C100,34 94,54 80,58 C88,72 76,88 62,88Z" fill={on ? "#fff" : "#cbbcbe"} /></>}
     <g transform={`translate(${(d.kind === "sub" ? 200 : 90) + 240 * (1 - mix(t, h - 0.6, h))},${60 + 260 * (1 - mix(t, h - 0.6, h))})`} opacity={mix(t, h - 0.7, h - 0.5)}><path d="M0,0 L0,118 L28,92 L50,140 L74,128 L52,82 L90,78Z" fill="#fff" /></g></g></Svg>; };
-const Dev: React.FC<{ d: any; t: number }> = ({ d, t }) => {
+/** drawn for tall films too. All others are shown on a wide stage inside the tall picture: d.fit = how big (1 = the full width is seen), d.fy = its middle */
+export const TALL = new Set([...Object.keys(DEV8), "pause", "disc", "pointers", "duel", "pills", "arches", "stage", "timer", "page", "crackword", "quietline", "notes", "x", "btn", ...CINEDEV]);
+const Dev: React.FC<{ d: any; t: number }> = ({ d, t }) => { const inside = React.useContext(Stage);
+  if (VP.h > VP.w && !inside && !TALL.has(d.k)) { const k = (1080 / 1920) * (d.fit || 1.16); return <Stage.Provider value={true}><div style={{ position: "absolute", left: 540 - 960 * k, top: (d.fy || 860) - 540 * k, width: 1920, height: 1080, transform: `scale(${k})`, transformOrigin: "0 0" }}><Dev1 d={d} t={t} /></div></Stage.Provider>; }
+  return <Dev1 d={d} t={t} />; };
+const Dev1: React.FC<{ d: any; t: number }> = ({ d, t }) => {
   const u = t - (d.at || 0), p = mix(u, 0, d.dur || 0.5), end = d.end !== undefined ? mix(t, d.end - 0.2, d.end, 1, 0) : 1;
   if (d.k === "calendar") return <Calendar d={d} t={t} />;
   if (KIT3DEV.includes(d.k)) return <Kit3Dev d={d} t={t} />;
@@ -195,19 +201,19 @@ const Dev: React.FC<{ d: any; t: number }> = ({ d, t }) => {
   if (d.k === "line") return <Svg o={end}><path d={d.d} pathLength={1} strokeDasharray={`${p} 2`} stroke="#14100c" strokeWidth={(d.w || 10) + 12} fill="none" strokeLinecap="round" /><path d={d.d} pathLength={1} strokeDasharray={`${p} 2`} stroke={d.c || "#ffd23e"} strokeWidth={d.w || 10} fill="none" strokeLinecap="round" /></Svg>;
   return null;
 };
-export type Video = { fps: number; scenes: Scene[]; audio?: string; logo?: string };
+export type Video = { fps: number; scenes: Scene[]; audio?: string; logo?: string; format?: string };
 const One: React.FC<{ s: Scene; t: number }> = ({ s, t }) => {
   const c = s.cam || {}, e = c.e === "lin" ? Easing.linear : io, g = (a: number[] | undefined, d: number) => (a ? mix(t, 0, s.d, a[0], a[1] ?? a[0], e) : d);
   const sd = (s.d * 97) % 6.28, z0 = c.z ? [1 + (c.z[0] - 1) * 1.25 + 0.03, 1 + ((c.z[1] ?? c.z[0]) - 1) * 1.45 + 0.03] : [1.03, 1.12], z = g(z0, 1.05), cam = { x: g(c.x, 0) * 1.5 + 15 * Math.sin(t * 0.9 + sd), y: g(c.y, 0) + 9 * Math.sin(t * 1.25 + sd * 2) }, bb = s.bgBright ? mix(t, s.bgBright[2] ?? 0, (s.bgBright[2] ?? 0) + 0.5, s.bgBright[0], s.bgBright[1]) : 1;
   // cam.k = [{t, x, y, z, d, cut}]: the camera travels inside one picture (old device A1): x, y = the point in the middle of the screen, z = how close, d = seconds of the move
-  let zz = z; if (c.k) { let q = [c.k[0].x ?? 960, c.k[0].y ?? 540, c.k[0].z ?? 1]; for (const f of c.k.slice(1)) { const n = [f.x ?? 960, f.y ?? 540, f.z ?? 1], m = f.cut ? (t >= f.t ? 1 : 0) : mix(t, f.t, f.t + (f.d || 0.8)); q = q.map((v, i) => v + (n[i] - v) * m); } zz = q[2] + 0.035 * Math.min(1, t / Math.max(1, s.d)) + 0.02; const cl = (v: number, a: number, b: number) => Math.max(a, Math.min(b, v)); cam.x = 960 - cl(q[0] + 10 * Math.sin(t * 0.9 + sd), 960 / zz - 128, 2048 - 960 / zz); cam.y = 540 - cl(q[1] + 6 * Math.sin(t * 1.2 + sd), 540 / zz - 71, 1151 - 540 / zz); }
+  let zz = z; if (c.k) { let q = [c.k[0].x ?? VP.w / 2, c.k[0].y ?? VP.h / 2, c.k[0].z ?? 1]; for (const f of c.k.slice(1)) { const n = [f.x ?? VP.w / 2, f.y ?? VP.h / 2, f.z ?? 1], m = f.cut ? (t >= f.t ? 1 : 0) : mix(t, f.t, f.t + (f.d || 0.8)); q = q.map((v, i) => v + (n[i] - v) * m); } zz = q[2] + 0.035 * Math.min(1, t / Math.max(1, s.d)) + 0.02; const cl = (v: number, a: number, b: number) => Math.max(a, Math.min(b, v)); const hw = VP.w / 2, hh = VP.h / 2; cam.x = hw - cl(q[0] + 10 * Math.sin(t * 0.9 + sd), hw / zz - 128, VP.w + 128 - hw / zz); cam.y = hh - cl(q[1] + 6 * Math.sin(t * 1.2 + sd), hh / zz - 71, VP.h + 71 - hh / zz); }
   const tl = s.freeze !== undefined ? Math.min(t, s.freeze) : t;
   const sh = (s.shake || []).find((q) => t >= q && t < q + 0.45), sk = sh !== undefined ? [26 * Math.sin(t * 90) * (1 - (t - sh) / 0.45), 18 * Math.cos(t * 77) * (1 - (t - sh) / 0.45)] : [0, 0];
   const T = (b: boolean) => (s.texts || []).filter((x) => !!x.behind === b).map((x, i) => <Word key={i} x={x} t={t} />);
   return (
     <AbsoluteFill style={{ background: s.color || "#0a0c18", overflow: "hidden" }}>
       <AbsoluteFill style={{ transform: `translate(${sk[0]}px,${sk[1]}px) scale(${zz}) translate(${cam.x}px,${cam.y}px)`, filter: s.bw !== undefined ? `grayscale(${mix(t, s.bw, s.bw + 0.4)})` : undefined }}>
-        {s.bg && <Img src={staticFile(s.bg)} style={{ position: "absolute", left: -130 - (c.k ? 0 : cam.x * 0.55), top: -73 - (c.k ? 0 : cam.y * 0.45), width: 2180, height: 1226, objectFit: "cover", filter: `blur(${s.bgBlur ?? 3}px) brightness(${bb})` }} />}
+        {s.bg && <Img src={staticFile(s.bg)} style={{ position: "absolute", left: -130 - (c.k ? 0 : cam.x * 0.55), top: -73 - (c.k ? 0 : cam.y * 0.45), width: VP.w + 260, height: VP.h + 146, objectFit: "cover", filter: `blur(${s.bgBlur ?? 3}px) brightness(${bb})` }} />}
         {(s.fx || []).filter((f) => !f.front).map((f, i) => <Fx key={i} f={f} t={t} />)}
         {!s.bg && !s.panels && s.color && (() => { const pale = s.color === "#e9e2d2", dark = s.color === "#050509" || s.color === "#020208"; return dark ? null : <svg viewBox="0 0 1920 1080" style={{ position: "absolute", left: -200, top: -120, width: 2320, height: 1320 }}>{Array.from({ length: 12 }, (_, i) => <path key={i} transform={`rotate(${i * 30 + t * 11} 960 560)`} d="M960,560 L650,-1200 L1270,-1200Z" fill={pale ? "#cfc3a8" : "#ffffff"} opacity={pale ? 0.34 : 0.075} />)}{Array.from({ length: 16 }, (_, i) => <circle key={i} cx={((random("dx" + i) * 2200 + t * (40 + 60 * random("dv" + i))) % 2200) - 140} cy={random("dy" + i) * 1080 + 26 * Math.sin(t * 1.3 + i)} r={8 + 26 * random("dr" + i)} fill={pale ? "#b9aa88" : "#ffffff"} opacity={pale ? 0.26 : 0.08} />)}</svg>; })()}
         {(s.panels || []).map((q: any, i: number) => { const a = mix(t, q.at || 0, (q.at || 0) + 0.45, 0, 1, out); return <div key={i} style={{ position: "absolute", left: q.x0, width: q.x1 - q.x0, top: q.up ? -1080 * (1 - a) : 1080 * (1 - a), height: 1080, overflow: "hidden", borderLeft: i ? "12px solid #fff" : undefined }}>{q.color && <div style={{ position: "absolute", inset: 0, background: q.color }} />}{q.bg && <Img src={staticFile(q.bg)} style={{ position: "absolute", left: (q.x1 - q.x0) / 2 - 1020 + (q.dx || 0), top: -34, width: 2040, height: 1148, objectFit: "cover", filter: `blur(4px) ${q.f || ""}` }} />}</div>; })}
@@ -229,21 +235,21 @@ const One: React.FC<{ s: Scene; t: number }> = ({ s, t }) => {
   );
 };
 export const Flat: React.FC<{ video: Video }> = ({ video }) => {
-  const f = useCurrentFrame(), { fps } = useVideoConfig(), T = f / fps; let a = 0, i = 0;
+  const f = useCurrentFrame(), { fps, width, height } = useVideoConfig(), T = f / fps; VP.w = width; VP.h = height; let a = 0, i = 0;
   while (i < video.scenes.length - 1 && T >= a + video.scenes[i].d - 1e-6) a += video.scenes[i++].d;
   const s = video.scenes[i], t = T - a, tr = s.trans || "cut";
   const prev = i > 0 && ["fade", "slide", "iris", "whip", "through", "tear"].includes(tr) && t < 0.45 ? video.scenes[i - 1] : null, p = mix(t, 0, 0.45);
   return (
     <AbsoluteFill style={{ background: "#000" }}>
-      {prev && <AbsoluteFill style={tr === "whip" ? { transform: `translateX(${-1920 * p}px)`, filter: `blur(${22 * Math.sin(p * Math.PI)}px)` } : tr === "through" ? { transform: `scale(${1 + 2.6 * p})`, opacity: 1 - p, filter: `blur(${14 * p}px)` } : undefined}><One s={prev} t={prev.d + t} /></AbsoluteFill>}
-      <AbsoluteFill style={{ opacity: tr === "fade" ? p : tr === "through" ? mix(t, 0.12, 0.4) : 1, clipPath: tr === "iris" && t < 0.45 ? `circle(${115 * p}% at 50% 50%)` : tr === "tear" && t < 0.45 ? `polygon(${Array.from({ length: 13 }, (_, k) => `${100 - 112 * p + 6 * random("tr" + k)}% ${(k / 12) * 100}%`).join(",")},100% 100%,100% 0)` : undefined, transform: tr === "slide" && t < 0.45 ? `translateX(${1920 * (1 - p)}px)` : tr === "whip" && t < 0.45 ? `translateX(${1920 * (1 - p)}px)` : tr === "through" && t < 0.45 ? `scale(${0.72 + 0.28 * p})` : undefined, filter: tr === "blur" && t < 0.35 ? `blur(${26 * (1 - t / 0.35)}px)` : tr === "whip" && t < 0.45 ? `blur(${22 * Math.sin(p * Math.PI)}px)` : undefined }}><One s={s} t={t} /></AbsoluteFill>
+      {prev && <AbsoluteFill style={tr === "whip" ? { transform: `translateX(${-VP.w * p}px)`, filter: `blur(${22 * Math.sin(p * Math.PI)}px)` } : tr === "through" ? { transform: `scale(${1 + 2.6 * p})`, opacity: 1 - p, filter: `blur(${14 * p}px)` } : undefined}><One s={prev} t={prev.d + t} /></AbsoluteFill>}
+      <AbsoluteFill style={{ opacity: tr === "fade" ? p : tr === "through" ? mix(t, 0.12, 0.4) : 1, clipPath: tr === "iris" && t < 0.45 ? `circle(${115 * p}% at 50% 50%)` : tr === "tear" && t < 0.45 ? `polygon(${Array.from({ length: 13 }, (_, k) => `${100 - 112 * p + 6 * random("tr" + k)}% ${(k / 12) * 100}%`).join(",")},100% 100%,100% 0)` : undefined, transform: tr === "slide" && t < 0.45 ? `translateX(${VP.w * (1 - p)}px)` : tr === "whip" && t < 0.45 ? `translateX(${VP.w * (1 - p)}px)` : tr === "through" && t < 0.45 ? `scale(${0.72 + 0.28 * p})` : undefined, filter: tr === "blur" && t < 0.35 ? `blur(${26 * (1 - t / 0.35)}px)` : tr === "whip" && t < 0.45 ? `blur(${22 * Math.sin(p * Math.PI)}px)` : undefined }}><One s={s} t={t} /></AbsoluteFill>
       {tr === "shatter" && i > 0 && t < 0.75 && SHARDS.map((q, k) => <AbsoluteFill key={k} style={{ clipPath: q.clip, transform: `translate(${q.dx * 26 * t * t * 2}px,${q.dy * 22 * t * t * 2 + 900 * t * t}px) rotate(${q.r * t * 1.6}deg) scale(${1 - 0.25 * t})`, transformOrigin: `${46 + q.dx}% ${44 + q.dy}%`, opacity: mix(t, 0.45, 0.75, 1, 0), filter: `brightness(${1 + 0.5 * Math.max(0, 1 - t * 6)}) drop-shadow(0 0 3px #fff)` }}><One s={video.scenes[i - 1]} t={video.scenes[i - 1].d} /></AbsoluteFill>)}
       {tr === "flash" && <AbsoluteFill style={{ background: "#fff", opacity: mix(t, 0, 0.3, 0.95, 0) }} />}
       {tr === "black" && <AbsoluteFill style={{ background: "#000", opacity: mix(t, 0, 0.4, 1, 0) }} />}
-      {video.logo && <Img src={staticFile(video.logo)} style={{ position: "absolute", right: 30, top: 26, width: 270, opacity: 0.65 }} />}
+      {video.logo && <Img src={staticFile(video.logo)} style={VP.h > VP.w ? { position: "absolute", left: 44, top: 150, width: 250, opacity: 0.7 } : { position: "absolute", right: 30, top: 26, width: 270, opacity: 0.65 }} />}
       {video.audio && <Audio src={staticFile(video.audio)} />}
     </AbsoluteFill>
   );
 };
 /** check sheet: two moments of every shot, one per frame */
-export const Sheet: React.FC<{ video: Video }> = ({ video }) => { const f = useCurrentFrame(), s = video.scenes[Math.min(video.scenes.length - 1, f >> 1)]; return <One s={s} t={s.d * (f % 2 ? 0.9 : 0.42)} />; };
+export const Sheet: React.FC<{ video: Video }> = ({ video }) => { const f = useCurrentFrame(), c = useVideoConfig(); VP.w = c.width; VP.h = c.height; const s = video.scenes[Math.min(video.scenes.length - 1, f >> 1)]; return <One s={s} t={s.d * (f % 2 ? 0.9 : 0.42)} />; };

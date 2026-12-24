@@ -4,7 +4,7 @@
 The program only finds signals. The DECISION is made by the editor (the AI) who reads the whole script: fields meaning, feeling, shows, device, why, moves, sound."""
 import json, re, sys, collections
 from pathlib import Path
-sys.path.insert(0, str(Path(__file__).parent)); from device_brain import BRAIN, FIXED, FEEL, SIG
+sys.path.insert(0, str(Path(__file__).parent)); from device_brain import BRAIN, FIXED, FEEL, SIG, TALL, fmt
 P = Path(sys.argv[1]); F = P / "analysis.json"; NEED = ["meaning", "feeling", "shows", "device", "why", "moves", "sound"]
 raw = "===" + (P / "script.md").read_text(encoding="utf8").split("===", 1)[1]; L = []
 for a, act in enumerate(re.split(r"(?m)^=== ", raw)[1:], 1):
@@ -18,7 +18,7 @@ used = collections.Counter(); OLD = {"why-satan-stop-christmas", "why-celebrate-
 for i, q in enumerate(L):
     s = q["text"]; q["seconds"] = round(T.get(q["n"], len(s.split()) / 3.3), 1); q["signals"] = [k for k, r in SIG if re.search(r, s if k == "person" else s.lower())] + (["quote"] if q["ref"] else [])
     q["role"] = "HOOK" if i < max(3, len(L) * .06) else "END" if i >= len(L) - max(2, len(L) * .04) else "TURN" if re.match(r"(But|And then|Then|Until|Now)\b", s) else ""
-    sc = {n: sum((3 if j == 0 else 2) for j, t in enumerate(b["tags"]) if t in q["signals"]) - 2.5 * used[n] + (1.6 if b["kit"] == "cine" else .6 if b["kit"] in ("our", "sig", "old") else 0) for n, b in BRAIN.items()}
+    sc = {n: sum((3 if j == 0 else 2) for j, t in enumerate(b["tags"]) if t in q["signals"]) - 2.5 * used[n] + (1.6 if b["kit"] == "cine" else .6 if b["kit"] in ("our", "sig", "old") else 0) for n, b in BRAIN.items() if fmt(P) == "16:9" or n in TALL}
     top = sorted((v, n) for n, v in sc.items() if v > .7)[::-1][:6]; q["ideas"] = [n for _, n in top] or ["figure"]
     for n in q["ideas"][:2]: used[n] += .5
     for k in NEED: q[k] = old.get(s, {}).get(k, "")
@@ -50,10 +50,10 @@ for q in A:
         D.append((q["n"], d))
 kinds = {d for _, d in D}; n = len(A); want = min(45, round(n * .7))  # owner 2026-12-24: maximum variety (was .5)
 if len(kinds) < want: bad.append(f"only {len(kinds)} different devices for {n} sentences (want {want})")
-if sum(BRAIN[d]["kit"] in ("our", "sig", "cine") for _, d in D) < sum(d != "verse" for _, d in D) * .4: bad.append("less than 40 % of the devices are our own")  # Bible pages do not count
+if sum(BRAIN[d]["kit"] in ("our", "sig", "cine", "old") for _, d in D) < sum(d != "verse" for _, d in D) * .4: bad.append("less than 40 % of the devices are our own")  # Bible pages do not count
 cine = sum(BRAIN[d]["kit"] == "cine" for _, d in D)  # owner 2026-12-24: the real-motion look leads
 if J["film"].get("style", "cinema") == "cinema" and P.name not in OLD and cine < n * .5: bad.append(f"only {cine} cinema devices for {n} sentences (want {round(n * .5)}: real rain, fire, water, light)")
-for d in ("window", "truth"):
+for d in ("window", "truth") if fmt(P) == "16:9" else ():  # a Short has no time for them, there the logo is our mark
     if d not in kinds: bad.append(f"our trademark '{d}' is missing")
 if sum(d == "figure" for _, d in D) > n * .3: bad.append("too many plain figure shots (limit 30 %)")
 run = 1

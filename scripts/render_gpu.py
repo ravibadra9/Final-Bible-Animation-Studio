@@ -16,6 +16,10 @@ def card(name, gl, conc):
             if not todo: return
             i, (x, y) = todo.pop(0)
         t = time.time(); r = subprocess.run(f'npx remotion render src/flat/index.tsx Flat "{W / f"p{i:03}.mp4"}" --props="{W / "v.json"}" --public-dir="{Path(a.public).resolve()}" --frames={x}-{y} --muted --gl={gl} --concurrency={conc} --crf={a.crf} --scale={a.scale} --timeout=180000 --log=error', cwd=R / "engine", shell=True, capture_output=True, text=True, encoding="utf8", errors="replace")
+        if (r.returncode or not (W / f"p{i:03}.mp4").exists()) and conc > 3:  # the card was full (seen on a GTX 1660 SUPER with 10 windows): the same piece again with half the windows
+            conc = max(3, conc // 2); print(f"{name}: the card was full, again with {conc} windows", flush=True); (W / f"p{i:03}.mp4").unlink(missing_ok=True)
+            with lock: todo.insert(0, (i, (x, y)))
+            continue
         if r.returncode or not (W / f"p{i:03}.mp4").exists(): bad.append(f"{name}: {(r.stderr or r.stdout)[-900:]}"); return
         d = time.time() - t; q = did.setdefault(name, [0, 0.0]); q[0] += y - x + 1; q[1] += d; print(f"{name}: frames {x}-{y} in {d:.0f} s ({(y - x + 1) / d:.1f} per second)", flush=True)
 t0 = time.time(); T = [threading.Thread(target=card, args=c) for c in C]; [t.start() for t in T]; [t.join() for t in T]

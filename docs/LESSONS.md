@@ -87,3 +87,6 @@
 - Measured on the first minute of the birthday film: 18 of 26 shots were one object on a plain colour with rays; the last three films used only the 98 new devices, because our own gate accepts only names from `device_brain.py`. Changing the device is NOT variation when place, camera and build stay the same.
 - Test `projects/mix-test` (first minute, same voice): 12 devices from the old collection in `engine/src/flat/Kit7.tsx`, real places, people in 17 of 18 shots, a travelling camera (`cam=dict(k=[...])`), `freeze`. Not a rule yet: wait for the owner's verdict, then change `device_brain.py` and `variety.py`.
 - `cam.k` moves devices and figures, but texts stay on the screen: end a title before the camera travels.
+- Tall films: `1920` or `1080` written as a number in the engine is a bug there. Use `VP.w`, `VP.h` (found: swipe left a black gap, first cinema frame was half black).
+- A GTX 1660 SUPER can run out of room with 10 browser windows ("CINE ...:" with an empty error). `render_gpu.py` now halves the windows and goes on.
+- Git Bash changes `FORMAT=9:16`: use `FORMAT=tall`.

@@ -4,6 +4,7 @@ from pathlib import Path
 H = Path(sys.argv[0]).resolve().parent; AR = json.loads((H / "build/art.json").read_text()); W = json.loads((H / "build/words.json").read_text(encoding="utf8")); LN = W["lines"]
 N = {}
 for k in sorted(AR): N[k[3:-3]] = k
+SHORT = __import__("os").environ.get("FORMAT", "") == "tall" or ((H / "script.md").exists() and bool(re.search(r"(?im)^\W*format:\s*9:16", (H / "script.md").read_text(encoding="utf8"))))   # a Short: x 0..1080, y 0..1920, words between y 150 and 1500
 N["foe-small"] = "ch-foe-small-03"
 MISS = set(); LATE = []; nz = lambda w: re.sub(r"[^a-z0-9]", "", w.lower())
 def T(a):
@@ -44,7 +45,7 @@ def S(at, bg=None, L=(), X=(), fx=(), dev=(), cam=None, tr="cut", sfx=(), **k):
 SKY, LILAC, ROSE, MINT, PEACH = "#a9d3ee", "#cfc0ee", "#f3bcae", "#b9deb2", "#f7d2a4"
 def V(at, ref, text, hl, end, L=(), sfx=("page_turn",), **k):
     """Bible page: every word lights up exactly when it is spoken. Every page has its own colour and its own picture (no two alike)."""
-    S(at, k.pop("col", PAPER), L, tr=k.pop("tr", "slide"), sfx=sfx, cam=k.pop("cam", dict(z=[1.0, 1.12], x=[30, -58])), verse=dict(ref=ref.upper(), text=text, hl=hl, line=int(re.match(r"\d+", at)[0]), **k))
+    S(at, k.pop("col", PAPER), L, tr=k.pop("tr", "slide"), sfx=sfx, cam=k.pop("cam", dict(z=[1.0, 1.05]) if SHORT else dict(z=[1.0, 1.12], x=[30, -58])), verse=dict(ref=ref.upper(), text=text, hl=hl, line=int(re.match(r"\d+", at)[0]), **k))
 P7 = {1: "adam-eve-hide", 2: "cain-abel", 3: "basket-baby", 4: "joash-crown", 5: "haman-letter", 6: "baby-trough", 7: "jesus-cross"}
 def CAL(at, open_=None, oat=0, done=0, zoom=None, zat=0, k=1.75, zd=1.0, L=(), X=(), tr="cut", sfx=(), **q):
     d = D("calendar", pics={n: art(P7[n]) for n in range(1, done + 1)}, done=list(range(1, done + 1)), open=[dict(n=open_, at=oat, img=art(P7[open_]))] if open_ else [], **q)
@@ -109,5 +110,5 @@ def main():
             n, _, a = f.partition("@"); sfx.append([n, round(T(a) if a else t0, 3)])
         if i and not any("@" not in f for f in fxs): sfx.append([{"slide": "page_turn", "flash": "hit", "fade": "whoosh_soft", "black": "wind_gust"}.get(s["trans"], ["whoosh_soft", "whip", "curtain_whoosh", "swoosh_up", "paper_snap"][i % 5]), round(t0, 3), 1])
     sc = [dict(x, d=x["d"]) for x in out]
-    (H / "build/film.json").write_text(json.dumps(dict(video=dict(fps=30, scenes=sc, logo="logo.png", audio="film_mix.wav"))), encoding="utf8"); (H / "build/film_sfx.json").write_text(json.dumps(dict(sfx=sfx, starts=st)))
+    (H / "build/film.json").write_text(json.dumps(dict(video=dict(**({"format": "9:16"} if SHORT else {}), fps=30, scenes=sc, logo="logo.png", audio="film_mix.wav"))), encoding="utf8"); (H / "build/film_sfx.json").write_text(json.dumps(dict(sfx=sfx, starts=st)))
     d = [x["d"] for x in out]; print(len(out), "shots", round(sum(d) / 60, 2), "min, middle", sorted(d)[len(d) // 2], "longest", [(SH[i]["at"], round(x, 1)) for i, x in enumerate(d) if x > 7.5]); print("late starts", LATE); print("sounds", len(sfx), "missing art", sorted(MISS))

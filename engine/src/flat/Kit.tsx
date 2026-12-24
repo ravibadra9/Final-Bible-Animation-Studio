@@ -11,9 +11,13 @@ export const io = Easing.inOut(Easing.cubic), out = Easing.out(Easing.cubic), ba
 export const mix = (t: number, a: number, b: number, x = 0, y = 1, e = io) => (b <= a ? (t >= b ? y : x) : interpolate(t, [a, b], [x, y], { ...C, easing: e }));
 export const COL: any = { o: "#ffae1f", w: "#ffffff", r: "#f0301f", k: "#17130f", b: "#58b7ff", g: "#7bd88f", y: "#ffe22e", p: "#f7ecd2" };
 export const abs: React.CSSProperties = { position: "absolute" };
-export const Svg: React.FC<{ children: any; o?: number }> = ({ children, o = 1 }) => <svg viewBox="0 0 1920 1080" style={{ ...abs, inset: 0, opacity: o, overflow: "visible" }}>{children}</svg>;
+/** the size of the film: 1920x1080 or 1080x1920 (Shorts). Flat.tsx sets it before anything is drawn */
+export const VP = { w: 1920, h: 1080 };
+/** true = we are inside a wide 1920x1080 stage that is shown smaller in a tall film */
+export const Stage = React.createContext(false);
+export const Svg: React.FC<{ children: any; o?: number }> = ({ children, o = 1 }) => { const wide = React.useContext(Stage); return <svg viewBox={wide ? "0 0 1920 1080" : `0 0 ${VP.w} ${VP.h}`} style={{ ...abs, inset: 0, opacity: o, overflow: "visible" }}>{children}</svg>; };
 /** a small living picture: background + people. figs: {img, x%, h%, b%, flip} */
-export const Scene: React.FC<{ d: any; t: number; w: number; h: number }> = ({ d, t, w, h }) => <div style={{ ...abs, inset: 0, overflow: "hidden", background: d.color || "#2a2438" }}>{d.bg && <Img src={staticFile(d.bg)} style={{ ...abs, left: "-4%", top: "-4%", width: "108%", height: "108%", objectFit: "cover", transform: `scale(${1.02 + 0.01 * Math.sin(t)})` }} />}{(d.figs || []).map((f: any, i: number) => <Img key={i} src={staticFile(f.img)} style={{ ...abs, height: (h * f.h) / 100, left: (w * f.x) / 100, bottom: (h * (f.b || 0)) / 100, transform: `translateX(-50%) scaleX(${f.flip ? -1 : 1}) rotate(${0.8 * Math.sin(t * 1.6 + i)}deg)`, transformOrigin: "50% 100%" }} />)}</div>;
+export const Scene: React.FC<{ d: any; t: number; w: number; h: number }> = ({ d, t, w, h }) => <div style={{ ...abs, inset: 0, overflow: "hidden", background: d.color || "#2a2438" }}>{d.bg && <Img src={staticFile(d.bg)} style={{ ...abs, left: "-4%", top: "-4%", width: "108%", height: "108%", objectFit: "cover", transform: `scale(${1.02 + 0.01 * Math.sin(t)})` }} />}{(d.figs || []).map((f: any, i: number) => <Img key={i} src={staticFile(f.img)} style={{ ...abs, height: (h * f.h) / 100, ...(VP.h > VP.w ? { maxWidth: w * 0.98, objectFit: "contain", objectPosition: "50% 100%" } : {}), left: (w * f.x) / 100, bottom: (h * (f.b || 0)) / 100, transform: `translateX(-50%) scaleX(${f.flip ? -1 : 1}) rotate(${0.8 * Math.sin(t * 1.6 + i)}deg)`, transformOrigin: "50% 100%" }} />)}</div>;
 
 // ============================================================ TEXT
 export const KITTXT = ["stack", "giant", "hollow", "hand", "slam", "define", "chapter", "type", "sign"];

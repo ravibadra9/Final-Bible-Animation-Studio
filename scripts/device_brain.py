@@ -112,6 +112,37 @@ page|old|quote,proof,detail|points at one line inside a real Bible page
 crackword|old|correction,surprise,fall|a famous idea or a claim breaks to pieces
 quietline|old|question,deeper,quiet|one short quiet question, nothing else
 notes|old|joy,worship|people sing, music, a happy feast
+shelf|old|list,structure,parts|puts things in groups side by side, the parts of something
+wordcloud|old|person,feeling,list|describes one person with many words: betrayed, alone, sick
+columns|old|contrast,choice,compare|sorts things into two groups: good or bad, true or false
+roadmap|old|journey,history,sequence|a long way with many stations, one stop after the other
+stairs|old|sequence,growth,number|it goes up step by step, more and more
+hexes|old|choice,list,answer|three possible answers, and in the end only one stays
+orbit|old|word,deep,many|one big word and everything that belongs to it
+loop|old|return,link,history|the end leads back to the beginning
+chiasm|old|structure,link,secret|the story is built like a mirror, the middle is the point
+giants|old|compare,danger,king|somebody is much bigger and stronger than the other one
+rec|old|proof,past,witness|the exact place and hour, as if a camera was there
+puppeteer|old|lie,satan,control|somebody else is secretly pulling the strings
+cards|old|past,memory,list|reminds us of earlier moments, three pictures of a life
+strips|old|list,compare,preview|shows three worlds or three stories at the same time
+gavel|old|judgment,answer,sin|a judge decides, the verdict falls, guilty or free
+pulse|old|again,feeling,life|life or death, a heart that beats, it happens again and again
+dial|old|time,choice,answer|the right moment has come, the wheel stops at the right one
+bookstacks|old|proof,quote,many|many books and verses say the same, proof on proof
+bubblepic|old|quote,story,person|somebody tells what happened, we see what he says
+peek|old|danger,secret,surprise|somebody is watching or comes in from the side
+cage|old|sin,fear,free|somebody is trapped by guilt, fear or lies, and gets free
+rails|old|time,history,compare|several kingdoms or stories run at the same time
+strikeout|old|correction,contrast,change|not this but that: one word is wrong, another one is right
+summit|old|journey,hard,victory|a hard way up, falling and going on, at last the top
+reasons|old|list,number,cause|counts the reasons: first, second, third
+circles|old|compare,link,contrast|two things are the same, or not the same at all
+poll|old|you,question,choice|asks the viewer for an opinion, a vote, an answer in the comments
+progress|old|preview,wait,you|how close we are to the answer, stay until the end, subscribe
+stops|old|journey,next,sequence|leaves one place and goes to the next one, the next chapter
+worlds|old|time,change,past|one person stays the same while the world and the years around change
+btn|old|you,invite,choice|subscribe or like: the button is pressed, because there is a reason
 verse|text|quote|a Bible verse, word by word, own colour and picture
 figure|text|person,place,feeling|a person in a place with one strong text look (stack, giant, hollow, banner, slam, neon, hand, dict, sign)"""
 BRAIN = {}
@@ -122,6 +153,12 @@ _G = dict(sky="danger,feeling,dark", fire="danger,sin,satan,king", water="journe
 _W = dict(prayer="pray", quote="written|words", question="question|test", journey="way|journey|leads|road", danger="fear|war|plague|judgment|army|test", miracle="miracle|wonder|wine|walk", change="becomes|change|turn", king="king|kingdom|glory|crown", hidden="hidden|covered|secret|inside|truth", heart="heart|love|pride|anger", time="day|night|season|centuries|years", past="past|memory|old story", you="you|person", sin="sin|golden calf|wicked", forgive="grace|hope|promise|forgiv", satan="evil|temptation|hell", deep="deep|bottom|sinking", lie="lie|illusion|manipulated", many="crowd|army|flock|town")
 CINE = {m[1]: (m[2], m[3]) for m in _re.finditer(r'(?m)^  (\w+): D\(.*"(sky|fire|water|light|earth|edit)", "(.*)"\),$', "\n".join(p.read_text(encoding="utf8") for p in sorted((_P(__file__).resolve().parents[1] / "engine/src/flat").glob("CineGL*.ts"))))}
 for _n, (_g, _w) in CINE.items(): BRAIN[_n] = dict(kit="cine", tags=[k for k, r in _W.items() if _re.search(r, _w.lower())] + _G[_g].split(","), when=_w)
+# FORMAT (owner, 2026-12-24): every film is 16:9 or a Short 9:16. In script.md, under AUTO-SETTINGS: "- Format: 9:16"
+WIDE_ONLY = set("polaroid newsprint projector crashzoom cubeturn upsidedown cardflip deepfall bookopen fireeyes breadbreak bigfish filmstrip starword liquidmorph".split())   # seen in projects/old-kit: cut off or unreadable in a tall picture
+TALL = ({n for n in BRAIN if BRAIN[n]["kit"] in ("old", "cine")} | {"verse", "figure"}) - WIDE_ONLY   # drawn for the tall picture too. All others stand on a small wide stage there
+def fmt(p): f = _P(p) / "script.md"; return "9:16" if f.exists() and _re.search(r"(?im)^\W*format:\s*9:16", f.read_text(encoding="utf8")) else "16:9"
+def old_collection():  # the 318 entries of the old catalogue -> where they live today
+    return {l.split()[0]: tuple(l.split()[1:3]) for l in (_P(__file__).resolve().parents[1] / "data/old_devices.txt").read_text(encoding="utf8").splitlines() if l and l[0] != "#"}
 FIXED = {"window", "truth", "candle", "verse", "figure", "ring", "step", "shadow", "gift", "score"}   # may come back
 FEEL = ["wonder", "curious", "tense", "fear", "sad", "angry", "shame", "calm", "hope", "joy", "awe", "warm", "funny", "shock", "serious"]
 # words in a sentence -> meanings

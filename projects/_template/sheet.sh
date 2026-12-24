@@ -9,10 +9,10 @@ c=cv2.VideoCapture(P+'sheet.mp4'); F=[]
 while 1:
     ok,f=c.read()
     if not ok: break
-    F.append(cv2.resize(f,(312,176),interpolation=cv2.INTER_AREA))
+    F.append(cv2.resize(f,(312,176) if f.shape[1]>f.shape[0] else (176,312),interpolation=cv2.INTER_AREA))
 T=[]
 for i in range(0,len(F),2):
-    t=np.hstack(F[i:i+2]); t=cv2.copyMakeBorder(t,0,18,0,6,cv2.BORDER_CONSTANT,value=(255,255,255)); cv2.putText(t,f"#{i//2}  {S[i//2] if i//2<len(S) else ''}",(4,190),0,.45,(0,0,0),1,cv2.LINE_AA); T.append(t)
+    t=np.hstack(F[i:i+2]); t=cv2.copyMakeBorder(t,0,18,0,6,cv2.BORDER_CONSTANT,value=(255,255,255)); cv2.putText(t,f"#{i//2}  {S[i//2] if i//2<len(S) else ''}",(4,t.shape[0]-4),0,.45,(0,0,0),1,cv2.LINE_AA); T.append(t)
 n=0
 for k in range(0,len(T),30):
     p=T[k:k+30]
