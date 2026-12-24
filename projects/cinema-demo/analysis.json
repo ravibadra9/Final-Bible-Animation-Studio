@@ -1,0 +1,607 @@
+{
+ "film": {
+  "one_line": "The whole Bible in 100 shots, one device for every sentence."
+ },
+ "lines": [
+  {
+   "n": 0,
+   "text": "In the beginning, there was only darkness. Then God spoke. Light!",
+   "feeling": "awe",
+   "device": "firstlight"
+  },
+  {
+   "n": 1,
+   "text": "He threw the stars across the sky,",
+   "feeling": "awe",
+   "device": "galaxy"
+  },
+  {
+   "n": 2,
+   "text": "more than anyone could ever count.",
+   "feeling": "awe",
+   "device": "starflight"
+  },
+  {
+   "n": 3,
+   "text": "He filled the seas.",
+   "feeling": "awe",
+   "device": "oceanwaves"
+  },
+  {
+   "n": 4,
+   "text": "He set the days and the nights turning.",
+   "feeling": "awe",
+   "device": "daynight"
+  },
+  {
+   "n": 5,
+   "text": "And he made the whole earth grow.",
+   "feeling": "awe",
+   "device": "vinegrow"
+  },
+  {
+   "n": 6,
+   "text": "Then he breathed into the dust. And it became a man.",
+   "feeling": "awe",
+   "device": "dustbreath"
+  },
+  {
+   "n": 7,
+   "text": "And it was good. All of it.",
+   "feeling": "hope",
+   "device": "lensflare"
+  },
+  {
+   "n": 8,
+   "text": "Until a shadow came, with a lie.",
+   "feeling": "tense",
+   "device": "shadowpass"
+  },
+  {
+   "n": 9,
+   "text": "One bite, and everything cracked.",
+   "feeling": "tense",
+   "device": "mirrorcrack"
+  },
+  {
+   "n": 10,
+   "text": "And they had to leave their home.",
+   "feeling": "sad",
+   "device": "silhouette"
+  },
+  {
+   "n": 11,
+   "text": "Evil spread everywhere. So it rained.",
+   "feeling": "sad",
+   "device": "rainfall"
+  },
+  {
+   "n": 12,
+   "text": "And the water kept rising.",
+   "feeling": "tense",
+   "device": "flood"
+  },
+  {
+   "n": 13,
+   "text": "But one family floated.",
+   "feeling": "tense",
+   "device": "stormsea"
+  },
+  {
+   "n": 14,
+   "text": "Then came a promise, painted in the rain.",
+   "feeling": "hope",
+   "device": "sunshower"
+  },
+  {
+   "n": 15,
+   "text": "And the world began again.",
+   "feeling": "hope",
+   "device": "whitebirds"
+  },
+  {
+   "n": 16,
+   "text": "God made that promise to Abraham too.",
+   "feeling": "calm",
+   "device": "deepcamera"
+  },
+  {
+   "n": 17,
+   "text": "Then fire fell on Sodom,",
+   "feeling": "tense",
+   "device": "meteors"
+  },
+  {
+   "n": 18,
+   "text": "and only ashes were left.",
+   "feeling": "sad",
+   "device": "ashfall"
+  },
+  {
+   "n": 19,
+   "text": "Abraham's children became slaves, under a burning sun.",
+   "feeling": "sad",
+   "device": "mirage"
+  },
+  {
+   "n": 20,
+   "text": "But one day, a bush was on fire, and it did not burn up.",
+   "feeling": "awe",
+   "device": "holyfire"
+  },
+  {
+   "n": 21,
+   "text": "The river turned to blood.",
+   "feeling": "tense",
+   "device": "bloodriver"
+  },
+  {
+   "n": 22,
+   "text": "Locusts covered the land.",
+   "feeling": "tense",
+   "device": "locusts"
+  },
+  {
+   "n": 23,
+   "text": "Fire came down with the hail.",
+   "feeling": "tense",
+   "device": "firehail"
+  },
+  {
+   "n": 24,
+   "text": "Then God led them out, with a pillar of fire.",
+   "feeling": "awe",
+   "device": "firepillar"
+  },
+  {
+   "n": 25,
+   "text": "And he split the sea in two!",
+   "feeling": "awe",
+   "device": "partedsea"
+  },
+  {
+   "n": 26,
+   "text": "He wrote his words in stone.",
+   "feeling": "calm",
+   "device": "stonecarve"
+  },
+  {
+   "n": 27,
+   "text": "And they melted their gold, and bowed down to it.",
+   "feeling": "angry",
+   "device": "goldmelt"
+  },
+  {
+   "n": 28,
+   "text": "The ground opened under the rebels.",
+   "feeling": "tense",
+   "device": "groundsplit"
+  },
+  {
+   "n": 29,
+   "text": "Forty years of sand.",
+   "feeling": "sad",
+   "device": "sandstorm"
+  },
+  {
+   "n": 30,
+   "text": "And then, the walls of Jericho came down!",
+   "feeling": "shock",
+   "device": "wallcrumble"
+  },
+  {
+   "n": 31,
+   "text": "Ruth found bread, and a new home.",
+   "feeling": "hope",
+   "device": "goldenfield"
+  },
+  {
+   "n": 32,
+   "text": "A shepherd boy became king.",
+   "feeling": "joy",
+   "device": "clothwave"
+  },
+  {
+   "n": 33,
+   "text": "And a small people had a land of its own.",
+   "feeling": "calm",
+   "device": "tiltshift"
+  },
+  {
+   "n": 34,
+   "text": "But their light grew weak. And then it went out.",
+   "feeling": "sad",
+   "device": "candleglow"
+  },
+  {
+   "n": 35,
+   "text": "God answered Job, out of the storm.",
+   "feeling": "awe",
+   "device": "whirlwind"
+  },
+  {
+   "n": 36,
+   "text": "He answered Elijah with fire!",
+   "feeling": "shock",
+   "device": "boltstrike"
+  },
+  {
+   "n": 37,
+   "text": "Jonah ran away from God,",
+   "feeling": "tense",
+   "device": "hurricane"
+  },
+  {
+   "n": 38,
+   "text": "and sank down into the deep.",
+   "feeling": "calm",
+   "device": "underwater"
+  },
+  {
+   "n": 39,
+   "text": "Even the darkest sins, God said, can become white as snow.",
+   "feeling": "calm",
+   "device": "snowfall"
+  },
+  {
+   "n": 40,
+   "text": "But under it all, pride kept burning.",
+   "feeling": "angry",
+   "device": "lavaflow"
+  },
+  {
+   "n": 41,
+   "text": "So Babylon came, and Jerusalem burned.",
+   "feeling": "tense",
+   "device": "wildfire"
+  },
+  {
+   "n": 42,
+   "text": "They were led away in chains.",
+   "feeling": "sad",
+   "device": "smokereveal"
+  },
+  {
+   "n": 43,
+   "text": "Three men stood in the fire, and it could not hurt them.",
+   "feeling": "awe",
+   "device": "furnace"
+  },
+  {
+   "n": 44,
+   "text": "And the prophets saw someone coming.",
+   "feeling": "curious",
+   "device": "fogbank"
+  },
+  {
+   "n": 45,
+   "text": "Then four hundred years went by.",
+   "feeling": "calm",
+   "device": "leavesfall"
+  },
+  {
+   "n": 46,
+   "text": "No prophet. Only silence.",
+   "feeling": "calm",
+   "device": "frostover"
+  },
+  {
+   "n": 47,
+   "text": "And then, one star.",
+   "feeling": "awe",
+   "device": "bethstar"
+  },
+  {
+   "n": 48,
+   "text": "Glory filled the sky above the shepherds.",
+   "feeling": "awe",
+   "device": "aurora"
+  },
+  {
+   "n": 49,
+   "text": "And God came to us, as a child.",
+   "feeling": "warm",
+   "device": "godrays"
+  },
+  {
+   "n": 50,
+   "text": "Herod searched for him in the dark.",
+   "feeling": "tense",
+   "device": "torchlight"
+  },
+  {
+   "n": 51,
+   "text": "But he grew up. And at the river,",
+   "feeling": "calm",
+   "device": "ripples"
+  },
+  {
+   "n": 52,
+   "text": "he came up out of the water.",
+   "feeling": "hope",
+   "device": "surfacing"
+  },
+  {
+   "n": 53,
+   "text": "He called some fishermen. Follow me.",
+   "feeling": "warm",
+   "device": "sketchin"
+  },
+  {
+   "n": 54,
+   "text": "He turned water into wine.",
+   "feeling": "joy",
+   "device": "wineturn"
+  },
+  {
+   "n": 55,
+   "text": "He told them that heaven was near.",
+   "feeling": "warm",
+   "device": "cloudsea"
+  },
+  {
+   "n": 56,
+   "text": "He let the little children come.",
+   "feeling": "warm",
+   "device": "blossoms"
+  },
+  {
+   "n": 57,
+   "text": "He walked on the sea, at night.",
+   "feeling": "awe",
+   "device": "moonwater"
+  },
+  {
+   "n": 58,
+   "text": "And Peter saw how small his own faith was.",
+   "feeling": "curious",
+   "device": "mirrorlake"
+  },
+  {
+   "n": 59,
+   "text": "He wrote on the ground, and nobody threw a stone.",
+   "feeling": "calm",
+   "device": "sandwriting"
+  },
+  {
+   "n": 60,
+   "text": "He promised living water.",
+   "feeling": "warm",
+   "device": "waterfall"
+  },
+  {
+   "n": 61,
+   "text": "He told them stories. A farmer went out to sow.",
+   "feeling": "warm",
+   "device": "brushpaint"
+  },
+  {
+   "n": 62,
+   "text": "And he cried with those who cried.",
+   "feeling": "sad",
+   "device": "wetglass"
+  },
+  {
+   "n": 63,
+   "text": "But one friend wanted silver.",
+   "feeling": "tense",
+   "device": "rackfocus"
+  },
+  {
+   "n": 64,
+   "text": "So he sold him.",
+   "feeling": "shock",
+   "device": "glitch"
+  },
+  {
+   "n": 65,
+   "text": "That night, Jesus broke the bread.",
+   "feeling": "warm",
+   "device": "stainedlight"
+  },
+  {
+   "n": 66,
+   "text": "By a fire, Peter said, I don't know him.",
+   "feeling": "tense",
+   "device": "campfire"
+  },
+  {
+   "n": 67,
+   "text": "And then he cried.",
+   "feeling": "sad",
+   "device": "teardrop"
+  },
+  {
+   "n": 68,
+   "text": "Jesus stood there, alone.",
+   "feeling": "sad",
+   "device": "searchbeam"
+  },
+  {
+   "n": 69,
+   "text": "And then, the cross.",
+   "feeling": "shock",
+   "device": "speedramp"
+  },
+  {
+   "n": 70,
+   "text": "At noon, the whole land went dark.",
+   "feeling": "tense",
+   "device": "eclipse"
+  },
+  {
+   "n": 71,
+   "text": "It is finished, he said.",
+   "feeling": "shock",
+   "device": "thunder"
+  },
+  {
+   "n": 72,
+   "text": "The curtain of the temple tore, from top to bottom.",
+   "feeling": "shock",
+   "device": "veiltear"
+  },
+  {
+   "n": 73,
+   "text": "The earth shook.",
+   "feeling": "tense",
+   "device": "earthquake"
+  },
+  {
+   "n": 74,
+   "text": "And his friends lost all hope.",
+   "feeling": "sad",
+   "device": "dollyzoom"
+  },
+  {
+   "n": 75,
+   "text": "Dust to dust. That's how every story ends.",
+   "feeling": "sad",
+   "device": "dissolvedust"
+  },
+  {
+   "n": 76,
+   "text": "But on the third day, the stone was rolled away.",
+   "feeling": "hope",
+   "device": "rollstone"
+  },
+  {
+   "n": 77,
+   "text": "And he was alive!",
+   "feeling": "joy",
+   "device": "sunriser"
+  },
+  {
+   "n": 78,
+   "text": "Death itself broke like glass.",
+   "feeling": "joy",
+   "device": "glassbreak"
+  },
+  {
+   "n": 79,
+   "text": "The man who had denied him,",
+   "feeling": "warm",
+   "device": "liquidmorph"
+  },
+  {
+   "n": 80,
+   "text": "was forgiven.",
+   "feeling": "warm",
+   "device": "cloudbreak"
+  },
+  {
+   "n": 81,
+   "text": "Then the Spirit came like fire.",
+   "feeling": "awe",
+   "device": "firetext"
+  },
+  {
+   "n": 82,
+   "text": "And the sparks flew out into the whole world.",
+   "feeling": "hope",
+   "device": "emberfall"
+  },
+  {
+   "n": 83,
+   "text": "Rome burned their books.",
+   "feeling": "tense",
+   "device": "burnpaper"
+  },
+  {
+   "n": 84,
+   "text": "But he walked with them, through the fire.",
+   "feeling": "hope",
+   "device": "firewall"
+  },
+  {
+   "n": 85,
+   "text": "Empires came, and empires fell.",
+   "feeling": "calm",
+   "device": "oldfilm"
+  },
+  {
+   "n": 86,
+   "text": "Page after page, his story went on.",
+   "feeling": "calm",
+   "device": "pagefold"
+  },
+  {
+   "n": 87,
+   "text": "Two thousand years, until today.",
+   "feeling": "curious",
+   "device": "timetunnel"
+  },
+  {
+   "n": 88,
+   "text": "And we still search every word.",
+   "feeling": "curious",
+   "device": "hologram"
+  },
+  {
+   "n": 89,
+   "text": "Maybe you feel lost tonight.",
+   "feeling": "sad",
+   "device": "inkwater"
+  },
+  {
+   "n": 90,
+   "text": "But the one who made the stars, made you.",
+   "feeling": "warm",
+   "device": "doublexposure"
+  },
+  {
+   "n": 91,
+   "text": "Yes, you.",
+   "feeling": "warm",
+   "device": "freezeframe"
+  },
+  {
+   "n": 92,
+   "text": "He hears every prayer.",
+   "feeling": "warm",
+   "device": "incense"
+  },
+  {
+   "n": 93,
+   "text": "And you can walk out of the dark.",
+   "feeling": "hope",
+   "device": "filmburn"
+  },
+  {
+   "n": 94,
+   "text": "One day, the moon will turn red.",
+   "feeling": "tense",
+   "device": "bloodmoon"
+  },
+  {
+   "n": 95,
+   "text": "The stars will fall.",
+   "feeling": "tense",
+   "device": "starfall"
+  },
+  {
+   "n": 96,
+   "text": "And this old world will pass away.",
+   "feeling": "shock",
+   "device": "blast"
+  },
+  {
+   "n": 97,
+   "text": "But then, everything will be new.",
+   "feeling": "awe",
+   "device": "kaleido"
+  },
+  {
+   "n": 98,
+   "text": "A city of gold, that needs no sun.",
+   "feeling": "awe",
+   "device": "jewelcity"
+  },
+  {
+   "n": 99,
+   "text": "No more death. No more tears. And he will be there.",
+   "feeling": "warm",
+   "device": "glory"
+  }
+ ]
+}

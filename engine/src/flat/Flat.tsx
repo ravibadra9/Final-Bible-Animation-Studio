@@ -6,6 +6,7 @@ import { KitText, KitDev, KITTXT, KITDEV } from "./Kit";
 import { Kit2Text, Kit2Dev, KIT2TXT, KIT2DEV } from "./Kit2";
 import { Kit3Text, Kit3Dev, KIT3TXT, KIT3DEV } from "./Kit3";
 import { SigDev, SIGDEV, SHARDS } from "./Kit4";
+import { CineDev, CINEDEV } from "./Cine";
 import { DEV5 } from "./Kit5";
 import { DEV6 } from "./Kit6";
 const OUR: any = { ...DEV5, ...DEV6 };
@@ -165,6 +166,7 @@ const Dev: React.FC<{ d: any; t: number }> = ({ d, t }) => {
   const u = t - (d.at || 0), p = mix(u, 0, d.dur || 0.5), end = d.end !== undefined ? mix(t, d.end - 0.2, d.end, 1, 0) : 1;
   if (d.k === "calendar") return <Calendar d={d} t={t} />;
   if (KIT3DEV.includes(d.k)) return <Kit3Dev d={d} t={t} />;
+  if (CINEDEV.includes(d.k)) return <CineDev d={d} t={t} />;
   if (SIGDEV.includes(d.k)) return <SigDev d={d} t={t} />;
   if (OUR[d.k]) return <OurDev d={d} t={t} />;
   if (KIT2DEV.includes(d.k)) return <Kit2Dev d={d} t={t} />;

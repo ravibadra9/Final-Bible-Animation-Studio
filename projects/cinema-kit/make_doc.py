@@ -1,0 +1,19 @@
+"""Writes docs/CINEMA_KIT.md (all 100 devices: meaning + one working example) and copies the pictures build/s_*.jpg to docs/kit/cinema_*.jpg. Run after sheet.py (without names)."""
+import re, shutil, sys; from pathlib import Path
+H = Path(__file__).parent; R = H.parents[1]; sys.path[:0] = [str(H), str(R / "scripts")]; from reel100 import X; from device_brain import CINE
+def bgn(s): return re.sub(r"^art/bg-(.*)-01\.jpg$", r"\1", s)
+PIC = lambda p: re.sub(r"^art/(?:ch|pr)-(.*)-0[13][.]png$", r"\1", p)
+def fig(f): return "fig(" + ", ".join(['"' + PIC(f["img"]) + '"', str(f["x"]), str(f["h"]), str(f["b"])]) + (", flip=True" if f.get("flip") else "") + ")"
+def scene(d): F = [fig(f) for f in d.get("figs", [])]; return f'sc("{bgn(d["bg"])}"{"".join(", " + f for f in F)})' if "bg" in d else f"dict(figs=[{', '.join(F)}])"
+def call(d):
+    q = {k: v for k, v in d.items() if k not in ("k", "at", "bg", "figs", "color", "b")}; s = "".join(f", {k}={v!r}" for k, v in q.items()).replace("'", '"'); return f'D("{d["k"]}", 0{s}{", b=" + scene(d["b"]) if "b" in d else ""}{", **" + scene(d) if d.get("bg") or d.get("figs") else ""})'
+E = {s["dev"][0]["k"]: call(s["dev"][0]) for s in X}; T = dict(sky="Sky and weather", fire="Fire", water="Water", light="Light and heaven", earth="Earth and life", edit="Camera, glass, film and cloth (editor looks)")
+o = ["# THE CINEMA KIT: 100 devices with real motion (LOCKED by the owner, 2026-12-24)", "", 'Owner: "the visual style is nothing special, I want a real feel: rain, thunderstorm, fire ... 100 more devices, top notch, next level editor style."', "",
+ "Drawn by the graphics card (code: `engine/src/flat/CineGL.ts`, `Cine.tsx`): real rain, fire, smoke, water and light, and **the light falls on our people**. See them all: `projects/cinema-kit/` (`reel100.py`, `sheet.py`, `reel_sound.py`).", "",
+ "## Rules", "1. **This is the leading look of every new film.** At least half of the sentences use a cinema device (gate in `scripts/analyse_script.py`). Our trademarks (`window`, `truth`, `step`) stay.", "2. The meaning of the sentence chooses the device, never the effect. Rain = sorrow, not decoration.", "3. Every device at most twice in a film, at least 12 sentences apart. Change the group: never three fires or three waters in a row.", "4. A cinema device fills the whole picture: put it alone in a shot: `S(\"5\", \"#000000\", [], [], [], [D(...)], cam=dict(z=[1, 1]))`. People go INSIDE it (`**sc(\"street\", fig(...))`), then they get the light.", "5. Dark and bright shots change. After two dark ones a bright one.", "6. Its sound: `amb_rain`, `amb_storm`, `amb_sea`, `amb_fire`, `amb_wind`, `amb_deep`, `amb_quake`, `amb_stone` ... (`library/sfx`, made by us), hits with `@word`.", "7. Render on the NVIDIA card (`scripts/render_gpu.py`). `sheet.py` and `cinecheck.tsx` test the devices.", "",
+ "## The fields", "`bg`/`figs` = place and people (from `sc()`), `b` = the second scene behind it (`b=sc(...)`), `t` = big word (`fs` size, `tx`, `ty` place in pixels), `go` = when it happens (a word time works: `go=\"5:fell\"`), `lx`, `ly` = where the light is (0 to 1, y goes up), `air=1` on a figure = no shadow on the ground.", ""]
+for g, name in T.items():
+    L = [(k, w) for k, (q, w) in CINE.items() if q == g]; o += [f"## {name} ({len(L)})", "| Device | Use it when the sentence is about ... | Example |", "|---|---|---|"] + [f"| `{k}` | {w} | `{E[k].replace(chr(10), ' ').replace('|', '/')}` |" for k, w in L] + [""]
+P = sorted((H / "build").glob("s_*.jpg"), key=lambda p: int(p.stem[2:])); o += ["## Pictures (two moments of each)"]
+for i, p in enumerate(P, 1): shutil.copy2(p, R / f"docs/kit/cinema_{i}.jpg"); o.append(f"![Cinema kit {i}](kit/cinema_{i}.jpg)")
+(R / "docs/CINEMA_KIT.md").write_text("\n".join(o) + "\n", encoding="utf8", newline="\n"); print(len(E), "examples,", len(P), "pictures")

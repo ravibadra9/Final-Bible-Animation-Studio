@@ -104,6 +104,12 @@ verse|text|quote|a Bible verse, word by word, own colour and picture
 figure|text|person,place,feeling|a person in a place with one strong text look (stack, giant, hollow, banner, slam, neon, hand, dict, sign)"""
 BRAIN = {}
 for l in R.split("\n"): n, k, m, w = l.split("|"); BRAIN[n] = dict(kit=k, tags=m.split(","), when=w)
+# THE CINEMA KIT (owner, 2026-12-24): 100 devices with real motion. Names, groups and meanings are read from engine/src/flat/CineGL.ts (one place only)
+import re as _re; from pathlib import Path as _P
+_G = dict(sky="danger,feeling,dark", fire="danger,sin,satan,king", water="journey,deep,miracle,sin", light="answer,joy,time,deep,king", earth="change,years,history,fall", edit="past,contrast,surprise,secret,you")
+_W = dict(prayer="pray", quote="written|words", question="question|test", journey="way|journey|leads|road", danger="fear|war|plague|judgment|army|test", miracle="miracle|wonder|wine|walk", change="becomes|change|turn", king="king|kingdom|glory|crown", hidden="hidden|covered|secret|inside|truth", heart="heart|love|pride|anger", time="day|night|season|centuries|years", past="past|memory|old story", you="you|person", sin="sin|golden calf|wicked", forgive="grace|hope|promise|forgiv", satan="evil|temptation|hell", deep="deep|bottom|sinking", lie="lie|illusion|manipulated", many="crowd|army|flock|town")
+CINE = {m[1]: (m[2], m[3]) for m in _re.finditer(r'(?m)^  (\w+): D\(.*"(sky|fire|water|light|earth|edit)", "(.*)"\),$', (_P(__file__).resolve().parents[1] / "engine/src/flat/CineGL.ts").read_text(encoding="utf8"))}
+for _n, (_g, _w) in CINE.items(): BRAIN[_n] = dict(kit="cine", tags=[k for k, r in _W.items() if _re.search(r, _w.lower())] + _G[_g].split(","), when=_w)
 FIXED = {"window", "truth", "candle", "verse", "figure", "ring", "step", "shadow", "gift", "score"}   # may come back
 FEEL = ["wonder", "curious", "tense", "fear", "sad", "angry", "shame", "calm", "hope", "joy", "awe", "warm", "funny", "shock", "serious"]
 # words in a sentence -> meanings

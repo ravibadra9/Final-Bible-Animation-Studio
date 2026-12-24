@@ -1,7 +1,7 @@
 PATH="$(cd "$(dirname "$0")/../.." && pwd)/.venv/Scripts:$PATH"; export PATH  # our own Python, the same on every PC
 # usage: sheet.sh -> build/check_1..5.jpg (two moments of every shot, 40 shots a page)
 export N=$(basename "$(cd "$(dirname "$0")" && pwd)"); cd "$(dirname "$0")/../../engine" || exit 1; P=../projects/$N/build
-npx remotion render src/flat/index.tsx Sheet $P/sheet.mp4 --props=$P/film.json --public-dir=$P/public --scale=0.25 --muted --gl=${GL:-$([ "$(uname)" = Linux ] && echo swangle || echo angle)} ${CONC:+--concurrency=$CONC} --crf=14 --log=error 2>&1 | grep -iE "error" | head -5
+npx remotion render src/flat/index.tsx Sheet $P/sheet.mp4 --props=$P/film.json --public-dir=$P/public --scale=0.25 --muted --gl=${GL:-$([ "$(uname)" = Linux ] && echo swangle || { command -v nvidia-smi >/dev/null && echo vulkan || echo angle; })} ${CONC:+--concurrency=$CONC} --crf=14 --log=error 2>&1 | grep -iE "error" | head -5
 python - <<'P'
 import cv2,json,numpy as np,re
 import os; P='../projects/'+os.environ['N']+'/build/'; S=re.findall(r'S\("([^"]+)"|V\("([^"]+)"|CAL\("([^"]+)"',open(P+'../film.py',encoding='utf8').read().split('ACT 1',1)[1].split('# ===== times')[0]); S=[a or b or c for a,b,c in S]

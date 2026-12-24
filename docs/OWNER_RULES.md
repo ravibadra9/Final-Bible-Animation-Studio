@@ -32,6 +32,8 @@ rendering without asking.
 
 **Working style:** simple English, short · report the voice cost afterwards · find your own mistakes first.
 
+**2026-12-24, LOCKED:** the picture must feel REAL: rain, thunderstorm, fire, water, light, always in motion (`docs/CINEMA_KIT.md`, 100 devices, the leading look). The flat look alone is "nothing special". · Always render on the graphics card (`scripts/render_gpu.py`). · A demo needs voice and music too, silent reels are no fun to watch.
+
 **2026-12-24, LOCKED:** voice = Jonathon, always · the script decides the editing (meaning first, timed on the word) · as many different devices and variations as possible, catchy and engaging. Gate: different devices for at least 70 % of the sentences (up to 45).
 
 **2026-12-23, LOCKED:** (1) our own style: trademark devices + our 50. (2) First a detailed script analysis, then editing. (3) Narration 1.1x (final), voice louder than everything, sounds duck under the voice. (4) Always more variation.

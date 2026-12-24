@@ -31,6 +31,7 @@ Update `HANDOFF.md`, run `.venv\Scripts\python -I scripts\make_handoff_pdf.py`, 
 | `docs/MAKE_A_VIDEO.md` | the only pipeline |
 | `docs/STUDY_AND_BLUEPRINT.md` | why and how great videos work + the blueprint form |
 | `docs/OWNER_RULES.md` · `docs/LESSONS.md` | what the owner likes, dislikes, and past mistakes |
+| `docs/CINEMA_KIT.md` | **the 100 real-motion devices (use these first)** |
 | `docs/CAST.md` · `docs/IMAGE_STYLE.md` | our people · how to write image prompts |
 | `docs/SHOT_CARD_FORMAT.md` · `docs/DEVICE_MENU.md` · `docs/PLAN_FORMAT.md` | how the engine draws |
 | `docs/MEANING_PASS.md` · `docs/VOICE_RULES.md` · `docs/TOPICS.md` | sentence meaning · voice · topic list |
@@ -48,5 +49,9 @@ Update `HANDOFF.md`, run `.venv\Scripts\python -I scripts\make_handoff_pdf.py`, 
 **EDITING, LOCKED (owner, 2026-12-23): never repetitive.** Read `docs/EXCITEMENT_KIT.md` before writing shots. Use the kit (stack, giant, hollow, slam, hand, type, define, sign, chapter, pixel, rank, whisper, neon, tiles, banner, dict, third; medal, desk, cinema, journey, lids, wipe, boxes, crowd, note, ring, pile, pen, scale, three, heads, laser, slices, swap, tv, web, armies, wall, meter, timeline, lock, tangle, ruler, chips, venn, file, portal, rain, arrows, curtain, board, reveal; iris, whip, through, tear). `scripts/variety.py projects/<slug>` must say VARIETY OK before a render.
 
 **SCRIPT FIRST + MAXIMUM VARIETY, LOCKED (owner, 2026-12-24):** (1) Voice stays Jonathon (settings above), never another voice. (2) The script decides the editing: every device is chosen from the meaning of its sentence, timed on the spoken word. (3) Inside that rule use as many DIFFERENT devices, text looks, colours and transitions as possible, so that it is catchy and keeps people watching. The gate wants different devices for at least 70 % of the sentences (up to 45). A device without a reason in the sentence is still wrong.
+
+**CINEMA KIT, LOCKED (owner, 2026-12-24): the leading look of every new film.** 100 devices with real motion (rain, thunderstorm, fire, water, light that falls on our people): `docs/CINEMA_KIT.md` (meanings + one working line each), code `engine/src/flat/CineGL.ts`. The older devices were not good enough for the owner: use them only as support (trademarks `window`, `truth`, `step` stay). At least half of the sentences use a cinema device (gate in `scripts/analyse_script.py`), chosen by meaning. Nature sounds: `amb_*` in `library/sfx`. Model: `projects/cinema-demo`.
+
+**RENDER ON THE GRAPHICS CARD, LOCKED (owner, 2026-12-24):** every render goes through `scripts/render_gpu.py` (new `render.sh` does it). NVIDIA = `--gl=vulkan`, Intel = `--gl=angle` (this was used before without knowing it). Owner wished both cards together (`CARDS=both`): measured on the RTX 4050 + Intel UHD PC, it is SLOWER (600 frames: flat 25 s against 49 s, cinema 33 s against 96 s), so NVIDIA alone is the normal way. Another PC: measure again.
 
 **GITHUB, STANDING RULE (owner, 2026-12-23):** after every piece of work commit and push to the studio repo by yourself (PUBLIC since 2026-12-24: never commit keys, emails or private things), and end the message to the owner with the repo link (and the link of the most useful changed page).

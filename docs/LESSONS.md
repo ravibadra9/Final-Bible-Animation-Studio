@@ -76,3 +76,7 @@
 - 2026-12-24 · Pixel text (`PI`) stays scrambled for ever without `clear=` (a time). Always look at the LAST frame of a call to action, not only at the shot sheet.
 - 2026-12-24 · Owner: lock Jonathon, the script decides the editing, as many different devices and variations as possible (catchy, engaging). → rule in `CLAUDE.md`, gate raised from 50 % to 70 % different devices. Test: `projects/why-jesus-chose-peter` (24 sentences, 23 devices).
 - 2026-12-24 · Device traps: in `three` a word longer than 5 letters needs `s` below 100; a figure in front of a `portal` stays in the new world, so give the portal `z="top"`; `mend` shows its second word about 1.3 s after `go`.
+- 2026-12-24 · Owner on the Peter demo: "visual style nothing special, I want a real feel, rain, thunderstorm, fire; not satisfied with the locked devices". → `docs/CINEMA_KIT.md`: 100 devices drawn on the graphics card. The light of the scene must fall on the people, or they look like stickers again.
+- 2026-12-24 · Bright scenes burn out to white when light is added to a light background. Darken the place first (0.4 to 0.7), then add the light. Check the last frame of every bright shot.
+- 2026-12-24 · `--gl=angle` used the weak Intel card and needed 1 to 8 s to build one shader; `--gl=vulkan` uses the NVIDIA card (about 15 ms). Both cards together were slower than NVIDIA alone (they share the processor).
+- 2026-12-24 · A figure must fit the sentence: ship for Noah, bush for Moses, three men for the furnace. Missing picture = make it (0 credits) and do not take "something similar".
