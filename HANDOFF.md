@@ -37,7 +37,10 @@
 - The render tool tries again with fewer windows when the graphics card is full.
 - **GitHub sync by itself** (chat start: update, chat end: push): `scripts/sync.sh`, `.claude/settings.json`, test `tests/test_sync.sh`. Works for chats opened in the studio folder.
 - **First Short made with it (2026-12-24):** `projects/short-no-innkeeper`, 48 s, 16 devices, cross-check 100/100, 903 voice credits. Waits for the owner's verdict. It promises "the wise men are next": the next Short is about the wise men.
-- **Next:** the verdict, then the wise men Short or a full film.
+- **FILM 5 (2026-12-24): "The Angel Said the Date Out Loud: Was Jesus Born on December 25?"**, `projects/december-25-the-night-heaven-said-it`, 14:53, 1080p, 261 shots, 198 different devices, cross-check 98/100, -14.4 LUFS, about 16,177 voice credits. Rendered, checked, packed in `Videos\Bible Finished Videos\The Angel Said the Date`. Waits for the owner's verdict. Thumbnails approved. Same question as film 4 (8:23): do not upload both close together. It ends with "why do Christians celebrate Christmas at all?": link that film on the end screen.
+- **Thumbnails now look like the film** (white people, thick lines): `projects/_template/thumbnails/gpt.py`.
+- New tools: `scripts/patch_film.py` (draws only some shots again and puts them into the finished film), `sheets.py` in the template (3 moments of every shot).
+- **Next:** the verdict of film 5 and of the Short, then the wise men Short.
 
 ## Videos made before this studio (do not repeat their opening or main picture)
 | Video | Main idea | Opening | Owner said |

@@ -96,3 +96,4 @@
 - `variety.py` said "same place in 186 shots": cinema devices carry their place inside. The check now reads the place of the device.
 - Look at the shots with `sheets.py` (3 moments per shot, 24 shots on a page; `sheets.py 3,17,40` draws only these). The first look found about 35 faults, the second 14: text on a face or a hand, cut words, dark words on a dark picture. No number check finds these.
 - A line on screen must not come before the voice says it: start texts with ":word".
+- Our logo sits in the top right corner (x over 1600, y under 190). `sheets.py` does not draw it, so labels under it were seen only in the finished film. Keep texts out of that corner; check it with one crop per second. Repair with `scripts/patch_film.py`, no full render.
