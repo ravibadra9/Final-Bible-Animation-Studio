@@ -1,0 +1,3969 @@
+{
+ "film": {
+  "one_line": "Three dates are suspects for the birthday of Jesus; nobody can prove one, but the angel named the only date that counts: today.",
+  "master_picture": "Three calendar pages in a police line-up (December blue, spring green, September orange) and the Why Window that fills at 72, 129 and 146.",
+  "secret": "The angel says the date out loud: promised at 19, opened at 142 to 146 with the word TODAY.",
+  "feeling_curve": "shock, a playful bet, the broken sheep clue, wonder with the silent priest, the joy of counting to September, then the crack, honest verdict, awe at TODAY, warm end with the bet settled",
+  "colours": "blue December, green spring, orange September, dark night for the detective, gold for the angel",
+  "speed": "very quick first 45 seconds, calm in the temple, fast counting, one held silence before TODAY"
+ },
+ "lines": [
+  {
+   "n": 0,
+   "act": 1,
+   "text": "What if you've been singing on the wrong day, your whole life?",
+   "ref": null,
+   "seconds": 3.2,
+   "signals": [
+    "question",
+    "time",
+    "you",
+    "many",
+    "person"
+   ],
+   "role": "HOOK",
+   "ideas": [
+    "knock",
+    "heart",
+    "window",
+    "sundial",
+    "step",
+    "spread"
+   ],
+   "meaning": "the day may be wrong",
+   "feeling": "shock",
+   "shows": "Dec 25 pages are torn off, year after year, until a big ?",
+   "device": "rip",
+   "why": "a whole life of the same page",
+   "moves": "pages fly off",
+   "sound": "paper rips",
+   "say": "[whispers]"
+  },
+  {
+   "n": 1,
+   "act": 1,
+   "text": "Two billion people celebrate the birth of Jesus on December twenty-fifth.",
+   "ref": null,
+   "seconds": 3.8,
+   "signals": [
+    "number",
+    "many",
+    "person"
+   ],
+   "role": "HOOK",
+   "ideas": [
+    "multiply",
+    "spread",
+    "wall",
+    "reveal",
+    "file",
+    "figure"
+   ],
+   "meaning": "so many people keep it",
+   "feeling": "curious",
+   "shows": "one candle becomes a sea of candles, 2 BILLION",
+   "device": "spread",
+   "why": "one feast lit by so many people",
+   "moves": "lights spread",
+   "sound": "soft choir"
+  },
+  {
+   "n": 2,
+   "act": 1,
+   "text": "But nobody who was there wrote down the date.",
+   "ref": null,
+   "seconds": 1.8,
+   "signals": [
+    "contrast",
+    "hidden"
+   ],
+   "role": "HOOK",
+   "ideas": [
+    "peel",
+    "scale",
+    "xray",
+    "well",
+    "tug",
+    "redacted"
+   ],
+   "meaning": "nobody wrote the date",
+   "feeling": "tense",
+   "shows": "a birth note where the date is blacked out",
+   "device": "redacted",
+   "why": "a missing fact looks blacked out",
+   "moves": "bar stays closed",
+   "sound": "thud"
+  },
+  {
+   "n": 3,
+   "act": 1,
+   "text": "Not Matthew. Not Luke.",
+   "ref": null,
+   "seconds": 1.4,
+   "signals": [
+    "contrast",
+    "person"
+   ],
+   "role": "HOOK",
+   "ideas": [
+    "reveal",
+    "file",
+    "figure",
+    "xray",
+    "tug",
+    "mirror"
+   ],
+   "meaning": "the writers don't say it",
+   "feeling": "serious",
+   "shows": "MATTHEW x, LUKE x",
+   "device": "boxes",
+   "why": "two witnesses are ticked off",
+   "moves": "two red crosses",
+   "sound": "clicks"
+  },
+  {
+   "n": 4,
+   "act": 1,
+   "text": "And when the early Christians made a list of possible birthdays, December twenty-fifth wasn't on it.",
+   "ref": null,
+   "seconds": 4.3,
+   "signals": [
+    "person"
+   ],
+   "role": "HOOK",
+   "ideas": [
+    "figure",
+    "medal",
+    "reveal",
+    "file"
+   ],
+   "meaning": "the old list has no December",
+   "feeling": "shock",
+   "shows": "a hand writes April 19, May 20, and DEC 25 stays away",
+   "device": "pen",
+   "why": "a list is written by hand",
+   "moves": "hand writes, then stops",
+   "sound": "pen, low boom"
+  },
+  {
+   "n": 5,
+   "act": 1,
+   "text": "So let's open this case like detectives.",
+   "ref": null,
+   "seconds": 1.4,
+   "signals": [
+    "cause",
+    "person"
+   ],
+   "role": "HOOK",
+   "ideas": [
+    "domino",
+    "rewind",
+    "reveal",
+    "file",
+    "figure",
+    "medal"
+   ],
+   "meaning": "we become detectives",
+   "feeling": "curious",
+   "shows": "a case file on a desk, the hooded detective",
+   "device": "desk",
+   "why": "a case is opened on a desk",
+   "moves": "photos slide in",
+   "sound": "page, click"
+  },
+  {
+   "n": 6,
+   "act": 1,
+   "text": "Three suspects are standing in a line.",
+   "ref": null,
+   "seconds": 1.5,
+   "signals": [
+    "number",
+    "person"
+   ],
+   "role": "HOOK",
+   "ideas": [
+    "hourglass",
+    "flap",
+    "multiply",
+    "ruler",
+    "meter",
+    "reveal"
+   ],
+   "meaning": "three dates are suspects",
+   "feeling": "tense",
+   "shows": "three calendar pages in a police line-up",
+   "device": "figure",
+   "why": "dates stand like suspects",
+   "moves": "lamp goes on",
+   "sound": "hammer"
+  },
+  {
+   "n": 7,
+   "act": 1,
+   "text": "Number one is December.",
+   "ref": null,
+   "seconds": 0.8,
+   "signals": [
+    "number",
+    "person"
+   ],
+   "role": "HOOK",
+   "ideas": [
+    "multiply",
+    "ruler",
+    "meter",
+    "reveal",
+    "file",
+    "figure"
+   ],
+   "meaning": "first suspect",
+   "feeling": "curious",
+   "shows": "the blue December page steps forward",
+   "device": "=",
+   "why": "he gets his number",
+   "moves": "page jumps forward",
+   "sound": "stamp"
+  },
+  {
+   "n": 8,
+   "act": 1,
+   "text": "Number two is spring.",
+   "ref": null,
+   "seconds": 0.9,
+   "signals": [
+    "number",
+    "person"
+   ],
+   "role": "HOOK",
+   "ideas": [
+    "meter",
+    "reveal",
+    "file",
+    "figure",
+    "hourglass",
+    "flap"
+   ],
+   "meaning": "second suspect",
+   "feeling": "funny",
+   "shows": "the green spring page steps forward",
+   "device": "=",
+   "why": "he gets his number",
+   "moves": "page jumps forward",
+   "sound": "stamp"
+  },
+  {
+   "n": 9,
+   "act": 1,
+   "text": "Number three is September, and most people have never heard of him.",
+   "ref": null,
+   "seconds": 3.2,
+   "signals": [
+    "number",
+    "opinion",
+    "many",
+    "person"
+   ],
+   "role": "HOOK",
+   "ideas": [
+    "multiply",
+    "wall",
+    "crowd",
+    "truth",
+    "magnify",
+    "spread"
+   ],
+   "meaning": "the unknown suspect",
+   "feeling": "wonder",
+   "shows": "a dark shape becomes the orange September page",
+   "device": "reveal",
+   "why": "nobody knows this one yet",
+   "moves": "dark shape lights up",
+   "sound": "riser"
+  },
+  {
+   "n": 10,
+   "act": 1,
+   "text": "Pick one. Right now. Say it out loud.",
+   "ref": null,
+   "seconds": 2.0,
+   "signals": [
+    "number",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "file",
+    "figure",
+    "hourglass",
+    "flap",
+    "ruler",
+    "meter"
+   ],
+   "meaning": "the viewer must choose",
+   "feeling": "tense",
+   "shows": "three panels, PICK ONE",
+   "device": "three",
+   "why": "exactly three choices for you",
+   "moves": "panels slam in",
+   "sound": "three hits",
+   "say": "[tense]"
+  },
+  {
+   "n": 11,
+   "act": 1,
+   "text": "And now, let's make a bet.",
+   "ref": null,
+   "seconds": 1.2,
+   "signals": [],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "a bet between us",
+   "feeling": "funny",
+   "shows": "a scale, YOU and ME",
+   "device": "scale",
+   "why": "two sides of one bet",
+   "moves": "scale swings",
+   "sound": "coin"
+  },
+  {
+   "n": 12,
+   "act": 1,
+   "text": "I have about eight minutes to change your mind.",
+   "ref": null,
+   "seconds": 1.7,
+   "signals": [
+    "you"
+   ],
+   "role": "",
+   "ideas": [
+    "step",
+    "mirror",
+    "fork",
+    "lids",
+    "knock",
+    "heart"
+   ],
+   "meaning": "a short time",
+   "feeling": "tense",
+   "shows": "an hourglass, 8 MINUTES",
+   "device": "hourglass",
+   "why": "the bet has a time limit",
+   "moves": "sand runs",
+   "sound": "ticking"
+  },
+  {
+   "n": 13,
+   "act": 1,
+   "text": "If I do it, you subscribe.",
+   "ref": null,
+   "seconds": 1.0,
+   "signals": [
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "fork",
+    "step",
+    "mirror",
+    "lids",
+    "knock",
+    "heart"
+   ],
+   "meaning": "I win, you subscribe",
+   "feeling": "funny",
+   "shows": "a road splits, SUBSCRIBE lights up",
+   "device": "fork",
+   "why": "two ways the bet can end",
+   "moves": "walks to one side",
+   "sound": "ding"
+  },
+  {
+   "n": 14,
+   "act": 1,
+   "text": "If I can't, you hit like, and you walk away as the better detective.",
+   "ref": null,
+   "seconds": 3.1,
+   "signals": [
+    "list",
+    "you",
+    "run",
+    "journey",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "journey",
+    "steps",
+    "three",
+    "pile",
+    "chips",
+    "boxes"
+   ],
+   "meaning": "you win, you like",
+   "feeling": "joy",
+   "shows": "LIKE sign, a golden crown lands on the detective",
+   "device": "figure",
+   "why": "the winner gets a crown",
+   "moves": "crown lands",
+   "sound": "sparkle"
+  },
+  {
+   "n": 15,
+   "act": 1,
+   "text": "Deal? Then lock it in, because one suspect has a witness inside the Bible.",
+   "ref": null,
+   "seconds": 4.6,
+   "signals": [
+    "cause",
+    "time",
+    "number",
+    "proof",
+    "person",
+    "answer"
+   ],
+   "role": "",
+   "ideas": [
+    "hourglass",
+    "truth",
+    "sundial",
+    "rip",
+    "evidence",
+    "candle"
+   ],
+   "meaning": "a promise is locked, a witness waits",
+   "feeling": "curious",
+   "shows": "a big lock closes on the choice",
+   "device": "lock",
+   "why": "lock it in, literally",
+   "moves": "lock snaps",
+   "sound": "lock click"
+  },
+  {
+   "n": 16,
+   "act": 1,
+   "text": "An old priest, who suddenly couldn't speak.",
+   "ref": null,
+   "seconds": 2.3,
+   "signals": [
+    "change",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "wipe",
+    "portal",
+    "storm",
+    "mend",
+    "chain",
+    "bloom"
+   ],
+   "meaning": "an old man lost his voice",
+   "feeling": "shock",
+   "shows": "the priest covers his mouth",
+   "device": "figure",
+   "why": "we must see his silence",
+   "moves": "he shakes",
+   "sound": "silence, wind"
+  },
+  {
+   "n": 17,
+   "act": 1,
+   "text": "Luke mentions his job in just one line, and it may be the best clue we have.",
+   "ref": null,
+   "seconds": 4.0,
+   "signals": [
+    "number",
+    "you",
+    "person",
+    "command",
+    "structure"
+   ],
+   "role": "",
+   "ideas": [
+    "medal",
+    "tablet",
+    "phone",
+    "gift",
+    "board",
+    "window"
+   ],
+   "meaning": "one small line is the clue",
+   "feeling": "curious",
+   "shows": "a glass turns HIS JOB into THE CLUE",
+   "device": "magnify",
+   "why": "small line, big meaning",
+   "moves": "glass moves over",
+   "sound": "sparkle"
+  },
+  {
+   "n": 18,
+   "act": 1,
+   "text": "But be careful. The most famous clue in this case is broken.",
+   "ref": null,
+   "seconds": 3.3,
+   "signals": [
+    "contrast",
+    "structure"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "gift",
+    "board",
+    "xray",
+    "window",
+    "tug",
+    "score"
+   ],
+   "meaning": "a famous clue is wrong",
+   "feeling": "fear",
+   "shows": "a stone hangs beside a crooked wall",
+   "device": "plumb",
+   "why": "it looks straight but is crooked",
+   "moves": "wall is crooked",
+   "sound": "thud"
+  },
+  {
+   "n": 19,
+   "act": 1,
+   "text": "And at the very end, an angel says the date out loud.",
+   "ref": null,
+   "seconds": 2.8,
+   "signals": [
+    "proof"
+   ],
+   "role": "",
+   "ideas": [
+    "evidence",
+    "desk",
+    "redacted",
+    "truth"
+   ],
+   "meaning": "an angel will say it",
+   "feeling": "awe",
+   "shows": "a circle opens, an angel in the night",
+   "device": "portal",
+   "why": "a promise from another world",
+   "moves": "circle grows",
+   "sound": "choir"
+  },
+  {
+   "n": 20,
+   "act": 1,
+   "text": "Most people read right past it.",
+   "ref": null,
+   "seconds": 1.5,
+   "signals": [
+    "opinion",
+    "many",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "crowd",
+    "magnify",
+    "spread",
+    "slices",
+    "wall",
+    "truth"
+   ],
+   "meaning": "many miss it",
+   "feeling": "serious",
+   "shows": "a crowd walks past the open Bible",
+   "device": "crowd",
+   "why": "people pass by the answer",
+   "moves": "crowd moves",
+   "sound": "steps"
+  },
+  {
+   "n": 21,
+   "act": 2,
+   "text": "Let's start with the clue that everybody uses.",
+   "ref": null,
+   "seconds": 2.0,
+   "signals": [
+    "opinion",
+    "person",
+    "structure"
+   ],
+   "role": "",
+   "ideas": [
+    "window",
+    "score",
+    "medal",
+    "gift",
+    "board",
+    "truth"
+   ],
+   "meaning": "the sheep clue",
+   "feeling": "calm",
+   "shows": "round badge CLUE 1 with sheep",
+   "device": "medal",
+   "why": "we start the first clue",
+   "moves": "badge pops",
+   "sound": "pop"
+  },
+  {
+   "n": 22,
+   "act": 2,
+   "text": "It's night, near Bethlehem.",
+   "ref": null,
+   "seconds": 1.1,
+   "signals": [
+    "time",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "sundial",
+    "rip",
+    "candle",
+    "seed",
+    "timeline",
+    "hourglass"
+   ],
+   "meaning": "night near Bethlehem",
+   "feeling": "calm",
+   "shows": "dark hills and the town",
+   "device": "figure",
+   "why": "the place of the story",
+   "moves": "slow camera",
+   "sound": "crickets"
+  },
+  {
+   "n": 23,
+   "act": 2,
+   "text": "\"There were shepherds in the same country staying in the field, and keeping watch by night over their flock.\"",
+   "ref": "Luke 2:8",
+   "seconds": 4.8,
+   "signals": [
+    "quote",
+    "time",
+    "person",
+    "quote"
+   ],
+   "role": "",
+   "ideas": [
+    "seal",
+    "echo",
+    "context",
+    "candle",
+    "verse",
+    "seed"
+   ],
+   "meaning": "Luke's words",
+   "feeling": "wonder",
+   "shows": "the Bible page with the shepherds",
+   "device": "verse",
+   "why": "the verse is the evidence",
+   "moves": "words light up",
+   "sound": "page turn"
+  },
+  {
+   "n": 24,
+   "act": 2,
+   "text": "Outside. All night.",
+   "ref": null,
+   "seconds": 1.2,
+   "signals": [
+    "time",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "candle",
+    "seed",
+    "sundial",
+    "rip",
+    "timeline",
+    "hourglass"
+   ],
+   "meaning": "the whole night",
+   "feeling": "serious",
+   "shows": "the words ALL NIGHT ring on",
+   "device": "echo",
+   "why": "the word outside matters here",
+   "moves": "rings of the word",
+   "sound": "crickets"
+  },
+  {
+   "n": 25,
+   "act": 2,
+   "text": "Now think about December.",
+   "ref": null,
+   "seconds": 0.8,
+   "signals": [
+    "opinion",
+    "person"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "truth",
+    "magnify"
+   ],
+   "meaning": "is that possible in December",
+   "feeling": "tense",
+   "shows": "the blue December page over the field",
+   "device": "figure",
+   "why": "first suspect is tested",
+   "moves": "page drops in",
+   "sound": "thud"
+  },
+  {
+   "n": 26,
+   "act": 2,
+   "text": "Winter nights there are cold, and it's the season of rain.",
+   "ref": null,
+   "seconds": 2.3,
+   "signals": [
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "winter is cold and wet",
+   "feeling": "fear",
+   "shows": "a thermometer falls over wet sheep, COLD, RAIN",
+   "device": "meter",
+   "why": "cold is measured and felt",
+   "moves": "the level falls",
+   "sound": "wind, thunder"
+  },
+  {
+   "n": 27,
+   "act": 2,
+   "text": "The book of Ezra shows us a crowd standing outside in that month.",
+   "ref": null,
+   "seconds": 2.9,
+   "signals": [
+    "you",
+    "many",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "spread",
+    "mirror",
+    "slices",
+    "lids",
+    "wall",
+    "crowd"
+   ],
+   "meaning": "people in the cold rain",
+   "feeling": "sad",
+   "shows": "a shivering crowd in the square",
+   "device": "figure",
+   "why": "the Bible shows that winter",
+   "moves": "people shiver",
+   "sound": "rain, wind"
+  },
+  {
+   "n": 28,
+   "act": 2,
+   "text": "They were \"trembling because of this matter, and because of the great rain.\"",
+   "ref": "Ezra 10:9",
+   "seconds": 3.1,
+   "signals": [
+    "quote",
+    "cause",
+    "person",
+    "answer",
+    "quote"
+   ],
+   "role": "",
+   "ideas": [
+    "context",
+    "bloom",
+    "verse",
+    "veil",
+    "puzzle",
+    "letter"
+   ],
+   "meaning": "Ezra's words",
+   "feeling": "sad",
+   "shows": "the page of Ezra with GREAT RAIN",
+   "device": "verse",
+   "why": "the verse is the evidence",
+   "moves": "words light up",
+   "sound": "page turn"
+  },
+  {
+   "n": 29,
+   "act": 2,
+   "text": "So no shepherd would sleep outside in December. Case closed.",
+   "ref": null,
+   "seconds": 3.0,
+   "signals": [
+    "cause",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "domino",
+    "rewind"
+   ],
+   "meaning": "it seems finished",
+   "feeling": "funny",
+   "shows": "a letter with the seal CASE CLOSED",
+   "device": "seal",
+   "why": "a closed case is sealed",
+   "moves": "seal is pressed",
+   "sound": "stamp"
+  },
+  {
+   "n": 30,
+   "act": 2,
+   "text": "And that's where a lot of videos stop.",
+   "ref": null,
+   "seconds": 1.6,
+   "signals": [],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "many stop here",
+   "feeling": "serious",
+   "shows": "a TV shows the sheep and goes on pause",
+   "device": "tv",
+   "why": "videos end at this point",
+   "moves": "picture stops",
+   "sound": "click"
+  },
+  {
+   "n": 31,
+   "act": 2,
+   "text": "But there's a second witness.",
+   "ref": null,
+   "seconds": 1.1,
+   "signals": [
+    "contrast",
+    "structure"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "xray",
+    "tug",
+    "mask",
+    "crown",
+    "gift",
+    "scale"
+   ],
+   "meaning": "there is more",
+   "feeling": "tense",
+   "shows": "a curtain opens for a second witness",
+   "device": "curtain",
+   "why": "the next witness comes on stage",
+   "moves": "curtain opens",
+   "sound": "curtain"
+  },
+  {
+   "n": 32,
+   "act": 2,
+   "text": "Old Jewish teachers wrote about two kinds of flocks.",
+   "ref": null,
+   "seconds": 2.3,
+   "signals": [
+    "number",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "flap",
+    "ruler",
+    "meter"
+   ],
+   "meaning": "two kinds of sheep",
+   "feeling": "curious",
+   "shows": "two chips, KIND 1 and KIND 2",
+   "device": "chips",
+   "why": "two kinds, two chips",
+   "moves": "chips turn",
+   "sound": "pops"
+  },
+  {
+   "n": 33,
+   "act": 2,
+   "text": "Some came home when the first rain fell.",
+   "ref": null,
+   "seconds": 1.3,
+   "signals": [
+    "journey",
+    "person",
+    "structure"
+   ],
+   "role": "",
+   "ideas": [
+    "journey",
+    "maze",
+    "medal",
+    "steps",
+    "gift",
+    "board"
+   ],
+   "meaning": "some come home",
+   "feeling": "calm",
+   "shows": "footprints from the field to the house",
+   "device": "steps",
+   "why": "they really walk home",
+   "moves": "prints appear",
+   "sound": "soft steps"
+  },
+  {
+   "n": 34,
+   "act": 2,
+   "text": "Others stayed out in the fields, summer and winter.",
+   "ref": null,
+   "seconds": 2.5,
+   "signals": [
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "some stay all year",
+   "feeling": "wonder",
+   "shows": "the sun runs around, ALL YEAR",
+   "device": "sundial",
+   "why": "a whole year outside",
+   "moves": "shadow runs",
+   "sound": "tick"
+  },
+  {
+   "n": 35,
+   "act": 2,
+   "text": "And the sheep near Bethlehem? Luke doesn't tell us which kind they were.",
+   "ref": null,
+   "seconds": 3.0,
+   "signals": [
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "lids",
+    "knock",
+    "heart",
+    "fork",
+    "step",
+    "mirror"
+   ],
+   "meaning": "we don't know which",
+   "feeling": "curious",
+   "shows": "we go deeper: WHICH KIND?",
+   "device": "depth",
+   "why": "the question goes one step deeper",
+   "moves": "camera dives",
+   "sound": "whoosh"
+  },
+  {
+   "n": 36,
+   "act": 2,
+   "text": "So the sheep can't prove December, and they can't rule it out.",
+   "ref": null,
+   "seconds": 2.9,
+   "signals": [
+    "cause",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "domino"
+   ],
+   "meaning": "no side wins",
+   "feeling": "serious",
+   "shows": "a rope between PROVEN and IMPOSSIBLE, nobody wins",
+   "device": "tug",
+   "why": "it pulls to neither side",
+   "moves": "rope stays in the middle",
+   "sound": "creak"
+  },
+  {
+   "n": 37,
+   "act": 2,
+   "text": "That's the broken clue. Put it down.",
+   "ref": null,
+   "seconds": 1.9,
+   "signals": [
+    "person",
+    "structure"
+   ],
+   "role": "",
+   "ideas": [
+    "medal",
+    "gift",
+    "board",
+    "window",
+    "score"
+   ],
+   "meaning": "we let this clue go",
+   "feeling": "angry",
+   "shows": "the chain THE SHEEP breaks",
+   "device": "chain",
+   "why": "we drop the clue",
+   "moves": "chain breaks",
+   "sound": "clang"
+  },
+  {
+   "n": 38,
+   "act": 2,
+   "text": "We need someone who was counting the months.",
+   "ref": null,
+   "seconds": 1.8,
+   "signals": [
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "heart",
+    "fork",
+    "step",
+    "mirror",
+    "lids"
+   ],
+   "meaning": "we need a counter",
+   "feeling": "hope",
+   "shows": "a ruler with nine months",
+   "device": "ruler",
+   "why": "months must be measured",
+   "moves": "finger moves on",
+   "sound": "ticks"
+  },
+  {
+   "n": 39,
+   "act": 2,
+   "text": "And Luke has one.",
+   "ref": null,
+   "seconds": 1.6,
+   "signals": [
+    "number",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "meter"
+   ],
+   "meaning": "a new witness",
+   "feeling": "curious",
+   "shows": "a dark shape becomes the old priest",
+   "device": "reveal",
+   "why": "we meet him now",
+   "moves": "light goes on",
+   "sound": "riser"
+  },
+  {
+   "n": 40,
+   "act": 3,
+   "text": "His name is Zacharias. He's old, he's a priest, and he has no children.",
+   "ref": null,
+   "seconds": 4.6,
+   "signals": [
+    "list",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "three",
+    "pile",
+    "chips",
+    "boxes",
+    "scroll",
+    "redacted"
+   ],
+   "meaning": "who he is",
+   "feeling": "warm",
+   "shows": "a file: old, a priest, no children",
+   "device": "file",
+   "why": "facts about one person",
+   "moves": "facts are typed",
+   "sound": "typing"
+  },
+  {
+   "n": 41,
+   "act": 3,
+   "text": "One day, he walks into the temple alone, to burn incense.",
+   "ref": null,
+   "seconds": 3.3,
+   "signals": [
+    "time",
+    "number",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "hourglass",
+    "sundial",
+    "rip",
+    "candle",
+    "timeline",
+    "seed"
+   ],
+   "meaning": "he goes in alone",
+   "feeling": "awe",
+   "shows": "the viewer steps into the temple with him",
+   "device": "step",
+   "why": "the viewer should be there",
+   "moves": "we walk in",
+   "sound": "flame"
+  },
+  {
+   "n": 42,
+   "act": 3,
+   "text": "And someone is standing there.",
+   "ref": null,
+   "seconds": 1.4,
+   "signals": [],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "the angel is there",
+   "feeling": "shock",
+   "shows": "golden light opens and an angel stands there",
+   "device": "bloom",
+   "why": "everything changes in one moment",
+   "moves": "light blooms",
+   "sound": "choir",
+   "say": "[whispers]"
+  },
+  {
+   "n": 43,
+   "act": 3,
+   "text": "\"Don't be afraid, Zacharias, because your request has been heard, and your wife, Elizabeth, will bear you a son, and you shall call his name John.\"",
+   "ref": "Luke 1:13",
+   "seconds": 7.4,
+   "signals": [
+    "quote",
+    "cause",
+    "list",
+    "you",
+    "heart",
+    "person",
+    "command",
+    "answer",
+    "quote"
+   ],
+   "role": "",
+   "ideas": [
+    "tablet",
+    "seal",
+    "phone",
+    "heart",
+    "verse",
+    "chips"
+   ],
+   "meaning": "the angel's words",
+   "feeling": "awe",
+   "shows": "the page of Luke with the angel",
+   "device": "verse",
+   "why": "God's promise in full",
+   "moves": "words light up",
+   "sound": "page turn"
+  },
+  {
+   "n": 44,
+   "act": 3,
+   "text": "But he doesn't believe the angel. So until it happens, he can't say one word.",
+   "ref": null,
+   "seconds": 4.8,
+   "signals": [
+    "contrast",
+    "cause",
+    "number",
+    "opinion",
+    "word",
+    "person"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "geode",
+    "mask",
+    "crown",
+    "rain",
+    "scale",
+    "xray"
+   ],
+   "meaning": "he loses his voice",
+   "feeling": "sad",
+   "shows": "the priest opens his mouth, no sound",
+   "device": "figure",
+   "why": "doubt has a price",
+   "moves": "he shakes his head",
+   "sound": "wind"
+  },
+  {
+   "n": 45,
+   "act": 3,
+   "text": "Our best witness is silent.",
+   "ref": null,
+   "seconds": 1.4,
+   "signals": [
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "step",
+    "mirror",
+    "lids"
+   ],
+   "meaning": "the witness can't talk",
+   "feeling": "funny",
+   "shows": "a chat where he only sends dots",
+   "device": "phone",
+   "why": "a silent man in our time",
+   "moves": "dots appear",
+   "sound": "pops"
+  },
+  {
+   "n": 46,
+   "act": 3,
+   "text": "But Luke wrote down something about him.",
+   "ref": null,
+   "seconds": 1.5,
+   "signals": [
+    "contrast",
+    "person"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "crown",
+    "scale",
+    "xray",
+    "tug",
+    "peel",
+    "mask"
+   ],
+   "meaning": "there is a note about him",
+   "feeling": "curious",
+   "shows": "a lamp finds a small line in the dark",
+   "device": "lamp",
+   "why": "we search for the clue",
+   "moves": "light moves",
+   "sound": "flame"
+  },
+  {
+   "n": 47,
+   "act": 3,
+   "text": "He was \"of the priestly division of Abijah.\"",
+   "ref": "Luke 1:5",
+   "seconds": 2.0,
+   "signals": [
+    "quote",
+    "person",
+    "quote"
+   ],
+   "role": "",
+   "ideas": [
+    "verse",
+    "letter",
+    "echo",
+    "context",
+    "seal"
+   ],
+   "meaning": "the note about his team",
+   "feeling": "curious",
+   "shows": "the page with ABIJAH marked",
+   "device": "verse",
+   "why": "the key words of the case",
+   "moves": "words light up",
+   "sound": "page turn"
+  },
+  {
+   "n": 48,
+   "act": 3,
+   "text": "You've probably read over that line. It sounds like nothing.",
+   "ref": null,
+   "seconds": 2.4,
+   "signals": [
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "lids"
+   ],
+   "meaning": "it sounds boring",
+   "feeling": "funny",
+   "shows": "old names fall like rain",
+   "device": "rain",
+   "why": "names nobody remembers fall like rain",
+   "moves": "words fall",
+   "sound": "soft ticks"
+  },
+  {
+   "n": 49,
+   "act": 3,
+   "text": "But for a Jewish reader, it was almost like a date stamp.",
+   "ref": null,
+   "seconds": 2.5,
+   "signals": [
+    "contrast",
+    "person"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "xray",
+    "tug",
+    "peel",
+    "mask",
+    "crown",
+    "wipe"
+   ],
+   "meaning": "the name is a date",
+   "feeling": "wonder",
+   "shows": "the board turns ABIJAH into A DATE",
+   "device": "flap",
+   "why": "a name becomes a time",
+   "moves": "letters flip",
+   "sound": "clicks"
+  },
+  {
+   "n": 50,
+   "act": 3,
+   "text": "Because the priests didn't all work at the same time.",
+   "ref": null,
+   "seconds": 2.1,
+   "signals": [
+    "cause",
+    "person",
+    "answer"
+   ],
+   "role": "",
+   "ideas": [
+    "veil",
+    "puzzle",
+    "bloom",
+    "window"
+   ],
+   "meaning": "they took turns",
+   "feeling": "serious",
+   "shows": "a row of priests, only one group in light",
+   "device": "figure",
+   "why": "we see the turns",
+   "moves": "light moves",
+   "sound": "whoosh"
+  },
+  {
+   "n": 51,
+   "act": 3,
+   "text": "King David had put them into twenty-four teams.",
+   "ref": null,
+   "seconds": 2.3,
+   "signals": [
+    "number",
+    "king",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "crown"
+   ],
+   "meaning": "24 teams",
+   "feeling": "awe",
+   "shows": "a mass of priests, 24 TEAMS",
+   "device": "crowd",
+   "why": "so many need an order",
+   "moves": "crowd fills up",
+   "sound": "drum"
+  },
+  {
+   "n": 52,
+   "act": 3,
+   "text": "Each team served for one week, and then the next one came.",
+   "ref": null,
+   "seconds": 2.5,
+   "signals": [
+    "time",
+    "number",
+    "journey",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "steps",
+    "rip",
+    "candle",
+    "timeline",
+    "hourglass",
+    "seed"
+   ],
+   "meaning": "week after week",
+   "feeling": "calm",
+   "shows": "coloured weeks, one team after another",
+   "device": "timeline",
+   "why": "time goes in steps",
+   "moves": "marker jumps",
+   "sound": "ticks"
+  },
+  {
+   "n": 53,
+   "act": 3,
+   "text": "And the Bible still has the list.",
+   "ref": null,
+   "seconds": 1.6,
+   "signals": [
+    "proof",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "redacted",
+    "file",
+    "evidence",
+    "desk",
+    "truth"
+   ],
+   "meaning": "the list exists",
+   "feeling": "curious",
+   "shows": "a sheet with the title THE LIST",
+   "device": "ledger",
+   "why": "names on a list",
+   "moves": "lines are written",
+   "sound": "pen"
+  },
+  {
+   "n": 54,
+   "act": 3,
+   "text": "Team one. Team two. Team three.",
+   "ref": null,
+   "seconds": 3.2,
+   "signals": [
+    "number",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "we count the teams",
+   "feeling": "tense",
+   "shows": "TEAM 1, TEAM 2, TEAM 3 are written",
+   "device": "=",
+   "why": "we count along with the voice",
+   "moves": "line by line",
+   "sound": "typing"
+  },
+  {
+   "n": 55,
+   "act": 3,
+   "text": "\"The eighth to Abijah.\"",
+   "ref": "1 Chronicles 24:10",
+   "seconds": 1.3,
+   "signals": [
+    "quote",
+    "person",
+    "quote"
+   ],
+   "role": "",
+   "ideas": [
+    "echo",
+    "context",
+    "verse",
+    "letter",
+    "seal"
+   ],
+   "meaning": "the eighth is his",
+   "feeling": "wonder",
+   "shows": "the page with EIGHTH and ABIJAH",
+   "device": "verse",
+   "why": "the verse is the proof",
+   "moves": "words light up",
+   "sound": "page turn"
+  },
+  {
+   "n": 56,
+   "act": 3,
+   "text": "Number eight.",
+   "ref": null,
+   "seconds": 1.3,
+   "signals": [
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "number eight",
+   "feeling": "shock",
+   "shows": "a giant 8 with a red ring",
+   "device": "ring",
+   "why": "one number must be marked",
+   "moves": "ring is drawn",
+   "sound": "stamp"
+  },
+  {
+   "n": 57,
+   "act": 3,
+   "text": "So if we know when team one started, we can count to Zacharias.",
+   "ref": null,
+   "seconds": 3.3,
+   "signals": [
+    "cause",
+    "number",
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "one fact gives the next",
+   "feeling": "hope",
+   "shows": "stones: TEAM 1, TEAM 8, JOHN fall",
+   "device": "domino",
+   "why": "each fact pushes the next",
+   "moves": "stones fall",
+   "sound": "clicks"
+  },
+  {
+   "n": 58,
+   "act": 3,
+   "text": "And from Zacharias, we can count to Jesus.",
+   "ref": null,
+   "seconds": 2.1,
+   "signals": [
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "from him to Jesus",
+   "feeling": "hope",
+   "shows": "an arrow flies from ZACHARIAS to JESUS",
+   "device": "arrowshot",
+   "why": "it leads straight to Jesus",
+   "moves": "arrow flies",
+   "sound": "whip"
+  },
+  {
+   "n": 59,
+   "act": 4,
+   "text": "Ready? Count with me.",
+   "ref": null,
+   "seconds": 1.4,
+   "signals": [
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "we count together",
+   "feeling": "joy",
+   "shows": "our presenter lifts his hand, COUNT WITH ME",
+   "device": "figure",
+   "why": "he invites the viewer",
+   "moves": "he points",
+   "sound": "pop"
+  },
+  {
+   "n": 60,
+   "act": 4,
+   "text": "The first month of the Jewish year is in spring, so let team one start there.",
+   "ref": null,
+   "seconds": 3.8,
+   "signals": [
+    "cause",
+    "time",
+    "number",
+    "person",
+    "structure"
+   ],
+   "role": "",
+   "ideas": [
+    "candle",
+    "timeline",
+    "hourglass",
+    "board",
+    "window",
+    "seed"
+   ],
+   "meaning": "the year starts in spring",
+   "feeling": "calm",
+   "shows": "the needle of the year points to SPRING",
+   "device": "compass",
+   "why": "the year is a circle",
+   "moves": "needle turns",
+   "sound": "ticks"
+  },
+  {
+   "n": 61,
+   "act": 4,
+   "text": "Go to team eight, and leave room for the big feasts, when everyone served together.",
+   "ref": null,
+   "seconds": 4.0,
+   "signals": [
+    "many",
+    "person",
+    "command"
+   ],
+   "role": "",
+   "ideas": [
+    "phone",
+    "slices",
+    "wall",
+    "crowd",
+    "tablet",
+    "spread"
+   ],
+   "meaning": "to team eight",
+   "feeling": "curious",
+   "shows": "the board turns TEAM 1 to TEAM 8, then JUNE",
+   "device": "flap",
+   "why": "we jump through the teams",
+   "moves": "letters flip",
+   "sound": "clicks"
+  },
+  {
+   "n": 62,
+   "act": 4,
+   "text": "You land around June.",
+   "ref": null,
+   "seconds": 0.8,
+   "signals": [
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "it is June",
+   "feeling": "curious",
+   "shows": "JUNE stands on the board",
+   "device": "=",
+   "why": "the first result of our count",
+   "moves": "letters stop",
+   "sound": "stamp"
+  },
+  {
+   "n": 63,
+   "act": 4,
+   "text": "Zacharias goes home.",
+   "ref": null,
+   "seconds": 1.1,
+   "signals": [
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "he goes home",
+   "feeling": "warm",
+   "shows": "footprints from the temple to his house",
+   "device": "steps",
+   "why": "he really walks back home",
+   "moves": "prints appear",
+   "sound": "soft steps"
+  },
+  {
+   "n": 64,
+   "act": 4,
+   "text": "\"After these days Elizabeth, his wife, conceived.\"",
+   "ref": "Luke 1:24",
+   "seconds": 2.0,
+   "signals": [
+    "quote",
+    "time",
+    "person",
+    "quote"
+   ],
+   "role": "",
+   "ideas": [
+    "verse",
+    "seed",
+    "letter",
+    "sundial",
+    "seal",
+    "rip"
+   ],
+   "meaning": "she is expecting",
+   "feeling": "joy",
+   "shows": "the page with Elizabeth",
+   "device": "verse",
+   "why": "the verse is the proof",
+   "moves": "words light up",
+   "sound": "page turn"
+  },
+  {
+   "n": 65,
+   "act": 4,
+   "text": "So the life of John begins around June.",
+   "ref": null,
+   "seconds": 1.7,
+   "signals": [
+    "cause",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "John's life begins",
+   "feeling": "wonder",
+   "shows": "a small seed grows, JUNE",
+   "device": "seed",
+   "why": "a life begins small",
+   "moves": "plant grows",
+   "sound": "sparkle"
+  },
+  {
+   "n": 66,
+   "act": 4,
+   "text": "And here comes the next clue.",
+   "ref": null,
+   "seconds": 1.1,
+   "signals": [
+    "structure"
+   ],
+   "role": "",
+   "ideas": [
+    "board",
+    "window",
+    "score",
+    "gift"
+   ],
+   "meaning": "second clue",
+   "feeling": "curious",
+   "shows": "badge CLUE 2 with the angel",
+   "device": "medal",
+   "why": "we go on to the next clue",
+   "moves": "badge pops",
+   "sound": "pop"
+  },
+  {
+   "n": 67,
+   "act": 4,
+   "text": "\"Now in the sixth month, the angel Gabriel was sent from God to a city of Galilee, named Nazareth.\"",
+   "ref": "Luke 1:26",
+   "seconds": 5.0,
+   "signals": [
+    "quote",
+    "many",
+    "person",
+    "quote"
+   ],
+   "role": "",
+   "ideas": [
+    "wall",
+    "crowd",
+    "letter",
+    "spread",
+    "seal",
+    "echo"
+   ],
+   "meaning": "Gabriel is sent",
+   "feeling": "awe",
+   "shows": "the page with SIXTH MONTH",
+   "device": "verse",
+   "why": "the verse is the proof",
+   "moves": "words light up",
+   "sound": "page turn"
+  },
+  {
+   "n": 68,
+   "act": 4,
+   "text": "That's the sixth month of Elizabeth's baby.",
+   "ref": null,
+   "seconds": 2.3,
+   "signals": [
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "it is her sixth month",
+   "feeling": "warm",
+   "shows": "Elizabeth with a round belly, MONTH 6",
+   "device": "figure",
+   "why": "whose sixth month it is",
+   "moves": "belly glows",
+   "sound": "soft bell"
+  },
+  {
+   "n": 69,
+   "act": 4,
+   "text": "Six months after June is December.",
+   "ref": null,
+   "seconds": 1.9,
+   "signals": [
+    "time",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "sundial",
+    "rip",
+    "candle",
+    "timeline"
+   ],
+   "meaning": "half a year goes by",
+   "feeling": "tense",
+   "shows": "June to December are torn off",
+   "device": "rip",
+   "why": "months go one by one",
+   "moves": "pages fly off",
+   "sound": "paper rips"
+  },
+  {
+   "n": 70,
+   "act": 4,
+   "text": "And that's when Gabriel stands in front of Mary.",
+   "ref": null,
+   "seconds": 2.0,
+   "signals": [
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "Gabriel comes to Mary",
+   "feeling": "awe",
+   "shows": "the angel in front of Mary",
+   "device": "figure",
+   "why": "the holy moment itself is shown",
+   "moves": "light falls on her",
+   "sound": "choir"
+  },
+  {
+   "n": 71,
+   "act": 4,
+   "text": "Did you see what just happened?",
+   "ref": null,
+   "seconds": 1.1,
+   "signals": [
+    "question",
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "depth",
+    "knock",
+    "heart",
+    "window"
+   ],
+   "meaning": "look closely",
+   "feeling": "shock",
+   "shows": "we dive: SEE IT? DECEMBER!",
+   "device": "depth",
+   "why": "a second look goes deeper",
+   "moves": "camera dives",
+   "sound": "riser"
+  },
+  {
+   "n": 72,
+   "act": 4,
+   "text": "December is in the story after all.",
+   "ref": null,
+   "seconds": 1.9,
+   "signals": [
+    "time",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "candle",
+    "timeline"
+   ],
+   "meaning": "December is there",
+   "feeling": "wonder",
+   "shows": "a pane of the Why Window lights up blue",
+   "device": "window",
+   "why": "a part of the answer is found",
+   "moves": "pane lights up",
+   "sound": "glass note"
+  },
+  {
+   "n": 73,
+   "act": 4,
+   "text": "But in this count, it isn't the night he was born.",
+   "ref": null,
+   "seconds": 2.1,
+   "signals": [
+    "contrast",
+    "time"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "peel",
+    "mask",
+    "wipe"
+   ],
+   "meaning": "not his birth",
+   "feeling": "serious",
+   "shows": "the sticker HIS BIRTH is peeled, NOT YET",
+   "device": "peel",
+   "why": "the first thought is wrong",
+   "moves": "sticker comes off",
+   "sound": "paper"
+  },
+  {
+   "n": 74,
+   "act": 4,
+   "text": "It's the time when his life began inside Mary.",
+   "ref": null,
+   "seconds": 2.2,
+   "signals": [
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "his life begins",
+   "feeling": "awe",
+   "shows": "a heart opens, HIS LIFE BEGINS",
+   "device": "heart",
+   "why": "life begins under a heart",
+   "moves": "doors open",
+   "sound": "heartbeat"
+  },
+  {
+   "n": 75,
+   "act": 4,
+   "text": "Now add nine months.",
+   "ref": null,
+   "seconds": 1.0,
+   "signals": [
+    "person"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "nine more months",
+   "feeling": "curious",
+   "shows": "a hand writes + 9 MONTHS",
+   "device": "pen",
+   "why": "it is only a simple sum",
+   "moves": "hand writes",
+   "sound": "pen"
+  },
+  {
+   "n": 76,
+   "act": 4,
+   "text": "January. February. March. April. May. June. July. August.",
+   "ref": null,
+   "seconds": 7.1,
+   "signals": [
+    "list",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "chips",
+    "boxes",
+    "scroll",
+    "ledger",
+    "three",
+    "pile"
+   ],
+   "meaning": "months go by",
+   "feeling": "tense",
+   "shows": "eight month names jump up fast",
+   "device": "figure",
+   "why": "we feel the counting",
+   "moves": "names jump",
+   "sound": "eight ticks"
+  },
+  {
+   "n": 77,
+   "act": 4,
+   "text": "September.",
+   "ref": null,
+   "seconds": 0.4,
+   "signals": [
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "it is September",
+   "feeling": "shock",
+   "shows": "the orange page fills the picture",
+   "device": "=",
+   "why": "the big result of the count",
+   "moves": "page slams",
+   "sound": "boom"
+  },
+  {
+   "n": 78,
+   "act": 4,
+   "text": "Suspect number three steps forward.",
+   "ref": null,
+   "seconds": 1.6,
+   "signals": [
+    "number",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "third suspect",
+   "feeling": "tense",
+   "shows": "September steps forward in the line-up",
+   "device": "figure",
+   "why": "he is the main suspect now",
+   "moves": "steps forward",
+   "sound": "hit"
+  },
+  {
+   "n": 79,
+   "act": 4,
+   "text": "No snow. No winter. Just a warm night in early autumn.",
+   "ref": null,
+   "seconds": 3.3,
+   "signals": [
+    "time",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "a warm night",
+   "feeling": "warm",
+   "shows": "Mary and the baby on a golden evening",
+   "device": "figure",
+   "why": "another kind of Christmas picture",
+   "moves": "slow camera",
+   "sound": "crickets"
+  },
+  {
+   "n": 80,
+   "act": 4,
+   "text": "And some people see something even more beautiful there.",
+   "ref": null,
+   "seconds": 2.5,
+   "signals": [
+    "opinion",
+    "many"
+   ],
+   "role": "",
+   "ideas": [
+    "spread",
+    "slices"
+   ],
+   "meaning": "something more beautiful",
+   "feeling": "wonder",
+   "shows": "stars draw a sign",
+   "device": "constel",
+   "why": "a hint from above",
+   "moves": "stars connect",
+   "sound": "sparkle"
+  },
+  {
+   "n": 81,
+   "act": 5,
+   "text": "In early autumn, the Jewish people keep the Feast of Tents.",
+   "ref": null,
+   "seconds": 2.9,
+   "signals": [
+    "many",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "the feast",
+   "feeling": "joy",
+   "shows": "the town full of green huts",
+   "device": "figure",
+   "why": "we see the feast",
+   "moves": "camera glides",
+   "sound": "soft bell"
+  },
+  {
+   "n": 82,
+   "act": 5,
+   "text": "For seven days, families live in little huts under the sky.",
+   "ref": null,
+   "seconds": 3.0,
+   "signals": [
+    "time",
+    "number",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "hourglass"
+   ],
+   "meaning": "seven days",
+   "feeling": "warm",
+   "shows": "a family in a hut, 7 DAYS",
+   "device": "hourglass",
+   "why": "the days are counted",
+   "moves": "sand runs",
+   "sound": "tick"
+  },
+  {
+   "n": 83,
+   "act": 5,
+   "text": "It reminds them of the desert, when God himself stayed in a tent, right in the middle of his people.",
+   "ref": null,
+   "seconds": 4.6,
+   "signals": [
+    "many",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "God in the tent",
+   "feeling": "awe",
+   "shows": "the desert, a tent of light in the middle",
+   "device": "cinema",
+   "why": "a memory like a film",
+   "moves": "film picture",
+   "sound": "wind"
+  },
+  {
+   "n": 84,
+   "act": 5,
+   "text": "Now listen to how John describes the birth of Jesus.",
+   "ref": null,
+   "seconds": 2.1,
+   "signals": [
+    "person"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "listen well",
+   "feeling": "calm",
+   "shows": "the word LISTEN rings",
+   "device": "echo",
+   "why": "we make the ear ready",
+   "moves": "rings of the word",
+   "sound": "bell"
+  },
+  {
+   "n": 85,
+   "act": 5,
+   "text": "\"The Word became flesh, and lived among us.\"",
+   "ref": "John 1:14",
+   "seconds": 2.7,
+   "signals": [
+    "quote",
+    "you",
+    "change",
+    "word",
+    "person",
+    "quote"
+   ],
+   "role": "",
+   "ideas": [
+    "storm",
+    "mend",
+    "chain",
+    "geode",
+    "rain",
+    "wipe"
+   ],
+   "meaning": "John's words",
+   "feeling": "awe",
+   "shows": "the page with FLESH and LIVED",
+   "device": "verse",
+   "why": "the verse itself is the proof",
+   "moves": "words light up",
+   "sound": "page turn"
+  },
+  {
+   "n": 86,
+   "act": 5,
+   "text": "In Greek, that word \"lived\" means that he put up his tent.",
+   "ref": null,
+   "seconds": 2.8,
+   "signals": [
+    "quote",
+    "word",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "geode",
+    "rain",
+    "letter",
+    "seal",
+    "echo",
+    "context"
+   ],
+   "meaning": "the Greek word",
+   "feeling": "wonder",
+   "shows": "a stone breaks: PUT UP HIS TENT",
+   "device": "geode",
+   "why": "the word has a treasure inside",
+   "moves": "stone breaks",
+   "sound": "crack"
+  },
+  {
+   "n": 87,
+   "act": 5,
+   "text": "God put up his tent among us.",
+   "ref": null,
+   "seconds": 1.7,
+   "signals": [
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "God comes down to us",
+   "feeling": "joy",
+   "shows": "a ladder from HEAVEN to US",
+   "device": "ladder",
+   "why": "he moves in with us",
+   "moves": "light goes down",
+   "sound": "choir"
+  },
+  {
+   "n": 88,
+   "act": 5,
+   "text": "On the Feast of Tents?",
+   "ref": null,
+   "seconds": 0.9,
+   "signals": [
+    "question",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "depth",
+    "window"
+   ],
+   "meaning": "feast and birth together",
+   "feeling": "curious",
+   "shows": "two circles, HIS BIRTH and THE TENTS",
+   "device": "venn",
+   "why": "do they belong together",
+   "moves": "circles meet",
+   "sound": "whoosh"
+  },
+  {
+   "n": 89,
+   "act": 5,
+   "text": "It's a beautiful idea, and it would fit September perfectly.",
+   "ref": null,
+   "seconds": 3.2,
+   "signals": [
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "it would fit",
+   "feeling": "joy",
+   "shows": "four pieces make one picture",
+   "device": "puzzle",
+   "why": "the feast fits September perfectly",
+   "moves": "pieces click",
+   "sound": "clicks"
+  },
+  {
+   "n": 90,
+   "act": 5,
+   "text": "But John never says it. So we can love the idea, and still not call it proof.",
+   "ref": null,
+   "seconds": 4.0,
+   "signals": [
+    "contrast",
+    "cause",
+    "you",
+    "heart",
+    "proof",
+    "person"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "heart",
+    "evidence",
+    "xray",
+    "fork",
+    "mirror",
+    "desk"
+   ],
+   "meaning": "it is not proof",
+   "feeling": "serious",
+   "shows": "our stamp: SOME BELIEVE",
+   "device": "truth",
+   "why": "we say how sure we are",
+   "moves": "stamp lands",
+   "sound": "stamp"
+  },
+  {
+   "n": 91,
+   "act": 5,
+   "text": "So how is our bet going? Is your suspect still standing?",
+   "ref": null,
+   "seconds": 2.5,
+   "signals": [
+    "question",
+    "cause",
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "depth",
+    "knock",
+    "heart"
+   ],
+   "meaning": "the bet goes on",
+   "feeling": "funny",
+   "shows": "the scale of the bet swings",
+   "device": "scale",
+   "why": "we check the bet",
+   "moves": "scale swings",
+   "sound": "coin"
+  },
+  {
+   "n": 92,
+   "act": 5,
+   "text": "And now I have to do something that will hurt.",
+   "ref": null,
+   "seconds": 1.7,
+   "signals": [],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "it will hurt",
+   "feeling": "tense",
+   "shows": "our presenter stops us",
+   "device": "figure",
+   "why": "he takes back his own clue",
+   "moves": "hand up",
+   "sound": "low boom"
+  },
+  {
+   "n": 93,
+   "act": 5,
+   "text": "I have to attack our best clue.",
+   "ref": null,
+   "seconds": 1.5,
+   "signals": [
+    "you",
+    "structure"
+   ],
+   "role": "",
+   "ideas": [
+    "score",
+    "gift"
+   ],
+   "meaning": "we attack our clue",
+   "feeling": "angry",
+   "shows": "arrows fly at the list",
+   "device": "arrows",
+   "why": "it is a real attack on it",
+   "moves": "arrows fly",
+   "sound": "swords"
+  },
+  {
+   "n": 94,
+   "act": 6,
+   "text": "Look at the list of priests again.",
+   "ref": null,
+   "seconds": 1.4,
+   "signals": [
+    "again",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "scroll",
+    "swap",
+    "cinema"
+   ],
+   "meaning": "the list again",
+   "feeling": "curious",
+   "shows": "the list on the detective's desk",
+   "device": "desk",
+   "why": "we check it twice",
+   "moves": "glass moves",
+   "sound": "page"
+  },
+  {
+   "n": 95,
+   "act": 6,
+   "text": "There are twenty-four teams, but a year has about fifty weeks.",
+   "ref": null,
+   "seconds": 3.3,
+   "signals": [
+    "contrast",
+    "time",
+    "number",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "wipe"
+   ],
+   "meaning": "24 is not enough",
+   "feeling": "serious",
+   "shows": "a ruler of 50 weeks, only 24 filled",
+   "device": "ruler",
+   "why": "the year is longer",
+   "moves": "marker stops",
+   "sound": "ticks"
+  },
+  {
+   "n": 96,
+   "act": 6,
+   "text": "So every team served twice.",
+   "ref": null,
+   "seconds": 1.6,
+   "signals": [
+    "cause",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "every team twice",
+   "feeling": "wonder",
+   "shows": "priests and their mirror picture, TWICE",
+   "device": "mirror",
+   "why": "the same team comes back",
+   "moves": "picture appears",
+   "sound": "pop"
+  },
+  {
+   "n": 97,
+   "act": 6,
+   "text": "Which time was it for Zacharias? Luke doesn't say.",
+   "ref": null,
+   "seconds": 2.7,
+   "signals": [
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "which time",
+   "feeling": "tense",
+   "shows": "two chips, TIME 1? TIME 2?",
+   "device": "chips",
+   "why": "two answers are possible",
+   "moves": "chips turn",
+   "sound": "pops"
+  },
+  {
+   "n": 98,
+   "act": 6,
+   "text": "If it was the second time, Jesus is born around March.",
+   "ref": null,
+   "seconds": 2.5,
+   "signals": [
+    "person",
+    "structure"
+   ],
+   "role": "",
+   "ideas": [
+    "medal"
+   ],
+   "meaning": "then it is March",
+   "feeling": "shock",
+   "shows": "the green spring page slams in",
+   "device": "figure",
+   "why": "a new result changes the case",
+   "moves": "page slams",
+   "sound": "boom"
+  },
+  {
+   "n": 99,
+   "act": 6,
+   "text": "And suspect number two starts to smile.",
+   "ref": null,
+   "seconds": 2.2,
+   "signals": [
+    "number"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "spring is happy",
+   "feeling": "funny",
+   "shows": "the green page dances",
+   "device": "=",
+   "why": "the second suspect is glad",
+   "moves": "page rocks",
+   "sound": "pop"
+  },
+  {
+   "n": 100,
+   "act": 6,
+   "text": "It gets worse.",
+   "ref": null,
+   "seconds": 0.5,
+   "signals": [
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "more trouble",
+   "feeling": "fear",
+   "shows": "a knot of string gets tighter",
+   "device": "tangle",
+   "why": "the problem gets bigger and bigger",
+   "moves": "string turns",
+   "sound": "creak"
+  },
+  {
+   "n": 101,
+   "act": 6,
+   "text": "We aren't even sure that the count began in spring. Some experts start it in autumn.",
+   "ref": null,
+   "seconds": 3.7,
+   "signals": [
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "the start is not sure",
+   "feeling": "curious",
+   "shows": "the needle swings to AUTUMN",
+   "device": "compass",
+   "why": "the start could be elsewhere",
+   "moves": "needle swings",
+   "sound": "ticks"
+  },
+  {
+   "n": 102,
+   "act": 6,
+   "text": "And about sixteen hundred years ago, a famous preacher named Chrysostom used the same old priest.",
+   "ref": null,
+   "seconds": 4.9,
+   "signals": [
+    "time",
+    "number",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "1,600 years back",
+   "feeling": "wonder",
+   "shows": "we go back to the preacher",
+   "device": "rewind",
+   "why": "we travel in time",
+   "moves": "picture rewinds",
+   "sound": "whip"
+  },
+  {
+   "n": 103,
+   "act": 6,
+   "text": "He thought that Zacharias met the angel on the Day of Atonement, in autumn.",
+   "ref": null,
+   "seconds": 3.2,
+   "signals": [
+    "time",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "the great day",
+   "feeling": "awe",
+   "shows": "the temple curtain opens, the priest inside",
+   "device": "veil",
+   "why": "the day behind the curtain",
+   "moves": "curtain opens",
+   "sound": "curtain"
+  },
+  {
+   "n": 104,
+   "act": 6,
+   "text": "He counted six months. Then nine more.",
+   "ref": null,
+   "seconds": 2.4,
+   "signals": [
+    "time",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "his count",
+   "feeling": "tense",
+   "shows": "+6 MONTHS, +9 MONTHS are ticked",
+   "device": "boxes",
+   "why": "he counts like we did",
+   "moves": "ticks appear",
+   "sound": "clicks"
+  },
+  {
+   "n": 105,
+   "act": 6,
+   "text": "And he landed on December twenty-fifth.",
+   "ref": null,
+   "seconds": 2.3,
+   "signals": [
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "December 25 again",
+   "feeling": "shock",
+   "shows": "the blue page slams in, DEC 25",
+   "device": "figure",
+   "why": "the first suspect is back",
+   "moves": "page slams",
+   "sound": "boom"
+  },
+  {
+   "n": 106,
+   "act": 6,
+   "text": "One clue. Three different birthdays.",
+   "ref": null,
+   "seconds": 2.1,
+   "signals": [
+    "number",
+    "person",
+    "structure"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "one clue, three days",
+   "feeling": "serious",
+   "shows": "three panels with three pages",
+   "device": "three",
+   "why": "the clue has exactly three results",
+   "moves": "panels slam in",
+   "sound": "three hits"
+  },
+  {
+   "n": 107,
+   "act": 6,
+   "text": "So who is lying?",
+   "ref": null,
+   "seconds": 0.8,
+   "signals": [
+    "question",
+    "cause",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "who is lying",
+   "feeling": "tense",
+   "shows": "a mask: WHO IS LYING?",
+   "device": "mask",
+   "why": "we suspect a liar",
+   "moves": "mask turns",
+   "sound": "riser"
+  },
+  {
+   "n": 108,
+   "act": 6,
+   "text": "Nobody. Luke just wasn't writing a calendar.",
+   "ref": null,
+   "seconds": 2.1,
+   "signals": [
+    "hidden",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "well",
+    "lamp",
+    "redacted",
+    "peel"
+   ],
+   "meaning": "Luke is honest",
+   "feeling": "calm",
+   "shows": "Luke writes at his desk",
+   "device": "figure",
+   "why": "we see the writer",
+   "moves": "he writes",
+   "sound": "pen"
+  },
+  {
+   "n": 109,
+   "act": 6,
+   "text": "He was showing us two babies, in one plan.",
+   "ref": null,
+   "seconds": 2.4,
+   "signals": [
+    "number",
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "two babies, one plan",
+   "feeling": "awe",
+   "shows": "Elizabeth and Mary are sewn together",
+   "device": "stitch",
+   "why": "two stories belong together",
+   "moves": "thread pulls",
+   "sound": "thread"
+  },
+  {
+   "n": 110,
+   "act": 6,
+   "text": "And I'd rather give you an honest \"we don't know\" than a perfect lie.",
+   "ref": null,
+   "seconds": 3.5,
+   "signals": [
+    "quote",
+    "you",
+    "lie"
+   ],
+   "role": "",
+   "ideas": [
+    "shadow",
+    "letter",
+    "seal",
+    "mask",
+    "echo",
+    "context"
+   ],
+   "meaning": "honest and imperfect",
+   "feeling": "warm",
+   "shows": "a broken jar is mended with gold",
+   "device": "mend",
+   "why": "honest is better than perfect",
+   "moves": "gold runs in",
+   "sound": "sparkle"
+  },
+  {
+   "n": 111,
+   "act": 6,
+   "text": "Because now even the year is in trouble.",
+   "ref": null,
+   "seconds": 1.9,
+   "signals": [
+    "cause",
+    "time",
+    "person",
+    "answer"
+   ],
+   "role": "",
+   "ideas": [
+    "bloom",
+    "veil",
+    "puzzle"
+   ],
+   "meaning": "the year is wrong too",
+   "feeling": "fear",
+   "shows": "a stone hangs beside THE YEAR, crooked",
+   "device": "plumb",
+   "why": "even the year is crooked",
+   "moves": "wall is crooked",
+   "sound": "thud"
+  },
+  {
+   "n": 112,
+   "act": 7,
+   "text": "Jesus was born in the year one, right?",
+   "ref": null,
+   "seconds": 2.0,
+   "signals": [
+    "question",
+    "time",
+    "number",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "year one",
+   "feeling": "curious",
+   "shows": "the baby with a sign YEAR 1",
+   "device": "figure",
+   "why": "it is what everybody thinks",
+   "moves": "sign drops",
+   "sound": "pop"
+  },
+  {
+   "n": 113,
+   "act": 7,
+   "text": "Probably not.",
+   "ref": null,
+   "seconds": 0.8,
+   "signals": [
+    "contrast",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "no, he wasn't",
+   "feeling": "funny",
+   "shows": "a red cross on the sign",
+   "device": "=",
+   "why": "a short clear no",
+   "moves": "cross is drawn",
+   "sound": "stamp"
+  },
+  {
+   "n": 114,
+   "act": 7,
+   "text": "About five hundred years after Jesus, a monk named Dionysius started to count the years from his birth.",
+   "ref": null,
+   "seconds": 5.0,
+   "signals": [
+    "time",
+    "number",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "a monk counts",
+   "feeling": "calm",
+   "shows": "the monk counts on his fingers",
+   "device": "figure",
+   "why": "the man behind our years",
+   "moves": "fingers move",
+   "sound": "pen"
+  },
+  {
+   "n": 115,
+   "act": 7,
+   "text": "We still use his count today.",
+   "ref": null,
+   "seconds": 1.4,
+   "signals": [
+    "time",
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "we still use it",
+   "feeling": "funny",
+   "shows": "a phone shows 2026",
+   "device": "phone",
+   "why": "his count is in your hand",
+   "moves": "message pops",
+   "sound": "pop"
+  },
+  {
+   "n": 116,
+   "act": 7,
+   "text": "But he missed.",
+   "ref": null,
+   "seconds": 0.6,
+   "signals": [
+    "contrast"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "he missed",
+   "feeling": "shock",
+   "shows": "the monk and the word MISSED",
+   "device": "figure",
+   "why": "the mistake in one word",
+   "moves": "word slams",
+   "sound": "boom"
+  },
+  {
+   "n": 117,
+   "act": 7,
+   "text": "Matthew says that Jesus was born while King Herod was still alive.",
+   "ref": null,
+   "seconds": 3.1,
+   "signals": [
+    "proof",
+    "king",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "desk",
+    "redacted",
+    "file",
+    "truth",
+    "evidence",
+    "crown"
+   ],
+   "meaning": "Herod was alive",
+   "feeling": "tense",
+   "shows": "the angry king over Bethlehem",
+   "device": "figure",
+   "why": "he is part of the story",
+   "moves": "king points",
+   "sound": "low boom"
+  },
+  {
+   "n": 118,
+   "act": 7,
+   "text": "And most historians think that Herod died in the year four, before Christ.",
+   "ref": null,
+   "seconds": 3.3,
+   "signals": [
+    "time",
+    "number",
+    "danger",
+    "opinion",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "storm",
+    "shadow"
+   ],
+   "meaning": "he died in 4 B.C.",
+   "feeling": "serious",
+   "shows": "two stones: HEROD DIED, 4 B.C.",
+   "device": "tablet",
+   "why": "like the stone on a grave",
+   "moves": "letters appear",
+   "sound": "stone"
+  },
+  {
+   "n": 119,
+   "act": 7,
+   "text": "So Jesus was probably born between six and four years before Christ.",
+   "ref": null,
+   "seconds": 3.7,
+   "signals": [
+    "cause",
+    "time",
+    "number",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "6 to 4 before Christ",
+   "feeling": "wonder",
+   "shows": "numbers in a row, 6 to 4 are ringed",
+   "device": "ring",
+   "why": "these years are marked",
+   "moves": "ring is drawn",
+   "sound": "pen"
+  },
+  {
+   "n": 120,
+   "act": 7,
+   "text": "Yes, that sounds impossible. But the mistake is in the calendar, not in the Bible.",
+   "ref": null,
+   "seconds": 4.5,
+   "signals": [
+    "contrast",
+    "proof",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "file",
+    "truth",
+    "evidence"
+   ],
+   "meaning": "the calendar is wrong",
+   "feeling": "funny",
+   "shows": "a glass turns IMPOSSIBLE into A WRONG COUNT",
+   "device": "magnify",
+   "why": "we look closer at the mistake",
+   "moves": "glass moves over",
+   "sound": "sparkle"
+  },
+  {
+   "n": 121,
+   "act": 7,
+   "text": "So we don't have the day. And even the year on your phone is a little wrong.",
+   "ref": null,
+   "seconds": 3.7,
+   "signals": [
+    "cause",
+    "time",
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "day and year are lost",
+   "feeling": "sad",
+   "shows": "the viewer in front of a big empty page",
+   "device": "figure",
+   "why": "the viewer feels it",
+   "moves": "page is empty",
+   "sound": "wind"
+  },
+  {
+   "n": 122,
+   "act": 7,
+   "text": "Then how did December win?",
+   "ref": null,
+   "seconds": 1.2,
+   "signals": [
+    "question",
+    "time",
+    "person"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "how did it win",
+   "feeling": "curious",
+   "shows": "a way through a maze, DECEMBER?",
+   "device": "maze",
+   "why": "the way was long",
+   "moves": "line runs",
+   "sound": "ticks"
+  },
+  {
+   "n": 123,
+   "act": 7,
+   "text": "The first certain record is a Roman calendar, from the year three fifty-four.",
+   "ref": null,
+   "seconds": 4.1,
+   "signals": [
+    "time",
+    "number",
+    "person",
+    "structure"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "the first record",
+   "feeling": "wonder",
+   "shows": "a Roman book opens, 354",
+   "device": "figure",
+   "why": "the oldest sure proof",
+   "moves": "book opens",
+   "sound": "page turn"
+  },
+  {
+   "n": 124,
+   "act": 7,
+   "text": "That's more than three hundred years after that night.",
+   "ref": null,
+   "seconds": 2.3,
+   "signals": [
+    "time",
+    "number",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "300 years later",
+   "feeling": "serious",
+   "shows": "rings of a tree: 100, 200, 300 years",
+   "device": "rings",
+   "why": "time grows in rings",
+   "moves": "rings grow",
+   "sound": "low drum"
+  },
+  {
+   "n": 125,
+   "act": 7,
+   "text": "So here is the verdict.",
+   "ref": null,
+   "seconds": 1.0,
+   "signals": [
+    "cause",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "the verdict",
+   "feeling": "tense",
+   "shows": "a letter with the seal VERDICT",
+   "device": "seal",
+   "why": "a judge opens the letter",
+   "moves": "seal breaks",
+   "sound": "crack"
+  },
+  {
+   "n": 126,
+   "act": 7,
+   "text": "Spring isn't proven. September isn't proven. December isn't proven.",
+   "ref": null,
+   "seconds": 4.3,
+   "signals": [
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "nothing is proven",
+   "feeling": "sad",
+   "shows": "three cards, NOT PROVEN on each",
+   "device": "evidence",
+   "why": "the proofs are laid out",
+   "moves": "cards land",
+   "sound": "three thuds"
+  },
+  {
+   "n": 127,
+   "act": 7,
+   "text": "But December isn't ruled out either.",
+   "ref": null,
+   "seconds": 1.7,
+   "signals": [
+    "contrast",
+    "person"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "not impossible",
+   "feeling": "curious",
+   "shows": "the December card shines a little",
+   "device": "=",
+   "why": "the first suspect stays possible",
+   "moves": "card glows",
+   "sound": "ding"
+  },
+  {
+   "n": 128,
+   "act": 7,
+   "text": "It's possible. The Bible just never says it.",
+   "ref": null,
+   "seconds": 2.3,
+   "signals": [
+    "proof",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "evidence"
+   ],
+   "meaning": "we don't know",
+   "feeling": "calm",
+   "shows": "our stamp: WE DON'T KNOW",
+   "device": "truth",
+   "why": "we say how sure we are",
+   "moves": "stamp lands",
+   "sound": "stamp"
+  },
+  {
+   "n": 129,
+   "act": 7,
+   "text": "And that leaves the strangest question of all.",
+   "ref": null,
+   "seconds": 2.2,
+   "signals": [],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "the last question",
+   "feeling": "wonder",
+   "shows": "the Why Window glows in the dark",
+   "device": "window",
+   "why": "the big question opens",
+   "moves": "light grows",
+   "sound": "glass note"
+  },
+  {
+   "n": 130,
+   "act": 8,
+   "text": "Luke knew how to give details.",
+   "ref": null,
+   "seconds": 1.5,
+   "signals": [
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "Luke is exact",
+   "feeling": "calm",
+   "shows": "Luke writes and looks up",
+   "device": "figure",
+   "why": "he knows the details",
+   "moves": "he writes",
+   "sound": "pen"
+  },
+  {
+   "n": 131,
+   "act": 8,
+   "text": "He names the emperor. He names the governor. He even names the priest's team.",
+   "ref": null,
+   "seconds": 3.9,
+   "signals": [
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "he names them all",
+   "feeling": "serious",
+   "shows": "photos: EMPEROR, GOVERNOR, PRIEST'S TEAM",
+   "device": "pile",
+   "why": "examples one after another",
+   "moves": "photos land",
+   "sound": "paper snaps"
+  },
+  {
+   "n": 132,
+   "act": 8,
+   "text": "So why didn't he give us the date of the most important birth in history?",
+   "ref": null,
+   "seconds": 3.1,
+   "signals": [
+    "question",
+    "cause",
+    "you",
+    "proof",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "heart"
+   ],
+   "meaning": "but no date",
+   "feeling": "sad",
+   "shows": "the sticker THE DATE is peeled, EMPTY",
+   "device": "peel",
+   "why": "the place is empty",
+   "moves": "sticker comes off",
+   "sound": "paper"
+  },
+  {
+   "n": 133,
+   "act": 8,
+   "text": "Now look at the other end of that life.",
+   "ref": null,
+   "seconds": 1.5,
+   "signals": [
+    "person"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "the other end",
+   "feeling": "serious",
+   "shows": "a line of his life, from BIRTH to CROSS",
+   "device": "timeline",
+   "why": "we go to the end",
+   "moves": "marker runs",
+   "sound": "ticks"
+  },
+  {
+   "n": 134,
+   "act": 8,
+   "text": "The Bible does tell us when Jesus died. It was at Passover.",
+   "ref": null,
+   "seconds": 3.1,
+   "signals": [
+    "you",
+    "danger",
+    "proof",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "storm"
+   ],
+   "meaning": "we know that day",
+   "feeling": "sad",
+   "shows": "the cross at sunset, PASSOVER",
+   "device": "figure",
+   "why": "this day is known",
+   "moves": "slow camera",
+   "sound": "low choir"
+  },
+  {
+   "n": 135,
+   "act": 8,
+   "text": "And the night before, he took bread, and he said, \"Do this in memory of me.\"",
+   "ref": "Luke 22:19",
+   "seconds": 3.9,
+   "signals": [
+    "quote",
+    "list",
+    "time",
+    "proof",
+    "miracle",
+    "person",
+    "quote"
+   ],
+   "role": "",
+   "ideas": [
+    "sea",
+    "ledger",
+    "redacted",
+    "rip",
+    "evidence",
+    "three"
+   ],
+   "meaning": "remember this",
+   "feeling": "warm",
+   "shows": "the page with DO THIS IN MEMORY OF ME",
+   "device": "verse",
+   "why": "it is his own command to us",
+   "moves": "words light up",
+   "sound": "page turn"
+  },
+  {
+   "n": 136,
+   "act": 8,
+   "text": "He asked us to remember a table. He never asked us to remember a birthday.",
+   "ref": null,
+   "seconds": 3.4,
+   "signals": [
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "table, not birthday",
+   "feeling": "hope",
+   "shows": "a road splits: A TABLE, A BIRTHDAY",
+   "device": "fork",
+   "why": "he chose what we remember",
+   "moves": "walks to the table",
+   "sound": "ding"
+  },
+  {
+   "n": 137,
+   "act": 8,
+   "text": "Maybe nobody knew the date anymore. Maybe the day was never the point.",
+   "ref": null,
+   "seconds": 3.2,
+   "signals": [
+    "time",
+    "hidden",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "well",
+    "lamp",
+    "peel"
+   ],
+   "meaning": "maybe, maybe",
+   "feeling": "curious",
+   "shows": "a lamp looks at an empty wall",
+   "device": "lamp",
+   "why": "we search and find no reason",
+   "moves": "light moves",
+   "sound": "flame"
+  },
+  {
+   "n": 138,
+   "act": 8,
+   "text": "The Bible doesn't explain it.",
+   "ref": null,
+   "seconds": 1.0,
+   "signals": [
+    "proof",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "no reason is given",
+   "feeling": "serious",
+   "shows": "a page, WHY NO DATE is blacked out",
+   "device": "redacted",
+   "why": "the reason stays hidden",
+   "moves": "bar stays closed",
+   "sound": "thud"
+  },
+  {
+   "n": 139,
+   "act": 8,
+   "text": "But I promised you an angel.",
+   "ref": null,
+   "seconds": 1.3,
+   "signals": [
+    "contrast",
+    "you",
+    "prophecy"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "stitch",
+    "arrowshot",
+    "constel",
+    "fork",
+    "mirror"
+   ],
+   "meaning": "the promise",
+   "feeling": "hope",
+   "shows": "the circle opens again, the angel",
+   "device": "portal",
+   "why": "the promise from the start",
+   "moves": "circle grows",
+   "sound": "riser"
+  },
+  {
+   "n": 140,
+   "act": 8,
+   "text": "It's dark. A few shepherds are watching their sheep, and suddenly the night is full of light.",
+   "ref": null,
+   "seconds": 4.8,
+   "signals": [
+    "time",
+    "deep",
+    "change",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "chain",
+    "portal",
+    "mend",
+    "well",
+    "flap"
+   ],
+   "meaning": "light in the night",
+   "feeling": "awe",
+   "shows": "shepherds, and the night turns to gold",
+   "device": "bloom",
+   "why": "the night becomes light",
+   "moves": "light blooms",
+   "sound": "choir"
+  },
+  {
+   "n": 141,
+   "act": 8,
+   "text": "Now listen for the date.",
+   "ref": null,
+   "seconds": 1.0,
+   "signals": [
+    "person"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "listen now",
+   "feeling": "tense",
+   "shows": "the angel lifts his hand, NOW LISTEN",
+   "device": "=",
+   "why": "we hold our breath",
+   "moves": "hand goes up",
+   "sound": "silence"
+  },
+  {
+   "n": 142,
+   "act": 8,
+   "text": "\"For there is born to you today, in David's city, a Savior, who is Christ the Lord.\"",
+   "ref": "Luke 2:11",
+   "seconds": 4.5,
+   "signals": [
+    "quote",
+    "time",
+    "you",
+    "many",
+    "person",
+    "quote"
+   ],
+   "role": "",
+   "ideas": [
+    "seal",
+    "echo",
+    "context"
+   ],
+   "meaning": "the angel's words",
+   "feeling": "joy",
+   "shows": "the page with TODAY in gold",
+   "device": "verse",
+   "why": "the answer in the Bible",
+   "moves": "words light up",
+   "sound": "page turn"
+  },
+  {
+   "n": 143,
+   "act": 8,
+   "text": "Did you hear it?",
+   "ref": null,
+   "seconds": 0.6,
+   "signals": [
+    "question",
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "did you hear",
+   "feeling": "shock",
+   "shows": "DID YOU HEAR IT? knocks",
+   "device": "knock",
+   "why": "it knocks at our mind",
+   "moves": "rings on the door",
+   "sound": "three knocks"
+  },
+  {
+   "n": 144,
+   "act": 8,
+   "text": "Not December. Not September.",
+   "ref": null,
+   "seconds": 1.7,
+   "signals": [
+    "contrast",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "none of them",
+   "feeling": "tense",
+   "shows": "NOT DECEMBER, NOT SEPTEMBER fall",
+   "device": "domino",
+   "why": "the suspects fall one by one",
+   "moves": "stones fall",
+   "sound": "clicks"
+  },
+  {
+   "n": 145,
+   "act": 8,
+   "text": "Today.",
+   "ref": null,
+   "seconds": 1.8,
+   "signals": [
+    "time",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "today",
+   "feeling": "awe",
+   "shows": "the word TODAY burns in gold",
+   "device": "fireword",
+   "why": "it is heaven's own word",
+   "moves": "word burns",
+   "sound": "big choir",
+   "say": "[in awe]"
+  },
+  {
+   "n": 146,
+   "act": 8,
+   "text": "That's the only date that heaven gave.",
+   "ref": null,
+   "seconds": 1.9,
+   "signals": [
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "the only date",
+   "feeling": "joy",
+   "shows": "the whole Why Window lights up",
+   "device": "window",
+   "why": "the question is answered",
+   "moves": "all panes light up",
+   "sound": "glass chord"
+  },
+  {
+   "n": 147,
+   "act": 9,
+   "text": "So was he born in the cold, or on a warm night in September?",
+   "ref": null,
+   "seconds": 3.2,
+   "signals": [
+    "question",
+    "cause",
+    "time",
+    "choice",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "compass",
+    "fork"
+   ],
+   "meaning": "cold or warm",
+   "feeling": "curious",
+   "shows": "the same mother in rain and in sun",
+   "device": "slices",
+   "why": "two possible nights at once",
+   "moves": "pictures slide",
+   "sound": "whoosh"
+  },
+  {
+   "n": 148,
+   "act": 9,
+   "text": "We don't know.",
+   "ref": null,
+   "seconds": 0.5,
+   "signals": [
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "we don't know",
+   "feeling": "calm",
+   "shows": "WE DON'T KNOW in small letters",
+   "device": "=",
+   "why": "a quiet honest word",
+   "moves": "letters appear",
+   "sound": "soft bell"
+  },
+  {
+   "n": 149,
+   "act": 9,
+   "text": "But the shepherds didn't ask for the date. They hurried to find him.",
+   "ref": null,
+   "seconds": 2.9,
+   "signals": [
+    "contrast",
+    "person"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "they hurry",
+   "feeling": "joy",
+   "shows": "the shepherds run to the town",
+   "device": "figure",
+   "why": "they did the right thing",
+   "moves": "they run",
+   "sound": "running steps"
+  },
+  {
+   "n": 150,
+   "act": 9,
+   "text": "So keep December, if it helps you to remember him.",
+   "ref": null,
+   "seconds": 2.2,
+   "signals": [
+    "cause",
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "remember him",
+   "feeling": "warm",
+   "shows": "a heart opens, HIM",
+   "device": "heart",
+   "why": "it is about him",
+   "moves": "doors open",
+   "sound": "heartbeat"
+  },
+  {
+   "n": 151,
+   "act": 9,
+   "text": "And if you don't keep it, you haven't lost him.",
+   "ref": null,
+   "seconds": 2.0,
+   "signals": [
+    "you"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "not lost",
+   "feeling": "calm",
+   "shows": "a dove, NOT LOST",
+   "device": "dove",
+   "why": "peace for those who don't keep it",
+   "moves": "dove flies",
+   "sound": "wings"
+  },
+  {
+   "n": 152,
+   "act": 9,
+   "text": "A wrong date can't cancel a real birth.",
+   "ref": null,
+   "seconds": 2.0,
+   "signals": [
+    "hidden"
+   ],
+   "role": "",
+   "ideas": [
+    "peel"
+   ],
+   "meaning": "the birth is real",
+   "feeling": "hope",
+   "shows": "the wall WRONG DATE falls, the baby is there",
+   "device": "wall2",
+   "why": "the date can't hide him",
+   "moves": "wall falls",
+   "sound": "stones fall"
+  },
+  {
+   "n": 153,
+   "act": 9,
+   "text": "Somewhere, in some month, a young mother wrapped her baby in cloth, and laid him where the animals ate.",
+   "ref": null,
+   "seconds": 5.1,
+   "signals": [
+    "list",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "three",
+    "pile",
+    "chips",
+    "boxes",
+    "scroll",
+    "ledger"
+   ],
+   "meaning": "a real mother",
+   "feeling": "warm",
+   "shows": "Mary lays the baby down, like a film",
+   "device": "cinema",
+   "why": "a quiet real moment",
+   "moves": "film picture",
+   "sound": "lullaby bell"
+  },
+  {
+   "n": 154,
+   "act": 9,
+   "text": "The world didn't mark the day. But the day changed the world.",
+   "ref": null,
+   "seconds": 3.1,
+   "signals": [
+    "contrast",
+    "time",
+    "many",
+    "change"
+   ],
+   "role": "",
+   "ideas": [
+    "wipe",
+    "spread",
+    "mend",
+    "chain",
+    "flap"
+   ],
+   "meaning": "he changed the world",
+   "feeling": "awe",
+   "shows": "one light becomes a whole world",
+   "device": "spread",
+   "why": "from one night to everybody",
+   "moves": "lights spread",
+   "sound": "choir"
+  },
+  {
+   "n": 155,
+   "act": 9,
+   "text": "So, detective. Time to settle our bet.",
+   "ref": null,
+   "seconds": 2.1,
+   "signals": [
+    "cause",
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "the bet ends",
+   "feeling": "funny",
+   "shows": "the detective with the glass",
+   "device": "figure",
+   "why": "we come back to the bet",
+   "moves": "he looks up",
+   "sound": "coin"
+  },
+  {
+   "n": 156,
+   "act": 9,
+   "text": "Did you change your mind? Then I won, and you know what to do. Subscribe.",
+   "ref": null,
+   "seconds": 3.1,
+   "signals": [
+    "time",
+    "you",
+    "person"
+   ],
+   "role": "END",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "I won",
+   "feeling": "joy",
+   "shows": "SUBSCRIBE button is pressed",
+   "device": "figure",
+   "why": "the clear thing to do",
+   "moves": "button is pressed",
+   "sound": "ding"
+  },
+  {
+   "n": 157,
+   "act": 9,
+   "text": "Did you keep your suspect? Then you won. Hit like, you earned it.",
+   "ref": null,
+   "seconds": 3.1,
+   "signals": [
+    "time",
+    "you",
+    "person"
+   ],
+   "role": "END",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "you won",
+   "feeling": "joy",
+   "shows": "the detective gets the crown, YOU WON, LIKE",
+   "device": "figure",
+   "why": "the winner gets a crown",
+   "moves": "crown lands",
+   "sound": "sparkle"
+  },
+  {
+   "n": 158,
+   "act": 9,
+   "text": "And tell me below. December, spring, or September? And which clue did it?",
+   "ref": null,
+   "seconds": 4.1,
+   "signals": [
+    "question",
+    "choice",
+    "person",
+    "structure"
+   ],
+   "role": "END",
+   "ideas": [
+    "compass",
+    "window"
+   ],
+   "meaning": "your answer",
+   "feeling": "curious",
+   "shows": "a board with the three suspects",
+   "device": "board",
+   "why": "the whole case on one board",
+   "moves": "cards turn",
+   "sound": "pops"
+  },
+  {
+   "n": 159,
+   "act": 9,
+   "text": "And one question is still open.",
+   "ref": null,
+   "seconds": 1.6,
+   "signals": [
+    "number"
+   ],
+   "role": "END",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "still open",
+   "feeling": "tense",
+   "shows": "a big lock opens",
+   "device": "lock",
+   "why": "one question is still closed",
+   "moves": "lock opens",
+   "sound": "lock click"
+  },
+  {
+   "n": 160,
+   "act": 9,
+   "text": "If the Bible never gives us December twenty-fifth, why do Christians celebrate Christmas at all?",
+   "ref": null,
+   "seconds": 4.7,
+   "signals": [
+    "question",
+    "you",
+    "proof",
+    "person"
+   ],
+   "role": "END",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "the other film",
+   "feeling": "curious",
+   "shows": "the wrapped present with six layers",
+   "device": "gift",
+   "why": "it is the present from that film",
+   "moves": "present shakes",
+   "sound": "riser"
+  },
+  {
+   "n": 161,
+   "act": 9,
+   "text": "That box is waiting for you right here.",
+   "ref": null,
+   "seconds": 2.5,
+   "signals": [
+    "you",
+    "person"
+   ],
+   "role": "END",
+   "ideas": [
+    "figure"
+   ],
+   "meaning": "watch it",
+   "feeling": "warm",
+   "shows": "the present glows, an arrow to the next film",
+   "device": "=",
+   "why": "it waits for the viewer",
+   "moves": "present glows",
+   "sound": "sparkle"
+  }
+ ]
+}
