@@ -55,3 +55,4 @@ projects/_selftest/
 # private: topic ranking, other channels must not read it (the repo is public)
 docs/TOPICS_30_VIRAL.md
 docs/TOPICS_LEFT.*
+export/cast_4k/

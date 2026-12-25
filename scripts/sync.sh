@@ -24,7 +24,7 @@ main() {
       case "$f" in
         *.env|*.env.*|*secret*|*credential*|*password*|*.pem|*.key|*_key.txt|*settings.local.json) skip="$skip $f"; continue;;
         *.py|*.sh|*.bat|*.md|*.txt|*.json|*.ts|*.tsx|*.js|*.css|*.html|*.yml|*.yaml|*.toml|*.csv|*.srt|*.gitkeep|HANDOFF.pdf) [ "$s" -lt 3000000 ] && git add -- "$f" || skip="$skip $f";;
-        projects/*/new/*.png|projects/*/new/*.jpg|docs/*.png|docs/*.jpg|library/*.png|library/*.jpg|library/*.mp3|library/*.wav) [ "$s" -lt 8000000 ] && git add -- "$f" || skip="$skip $f";;
+        projects/*/new/*.png|projects/*/new/*.jpg|docs/*.png|docs/*.jpg|library/*.png|library/*.jpg|library/*.shadow|library/*.mp3|library/*.wav) [ "$s" -lt 8000000 ] && git add -- "$f" || skip="$skip $f";;
         *) skip="$skip $f";;
       esac
     done < <(git ls-files -o --exclude-standard -z)
@@ -53,6 +53,7 @@ main() {
     else say "GitHub sync: the studio is already the newest version.$setup" "Read HANDOFF.md first."; fi
     exit 0
   fi
+  local py; for py in .venv/Scripts/python.exe .venv/bin/python; do [ -x "$py" ] && [ -f scripts/cast_library.py ] && timeout 40 "$py" -X utf8 scripts/cast_library.py save >/dev/null 2>&1; done   # new finished pictures go into library/cast
   SAVED=0; SKIP=""; save || { say "NOT pushed to GitHub: $WHY"; exit 0; }
   local extra=""; [ "$SAVED" != 0 ] && [ -n "$SKIP" ] && extra=" Left on this PC only: $(echo $SKIP | wc -w) file(s)."
   [ "$(ahead)" -gt 0 ] || exit 0   # nothing new: be quiet
