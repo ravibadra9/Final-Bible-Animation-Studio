@@ -12,7 +12,11 @@ try:
     run("--fill"); c, o = run("--check"); want("a plan without meaning and reasons = stop", c != 0 and "not decided" in o, o)
     A = json.loads((P / "analysis.json").read_text(encoding="utf8")); A["film"] = {k: "decided for this test" for k in A["film"]}; F = ["curious", "shock", "sad", "warm", "awe", "tense"]
     for i, q in enumerate(A["lines"]): q.update(meaning="the meaning of it", feeling=F[i % 6], shows="we see: " + q["text"][:40], why=f"picture {i} carries the words: " + q["text"], moves="moves on the word", sound="soft hit")
-    [q.update(device=d) for q, d in zip([q for q in A["lines"] if "subscribe" in q["text"]], ("btn", "poll"))]; save = lambda a: (P / "analysis.json").write_text(json.dumps(a, ensure_ascii=False), encoding="utf8"); save(A); run(); c, o = run("--check"); want("a decided, varied plan = CHECKLIST OK", c == 0 and "CHECKLIST OK" in o, o)
+    [q.update(device=d) for q, d in zip([q for q in A["lines"] if "subscribe" in q["text"]], ("btn", "poll"))]
+    # the good plan must keep the rule "12 % old devices" by itself: which ones --fill proposes changes with every new film
+    sys.path.insert(0, str(R / "scripts")); from device_brain import BRAIN, CINE; L = A["lines"]; have = [d.strip() for q in L for d in q["device"].split("+")]; miss = int(len(L) * .12) + 1 - sum(BRAIN[d]["kit"] == "old" for d in have if d in BRAIN)
+    free = [d for d in BRAIN if BRAIN[d]["kit"] == "old" and d not in have and d not in ("btn", "poll")]; spots = [q for i, q in enumerate(L) if i > 4 and q["device"] in CINE][::4]; [q.update(device=d) for q, d in zip(spots[:max(0, miss)], free)]
+    save = lambda a: (P / "analysis.json").write_text(json.dumps(a, ensure_ascii=False), encoding="utf8"); save(A); run(); c, o = run("--check"); want("a decided, varied plan = CHECKLIST OK", c == 0 and "CHECKLIST OK" in o, o)
     want("the second look runs too", "cross-check" in o, o)
     good = (P / "checklist.json").read_text(encoding="utf8")
     def plan(name, need, dev=None, line=None):
