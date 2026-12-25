@@ -51,3 +51,6 @@ projects/*/voice_david/*.wav
 projects/_selftest/
 # order numbers of the image service, not needed anywhere else
 *.job
+
+# private: topic ranking, other channels must not read it (the repo is public)
+docs/TOPICS_30_VIRAL.md
