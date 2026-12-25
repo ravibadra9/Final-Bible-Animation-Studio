@@ -49,3 +49,5 @@ projects/*/voice_david/*.wav
 
 # made by scripts/selftest.py
 projects/_selftest/
+# order numbers of the image service, not needed anywhere else
+*.job
