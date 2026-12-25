@@ -41,7 +41,7 @@ Commands run in bash (Windows: Git Bash) from the studio folder. `PY=.venv/Scrip
 | 2 | Write `script.md`. Hook in the first sentence, exact verses (World English Bible), one sentence per line. Send it to the owner and go on; change it if they answer. | `$PY -X utf8 scripts/check_script.py $F` | all verses exact |
 | 3 | **Editor's checklist, first step after the script** (`docs/EDIT_CHECKLIST.md`), and the analysis of every sentence in `analysis.json` | `$PY -X utf8 scripts/edit_checklist.py $F`, decide every sentence, run it again, then `--check` | CHECKLIST OK |
 | 4 | Voice (uses credits, order each act once) | `cd $F && ../../$PY -X utf8 make_voice.py --show`, then without `--show` | all acts are there |
-| 5 | New pictures only for what is missing in `CAST_LIST.md`: `newp.py` | `make_images.py`, then `prep.py`, then `../../scripts/shadow_foe.py build/public/art` | you looked at each one |
+| 5 | First look in `library/cast_sheets/`. New pictures only for what is missing there and in `CAST_LIST.md`: `newp.py` | `make_images.py`, then `prep.py`, then `../../scripts/shadow_foe.py build/public/art` | you looked at each one |
 | 6 | Time of every word | `align.py`, then from the studio folder `scripts/voice_words.py $F` and `scripts/voice_check.py $F` | no word is missing |
 | 7 | Animation in `film.py` | `film.py`, then `scripts/check_words.py $F` | no unknown word or picture |
 | 8 | Look at every shot | `bash $F/sheet.sh`, open `build/check_*.jpg`; movement: `bash $F/look.sh` | nothing cut off, no text on faces |

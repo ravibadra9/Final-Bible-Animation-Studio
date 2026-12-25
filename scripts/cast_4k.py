@@ -29,6 +29,7 @@ def one(n):
             z = cv2.resize(c, (lib.shape[1], lib.shape[0]), interpolation=cv2.INTER_AREA); p, q = z[..., 3] > 127, lib[..., 3] > 127; fit = (p & q).sum() / max(1, (p | q).sum())
             if fit > .97: o, how = c, "original"
     A = o[..., 3]; q, lb, st, _ = cv2.connectedComponentsWithStats((A > 3).astype(np.uint8), 8); top = np.zeros(q); np.maximum.at(top, lb.ravel(), A.ravel()); A[top[lb] < 160] = 0   # faint ghosts and specks of the cutting
+    A[cv2.dilate((A > 235).astype(np.uint8), np.ones((5, 5))) == 0] = 0   # half see-through shadows cannot be keyed
     ys, xs = np.where(A > 3); o = cv2.copyMakeBorder(o[ys.min():ys.max() + 1, xs.min():xs.max() + 1], 2, 2, 2, 2, cv2.BORDER_CONSTANT, value=(0, 0, 0, 0))
     s = 3840 / max(o.shape[:2]); rgb = crisp(bleed(o), s); a = crisp(o[..., 3], s)
     if foe: b_, g_, r_ = [rgb[..., q] for q in range(3)]; rd = (r_ > g_ * 1.35) & (r_ > b_ * 1.35) & (r_ > 45); l = np.clip(r_ / 190, 0, 1)[..., None]; rgb = np.where(rd[..., None], np.array([28, 8, 14], np.float32) * (1 - l) + np.array([104, 44, 62], np.float32) * l, rgb)

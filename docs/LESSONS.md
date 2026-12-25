@@ -104,3 +104,8 @@
 - A title starts with the words that people type, then the controversy.
 - Scores: a face with a strong feeling (WRONG DAY?) 100, book + crossed 25 94, split picture with two figures (IS IT PAGAN?) 51: too full, calm faces.
 - Best way to a strong thumbnail (2026-12-24): first our own quick design with `epic_html.py` (0 credits, many tries), the owner picks one, then the ChatGPT model redraws exactly that picture (vidIQ `refine_thumbnail`, model gpt_image_2_6, 22 credits, ask the owner first). Layout and words stay, faces and light get strong.
+
+## 2026-12-25: the picture library
+- Things that are green (hut, trees, spring calendar) must be in the `GREEN` list of `prep.py`, else the green key eats their colour. The hut had no leaves in the older films because of this.
+- A finished picture folder can hold `.shadow` marks and still have the RED Satan: `cast_library.py use` always puts our dark one.
+- One push with 190 MB breaks off: push big things in parts of about 20 MB.

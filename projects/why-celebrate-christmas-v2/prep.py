@@ -2,7 +2,7 @@
 import cv2, json, numpy as np
 from pathlib import Path
 H=Path(__file__).parent; P=H/"build/public/art"; P.mkdir(parents=True,exist_ok=True); A={}
-GREEN=("pr-tree-01","pr-axe-tree-01","ch-german-tree-01")  # things that ARE green: only the flat background green goes away
+GREEN=("pr-hut-01","pr-cal-spring-01","pr-tree-01","pr-axe-tree-01","ch-german-tree-01")  # things that ARE green: only the flat background green goes away
 def cut2(f):
     i=cv2.imread(str(f)).astype(np.float32); bg=np.median(np.concatenate([i[:12].reshape(-1,3),i[-12:].reshape(-1,3)]),0); d=np.sqrt(((i-bg)**2).sum(2)); near=(d<95).astype(np.uint8)
     n,l,st,_=cv2.connectedComponentsWithStats(near,4); edge=set(np.unique(np.concatenate([l[0],l[-1],l[:,0],l[:,-1]])))-{0}; out=np.isin(l,list(edge))|(cv2.dilate((d<40).astype(np.uint8),np.ones((3,3)))>0); a=cv2.GaussianBlur((~out).astype(np.float32),(3,3),0)
