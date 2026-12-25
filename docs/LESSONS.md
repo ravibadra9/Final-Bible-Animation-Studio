@@ -109,3 +109,14 @@
 - Things that are green (hut, trees, spring calendar) must be in the `GREEN` list of `prep.py`, else the green key eats their colour. The hut had no leaves in the older films because of this.
 - A finished picture folder can hold `.shadow` marks and still have the RED Satan: `cast_library.py use` always puts our dark one.
 - One push with 190 MB breaks off: push big things in parts of about 20 MB.
+
+## 2026-12-26: the 20-minute film about the cross
+- Owner: "lock high GPU use". Measured on the RTX 4050 laptop: on battery Windows holds the card at 780 MHz and 10 watt; and with little free memory MORE browser windows are slower (300 frames: 6 windows 37 s, 10 windows 59 s). `render_gpu.py` now warns about battery and memory and chooses the windows by itself. Plug in the charger and close Chrome before a long render.
+- 168 words per minute are too much for a slow, serious film: 3,100 words gave 18:00. Plan about 165 words for every minute that is wanted, holds included, and check the real length before the shots.
+- Missing time is filled with a new true story, never with longer silences (act "Three necklaces").
+- The picture model leaves wood, gold and bronze white on people. `projects/why-christians-wear-a-cross/colour.py` paints them (flood fill, keeps the shadows). `prep.py`: pictures in `extra/` must be copied AFTER `new/`, or the white ones win.
+- Look at the shots with all faults written down first, then repair them in one go: 347 shots, 62 repairs, one second look.
+- `ascension` lifts a person into heaven: only for Jesus. `riverbend` and `drybones` do not show the figures. `flutedglass` and `mirrorcrack` are hard to read. `polaroid`: words beside it.
+- `edit_checklist.py --check` opened the script 140,000 times (105 s). Now it reads it once (2 s).
+- The cross-check took "follow me" in a Bible quote for a subscribe call. Words inside quotation marks are not counted any more.
+- The task list on the owner's screen must move with the work. A list that stands still looks like a frozen program.

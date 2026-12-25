@@ -326,7 +326,36 @@ They knew.
 The cross on the neck is easy. It weighs almost nothing.
 It's only honest if there's another one on your back.
 
-=== ACT 15 — YOUR VERDICT ===
+=== ACT 15 — THREE NECKLACES ===
+[[MOOD: curious]] But before the verdict, let's test you, judge.
+Three people. Three necklaces.
+Number one. London, the year two thousand and six.
+A woman named Nadia works at the airport, at the check-in desk.
+Around her neck hangs a little cross, as small as a coin.
+Her company tells her to hide it, or to take it off.
+It would have been so easy to hide it. She says no. And they send her home, without pay.
+She fights in court after court, for years.
+And in two thousand and thirteen, the human rights court of Europe says, she was right.
+Her cross weighed almost nothing. But it cost her something.
+So what do you say? Symbol, or idol?
+Number two. A famous man on a stage.
+His cross is as big as a hand, and full of diamonds.
+He kisses it when the cameras are on.
+Maybe he means it. Maybe he doesn't. We can't see his heart.
+But is that still a sign? Or is it only a price?
+Number three. An old woman in a small kitchen.
+Her cross is so old that the edges are gone.
+She doesn't know much about Rome, or Greek letters, or bronze snakes.
+But every time she's afraid, she holds it, and says one name.
+Not the name of the cross. His name.
+Same shape. Three necks. Three different stories.
+Did you notice what you just did? You didn't judge the gold. You looked for the heart.
+And that's exactly what God does.
+"Man looks at the outward appearance, but Yahweh looks at the heart." [[PILL: 1 Samuel 16:7]]
+So be careful now, because there's a fourth necklace in this courtroom.
+Yours. [[PAUSE]]
+
+=== ACT 16 — YOUR VERDICT ===
 [[MOOD: warm]] So, judge. The necklace is still on the table.
 Before you pick it up again, ask it three questions.
 Do I trust you, or do I trust him?

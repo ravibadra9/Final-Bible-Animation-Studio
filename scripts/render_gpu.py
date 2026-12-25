@@ -15,7 +15,12 @@ def on_battery():
 BAT = on_battery(); print("POWER: " + ("BATTERY! The graphics card runs at half speed. Plug in the charger." if BAT else "plugged in, the graphics card may use its full power"), flush=True)
 try: import ctypes; ctypes.windll.kernel32.SetThreadExecutionState(0x80000001)  # the PC does not fall asleep during a render
 except (AttributeError, OSError): pass
-linux = sys.platform.startswith("linux"); cpu = os.cpu_count() or 8; C = [("linux", "swangle", max(2, cpu // 2))] if linux else [c for c in [("nvidia", "vulkan", a.conc or (6 if BAT else min(10, cpu // 2))), ("intel", "angle", 4)] if (a.cards == "both" or c[0] == a.cards) and (c[0] != "nvidia" or nv)] or [("graphics card", "angle", min(8, cpu // 2))]
+# memory decides too (2026-12-26, charger in, 2.5 GB free: 6 windows 37 s, 10 windows 59 s for the same 300 frames). Close Chrome before a long render.
+def free_ram():
+    try: import psutil; return psutil.virtual_memory().available / 1e9
+    except ImportError: return 8.0
+RAM = free_ram(); print(f"FREE MEMORY: {RAM:.1f} GB" + (" is little: close Chrome and other programs, the render gets faster" if RAM < 4 else ""), flush=True)
+linux = sys.platform.startswith("linux"); cpu = os.cpu_count() or 8; C = [("linux", "swangle", max(2, cpu // 2))] if linux else [c for c in [("nvidia", "vulkan", a.conc or min(10, cpu // 2, 6 if BAT else 99, max(3, int(RAM * 2.4)))), ("intel", "angle", 4)] if (a.cards == "both" or c[0] == a.cards) and (c[0] != "nvidia" or nv)] or [("graphics card", "angle", min(8, cpu // 2))]
 n = f1 - f0 + 1; size = a.piece or (n if len(C) == 1 else max(90, n // 12)); P = [(k, min(f1, k + size - 1)) for k in range(f0, f1 + 1, size)]; P = P[:-1] if len(P) > 1 and P[-1][1] - P[-1][0] < 30 and not P.__setitem__(-2, (P[-2][0], P[-1][1])) else P
 todo = list(enumerate(P)); lock = threading.Lock(); bad = []; did = {}
 def card(name, gl, conc):

@@ -48,5 +48,11 @@ P={
 "bg-jerusalem-day-01":"The ancient city of Jerusalem on a hill with city walls, a big gate and a dusty street going up to it, bright morning sky. ",
 "bg-hospital-night-01":"A quiet modern hospital room at night, a window with city lights, a small lamp, soft blue light, no bed. ",
 "bg-living-day-01":"A modern simple living room at daytime with a sofa, a wooden table, a plant and a big bright window, warm light. ",
+"ch-nadia-01":O+"a friendly middle-aged airport woman in a neat uniform with a scarf stands behind an airport check-in desk with a computer, a small cross necklace on her chest, waist up, front view. ",
+"ch-star-01":O+"a famous male singer on a stage with sunglasses and a leather jacket holds a microphone in one hand, a huge shiny golden cross with many diamonds hangs on a thick chain on his chest, whole body, front view. ",
+"ch-old-woman-01":O+"a very old kind woman with a grey hair bun and a knitted cardigan sits on a kitchen chair, eyes closed, holds a small cross necklace in both hands close to her heart, whole body, three-quarters view. ",
+"bg-airport-01":"The inside of a modern airport hall with check-in desks, a big window with a parked airplane outside, cool morning light. ",
+"bg-stage-01":"A big concert stage at night with bright violet and golden spotlights, smoke and loudspeakers, empty stage floor. ",
+"bg-kitchen-01":"A small old kitchen with a wooden table, a kettle on the stove, a window with a curtain and warm evening light. ",
 }
 WIDE=("pr-","bg-")

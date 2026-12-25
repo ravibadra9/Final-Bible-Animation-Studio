@@ -34,7 +34,9 @@ def A(n, dev, feel, why, place="", people="", tr=None, cam=None, sfx=(), X=(), L
 def B(n, at, dev, place="", people="", **k): p = PLAN[n]; A(n, dev, p["feeling"], p["why"], place, people, at=at, **k)
 def E(n, feel, why, X=(), dev=(), sfx=(), sh=(), L=()):
     X = [fx_(x, n) for x in X]; s = filmlib.SH[-1]; s["texts"] += X; s["dev"] += [fx_(d, n) for d in dev]; s["layers"] += [fx_(l, n) for l in L]; s["shake"] = list(s.get("shake", [])) + [fx_(q, n) for q in sh]; s["sfx"] += [f"{q.split('@')[0]}@{n}{q.split('@')[1] if '@' in q else ''}" for q in sfx]; note(n, ["="], feel, why, X, "cut", "still", sfx, "", "", "")
-def VV(n, ref, text, hl, feel, why, col, L=(), x=960, y=390, s=66, cols=34, tr="slide", sfx=("page_turn",)): V(str(n), ref, text, hl, 0, list(L), col=col, x=x, y=y, s=s, cols=cols, tr=tr, sfx=list(sfx)); PLAN[n] = dict(device=["verse"], feeling=feel, why=why, look="verse", trans=tr, cam="push", sound=list(sfx), shows=[f"the page {ref}, the words light up with the voice"])
+def VV(n, ref, text, hl, feel, why, col, L=(), x=960, y=390, s=66, cols=34, tr="slide", sfx=("page_turn",)): L = [l and fx_(l, n) for l in L]; V(str(n), ref, text, hl, 0, list(L), col=col, x=x, y=y, s=s, cols=cols, tr=tr, sfx=snd(sfx, n)); PLAN[n] = dict(device=["verse"], feeling=feel, why=why, look="verse", trans=tr, cam="push", sound=list(sfx), shows=[f"the page {ref}, the words light up with the voice"])
+_PI = PI; PIX = 1
+def PI(t, x, y, s, at=0, **k): return _PI(t, x, y, s, at, **{"clear": at, **k})  # without clear= a pixel word stays unreadable for ever
 def WH(t, s=70, at=0, y=930, **k): return dict(k="whisper", text=t, at=at, s=s, y=y, **k)
 def SG(t, x, y, s, at=0, leg=900): return dict(k="sign", text=t, x=x, y=y, s=s, at=at, leg=max(1, leg))
 def tk(t, x, y, z, d=.8): return dict(t=t, x=x, y=y, z=z, d=d)

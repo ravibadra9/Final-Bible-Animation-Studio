@@ -6,7 +6,9 @@ H=Path(__file__).parent; acts=json.loads((H/"build/lines.json").read_text(encodi
 nz=lambda w:re.sub(r"[^a-z0-9]","",w.lower()); HOLD=json.loads((H/"holds.json").read_text()) if (H/"holds.json").exists() else {}; HOLD={int(k):v for k,v in HOLD.items()}
 def pcm(f): return np.frombuffer(subprocess.run(["ffmpeg","-v","error","-i",str(f),"-af",f"highpass=f=60,atempo={SLOW}","-ac","1","-ar",str(SR),"-f","f32le","-"],capture_output=True,check=True).stdout,np.float32)
 from concurrent.futures import ThreadPoolExecutor
-def hear(k): return list(M.transcribe(str(H/f"voice/act{k+1}.wav"),word_timestamps=True,beam_size=5)[0])
+import pickle, hashlib
+CP=H/"build/heard.pkl"; CACHE=pickle.loads(CP.read_bytes()) if CP.exists() else {}; KEY=lambda k: hashlib.md5((H/f"voice/act{k+1}.wav").read_bytes()).hexdigest()  # what was heard before is not listened to again (6 minutes for a 20-minute film)
+def hear(k): return CACHE.get(KEY(k)) or list(M.transcribe(str(H/f"voice/act{k+1}.wav"),word_timestamps=True,beam_size=5)[0])
 with ThreadPoolExecutor(3) as X: HEARD=list(X.map(hear,range(len(acts))))
 def gap(k,s):  # longest run of script words the listener did not hear
     P=[nz(w) for l in acts[k]["lines"] for w in l["text"].replace("—"," ").split() if nz(w)]; Q=[nz(w.word) for g in s for w in g.words]; m=set()
@@ -14,13 +16,16 @@ def gap(k,s):  # longest run of script words the listener did not hear
     r=c=0
     for i in range(len(P)): c=0 if i in m else c+1; r=max(r,c)
     return r
+OLDH={KEY(k) for k in range(len(acts)) if KEY(k) in CACHE}
 for k in range(len(acts)):  # a skipped passage: listen again in other ways and keep the best
+    if KEY(k) in OLDH: continue
     for o in (dict(condition_on_previous_text=False),dict(vad_filter=True),dict(chunk_length=12,condition_on_previous_text=False)):
         if gap(k,HEARD[k])<4: break
         s=list(M.transcribe(str(H/f"voice/act{k+1}.wav"),word_timestamps=True,beam_size=5,**o)[0])
         if gap(k,s)<gap(k,HEARD[k]): HEARD[k]=s
     print("act",k+1,"longest unheard run",gap(k,HEARD[k]))
     if gap(k,HEARD[k])>=4: print("  !!! WORDS MAY BE MISSING IN THE VOICE of act",k+1,": listen again, then scripts/voice_patch.py")
+CP.write_bytes(pickle.dumps({KEY(k): HEARD[k] for k in range(len(acts))}))
 out=[];lines=[];T=0.0;n=0;bad=[]
 def add(x): 
     global T; out.append(x); T+=len(x)/SR

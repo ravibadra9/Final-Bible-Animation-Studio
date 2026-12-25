@@ -1,5 +1,5 @@
 {
- "made": 1798226690,
+ "made": 1798227564,
  "lines": [
   {
    "n": 0,
@@ -211,7 +211,7 @@
    "device": "crowd",
    "family": "kit",
    "light": "?",
-   "look": "whisper",
+   "look": "hollow",
    "trans": "cut",
    "cam": "push",
    "sound": "crowd_shout",
@@ -310,12 +310,12 @@
   {
    "n": 18,
    "text": "Deal? Then take it off for a moment, and lay it on the table.",
-   "device": "ripples",
-   "family": "water",
-   "light": "bright",
-   "look": "none",
+   "device": "figure",
+   "family": "text",
+   "light": "?",
+   "look": "hand",
    "trans": "cut",
-   "cam": "pull",
+   "cam": "travel",
    "sound": "coin",
    "ideas": [
     "ascension",
@@ -332,7 +332,7 @@
    "light": "middle",
    "look": "stack",
    "trans": "black",
-   "cam": "rise",
+   "cam": "pull",
    "sound": "wind_gust",
    "ideas": [
     "towercloud",
@@ -349,7 +349,7 @@
    "light": "?",
    "look": "none",
    "trans": "cut",
-   "cam": "push",
+   "cam": "rise",
    "sound": "rock_strike, rock_strike, rock_strike",
    "ideas": [
     "tidalwave",
@@ -366,7 +366,7 @@
    "light": "bright",
    "look": "none",
    "trans": "slide",
-   "cam": "pull",
+   "cam": "push",
    "sound": "wind_gust",
    "ideas": [
     "skyfire",
@@ -383,7 +383,7 @@
    "light": "middle",
    "look": "inside",
    "trans": "cut",
-   "cam": "slide",
+   "cam": "pull",
    "sound": "wind_gust",
    "ideas": [
     "filmstrip",
@@ -400,7 +400,7 @@
    "light": "?",
    "look": "none",
    "trans": "whip",
-   "cam": "push",
+   "cam": "slide",
    "sound": "page_turn, page_turn",
    "ideas": [
     "prisonbars",
@@ -417,7 +417,7 @@
    "light": "dark",
    "look": "inside",
    "trans": "cut",
-   "cam": "slide",
+   "cam": "push",
    "sound": "flame_whoosh",
    "ideas": [
     "popupbook",
@@ -434,7 +434,7 @@
    "light": "middle",
    "look": "banner",
    "trans": "cut",
-   "cam": "pull",
+   "cam": "slide",
    "sound": "pop, pop",
    "ideas": [
     "skyfire",
@@ -451,7 +451,7 @@
    "light": "middle",
    "look": "none",
    "trans": "iris",
-   "cam": "rise",
+   "cam": "pull",
    "sound": "door_creak, sparkle, flame_whoosh",
    "ideas": [
     "tidalwave",
@@ -468,7 +468,7 @@
    "light": "dark",
    "look": "slam",
    "trans": "through",
-   "cam": "pull",
+   "cam": "push",
    "sound": "stamp, stamp, stamp",
    "ideas": [
     "cloudburst",
@@ -485,7 +485,7 @@
    "light": "middle",
    "look": "hollow",
    "trans": "cut",
-   "cam": "slide",
+   "cam": "pull",
    "sound": "thunder",
    "ideas": [
     "firesword",
@@ -502,7 +502,7 @@
    "light": "bright",
    "look": "none",
    "trans": "blur",
-   "cam": "push",
+   "cam": "slide",
    "sound": "heartbeat",
    "ideas": [
     "planetrise",
@@ -519,7 +519,7 @@
    "light": "?",
    "look": "none",
    "trans": "cut",
-   "cam": "slide",
+   "cam": "push",
    "sound": "hammer_clang, hammer_clang, hammer_clang",
    "ideas": [
     "firebody",
@@ -536,7 +536,7 @@
    "light": "?",
    "look": "none",
    "trans": "fade",
-   "cam": "pull",
+   "cam": "slide",
    "sound": "whoosh_soft",
    "ideas": [
     "nightvision",
@@ -553,7 +553,7 @@
    "light": "?",
    "look": "none",
    "trans": "iris",
-   "cam": "rise",
+   "cam": "pull",
    "sound": "whoosh_soft, wind_gust",
    "ideas": [
     "cityfire",
@@ -570,7 +570,7 @@
    "light": "middle",
    "look": "third",
    "trans": "black",
-   "cam": "push",
+   "cam": "rise",
    "sound": "thunder",
    "ideas": [
     "wall",
@@ -587,7 +587,7 @@
    "light": "dark",
    "look": "stack",
    "trans": "cut",
-   "cam": "pull",
+   "cam": "push",
    "sound": "sword_ring",
    "ideas": [
     "firesword",
@@ -604,7 +604,7 @@
    "light": "?",
    "look": "none",
    "trans": "slide",
-   "cam": "slide",
+   "cam": "pull",
    "sound": "thud, thud, thud",
    "ideas": [
     "tidalwave",
@@ -621,7 +621,7 @@
    "light": "bright",
    "look": "hollow",
    "trans": "cut",
-   "cam": "push",
+   "cam": "slide",
    "sound": "amb_sea",
    "ideas": [
     "firebody",
@@ -638,7 +638,7 @@
    "light": "?",
    "look": "none",
    "trans": "whip",
-   "cam": "slide",
+   "cam": "push",
    "sound": "thud, thud",
    "ideas": [
     "moonwater",
@@ -655,7 +655,7 @@
    "light": "bright",
    "look": "none",
    "trans": "cut",
-   "cam": "pull",
+   "cam": "slide",
    "sound": "door_creak, thud, crowd_shout, heartbeat",
    "ideas": [
     "riverbend",
@@ -672,7 +672,7 @@
    "light": "middle",
    "look": "whisper",
    "trans": "cut",
-   "cam": "push",
+   "cam": "rise",
    "sound": "click",
    "ideas": [
     "moonwater",
@@ -689,7 +689,7 @@
    "light": "bright",
    "look": "none",
    "trans": "through",
-   "cam": "pull",
+   "cam": "push",
    "sound": "paper_snap, paper_snap, wind_gust",
    "ideas": [
     "moonwater",
@@ -723,7 +723,7 @@
    "light": "?",
    "look": "none",
    "trans": "cut",
-   "cam": "push",
+   "cam": "slide",
    "sound": "wind_gust, thud, thud",
    "ideas": [
     "moonwater",
@@ -740,7 +740,7 @@
    "light": "?",
    "look": "third",
    "trans": "fade",
-   "cam": "slide",
+   "cam": "push",
    "sound": "crowd_shout, pop, pop, pop",
    "ideas": [
     "orbit",
@@ -757,7 +757,7 @@
    "light": "dark",
    "look": "inside",
    "trans": "slide",
-   "cam": "pull",
+   "cam": "slide",
    "sound": "wind_gust",
    "ideas": [
     "orbit",
@@ -774,7 +774,7 @@
    "light": "bright",
    "look": "none",
    "trans": "cut",
-   "cam": "rise",
+   "cam": "pull",
    "sound": "why_shadow",
    "ideas": [
     "skyfire",
@@ -808,7 +808,7 @@
    "light": "middle",
    "look": "pixel",
    "trans": "whip",
-   "cam": "push",
+   "cam": "rise",
    "sound": "why_break",
    "ideas": [
     "groundsplit",
@@ -825,7 +825,7 @@
    "light": "middle",
    "look": "inside",
    "trans": "cut",
-   "cam": "pull",
+   "cam": "push",
    "sound": "flame_whoosh",
    "ideas": [
     "boltfield",
@@ -842,7 +842,7 @@
    "light": "dark",
    "look": "none",
    "trans": "fade",
-   "cam": "slide",
+   "cam": "pull",
    "sound": "sparkle",
    "ideas": [
     "bloodriver",
@@ -859,7 +859,7 @@
    "light": "bright",
    "look": "none",
    "trans": "iris",
-   "cam": "push",
+   "cam": "slide",
    "sound": "boom_low",
    "ideas": [
     "dollyzoom",
@@ -876,7 +876,7 @@
    "light": "?",
    "look": "none",
    "trans": "cut",
-   "cam": "slide",
+   "cam": "push",
    "sound": "riser",
    "ideas": [
     "tidalwave",
@@ -893,7 +893,7 @@
    "light": "?",
    "look": "slam",
    "trans": "flash",
-   "cam": "pull",
+   "cam": "slide",
    "sound": "crowd_shout",
    "ideas": [
     "boltfield",
@@ -910,13 +910,13 @@
    "light": "bright",
    "look": "none",
    "trans": "black",
-   "cam": "rise",
+   "cam": "pull",
    "sound": "whoosh_soft",
    "ideas": [
     "smolder",
     "calmsea",
     "claybody",
-    "wellshaft"
+    "ripples"
    ]
   },
   {
@@ -927,7 +927,7 @@
    "light": "bright",
    "look": "sign",
    "trans": "through",
-   "cam": "push",
+   "cam": "rise",
    "sound": "whoosh_soft, rock_strike, rock_strike",
    "ideas": [
     "cloudshape",
@@ -944,7 +944,7 @@
    "light": "?",
    "look": "none",
    "trans": "blur",
-   "cam": "pull",
+   "cam": "push",
    "sound": "tick, tick",
    "ideas": [
     "dunewind",
@@ -961,7 +961,7 @@
    "light": "dark",
    "look": "inside",
    "trans": "cut",
-   "cam": "slide",
+   "cam": "pull",
    "sound": "rock_strike, boing",
    "ideas": [
     "coalbed",
@@ -978,7 +978,7 @@
    "light": "?",
    "look": "none",
    "trans": "fade",
-   "cam": "push",
+   "cam": "slide",
    "sound": "why_note1",
    "ideas": [
     "waterpour",
@@ -1012,7 +1012,7 @@
    "light": "?",
    "look": "third",
    "trans": "slide",
-   "cam": "slide",
+   "cam": "push",
    "sound": "wind_gust",
    "ideas": [
     "neonword",
@@ -1029,13 +1029,13 @@
    "light": "dark",
    "look": "none",
    "trans": "cut",
-   "cam": "pull",
+   "cam": "slide",
    "sound": "paper_snap",
    "ideas": [
     "smolder",
     "calmsea",
     "claybody",
-    "boltfield"
+    "ripples"
    ]
   },
   {
@@ -1046,7 +1046,7 @@
    "light": "?",
    "look": "none",
    "trans": "whip",
-   "cam": "rise",
+   "cam": "pull",
    "sound": "crowd_shout, whip",
    "ideas": [
     "firebody",
@@ -1063,7 +1063,7 @@
    "light": "?",
    "look": "none",
    "trans": "cut",
-   "cam": "push",
+   "cam": "rise",
    "sound": "paper_snap, tick",
    "ideas": [
     "smolder",
@@ -1080,7 +1080,7 @@
    "light": "?",
    "look": "none",
    "trans": "iris",
-   "cam": "pull",
+   "cam": "push",
    "sound": "whoosh_soft, ding",
    "ideas": [
     "filmstrip",
@@ -1097,7 +1097,7 @@
    "light": "bright",
    "look": "stack",
    "trans": "cut",
-   "cam": "slide",
+   "cam": "pull",
    "sound": "why_shadow",
    "ideas": [
     "lighthouse",
@@ -1114,7 +1114,7 @@
    "light": "?",
    "look": "none",
    "trans": "through",
-   "cam": "push",
+   "cam": "slide",
    "sound": "crowd_shout, crowd_shout",
    "ideas": [
     "wellshaft",
@@ -1148,7 +1148,7 @@
    "light": "middle",
    "look": "none",
    "trans": "cut",
-   "cam": "slide",
+   "cam": "push",
    "sound": "amb_ice",
    "ideas": [
     "rainshafts",
@@ -1165,7 +1165,7 @@
    "light": "dark",
    "look": "rank",
    "trans": "blur",
-   "cam": "pull",
+   "cam": "slide",
    "sound": "door_creak, rock_strike",
    "ideas": [
     "cloudshape",
@@ -1182,7 +1182,7 @@
    "light": "middle",
    "look": "inside",
    "trans": "black",
-   "cam": "rise",
+   "cam": "pull",
    "sound": "rock_strike, choir_swell",
    "ideas": [
     "boltfield",
@@ -1199,7 +1199,7 @@
    "light": "?",
    "look": "type",
    "trans": "cut",
-   "cam": "push",
+   "cam": "rise",
    "sound": "pop, pop",
    "ideas": [
     "fireball",
@@ -1216,7 +1216,7 @@
    "light": "middle",
    "look": "sign",
    "trans": "fade",
-   "cam": "pull",
+   "cam": "push",
    "sound": "flame_whoosh, choir_swell",
    "ideas": [
     "cloudshape",
@@ -1233,7 +1233,7 @@
    "light": "bright",
    "look": "none",
    "trans": "black",
-   "cam": "slide",
+   "cam": "pull",
    "sound": "flame_whoosh",
    "ideas": [
     "bloodriver",
@@ -1250,7 +1250,7 @@
    "light": "bright",
    "look": "none",
    "trans": "cut",
-   "cam": "push",
+   "cam": "slide",
    "sound": "why_note1",
    "ideas": [
     "filmstrip",
@@ -1265,9 +1265,9 @@
    "device": "shelf",
    "family": "old",
    "light": "?",
-   "look": "third",
+   "look": "type",
    "trans": "slide",
-   "cam": "slide",
+   "cam": "push",
    "sound": "thud, coin",
    "ideas": [
     "dunewind",
@@ -1284,7 +1284,7 @@
    "light": "?",
    "look": "none",
    "trans": "cut",
-   "cam": "pull",
+   "cam": "slide",
    "sound": "whip",
    "ideas": [
     "firelake",
@@ -1301,7 +1301,7 @@
    "light": "bright",
    "look": "slam",
    "trans": "cut",
-   "cam": "rise",
+   "cam": "pull",
    "sound": "amb_wings, pop, pop, thud",
    "ideas": [
     "bigfish",
@@ -1318,7 +1318,7 @@
    "light": "?",
    "look": "none",
    "trans": "whip",
-   "cam": "slide",
+   "cam": "pull",
    "sound": "riser",
    "ideas": [
     "smolder",
@@ -1335,7 +1335,7 @@
    "light": "?",
    "look": "none",
    "trans": "cut",
-   "cam": "push",
+   "cam": "slide",
    "sound": "stamp",
    "ideas": [
     "groundsplit",
@@ -1352,7 +1352,7 @@
    "light": "bright",
    "look": "none",
    "trans": "iris",
-   "cam": "slide",
+   "cam": "push",
    "sound": "page_turn",
    "ideas": [
     "hailstorm",
@@ -1369,7 +1369,7 @@
    "light": "?",
    "look": "none",
    "trans": "cut",
-   "cam": "pull",
+   "cam": "slide",
    "sound": "amb_pencil, tick",
    "ideas": [
     "wellshaft",
@@ -1386,7 +1386,7 @@
    "light": "?",
    "look": "none",
    "trans": "through",
-   "cam": "rise",
+   "cam": "pull",
    "sound": "hammer_clang",
    "ideas": [
     "firesword",
@@ -1403,7 +1403,7 @@
    "light": "bright",
    "look": "neon",
    "trans": "cut",
-   "cam": "push",
+   "cam": "rise",
    "sound": "whoosh_soft, sparkle",
    "ideas": [
     "nightvision",
@@ -1420,7 +1420,7 @@
    "light": "?",
    "look": "none",
    "trans": "blur",
-   "cam": "pull",
+   "cam": "push",
    "sound": "door_creak, thud, flame_whoosh",
    "ideas": [
     "hexreveal",
@@ -1437,7 +1437,7 @@
    "light": "dark",
    "look": "inside",
    "trans": "cut",
-   "cam": "slide",
+   "cam": "pull",
    "sound": "sparkle",
    "ideas": [
     "bloodriver",
@@ -1454,7 +1454,7 @@
    "light": "?",
    "look": "none",
    "trans": "fade",
-   "cam": "push",
+   "cam": "slide",
    "sound": "choir_swell",
    "ideas": [
     "groundsplit",
@@ -1471,7 +1471,7 @@
    "light": "?",
    "look": "none",
    "trans": "cut",
-   "cam": "slide",
+   "cam": "push",
    "sound": "pop, pop, pop, pop",
    "ideas": [
     "filmstrip",
@@ -1486,9 +1486,9 @@
    "device": "watercolour",
    "family": "edit",
    "light": "bright",
-   "look": "whisper",
+   "look": "hand",
    "trans": "slide",
-   "cam": "pull",
+   "cam": "slide",
    "sound": "whoosh_soft",
    "ideas": [
     "timer",
@@ -1505,7 +1505,7 @@
    "light": "bright",
    "look": "none",
    "trans": "cut",
-   "cam": "rise",
+   "cam": "pull",
    "sound": "choir_swell",
    "ideas": [
     "boltfield",
@@ -1522,7 +1522,7 @@
    "light": "middle",
    "look": "type",
    "trans": "whip",
-   "cam": "push",
+   "cam": "rise",
    "sound": "amb_deep",
    "ideas": [
     "firelake",
@@ -1539,7 +1539,7 @@
    "light": "bright",
    "look": "stack",
    "trans": "cut",
-   "cam": "pull",
+   "cam": "push",
    "sound": "amb_pencil",
    "ideas": [
     "fireeyes",
@@ -1556,7 +1556,7 @@
    "light": "?",
    "look": "none",
    "trans": "iris",
-   "cam": "slide",
+   "cam": "pull",
    "sound": "paper_snap, paper_snap, ding",
    "ideas": [
     "towercloud",
@@ -1590,7 +1590,7 @@
    "light": "bright",
    "look": "none",
    "trans": "through",
-   "cam": "push",
+   "cam": "slide",
    "sound": "choir_swell",
    "ideas": [
     "smolder",
@@ -1607,7 +1607,7 @@
    "light": "?",
    "look": "none",
    "trans": "cut",
-   "cam": "slide",
+   "cam": "push",
    "sound": "pop, pop",
    "ideas": [
     "serpentcoil",
@@ -1624,7 +1624,7 @@
    "light": "middle",
    "look": "sign",
    "trans": "blur",
-   "cam": "pull",
+   "cam": "slide",
    "sound": "amb_scan",
    "ideas": [
     "smolder",
@@ -1641,7 +1641,7 @@
    "light": "dark",
    "look": "inside",
    "trans": "cut",
-   "cam": "rise",
+   "cam": "pull",
    "sound": "riser, sparkle",
    "ideas": [
     "bloodriver",
@@ -1658,7 +1658,7 @@
    "light": "?",
    "look": "none",
    "trans": "fade",
-   "cam": "push",
+   "cam": "rise",
    "sound": "curtain_whoosh, shofar",
    "ideas": [
     "wellshaft",
@@ -1675,7 +1675,7 @@
    "light": "dark",
    "look": "giant",
    "trans": "black",
-   "cam": "pull",
+   "cam": "push",
    "sound": "riser, hit",
    "ideas": [
     "dunewind",
@@ -1692,7 +1692,7 @@
    "light": "bright",
    "look": "third",
    "trans": "cut",
-   "cam": "slide",
+   "cam": "pull",
    "sound": "amb_wind, heartbeat",
    "ideas": [
     "waterline",
@@ -1709,7 +1709,7 @@
    "light": "dark",
    "look": "none",
    "trans": "slide",
-   "cam": "push",
+   "cam": "slide",
    "sound": "choir_swell, door_creak, door_creak",
    "ideas": [
     "bloodriver",
@@ -1726,7 +1726,7 @@
    "light": "middle",
    "look": "slam",
    "trans": "flash",
-   "cam": "pull",
+   "cam": "slide",
    "sound": "shofar, crowd_shout",
    "ideas": [
     "filmstrip",
@@ -1743,7 +1743,7 @@
    "light": "?",
    "look": "none",
    "trans": "whip",
-   "cam": "rise",
+   "cam": "pull",
    "sound": "choir_swell",
    "ideas": [
     "hailstorm",
@@ -1760,7 +1760,7 @@
    "light": "dark",
    "look": "third",
    "trans": "cut",
-   "cam": "push",
+   "cam": "rise",
    "sound": "crickets_night",
    "ideas": [
     "torchline",
@@ -1777,7 +1777,7 @@
    "light": "?",
    "look": "none",
    "trans": "iris",
-   "cam": "pull",
+   "cam": "push",
    "sound": "tick, ding",
    "ideas": [
     "boltstrike",
@@ -1794,7 +1794,7 @@
    "light": "?",
    "look": "hand",
    "trans": "cut",
-   "cam": "slide",
+   "cam": "pull",
    "sound": "pop",
    "ideas": [
     "flood",
@@ -1811,7 +1811,7 @@
    "light": "bright",
    "look": "stack",
    "trans": "through",
-   "cam": "push",
+   "cam": "slide",
    "sound": "choir_swell",
    "ideas": [
     "serpentcoil",
@@ -1828,7 +1828,7 @@
    "light": "dark",
    "look": "none",
    "trans": "cut",
-   "cam": "slide",
+   "cam": "push",
    "sound": "why_note2",
    "ideas": [
     "orbit",
@@ -1845,7 +1845,7 @@
    "light": "bright",
    "look": "none",
    "trans": "blur",
-   "cam": "pull",
+   "cam": "slide",
    "sound": "sparkle",
    "ideas": [
     "riverbend",
@@ -1862,7 +1862,7 @@
    "light": "middle",
    "look": "none",
    "trans": "cut",
-   "cam": "rise",
+   "cam": "pull",
    "sound": "amb_wings, wind_gust",
    "ideas": [
     "boltfield",
@@ -1879,7 +1879,7 @@
    "light": "?",
    "look": "none",
    "trans": "fade",
-   "cam": "push",
+   "cam": "rise",
    "sound": "whip, whoosh_soft, sparkle",
    "ideas": [
     "towercloud",
@@ -1896,7 +1896,7 @@
    "light": "dark",
    "look": "none",
    "trans": "cut",
-   "cam": "pull",
+   "cam": "push",
    "sound": "amb_stone",
    "ideas": [
     "skyfire",
@@ -1913,7 +1913,7 @@
    "light": "middle",
    "look": "rank",
    "trans": "slide",
-   "cam": "slide",
+   "cam": "pull",
    "sound": "choir_swell",
    "ideas": [
     "mosaic",
@@ -1930,7 +1930,7 @@
    "light": "?",
    "look": "none",
    "trans": "cut",
-   "cam": "push",
+   "cam": "slide",
    "sound": "tick, tick, ding",
    "ideas": [
     "dunewind",
@@ -1947,7 +1947,7 @@
    "light": "middle",
    "look": "none",
    "trans": "whip",
-   "cam": "slide",
+   "cam": "push",
    "sound": "why_note3",
    "ideas": [
     "smolder",
@@ -1964,7 +1964,7 @@
    "light": "?",
    "look": "none",
    "trans": "slide",
-   "cam": "pull",
+   "cam": "slide",
    "sound": "whoosh_soft, whip",
    "ideas": [
     "skyfire",
@@ -1981,7 +1981,7 @@
    "light": "dark",
    "look": "type",
    "trans": "cut",
-   "cam": "rise",
+   "cam": "pull",
    "sound": "amb_scan, tick",
    "ideas": [
     "wellshaft",
@@ -1998,7 +1998,7 @@
    "light": "middle",
    "look": "hand",
    "trans": "iris",
-   "cam": "push",
+   "cam": "rise",
    "sound": "choir_swell",
    "ideas": [
     "moonwater",
@@ -2015,7 +2015,7 @@
    "light": "bright",
    "look": "giant",
    "trans": "cut",
-   "cam": "pull",
+   "cam": "push",
    "sound": "stone_roll",
    "ideas": [
     "dustdevil",
@@ -2032,7 +2032,7 @@
    "light": "middle",
    "look": "banner",
    "trans": "through",
-   "cam": "slide",
+   "cam": "pull",
    "sound": "boom_low, choir_swell",
    "ideas": [
     "giants",
@@ -2049,7 +2049,7 @@
    "light": "?",
    "look": "none",
    "trans": "cut",
-   "cam": "push",
+   "cam": "slide",
    "sound": "paper_snap",
    "ideas": [
     "flood",
@@ -2066,7 +2066,7 @@
    "light": "dark",
    "look": "inside",
    "trans": "blur",
-   "cam": "slide",
+   "cam": "push",
    "sound": "amb_pencil, why_break",
    "ideas": [
     "serpentcoil",
@@ -2083,7 +2083,7 @@
    "light": "bright",
    "look": "none",
    "trans": "cut",
-   "cam": "pull",
+   "cam": "slide",
    "sound": "glass",
    "ideas": [
     "cloudshape",
@@ -2100,7 +2100,7 @@
    "light": "bright",
    "look": "inside",
    "trans": "fade",
-   "cam": "rise",
+   "cam": "pull",
    "sound": "choir_swell",
    "ideas": [
     "manna",
@@ -2117,7 +2117,7 @@
    "light": "bright",
    "look": "stack",
    "trans": "black",
-   "cam": "push",
+   "cam": "rise",
    "sound": "coin, whoosh_soft",
    "ideas": [
     "sandpour",
@@ -2134,7 +2134,7 @@
    "light": "dark",
    "look": "sign",
    "trans": "cut",
-   "cam": "pull",
+   "cam": "push",
    "sound": "sparkle",
    "ideas": [
     "timer",
@@ -2151,7 +2151,7 @@
    "light": "dark",
    "look": "third",
    "trans": "slide",
-   "cam": "slide",
+   "cam": "pull",
    "sound": "flame_whoosh, wind_gust",
    "ideas": [
     "inferno",
@@ -2168,7 +2168,7 @@
    "light": "bright",
    "look": "hand",
    "trans": "cut",
-   "cam": "push",
+   "cam": "slide",
    "sound": "amb_pencil",
    "ideas": [
     "firetongues",
@@ -2185,7 +2185,7 @@
    "light": "bright",
    "look": "pixel",
    "trans": "whip",
-   "cam": "slide",
+   "cam": "push",
    "sound": "whoosh_soft",
    "ideas": [
     "bloodriver",
@@ -2197,12 +2197,12 @@
   {
    "n": 129,
    "text": "And then a friend put her hand on Macrina's neck.",
-   "device": "heart",
-   "family": "our",
+   "device": "figure",
+   "family": "text",
    "light": "?",
    "look": "none",
    "trans": "cut",
-   "cam": "pull",
+   "cam": "travel",
    "sound": "heartbeat",
    "ideas": [
     "lighthouse",
@@ -2219,7 +2219,7 @@
    "light": "?",
    "look": "none",
    "trans": "iris",
-   "cam": "rise",
+   "cam": "slide",
    "sound": "pop",
    "ideas": [
     "smolder",
@@ -2236,7 +2236,7 @@
    "light": "dark",
    "look": "none",
    "trans": "cut",
-   "cam": "push",
+   "cam": "pull",
    "sound": "why_note1",
    "ideas": [
     "towercloud",
@@ -2253,7 +2253,7 @@
    "light": "dark",
    "look": "hollow",
    "trans": "through",
-   "cam": "pull",
+   "cam": "rise",
    "sound": "hammer_clang, choir_swell",
    "ideas": [
     "groundsplit",
@@ -2270,7 +2270,7 @@
    "light": "dark",
    "look": "whisper",
    "trans": "cut",
-   "cam": "slide",
+   "cam": "push",
    "sound": "amb_deep",
    "ideas": [
     "boltfield",
@@ -2287,7 +2287,7 @@
    "light": "?",
    "look": "none",
    "trans": "blur",
-   "cam": "push",
+   "cam": "pull",
    "sound": "whoosh_soft, heartbeat",
    "ideas": [
     "lavaflow",
@@ -2321,7 +2321,7 @@
    "light": "middle",
    "look": "inside",
    "trans": "fade",
-   "cam": "pull",
+   "cam": "push",
    "sound": "pop",
    "ideas": [
     "furnace",
@@ -2338,7 +2338,7 @@
    "light": "?",
    "look": "hand",
    "trans": "cut",
-   "cam": "rise",
+   "cam": "slide",
    "sound": "glass, why_note3",
    "ideas": [
     "fireeyes",
@@ -2355,7 +2355,7 @@
    "light": "middle",
    "look": "none",
    "trans": "slide",
-   "cam": "push",
+   "cam": "pull",
    "sound": "why_shadow",
    "ideas": [
     "cage",
@@ -2372,7 +2372,7 @@
    "light": "middle",
    "look": "chapter",
    "trans": "black",
-   "cam": "pull",
+   "cam": "rise",
    "sound": "door_creak, boom_low",
    "ideas": [
     "popupbook",
@@ -2389,7 +2389,7 @@
    "light": "middle",
    "look": "none",
    "trans": "cut",
-   "cam": "slide",
+   "cam": "push",
    "sound": "thunder",
    "ideas": [
     "firewall",
@@ -2457,7 +2457,7 @@
    "light": "bright",
    "look": "none",
    "trans": "cut",
-   "cam": "push",
+   "cam": "pull",
    "sound": "whip",
    "ideas": [
     "tidalwave",
@@ -2491,7 +2491,7 @@
    "light": "bright",
    "look": "slam",
    "trans": "through",
-   "cam": "rise",
+   "cam": "slide",
    "sound": "whip, boing",
    "ideas": [
     "torchline",
@@ -2508,7 +2508,7 @@
    "light": "?",
    "look": "none",
    "trans": "cut",
-   "cam": "push",
+   "cam": "pull",
    "sound": "door_creak, thud",
    "ideas": [
     "ascension",
@@ -2525,7 +2525,7 @@
    "light": "middle",
    "look": "hollow",
    "trans": "blur",
-   "cam": "pull",
+   "cam": "rise",
    "sound": "amb_fire_soft",
    "ideas": [
     "wellshaft",
@@ -2542,7 +2542,7 @@
    "light": "middle",
    "look": "giant",
    "trans": "cut",
-   "cam": "slide",
+   "cam": "push",
    "sound": "boom_low",
    "ideas": [
     "fireword",
@@ -2559,7 +2559,7 @@
    "light": "middle",
    "look": "none",
    "trans": "fade",
-   "cam": "push",
+   "cam": "pull",
    "sound": "amb_quake",
    "ideas": [
     "claybody",
@@ -2593,7 +2593,7 @@
    "light": "?",
    "look": "none",
    "trans": "cut",
-   "cam": "rise",
+   "cam": "slide",
    "sound": "whip",
    "ideas": [
     "shadowtheatre",
@@ -2610,7 +2610,7 @@
    "light": "?",
    "look": "none",
    "trans": "whip",
-   "cam": "push",
+   "cam": "pull",
    "sound": "pop, pop",
    "ideas": [
     "planetrise",
@@ -2627,7 +2627,7 @@
    "light": "middle",
    "look": "pixel",
    "trans": "cut",
-   "cam": "pull",
+   "cam": "rise",
    "sound": "why_break",
    "ideas": [
     "serpentcoil",
@@ -2644,7 +2644,7 @@
    "light": "bright",
    "look": "third",
    "trans": "iris",
-   "cam": "slide",
+   "cam": "push",
    "sound": "amb_wind, flame_whoosh",
    "ideas": [
     "manna",
@@ -2695,7 +2695,7 @@
    "light": "dark",
    "look": "rank",
    "trans": "blur",
-   "cam": "pull",
+   "cam": "push",
    "sound": "door_creak",
    "ideas": [
     "dunewind",
@@ -2712,13 +2712,13 @@
    "light": "middle",
    "look": "whisper",
    "trans": "cut",
-   "cam": "rise",
+   "cam": "slide",
    "sound": "amb_fire_soft",
    "ideas": [
     "calmsea",
     "claybody",
-    "filmstrip",
-    "popupbook"
+    "ripples",
+    "filmstrip"
    ]
   },
   {
@@ -2729,7 +2729,7 @@
    "light": "?",
    "look": "none",
    "trans": "fade",
-   "cam": "push",
+   "cam": "pull",
    "sound": "flame_whoosh",
    "ideas": [
     "towercloud",
@@ -2746,7 +2746,7 @@
    "light": "?",
    "look": "none",
    "trans": "cut",
-   "cam": "pull",
+   "cam": "rise",
    "sound": "glass",
    "ideas": [
     "serpentcoil",
@@ -2763,13 +2763,13 @@
    "light": "dark",
    "look": "giant",
    "trans": "slide",
-   "cam": "slide",
+   "cam": "push",
    "sound": "amb_stone, stamp",
    "ideas": [
     "calmsea",
     "claybody",
-    "wellshaft",
-    "anointoil"
+    "ripples",
+    "wellshaft"
    ]
   },
   {
@@ -2780,7 +2780,7 @@
    "light": "bright",
    "look": "chapter",
    "trans": "black",
-   "cam": "push",
+   "cam": "pull",
    "sound": "door_creak, choir_swell",
    "ideas": [
     "popupbook",
@@ -2814,7 +2814,7 @@
    "light": "?",
    "look": "none",
    "trans": "whip",
-   "cam": "pull",
+   "cam": "push",
    "sound": "pop, pop, pop",
    "ideas": [
     "bloodriver",
@@ -2831,7 +2831,7 @@
    "light": "bright",
    "look": "inside",
    "trans": "cut",
-   "cam": "rise",
+   "cam": "slide",
    "sound": "amb_pencil, why_note2",
    "ideas": [
     "tidalwave",
@@ -2848,7 +2848,7 @@
    "light": "?",
    "look": "none",
    "trans": "cut",
-   "cam": "pull",
+   "cam": "rise",
    "sound": "tick, tick",
    "ideas": [
     "bloodriver",
@@ -2865,7 +2865,7 @@
    "light": "dark",
    "look": "stack",
    "trans": "through",
-   "cam": "slide",
+   "cam": "push",
    "sound": "thunder, stamp",
    "ideas": [
     "hailstorm",
@@ -2882,7 +2882,7 @@
    "light": "?",
    "look": "none",
    "trans": "cut",
-   "cam": "push",
+   "cam": "pull",
    "sound": "boing, ding",
    "ideas": [
     "groundsplit",
@@ -2916,7 +2916,7 @@
    "light": "dark",
    "look": "slam",
    "trans": "cut",
-   "cam": "pull",
+   "cam": "push",
    "sound": "thunder, stamp",
    "ideas": [
     "bloodriver",
@@ -2933,7 +2933,7 @@
    "light": "middle",
    "look": "sign",
    "trans": "fade",
-   "cam": "rise",
+   "cam": "slide",
    "sound": "whoosh_soft, sparkle",
    "ideas": [
     "tidalwave",
@@ -2967,7 +2967,7 @@
    "light": "?",
    "look": "none",
    "trans": "cut",
-   "cam": "push",
+   "cam": "pull",
    "sound": "sparkle",
    "ideas": [
     "wellshaft",
@@ -2984,7 +2984,7 @@
    "light": "bright",
    "look": "none",
    "trans": "cut",
-   "cam": "pull",
+   "cam": "rise",
    "sound": "choir_swell",
    "ideas": [
     "tidalwave",
@@ -3001,7 +3001,7 @@
    "light": "dark",
    "look": "hollow",
    "trans": "cut",
-   "cam": "slide",
+   "cam": "push",
    "sound": "wind_gust",
    "ideas": [
     "wellshaft",
@@ -3018,7 +3018,7 @@
    "light": "?",
    "look": "none",
    "trans": "whip",
-   "cam": "push",
+   "cam": "pull",
    "sound": "tick, tick, tick",
    "ideas": [
     "morningroom",
@@ -3052,7 +3052,7 @@
    "light": "bright",
    "look": "third",
    "trans": "iris",
-   "cam": "pull",
+   "cam": "push",
    "sound": "amb_sea, stone_roll, thud",
    "ideas": [
     "dewdrops",
@@ -3069,7 +3069,7 @@
    "light": "?",
    "look": "none",
    "trans": "through",
-   "cam": "push",
+   "cam": "pull",
    "sound": "paper_snap",
    "ideas": [
     "filmstrip",
@@ -3103,7 +3103,7 @@
    "light": "middle",
    "look": "none",
    "trans": "cut",
-   "cam": "pull",
+   "cam": "rise",
    "sound": "paper_snap, choir_swell",
    "ideas": [
     "chiasm",
@@ -3120,7 +3120,7 @@
    "light": "?",
    "look": "none",
    "trans": "blur",
-   "cam": "slide",
+   "cam": "push",
    "sound": "pop, pop",
    "ideas": [
     "bloodriver",
@@ -3137,7 +3137,7 @@
    "light": "bright",
    "look": "stack",
    "trans": "cut",
-   "cam": "push",
+   "cam": "pull",
    "sound": "amb_wind",
    "ideas": [
     "hailstorm",
@@ -3160,7 +3160,7 @@
     "firewheel",
     "tidalwave",
     "dewdrops",
-    "groundsplit"
+    "ripples"
    ]
   },
   {
@@ -3171,7 +3171,7 @@
    "light": "middle",
    "look": "none",
    "trans": "cut",
-   "cam": "pull",
+   "cam": "push",
    "sound": "sparkle",
    "ideas": [
     "cloudshape",
@@ -3188,7 +3188,7 @@
    "light": "dark",
    "look": "type",
    "trans": "slide",
-   "cam": "rise",
+   "cam": "slide",
    "sound": "why_shadow, heartbeat",
    "ideas": [
     "cloudshape",
@@ -3205,7 +3205,7 @@
    "light": "middle",
    "look": "sign",
    "trans": "cut",
-   "cam": "push",
+   "cam": "pull",
    "sound": "boom_low",
    "ideas": [
     "filmstrip",
@@ -3222,7 +3222,7 @@
    "light": "dark",
    "look": "giant",
    "trans": "whip",
-   "cam": "pull",
+   "cam": "rise",
    "sound": "amb_fire_soft, choir_swell",
    "ideas": [
     "ascension",
@@ -3234,12 +3234,12 @@
   {
    "n": 190,
    "text": "A wedding ring isn't your wife. But you don't throw it into the river.",
-   "device": "riverbend",
-   "family": "water",
-   "light": "middle",
+   "device": "figure",
+   "family": "text",
+   "light": "?",
    "look": "hollow",
    "trans": "cut",
-   "cam": "slide",
+   "cam": "travel",
    "sound": "coin, amb_sea",
    "ideas": [
     "riverbend",
@@ -3273,7 +3273,7 @@
    "light": "bright",
    "look": "none",
    "trans": "cut",
-   "cam": "slide",
+   "cam": "pull",
    "sound": "choir_swell",
    "ideas": [
     "planetrise",
@@ -3290,7 +3290,7 @@
    "light": "bright",
    "look": "slam",
    "trans": "through",
-   "cam": "pull",
+   "cam": "slide",
    "sound": "stone_roll",
    "ideas": [
     "netcast",
@@ -3307,7 +3307,7 @@
    "light": "?",
    "look": "none",
    "trans": "cut",
-   "cam": "rise",
+   "cam": "push",
    "sound": "ding",
    "ideas": [
     "fireball",
@@ -3324,7 +3324,7 @@
    "light": "middle",
    "look": "chapter",
    "trans": "blur",
-   "cam": "push",
+   "cam": "slide",
    "sound": "flame_whoosh, boom_low",
    "ideas": [
     "summit",
@@ -3336,13 +3336,13 @@
   {
    "n": 196,
    "text": "Go back, more than a thousand years before that wall in Rome.",
-   "device": "deepfall",
+   "device": "timetunnel",
    "family": "edit",
-   "light": "middle",
+   "light": "bright",
    "look": "none",
    "trans": "black",
    "cam": "pull",
-   "sound": "riser",
+   "sound": "riser, whip",
    "ideas": [
     "serpentcoil",
     "treegrow",
@@ -3358,7 +3358,7 @@
    "light": "dark",
    "look": "none",
    "trans": "cut",
-   "cam": "slide",
+   "cam": "rise",
    "sound": "why_shadow",
    "ideas": [
     "tidalwave",
@@ -3370,7 +3370,7 @@
   {
    "n": 198,
    "text": "People are bitten. People are dying.",
-   "device": "drybones",
+   "device": "mirage",
    "family": "earth",
    "light": "bright",
    "look": "stack",
@@ -3392,13 +3392,13 @@
    "light": "middle",
    "look": "none",
    "trans": "cut",
-   "cam": "slide",
+   "cam": "pull",
    "sound": "why_note2",
    "ideas": [
     "wellshaft",
+    "deepfall",
     "hexreveal",
-    "skylanterns",
-    "mirrorcrack"
+    "skylanterns"
    ]
   },
   {
@@ -3409,7 +3409,7 @@
    "light": "dark",
    "look": "none",
    "trans": "slide",
-   "cam": "pull",
+   "cam": "slide",
    "sound": "thunder",
    "ideas": [
     "hailstorm",
@@ -3443,7 +3443,7 @@
    "light": "?",
    "look": "sign",
    "trans": "cut",
-   "cam": "rise",
+   "cam": "push",
    "sound": "why_break",
    "ideas": [
     "whirlwind",
@@ -3460,7 +3460,7 @@
    "light": "middle",
    "look": "hand",
    "trans": "whip",
-   "cam": "push",
+   "cam": "slide",
    "sound": "choir_swell",
    "ideas": [
     "swap",
@@ -3511,7 +3511,7 @@
    "light": "bright",
    "look": "giant",
    "trans": "through",
-   "cam": "slide",
+   "cam": "pull",
    "sound": "choir_swell, sparkle",
    "ideas": [
     "saltpillar",
@@ -3528,7 +3528,7 @@
    "light": "?",
    "look": "none",
    "trans": "cut",
-   "cam": "pull",
+   "cam": "slide",
    "sound": "stamp, choir_swell",
    "ideas": [
     "hailstorm",
@@ -3545,7 +3545,7 @@
    "light": "bright",
    "look": "hand",
    "trans": "blur",
-   "cam": "rise",
+   "cam": "push",
    "sound": "whoosh_soft",
    "ideas": [
     "fireball",
@@ -3562,7 +3562,7 @@
    "light": "?",
    "look": "none",
    "trans": "cut",
-   "cam": "push",
+   "cam": "slide",
    "sound": "click, click, click",
    "ideas": [
     "furnace",
@@ -3584,8 +3584,8 @@
    "ideas": [
     "netcast",
     "wellshaft",
-    "hexreveal",
-    "bookopen"
+    "deepfall",
+    "hexreveal"
    ]
   },
   {
@@ -3596,7 +3596,7 @@
    "light": "bright",
    "look": "rank",
    "trans": "cut",
-   "cam": "slide",
+   "cam": "rise",
    "sound": "tick, tick",
    "ideas": [
     "treegrow",
@@ -3630,7 +3630,7 @@
    "light": "dark",
    "look": "none",
    "trans": "cut",
-   "cam": "slide",
+   "cam": "pull",
    "sound": "flame_whoosh",
    "ideas": [
     "cloudshape",
@@ -3647,7 +3647,7 @@
    "light": "middle",
    "look": "whisper",
    "trans": "whip",
-   "cam": "pull",
+   "cam": "slide",
    "sound": "whoosh_soft",
    "ideas": [
     "cloudshape",
@@ -3664,7 +3664,7 @@
    "light": "dark",
    "look": "slam",
    "trans": "cut",
-   "cam": "rise",
+   "cam": "push",
    "sound": "boom_low",
    "ideas": [
     "cloudshape",
@@ -3681,7 +3681,7 @@
    "light": "?",
    "look": "none",
    "trans": "iris",
-   "cam": "push",
+   "cam": "slide",
    "sound": "stone_roll, glass",
    "ideas": [
     "wavecrash",
@@ -3715,7 +3715,7 @@
    "light": "?",
    "look": "none",
    "trans": "black",
-   "cam": "slide",
+   "cam": "rise",
    "sound": "shofar, stamp",
    "ideas": [
     "firewheel",
@@ -3749,13 +3749,13 @@
    "light": "?",
    "look": "none",
    "trans": "cut",
-   "cam": "slide",
+   "cam": "pull",
    "sound": "glass",
    "ideas": [
     "cloudshape",
     "bigfish",
-    "milkhoney",
-    "furnace"
+    "riverbend",
+    "milkhoney"
    ]
   },
   {
@@ -3766,7 +3766,7 @@
    "light": "?",
    "look": "none",
    "trans": "blur",
-   "cam": "pull",
+   "cam": "slide",
    "sound": "ding, ding, ding",
    "ideas": [
     "wellshaft",
@@ -3783,13 +3783,13 @@
    "light": "bright",
    "look": "none",
    "trans": "cut",
-   "cam": "rise",
+   "cam": "push",
    "sound": "heartbeat, amb_fire",
    "ideas": [
     "wellshaft",
+    "deepfall",
     "hexreveal",
-    "furnace",
-    "mirrorcrack"
+    "furnace"
    ]
   },
   {
@@ -3800,7 +3800,7 @@
    "light": "dark",
    "look": "stack",
    "trans": "flash",
-   "cam": "push",
+   "cam": "slide",
    "sound": "thunder, hammer_clang",
    "ideas": [
     "hailstorm",
@@ -3846,13 +3846,13 @@
   {
    "n": 226,
    "text": "The Bible says that he did what was right.",
-   "device": "ascension",
-   "family": "light",
-   "light": "bright",
-   "look": "pixel",
+   "device": "truth",
+   "family": "sig",
+   "light": "?",
+   "look": "none",
    "trans": "cut",
-   "cam": "slide",
-   "sound": "choir_swell",
+   "cam": "rise",
+   "sound": "stamp, choir_swell",
    "ideas": [
     "netcast",
     "hailstorm",
@@ -3873,8 +3873,8 @@
    "ideas": [
     "dollyzoom",
     "wellshaft",
-    "hexreveal",
-    "contourmap"
+    "deepfall",
+    "hexreveal"
    ]
   },
   {
@@ -3885,7 +3885,7 @@
    "light": "middle",
    "look": "banner",
    "trans": "cut",
-   "cam": "slide",
+   "cam": "pull",
    "sound": "choir_swell, boom_low",
    "ideas": [
     "hailstorm",
@@ -3902,7 +3902,7 @@
    "light": "middle",
    "look": "hand",
    "trans": "whip",
-   "cam": "pull",
+   "cam": "slide",
    "sound": "stone_roll",
    "ideas": [
     "tidalwave",
@@ -3919,7 +3919,7 @@
    "light": "?",
    "look": "none",
    "trans": "cut",
-   "cam": "rise",
+   "cam": "push",
    "sound": "tick",
    "ideas": [
     "fuse",
@@ -3936,7 +3936,7 @@
    "light": "bright",
    "look": "type",
    "trans": "iris",
-   "cam": "push",
+   "cam": "slide",
    "sound": "why_chord",
    "ideas": [
     "rockspring",
@@ -3987,13 +3987,13 @@
    "light": "bright",
    "look": "none",
    "trans": "cut",
-   "cam": "slide",
+   "cam": "rise",
    "sound": "glass",
    "ideas": [
+    "ascension",
     "firelake",
     "filmburn",
-    "swap",
-    "manna"
+    "swap"
    ]
   },
   {
@@ -4021,7 +4021,7 @@
    "light": "dark",
    "look": "third",
    "trans": "black",
-   "cam": "slide",
+   "cam": "pull",
    "sound": "crickets_night",
    "ideas": [
     "torchline",
@@ -4038,13 +4038,13 @@
    "light": "?",
    "look": "hand",
    "trans": "cut",
-   "cam": "pull",
+   "cam": "slide",
    "sound": "flame_whoosh, door_creak",
    "ideas": [
     "firetongues",
     "bouldercrush",
-    "meteors",
-    "well"
+    "drybones",
+    "meteors"
    ]
   },
   {
@@ -4055,7 +4055,7 @@
    "light": "dark",
    "look": "none",
    "trans": "fade",
-   "cam": "rise",
+   "cam": "push",
    "sound": "amb_fire_soft",
    "ideas": [
     "moonwater",
@@ -4089,13 +4089,13 @@
    "light": "middle",
    "look": "none",
    "trans": "cut",
-   "cam": "push",
+   "cam": "slide",
    "sound": "whip",
    "ideas": [
     "wellshaft",
+    "deepfall",
     "hexreveal",
-    "mirrorcrack",
-    "filmburn"
+    "mirrorcrack"
    ]
   },
   {
@@ -4123,13 +4123,13 @@
    "light": "bright",
    "look": "none",
    "trans": "cut",
-   "cam": "slide",
+   "cam": "rise",
    "sound": "why_note2, choir_swell",
    "ideas": [
     "tidalwave",
+    "deepfall",
     "hexreveal",
-    "notes",
-    "mirrorcrack"
+    "notes"
    ]
   },
   {
@@ -4157,7 +4157,7 @@
    "light": "?",
    "look": "none",
    "trans": "cut",
-   "cam": "slide",
+   "cam": "pull",
    "sound": "rock_strike, rock_strike, rock_strike",
    "ideas": [
     "hailstorm",
@@ -4174,7 +4174,7 @@
    "light": "bright",
    "look": "hand",
    "trans": "iris",
-   "cam": "pull",
+   "cam": "slide",
    "sound": "heartbeat",
    "ideas": [
     "skyfire",
@@ -4195,9 +4195,9 @@
    "sound": "page_turn, choir_swell@:healed",
    "ideas": [
     "verse",
+    "riverbend",
     "calmsea",
-    "wellshaft",
-    "tidalwave"
+    "wellshaft"
    ]
   },
   {
@@ -4208,13 +4208,13 @@
    "light": "bright",
    "look": "none",
    "trans": "cut",
-   "cam": "rise",
+   "cam": "push",
    "sound": "sparkle",
    "ideas": [
+    "ascension",
     "planetrise",
     "blackhole",
-    "lighthouse",
-    "morningroom"
+    "lighthouse"
    ]
   },
   {
@@ -4225,13 +4225,13 @@
    "light": "middle",
    "look": "stack",
    "trans": "through",
-   "cam": "push",
+   "cam": "slide",
    "sound": "stone_roll, stamp",
    "ideas": [
     "chiasm",
     "groundsplit",
     "wellshaft",
-    "hexreveal"
+    "deepfall"
    ]
   },
   {
@@ -4259,13 +4259,13 @@
    "light": "middle",
    "look": "inside",
    "trans": "flash",
-   "cam": "slide",
+   "cam": "rise",
    "sound": "choir_swell, why_chord",
    "ideas": [
     "wellshaft",
+    "deepfall",
     "hexreveal",
-    "mirrorcrack",
-    "filmburn"
+    "mirrorcrack"
    ]
   },
   {
@@ -4280,9 +4280,9 @@
    "sound": "amb_pencil",
    "ideas": [
     "wellshaft",
+    "deepfall",
     "hexreveal",
-    "mirrorcrack",
-    "filmburn"
+    "mirrorcrack"
    ]
   },
   {
@@ -4293,7 +4293,7 @@
    "light": "?",
    "look": "none",
    "trans": "blur",
-   "cam": "slide",
+   "cam": "pull",
    "sound": "paper_snap, tick, tick, tick",
    "ideas": [
     "grapes",
@@ -4310,7 +4310,7 @@
    "light": "bright",
    "look": "none",
    "trans": "cut",
-   "cam": "pull",
+   "cam": "slide",
    "sound": "flame_whoosh, why_note3",
    "ideas": [
     "hailstorm",
@@ -4332,8 +4332,8 @@
    "ideas": [
     "verse",
     "skyfire",
-    "hexreveal",
-    "moonwater"
+    "deepfall",
+    "hexreveal"
    ]
   },
   {
@@ -4344,7 +4344,7 @@
    "light": "middle",
    "look": "sign",
    "trans": "fade",
-   "cam": "rise",
+   "cam": "push",
    "sound": "wind_gust",
    "ideas": [
     "hailstorm",
@@ -4361,7 +4361,7 @@
    "light": "middle",
    "look": "banner",
    "trans": "cut",
-   "cam": "push",
+   "cam": "slide",
    "sound": "rock_strike, rock_strike",
    "ideas": [
     "hailstorm",
@@ -4395,7 +4395,7 @@
    "light": "middle",
    "look": "none",
    "trans": "cut",
-   "cam": "slide",
+   "cam": "rise",
    "sound": "curtain_whoosh, thunder",
    "ideas": [
     "cloudshape",
@@ -4429,13 +4429,13 @@
    "light": "bright",
    "look": "type",
    "trans": "cut",
-   "cam": "slide",
+   "cam": "pull",
    "sound": "heartbeat, why_chord",
    "ideas": [
     "wellshaft",
+    "deepfall",
     "hexreveal",
-    "mirrorcrack",
-    "filmburn"
+    "mirrorcrack"
    ]
   },
   {
@@ -4446,30 +4446,30 @@
    "light": "?",
    "look": "hand",
    "trans": "iris",
-   "cam": "pull",
+   "cam": "slide",
    "sound": "glass",
    "ideas": [
+    "ascension",
     "planetrise",
     "blackhole",
-    "lighthouse",
-    "jewelcity"
+    "lighthouse"
    ]
   },
   {
    "n": 262,
    "text": "Not because the Bible commands it. It doesn't.",
-   "device": "truth",
-   "family": "sig",
-   "light": "?",
-   "look": "none",
+   "device": "wallcrumble",
+   "family": "earth",
+   "light": "bright",
+   "look": "inside",
    "trans": "cut",
-   "cam": "rise",
-   "sound": "stamp",
+   "cam": "push",
+   "sound": "stone_roll",
    "ideas": [
+    "ascension",
     "planetrise",
     "blackhole",
-    "lighthouse",
-    "hexreveal"
+    "lighthouse"
    ]
   },
   {
@@ -4480,7 +4480,7 @@
    "light": "bright",
    "look": "stack",
    "trans": "through",
-   "cam": "push",
+   "cam": "slide",
    "sound": "boom_low, choir_swell",
    "ideas": [
     "planetrise",
@@ -4502,8 +4502,8 @@
    "ideas": [
     "wellshaft",
     "lighthouse",
-    "chess",
-    "mirrorcrack"
+    "deepfall",
+    "chess"
    ]
   },
   {
@@ -4514,13 +4514,13 @@
    "light": "?",
    "look": "none",
    "trans": "blur",
-   "cam": "slide",
+   "cam": "rise",
    "sound": "thud, thud, thud",
    "ideas": [
     "rainbow",
     "bigfish",
-    "bloodriver",
-    "bookopen"
+    "deepfall",
+    "bloodriver"
    ]
   },
   {
@@ -4548,7 +4548,7 @@
    "light": "bright",
    "look": "none",
    "trans": "black",
-   "cam": "slide",
+   "cam": "pull",
    "sound": "amb_sea",
    "ideas": [
     "rockspring",
@@ -4563,9 +4563,9 @@
    "device": "grassgrow",
    "family": "earth",
    "light": "bright",
-   "look": "whisper",
+   "look": "sign",
    "trans": "fade",
-   "cam": "pull",
+   "cam": "slide",
    "sound": "wind_gust",
    "ideas": [
     "cloudshape",
@@ -4586,9 +4586,9 @@
    "sound": "page_turn, boom_low@:take",
    "ideas": [
     "verse",
+    "ascension",
     "cloudshape",
-    "mirrorcrack",
-    "manna"
+    "mirrorcrack"
    ]
   },
   {
@@ -4599,7 +4599,7 @@
    "light": "bright",
    "look": "inside",
    "trans": "cut",
-   "cam": "rise",
+   "cam": "push",
    "sound": "why_note2",
    "ideas": [
     "rockspring",
@@ -4611,18 +4611,18 @@
   {
    "n": 271,
    "text": "Not around your neck. On your shoulder.",
-   "device": "mirrorcrack",
+   "device": "glassbreak",
    "family": "edit",
    "light": "bright",
    "look": "slam",
    "trans": "slide",
-   "cam": "push",
+   "cam": "slide",
    "sound": "glass, boom_low",
    "ideas": [
     "firelake",
+    "deepfall",
     "mirrorcrack",
-    "filmburn",
-    "shadowtheatre"
+    "filmburn"
    ]
   },
   {
@@ -4650,7 +4650,7 @@
    "light": "dark",
    "look": "third",
    "trans": "whip",
-   "cam": "slide",
+   "cam": "rise",
    "sound": "whoosh_soft, ding",
    "ideas": [
     "firesword",
@@ -4701,7 +4701,7 @@
    "light": "middle",
    "look": "none",
    "trans": "iris",
-   "cam": "slide",
+   "cam": "pull",
    "sound": "amb_wind",
    "ideas": [
     "cloudshape",
@@ -4718,13 +4718,13 @@
    "light": "bright",
    "look": "hand",
    "trans": "cut",
-   "cam": "pull",
+   "cam": "slide",
    "sound": "thud, choir_swell",
    "ideas": [
     "firesword",
     "tidalwave",
     "floodgates",
-    "filmburn"
+    "deepfall"
    ]
   },
   {
@@ -4735,7 +4735,7 @@
    "light": "?",
    "look": "type",
    "trans": "through",
-   "cam": "rise",
+   "cam": "push",
    "sound": "pop, pop, pop",
    "ideas": [
     "lighthouse",
@@ -4752,7 +4752,7 @@
    "light": "middle",
    "look": "none",
    "trans": "cut",
-   "cam": "push",
+   "cam": "slide",
    "sound": "amb_fire_soft",
    "ideas": [
     "wineturn",
@@ -4773,9 +4773,9 @@
    "sound": "paper_snap, why_chord",
    "ideas": [
     "wellshaft",
+    "deepfall",
     "mosaic",
-    "filmburn",
-    "shadowtheatre"
+    "mirrorcrack"
    ]
   },
   {
@@ -4786,13 +4786,13 @@
    "light": "bright",
    "look": "sign",
    "trans": "cut",
-   "cam": "slide",
+   "cam": "rise",
    "sound": "thud, thud",
    "ideas": [
     "waterline",
     "waterfall",
-    "wipe",
-    "torchline"
+    "mirrorcrack",
+    "wipe"
    ]
   },
   {
@@ -4820,7 +4820,7 @@
    "light": "?",
    "look": "none",
    "trans": "cut",
-   "cam": "slide",
+   "cam": "pull",
    "sound": "tick, tick, tick",
    "ideas": [
     "cloudshape",
@@ -4837,13 +4837,13 @@
    "light": "middle",
    "look": "neon",
    "trans": "slide",
-   "cam": "pull",
+   "cam": "slide",
    "sound": "amb_rain_soft",
    "ideas": [
+    "deepfall",
     "cloudshape",
     "dewdrops",
-    "manna",
-    "skyfire"
+    "manna"
    ]
   },
   {
@@ -4854,13 +4854,13 @@
    "light": "?",
    "look": "whisper",
    "trans": "cut",
-   "cam": "rise",
+   "cam": "push",
    "sound": "why_note1",
    "ideas": [
     "thermal",
+    "mirrorcrack",
     "firelake",
-    "tidalwave",
-    "rockspring"
+    "tidalwave"
    ]
   },
   {
@@ -4871,13 +4871,13 @@
    "light": "bright",
    "look": "none",
    "trans": "whip",
-   "cam": "push",
+   "cam": "slide",
    "sound": "sparkle, sparkle",
    "ideas": [
     "orbit",
     "rain",
     "wellshaft",
-    "filmburn"
+    "deepfall"
    ]
   },
   {
@@ -4894,7 +4894,7 @@
     "waterline",
     "lavaflow",
     "wellshaft",
-    "filmburn"
+    "deepfall"
    ]
   },
   {
@@ -4905,7 +4905,7 @@
    "light": "dark",
    "look": "hollow",
    "trans": "iris",
-   "cam": "slide",
+   "cam": "rise",
    "sound": "choir_swell",
    "ideas": [
     "cloudshape",
@@ -4939,7 +4939,7 @@
    "light": "?",
    "look": "none",
    "trans": "through",
-   "cam": "slide",
+   "cam": "pull",
    "sound": "thud, thud, thud",
    "ideas": [
     "firesword",
@@ -4950,31 +4950,133 @@
   },
   {
    "n": 291,
-   "text": "So, judge. The necklace is still on the table.",
-   "device": "searchbeam",
-   "family": "light",
-   "light": "dark",
+   "text": "But before the verdict, let's test you, judge.",
+   "device": "arches",
+   "family": "old",
+   "light": "?",
    "look": "none",
    "trans": "black",
-   "cam": "pull",
-   "sound": "boom_low",
+   "cam": "slide",
+   "sound": "stone_roll, stone_roll, stone_roll",
    "ideas": [
-    "calmsea",
-    "claybody",
-    "cloudshape",
-    "manna"
+    "deepfall",
+    "mirrorcrack",
+    "filmburn",
+    "shadowtheatre"
    ]
   },
   {
    "n": 292,
-   "text": "Before you pick it up again, ask it three questions.",
-   "device": "three",
-   "family": "kit",
+   "text": "Three people. Three necklaces.",
+   "device": "shelf",
+   "family": "old",
    "light": "?",
    "look": "none",
    "trans": "cut",
-   "cam": "rise",
+   "cam": "push",
    "sound": "pop, pop, pop",
+   "ideas": [
+    "tidalwave",
+    "notes",
+    "shadowtheatre",
+    "torchline"
+   ]
+  },
+  {
+   "n": 293,
+   "text": "Number one. London, the year two thousand and six.",
+   "device": "rec",
+   "family": "old",
+   "light": "?",
+   "look": "chapter",
+   "trans": "blur",
+   "cam": "slide",
+   "sound": "click, stamp",
+   "ideas": [
+    "multiply",
+    "locusts",
+    "manna",
+    "skyfire"
+   ]
+  },
+  {
+   "n": 294,
+   "text": "A woman named Nadia works at the airport, at the check-in desk.",
+   "device": "context",
+   "family": "sig",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "paper_snap, paper_snap, paper_snap",
+   "ideas": [
+    "claybody",
+    "cloudshape",
+    "manna",
+    "skyfire"
+   ]
+  },
+  {
+   "n": 295,
+   "text": "Around her neck hangs a little cross, as small as a coin.",
+   "device": "ruler",
+   "family": "kit",
+   "light": "?",
+   "look": "none",
+   "trans": "fade",
+   "cam": "rise",
+   "sound": "tick, coin",
+   "ideas": [
+    "tidalwave",
+    "dewdrops",
+    "ripples",
+    "multiply"
+   ]
+  },
+  {
+   "n": 296,
+   "text": "Her company tells her to hide it, or to take it off.",
+   "device": "phone",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "pop, pop",
+   "ideas": [
+    "cloudshape",
+    "ascension",
+    "deepfall",
+    "firewheel"
+   ]
+  },
+  {
+   "n": 297,
+   "text": "It would have been so easy to hide it. She says no. And they send her home, without pay.",
+   "device": "snowfall",
+   "family": "sky",
+   "light": "middle",
+   "look": "slam",
+   "trans": "slide",
+   "cam": "pull",
+   "sound": "stamp, door_creak",
+   "ideas": [
+    "inferno",
+    "witheredtree",
+    "deepfall",
+    "waterfall"
+   ]
+  },
+  {
+   "n": 298,
+   "text": "She fights in court after court, for years.",
+   "device": "domino",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "thud, thud, thud",
    "ideas": [
     "manna",
     "skyfire",
@@ -4983,41 +5085,398 @@
    ]
   },
   {
-   "n": 293,
+   "n": 299,
+   "text": "And in two thousand and thirteen, the human rights court of Europe says, she was right.",
+   "device": "cloudbreak",
+   "family": "sky",
+   "light": "middle",
+   "look": "third",
+   "trans": "whip",
+   "cam": "push",
+   "sound": "hammer_clang, choir_swell",
+   "ideas": [
+    "netcast",
+    "cloudshape",
+    "manna",
+    "skyfire"
+   ]
+  },
+  {
+   "n": 300,
+   "text": "Her cross weighed almost nothing. But it cost her something.",
+   "device": "ledger",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "tick, coin, coin",
+   "ideas": [
+    "bigfish",
+    "bloodriver",
+    "deepfall",
+    "well"
+   ]
+  },
+  {
+   "n": 301,
+   "text": "So what do you say? Symbol, or idol?",
+   "device": "compass",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "iris",
+   "cam": "pull",
+   "sound": "tick, tick",
+   "ideas": [
+    "wellshaft",
+    "deepfall",
+    "mirrorcrack",
+    "filmburn"
+   ]
+  },
+  {
+   "n": 302,
+   "text": "Number two. A famous man on a stage.",
+   "device": "laser",
+   "family": "kit",
+   "light": "?",
+   "look": "rank",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "crowd_shout, stamp",
+   "ideas": [
+    "locusts",
+    "cloudshape",
+    "manna",
+    "skyfire"
+   ]
+  },
+  {
+   "n": 303,
+   "text": "His cross is as big as a hand, and full of diamonds.",
+   "device": "jewelcity",
+   "family": "light",
+   "light": "bright",
+   "look": "giant",
+   "trans": "through",
+   "cam": "push",
+   "sound": "sparkle, sparkle",
+   "ideas": [
+    "cloudshape",
+    "manna",
+    "skyfire",
+    "skyroll"
+   ]
+  },
+  {
+   "n": 304,
+   "text": "He kisses it when the cameras are on.",
+   "device": "heads",
+   "family": "kit",
+   "light": "?",
+   "look": "sign",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "click, click",
+   "ideas": [
+    "cloudshape",
+    "manna",
+    "skyfire",
+    "skyroll"
+   ]
+  },
+  {
+   "n": 305,
+   "text": "Maybe he means it. Maybe he doesn't. We can't see his heart.",
+   "device": "flutedglass",
+   "family": "edit",
+   "light": "bright",
+   "look": "hand",
+   "trans": "blur",
+   "cam": "slide",
+   "sound": "why_note2",
+   "ideas": [
+    "lavaflow",
+    "wellshaft",
+    "deepfall",
+    "orbit"
+   ]
+  },
+  {
+   "n": 306,
+   "text": "But is that still a sign? Or is it only a price?",
+   "device": "peel",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "paper_snap",
+   "ideas": [
+    "calmsea",
+    "claybody",
+    "ripples",
+    "bloodriver"
+   ]
+  },
+  {
+   "n": 307,
+   "text": "Number three. An old woman in a small kitchen.",
+   "device": "windowbeam",
+   "family": "light",
+   "light": "dark",
+   "look": "chapter",
+   "trans": "fade",
+   "cam": "slide",
+   "sound": "door_creak, stamp",
+   "ideas": [
+    "tidalwave",
+    "dewdrops",
+    "multiply",
+    "ripples"
+   ]
+  },
+  {
+   "n": 308,
+   "text": "Her cross is so old that the edges are gone.",
+   "device": "sandpour",
+   "family": "earth",
+   "light": "dark",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "amb_stone",
+   "ideas": [
+    "cloudshape",
+    "manna",
+    "skyfire",
+    "skyroll"
+   ]
+  },
+  {
+   "n": 309,
+   "text": "She doesn't know much about Rome, or Greek letters, or bronze snakes.",
+   "device": "boxes",
+   "family": "kit",
+   "light": "?",
+   "look": "none",
+   "trans": "slide",
+   "cam": "rise",
+   "sound": "tick, tick, tick",
+   "ideas": [
+    "multiply",
+    "orbit",
+    "cloudshape",
+    "manna"
+   ]
+  },
+  {
+   "n": 310,
+   "text": "But every time she's afraid, she holds it, and says one name.",
+   "device": "holyfire",
+   "family": "fire",
+   "light": "middle",
+   "look": "hand",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "amb_fire_soft, choir_swell",
+   "ideas": [
+    "filmburn",
+    "deepfall",
+    "firewall",
+    "lavaflow"
+   ]
+  },
+  {
+   "n": 311,
+   "text": "Not the name of the cross. His name.",
+   "device": "lightwrite",
+   "family": "light",
+   "light": "dark",
+   "look": "inside",
+   "trans": "whip",
+   "cam": "pull",
+   "sound": "choir_swell",
+   "ideas": [
+    "deepfall",
+    "mirrorcrack",
+    "filmburn",
+    "shadowtheatre"
+   ]
+  },
+  {
+   "n": 312,
+   "text": "Same shape. Three necks. Three different stories.",
+   "device": "three",
+   "family": "kit",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "pop, pop, pop",
+   "ideas": [
+    "cloudshape",
+    "swap",
+    "rails",
+    "manna"
+   ]
+  },
+  {
+   "n": 313,
+   "text": "Did you notice what you just did? You didn't judge the gold. You looked for the heart.",
+   "device": "xray",
+   "family": "our",
+   "light": "?",
+   "look": "slam",
+   "trans": "iris",
+   "cam": "push",
+   "sound": "whoosh_soft, heartbeat",
+   "ideas": [
+    "lavaflow",
+    "wellshaft",
+    "deepfall",
+    "heartbeat"
+   ]
+  },
+  {
+   "n": 314,
+   "text": "And that's exactly what God does.",
+   "device": "thermal",
+   "family": "edit",
+   "light": "dark",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "choir_swell, heartbeat",
+   "ideas": [
+    "cloudshape",
+    "manna",
+    "skyfire",
+    "skyroll"
+   ]
+  },
+  {
+   "n": 315,
+   "text": "\"Man looks at the outward appearance, but Yahweh looks at the heart.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "page_turn, heartbeat@:heart",
+   "ideas": [
+    "verse",
+    "lavaflow",
+    "deepfall",
+    "heartbeat"
+   ]
+  },
+  {
+   "n": 316,
+   "text": "So be careful now, because there's a fourth necklace in this courtroom.",
+   "device": "shadowpass",
+   "family": "light",
+   "light": "middle",
+   "look": "neon",
+   "trans": "through",
+   "cam": "pull",
+   "sound": "why_shadow, boom_low",
+   "ideas": [
+    "ascension",
+    "blackhole",
+    "lighthouse",
+    "cloudshape"
+   ]
+  },
+  {
+   "n": 317,
+   "text": "Yours.",
+   "device": "mirror",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "flash",
+   "cam": "rise",
+   "sound": "glass",
+   "ideas": [
+    "wellshaft",
+    "cloudshape",
+    "manna",
+    "skyfire"
+   ]
+  },
+  {
+   "n": 318,
+   "text": "So, judge. The necklace is still on the table.",
+   "device": "searchbeam",
+   "family": "light",
+   "light": "dark",
+   "look": "none",
+   "trans": "black",
+   "cam": "push",
+   "sound": "boom_low",
+   "ideas": [
+    "calmsea",
+    "claybody",
+    "ripples",
+    "cloudshape"
+   ]
+  },
+  {
+   "n": 319,
+   "text": "Before you pick it up again, ask it three questions.",
+   "device": "reasons",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "pop, pop, pop",
+   "ideas": [
+    "drybones",
+    "manna",
+    "skyfire",
+    "torchline"
+   ]
+  },
+  {
+   "n": 320,
    "text": "Do I trust you, or do I trust him?",
    "device": "duel",
    "family": "old",
    "light": "?",
    "look": "none",
    "trans": "blur",
-   "cam": "push",
+   "cam": "slide",
    "sound": "whoosh_soft, whip",
    "ideas": [
     "wellshaft",
-    "filmburn",
-    "shadowtheatre",
-    "cloudshape"
+    "deepfall",
+    "mirrorcrack",
+    "filmburn"
    ]
   },
   {
-   "n": 294,
+   "n": 321,
    "text": "Do I wear you to be seen, or to remember?",
    "device": "filmburn",
    "family": "edit",
    "light": "bright",
    "look": "stack",
    "trans": "cut",
-   "cam": "pull",
+   "cam": "push",
    "sound": "click, whoosh_soft",
    "ideas": [
+    "riverbend",
     "wellshaft",
-    "filmburn",
-    "shadowtheatre",
-    "cloudshape"
+    "deepfall",
+    "mirrorcrack"
    ]
   },
   {
-   "n": 295,
+   "n": 322,
    "text": "And if I lost you tonight, would I lose him too?",
    "device": "candleglow",
    "family": "fire",
@@ -5034,48 +5493,48 @@
    ]
   },
   {
-   "n": 296,
+   "n": 323,
    "text": "If the answer is no, then put it on, and wear it without fear.",
    "device": "desertbloom",
    "family": "earth",
    "light": "bright",
    "look": "pixel",
    "trans": "cut",
-   "cam": "push",
+   "cam": "pull",
    "sound": "choir_swell",
    "ideas": [
     "inferno",
     "witheredtree",
-    "blackhole",
-    "lighthouse"
+    "ascension",
+    "blackhole"
    ]
   },
   {
-   "n": 297,
+   "n": 324,
    "text": "And tomorrow, when it touches your skin, let it say one thing.",
    "device": "morningroom",
    "family": "light",
    "light": "middle",
    "look": "none",
    "trans": "slide",
-   "cam": "slide",
+   "cam": "rise",
    "sound": "sparkle",
    "ideas": [
     "wellshaft",
-    "shadowtheatre",
-    "cloudshape",
-    "manna"
+    "deepfall",
+    "mirrorcrack",
+    "shadowtheatre"
    ]
   },
   {
-   "n": 298,
+   "n": 325,
    "text": "Somebody carried this for me.",
    "device": "crosslight",
    "family": "light",
    "light": "middle",
    "look": "giant",
    "trans": "cut",
-   "cam": "pull",
+   "cam": "push",
    "sound": "choir_swell, why_chord",
    "ideas": [
     "cloudshape",
@@ -5085,24 +5544,24 @@
    ]
   },
   {
-   "n": 299,
+   "n": 326,
    "text": "And somewhere in Rome, on a broken wall, a boy still lifts his hand.",
    "device": "mosaic",
    "family": "edit",
    "light": "bright",
    "look": "none",
    "trans": "whip",
-   "cam": "rise",
+   "cam": "pull",
    "sound": "choir_swell",
    "ideas": [
     "calmsea",
     "claybody",
-    "cloudshape",
-    "manna"
+    "ripples",
+    "mirrorcrack"
    ]
   },
   {
-   "n": 300,
+   "n": 327,
    "text": "They laughed at him for a cross. Now two billion people know that sign.",
    "device": "disc",
    "family": "old",
@@ -5119,24 +5578,24 @@
    ]
   },
   {
-   "n": 301,
+   "n": 328,
    "text": "So what's your verdict now? Symbol, idol, or something more?",
    "device": "poll",
    "family": "old",
    "light": "?",
    "look": "none",
    "trans": "iris",
-   "cam": "push",
+   "cam": "slide",
    "sound": "pop, pop, pop",
    "ideas": [
     "bigfish",
     "bloodriver",
     "wellshaft",
-    "well"
+    "deepfall"
    ]
   },
   {
-   "n": 302,
+   "n": 329,
    "text": "Did it change? Tell me in the comments.",
    "device": "=",
    "family": "",
@@ -5153,14 +5612,14 @@
    ]
   },
   {
-   "n": 303,
+   "n": 330,
    "text": "And if that little cross looks different to you than it did twenty minutes ago, then we had a deal. Subscribe.",
    "device": "btn",
    "family": "old",
    "light": "?",
    "look": "sign",
    "trans": "cut",
-   "cam": "pull",
+   "cam": "push",
    "sound": "coin, ding",
    "ideas": [
     "wallshadow",
@@ -5170,7 +5629,7 @@
    ]
   },
   {
-   "n": 304,
+   "n": 331,
    "text": "Because there's one thing on that hill that I still can't explain easily.",
    "device": "hurricane",
    "family": "sky",
@@ -5182,12 +5641,12 @@
    "ideas": [
     "calmsea",
     "claybody",
-    "blackhole",
-    "lighthouse"
+    "ripples",
+    "ascension"
    ]
   },
   {
-   "n": 305,
+   "n": 332,
    "text": "If this was the plan all along, then why did Jesus cry out, \"My God, my God, why have you forsaken me?\"",
    "device": "verse",
    "family": "text",
@@ -5204,20 +5663,20 @@
    ]
   },
   {
-   "n": 306,
+   "n": 333,
    "text": "That question is next.",
    "device": "eclipse",
    "family": "light",
    "light": "dark",
    "look": "hollow",
    "trans": "black",
-   "cam": "push",
+   "cam": "pull",
    "sound": "riser, why_chord",
    "ideas": [
+    "deepfall",
     "cloudshape",
     "manna",
-    "skyfire",
-    "skyroll"
+    "skyfire"
    ]
   }
  ]
