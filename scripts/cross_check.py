@@ -35,7 +35,8 @@ def plan(P):
     early = [i for i, q in enumerate(L) if "?" in q["text"] and at[i] < (15 if short else 60)]
     if len(early) < (1 if short else 2): bad.append(f"{len(early)} open question(s) in the first {'15 s' if short else 'minute'} (want {1 if short else 2})")
     # 5 the subscribe must be EARNED: a reason, the right moment, a picture that acts. Never begging, never a trick
-    sub = [i for i, q in enumerate(L) if re.search(r"\bsubscrib|\bfollow (me|us|for)", q["text"].lower())]; beg = re.compile(r"please (subscribe|like)|smash|hit that|don'?t forget to|make sure (to|you)|support (the|my|our) channel", re.I)
+    sub = [i for i, q in enumerate(L) if re.search(r"\bsubscrib|\bfollow (me|us|for)", re.sub(r'["\u201c][^"\u201d]*["\u201d]', "", q["text"].lower()))]  # "follow me" inside a Bible quote is Jesus, not us
+    beg = re.compile(r"please (subscribe|like)|smash|hit that|don'?t forget to|make sure (to|you)|support (the|my|our) channel", re.I)
     for i in [i for i, q in enumerate(L) if beg.search(q["text"])]: bad.append(f"sentence {i}: this is begging. Give a reason: a bet, a promise that is kept, the next secret")
     want = (1, 1) if short else (2, 4)
     if not want[0] <= len(sub) <= want[1]: bad.append(f"subscribe is said {len(sub)} times (want {want[0]}{'' if want[0] == want[1] else ' to ' + str(want[1])})")

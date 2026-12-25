@@ -156,6 +156,7 @@ for _n, (_g, _w) in CINE.items(): BRAIN[_n] = dict(kit="cine", tags=[k for k, r 
 # FORMAT (owner, 2026-12-24): every film is 16:9 or a Short 9:16. In script.md, under AUTO-SETTINGS: "- Format: 9:16"
 WIDE_ONLY = set("polaroid newsprint projector crashzoom cubeturn upsidedown cardflip deepfall bookopen fireeyes breadbreak bigfish filmstrip starword liquidmorph".split())   # seen in projects/old-kit: cut off or unreadable in a tall picture
 TALL = ({n for n in BRAIN if BRAIN[n]["kit"] in ("old", "cine")} | {"verse", "figure"}) - WIDE_ONLY   # drawn for the tall picture too. All others stand on a small wide stage there
+@__import__('functools').lru_cache(maxsize=None)   # read once: it was opened 140,000 times for a 20-minute script (1:45 minutes)
 def fmt(p): f = _P(p) / "script.md"; return "9:16" if f.exists() and _re.search(r"(?im)^\W*format:\s*9:16", f.read_text(encoding="utf8")) else "16:9"
 def old_collection():  # the 318 entries of the old catalogue -> where they live today
     return {l.split()[0]: tuple(l.split()[1:3]) for l in (_P(__file__).resolve().parents[1] / "data/old_devices.txt").read_text(encoding="utf8").splitlines() if l and l[0] != "#"}

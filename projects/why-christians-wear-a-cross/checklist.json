@@ -1,0 +1,5224 @@
+{
+ "made": 1798226690,
+ "lines": [
+  {
+   "n": 0,
+   "text": "Someone near you is wearing an execution tool around their neck.",
+   "device": "rackfocus",
+   "family": "edit",
+   "light": "middle",
+   "look": "stack",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "why_shadow, boom_low",
+   "ideas": [
+    "ravens",
+    "firering",
+    "serpentcoil",
+    "wellshaft"
+   ]
+  },
+  {
+   "n": 1,
+   "text": "It's small. It's shiny. And it was built to kill people slowly.",
+   "device": "goldmelt",
+   "family": "earth",
+   "light": "dark",
+   "look": "hand",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "sparkle, hit",
+   "ideas": [
+    "tidalwave",
+    "dustdevil",
+    "towercloud",
+    "dropcrown"
+   ]
+  },
+  {
+   "n": 2,
+   "text": "We call it a cross.",
+   "device": "redsky",
+   "family": "sky",
+   "light": "middle",
+   "look": "giant",
+   "trans": "fade",
+   "cam": "slide",
+   "sound": "thunder",
+   "ideas": [
+    "oceanwaves",
+    "groundsplit",
+    "wellshaft",
+    "anointoil"
+   ]
+  },
+  {
+   "n": 3,
+   "text": "Now here's the strange part.",
+   "device": "crashzoom",
+   "family": "edit",
+   "light": "middle",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "whip",
+   "ideas": [
+    "rainshafts",
+    "shelf",
+    "dustdevil",
+    "chiasm"
+   ]
+  },
+  {
+   "n": 4,
+   "text": "Search the whole Bible, and you won't find one verse that says, wear this.",
+   "device": "bookstacks",
+   "family": "old",
+   "light": "?",
+   "look": "pixel",
+   "trans": "slide",
+   "cam": "rise",
+   "sound": "thud, thud, thud, thud, stamp",
+   "ideas": [
+    "filmstrip",
+    "cityfire",
+    "planetrise",
+    "bookstacks"
+   ]
+  },
+  {
+   "n": 5,
+   "text": "Not from Moses. Not from Paul. Not even from Jesus.",
+   "device": "strips",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "whip",
+   "cam": "push",
+   "sound": "whip, whip, whip",
+   "ideas": [
+    "skyfire",
+    "prisonbars",
+    "moonwater",
+    "filmstrip"
+   ]
+  },
+  {
+   "n": 6,
+   "text": "But you will find a command that says, make no image, and don't bow down to it.",
+   "device": "sheetlight",
+   "family": "sky",
+   "light": "dark",
+   "look": "slam",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "thunder, stamp",
+   "ideas": [
+    "grassgrow",
+    "wellshaft",
+    "sparkshower",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 7,
+   "text": "So what is that little cross? A symbol, or an idol?",
+   "device": "scale",
+   "family": "kit",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "stone_roll, stone_roll",
+   "ideas": [
+    "towercloud",
+    "moltenpour",
+    "groundsplit",
+    "multiply"
+   ]
+  },
+  {
+   "n": 8,
+   "text": "Tonight, the necklace goes on trial. And you are the judge.",
+   "device": "cloudbreak",
+   "family": "sky",
+   "light": "middle",
+   "look": "sign",
+   "trans": "iris",
+   "cam": "push",
+   "sound": "hammer_clang, choir_swell",
+   "ideas": [
+    "lightpulse",
+    "moonwater",
+    "brandmark",
+    "nightvision"
+   ]
+  },
+  {
+   "n": 9,
+   "text": "You'll see a cruel joke, scratched into a wall in Rome.",
+   "device": "torchlight",
+   "family": "fire",
+   "light": "dark",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "flame_whoosh, rock_strike",
+   "ideas": [
+    "cloudburst",
+    "firering",
+    "wellshaft",
+    "anointoil"
+   ]
+  },
+  {
+   "n": 10,
+   "text": "You'll see a holy thing that God himself ordered, and a good king who broke it to pieces.",
+   "device": "moltenpour+potshatter",
+   "family": "fire",
+   "light": "middle",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "flame_whoosh, choir_swell, hammer_clang",
+   "ideas": [
+    "mirrorcrack",
+    "towercloud",
+    "firewheel",
+    "brandmark"
+   ]
+  },
+  {
+   "n": 11,
+   "text": "And at the very end, you'll hear the one command about a cross that Jesus really gave.",
+   "device": "progress",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "through",
+   "cam": "slide",
+   "sound": "riser, ding",
+   "ideas": [
+    "icemelt",
+    "pulse",
+    "nightvision",
+    "mirrorlake"
+   ]
+  },
+  {
+   "n": 12,
+   "text": "Almost nobody wears that one.",
+   "device": "crowd",
+   "family": "kit",
+   "light": "?",
+   "look": "whisper",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "crowd_shout",
+   "ideas": [
+    "fireball",
+    "firelake",
+    "glowsea",
+    "rockspring"
+   ]
+  },
+  {
+   "n": 13,
+   "text": "But first, your verdict. Symbol, idol, or just jewelry?",
+   "device": "poll",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "blur",
+   "cam": "pull",
+   "sound": "pop, pop, pop",
+   "ideas": [
+    "filmstrip",
+    "polaroid",
+    "watercolour",
+    "popupbook"
+   ]
+  },
+  {
+   "n": 14,
+   "text": "Write it in the comments now, before the first witness speaks.",
+   "device": "=",
+   "family": "",
+   "light": "",
+   "look": "hand",
+   "trans": "cut",
+   "cam": "still",
+   "sound": "typing",
+   "ideas": [
+    "bloodriver",
+    "surfacing",
+    "cloudburst",
+    "manna"
+   ]
+  },
+  {
+   "n": 15,
+   "text": "And here's my deal with you.",
+   "device": "seal",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "black",
+   "cam": "slide",
+   "sound": "paper_snap, stamp",
+   "ideas": [
+    "dustdevil",
+    "rainshafts",
+    "wellshaft",
+    "anointoil"
+   ]
+  },
+  {
+   "n": 16,
+   "text": "If that cross still looks the same to you at the end, you owe me nothing.",
+   "device": "mirrorlake",
+   "family": "water",
+   "light": "bright",
+   "look": "type",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "typing, coin",
+   "ideas": [
+    "smolder",
+    "dustdevil",
+    "lavafall",
+    "calmsea"
+   ]
+  },
+  {
+   "n": 17,
+   "text": "But if it looks different, you subscribe.",
+   "device": "btn",
+   "family": "old",
+   "light": "?",
+   "look": "sign",
+   "trans": "fade",
+   "cam": "slide",
+   "sound": "pop, ding",
+   "ideas": [
+    "smolder",
+    "wavecrash",
+    "saltpillar",
+    "filmstrip"
+   ]
+  },
+  {
+   "n": 18,
+   "text": "Deal? Then take it off for a moment, and lay it on the table.",
+   "device": "ripples",
+   "family": "water",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "coin",
+   "ideas": [
+    "ascension",
+    "cloudshape",
+    "dropcrown",
+    "calmsea"
+   ]
+  },
+  {
+   "n": 19,
+   "text": "Let's begin with the hole in the case.",
+   "device": "pitview",
+   "family": "earth",
+   "light": "middle",
+   "look": "stack",
+   "trans": "black",
+   "cam": "rise",
+   "sound": "wind_gust",
+   "ideas": [
+    "towercloud",
+    "oceanwaves",
+    "inkwater",
+    "cloudburst"
+   ]
+  },
+  {
+   "n": 20,
+   "text": "The Bible tells God's people what to eat, when to rest, and how to pray.",
+   "device": "tablet",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "rock_strike, rock_strike, rock_strike",
+   "ideas": [
+    "tidalwave",
+    "poollight",
+    "notes",
+    "shadowtheatre"
+   ]
+  },
+  {
+   "n": 21,
+   "text": "It even talks about clothes.",
+   "device": "windlines",
+   "family": "sky",
+   "light": "bright",
+   "look": "none",
+   "trans": "slide",
+   "cam": "pull",
+   "sound": "wind_gust",
+   "ideas": [
+    "skyfire",
+    "cloudburst",
+    "boltfield",
+    "hailstorm"
+   ]
+  },
+  {
+   "n": 22,
+   "text": "But a cross on a chain? Silence.",
+   "device": "frostover",
+   "family": "water",
+   "light": "middle",
+   "look": "inside",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "wind_gust",
+   "ideas": [
+    "filmstrip",
+    "groundsplit",
+    "polaroid",
+    "watercolour"
+   ]
+  },
+  {
+   "n": 23,
+   "text": "Paul talks about the cross in letter after letter.",
+   "device": "letter",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "whip",
+   "cam": "push",
+   "sound": "page_turn, page_turn",
+   "ideas": [
+    "prisonbars",
+    "groundsplit",
+    "cloudburst",
+    "manna"
+   ]
+  },
+  {
+   "n": 24,
+   "text": "But not once does he say, hang it around your neck.",
+   "device": "wordburn",
+   "family": "fire",
+   "light": "dark",
+   "look": "inside",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "flame_whoosh",
+   "ideas": [
+    "popupbook",
+    "hangclouds",
+    "firering",
+    "avalanche"
+   ]
+  },
+  {
+   "n": 25,
+   "text": "Peter never wore one. Mary never wore one.",
+   "device": "splitscreen",
+   "family": "edit",
+   "light": "middle",
+   "look": "banner",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "pop, pop",
+   "ideas": [
+    "skyfire",
+    "prisonbars",
+    "timer",
+    "cloudburst"
+   ]
+  },
+  {
+   "n": 26,
+   "text": "If you had walked into the first church in Jerusalem, you would have seen bread, and a cup, and tired, happy people.",
+   "device": "breadbreak+oillamp",
+   "family": "earth",
+   "light": "middle",
+   "look": "none",
+   "trans": "iris",
+   "cam": "rise",
+   "sound": "door_creak, sparkle, flame_whoosh",
+   "ideas": [
+    "tidalwave",
+    "notes",
+    "riverbend",
+    "poollight"
+   ]
+  },
+  {
+   "n": 27,
+   "text": "But no cross on the wall. No cross on the door. No cross on anybody's neck.",
+   "device": "sonarping",
+   "family": "edit",
+   "light": "dark",
+   "look": "slam",
+   "trans": "through",
+   "cam": "pull",
+   "sound": "stamp, stamp, stamp",
+   "ideas": [
+    "cloudburst",
+    "firering",
+    "groundsplit",
+    "filmstrip"
+   ]
+  },
+  {
+   "n": 28,
+   "text": "And if you had offered them one, they would have stepped back in horror.",
+   "device": "cloudburst",
+   "family": "sky",
+   "light": "middle",
+   "look": "hollow",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "thunder",
+   "ideas": [
+    "firesword",
+    "tidalwave",
+    "floodgates",
+    "saltpillar"
+   ]
+  },
+  {
+   "n": 29,
+   "text": "Why? Because they had seen the real one.",
+   "device": "eyereflect",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "blur",
+   "cam": "push",
+   "sound": "heartbeat",
+   "ideas": [
+    "planetrise",
+    "smokecolumn",
+    "riverbend",
+    "mirage"
+   ]
+  },
+  {
+   "n": 30,
+   "text": "They knew the sound it made.",
+   "device": "pulse",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "hammer_clang, hammer_clang, hammer_clang",
+   "ideas": [
+    "firebody",
+    "boltfield",
+    "hailstorm",
+    "dustdevil"
+   ]
+  },
+  {
+   "n": 31,
+   "text": "So before we ask why we wear it, we have to see what they saw.",
+   "device": "lids",
+   "family": "kit",
+   "light": "?",
+   "look": "none",
+   "trans": "fade",
+   "cam": "pull",
+   "sound": "whoosh_soft",
+   "ideas": [
+    "nightvision",
+    "manna",
+    "skyfire",
+    "torchline"
+   ]
+  },
+  {
+   "n": 32,
+   "text": "Come with me. Outside the city. Next to the road.",
+   "device": "step",
+   "family": "sig",
+   "light": "?",
+   "look": "none",
+   "trans": "iris",
+   "cam": "rise",
+   "sound": "whoosh_soft, wind_gust",
+   "ideas": [
+    "cityfire",
+    "neonword",
+    "deepfall",
+    "tidalwave"
+   ]
+  },
+  {
+   "n": 33,
+   "text": "Rome had many ways to kill a man.",
+   "device": "smokecolumn",
+   "family": "fire",
+   "light": "middle",
+   "look": "third",
+   "trans": "black",
+   "cam": "push",
+   "sound": "thunder",
+   "ideas": [
+    "wall",
+    "boltfield",
+    "hailstorm",
+    "dustdevil"
+   ]
+  },
+  {
+   "n": 34,
+   "text": "A sword was quick. That was for citizens.",
+   "device": "sparkshower",
+   "family": "fire",
+   "light": "dark",
+   "look": "stack",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "sword_ring",
+   "ideas": [
+    "firesword",
+    "boltfield",
+    "hailstorm",
+    "dustdevil"
+   ]
+  },
+  {
+   "n": 35,
+   "text": "The cross was for slaves, for rebels, for people who didn't count.",
+   "device": "columns",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "slide",
+   "cam": "slide",
+   "sound": "thud, thud, thud",
+   "ideas": [
+    "tidalwave",
+    "poollight",
+    "notes",
+    "groundsplit"
+   ]
+  },
+  {
+   "n": 36,
+   "text": "It wasn't only made to kill you. It was made to erase you.",
+   "device": "foamshore",
+   "family": "water",
+   "light": "bright",
+   "look": "hollow",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "amb_sea",
+   "ideas": [
+    "firebody",
+    "filmburn",
+    "boltfield",
+    "hailstorm"
+   ]
+  },
+  {
+   "n": 37,
+   "text": "But before the end, there was a walk.",
+   "device": "steps",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "whip",
+   "cam": "slide",
+   "sound": "thud, thud",
+   "ideas": [
+    "moonwater",
+    "glowsea",
+    "dunewind",
+    "nightvision"
+   ]
+  },
+  {
+   "n": 38,
+   "text": "The condemned man often had to carry the wood himself. Through the streets. Past his neighbors. Past his own children.",
+   "device": "dustroad+slices",
+   "family": "earth",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "door_creak, thud, crowd_shout, heartbeat",
+   "ideas": [
+    "riverbend",
+    "prisonbars",
+    "mountainpass",
+    "grassgrow"
+   ]
+  },
+  {
+   "n": 39,
+   "text": "Remember that walk. We'll need it at the end.",
+   "device": "polaroid",
+   "family": "edit",
+   "light": "middle",
+   "look": "whisper",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "click",
+   "ideas": [
+    "moonwater",
+    "wellshaft",
+    "anointoil",
+    "paintmelt"
+   ]
+  },
+  {
+   "n": 40,
+   "text": "They took your clothes. They took your name. And they put you where everybody had to walk past.",
+   "device": "paintmelt+lensflare",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "through",
+   "cam": "pull",
+   "sound": "paper_snap, paper_snap, wind_gust",
+   "ideas": [
+    "moonwater",
+    "glowsea",
+    "poollight",
+    "rockspring"
+   ]
+  },
+  {
+   "n": 41,
+   "text": "After one slave revolt, Rome put up about six thousand crosses along a single road.",
+   "device": "disc",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "blur",
+   "cam": "pull",
+   "sound": "boom_low",
+   "ideas": [
+    "firetongues",
+    "glowsea",
+    "dunewind",
+    "timer"
+   ]
+  },
+  {
+   "n": 42,
+   "text": "Imagine that walk. Mile after mile.",
+   "device": "scroll",
+   "family": "sig",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "wind_gust, thud, thud",
+   "ideas": [
+    "moonwater",
+    "glowsea",
+    "dunewind",
+    "flood"
+   ]
+  },
+  {
+   "n": 43,
+   "text": "The Roman speaker Cicero said that even the word cross should stay far away from a citizen's eyes, and ears, and thoughts.",
+   "device": "cinema+pointers",
+   "family": "kit",
+   "light": "?",
+   "look": "third",
+   "trans": "fade",
+   "cam": "slide",
+   "sound": "crowd_shout, pop, pop, pop",
+   "ideas": [
+    "orbit",
+    "skyfire",
+    "fireeyes",
+    "firelake"
+   ]
+  },
+  {
+   "n": 44,
+   "text": "Not the thing. The word.",
+   "device": "ashword",
+   "family": "fire",
+   "light": "dark",
+   "look": "inside",
+   "trans": "slide",
+   "cam": "pull",
+   "sound": "wind_gust",
+   "ideas": [
+    "orbit",
+    "pills",
+    "shelf",
+    "rain"
+   ]
+  },
+  {
+   "n": 45,
+   "text": "And for a Jew, it was even worse.",
+   "device": "hangclouds",
+   "family": "sky",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "why_shadow",
+   "ideas": [
+    "skyfire",
+    "boltfield",
+    "hailstorm",
+    "dustdevil"
+   ]
+  },
+  {
+   "n": 46,
+   "text": "The law of Moses said, \"He who is hanged is accursed of God.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "tear",
+   "cam": "push",
+   "sound": "thunder",
+   "ideas": [
+    "verse",
+    "boltfield",
+    "hailstorm",
+    "dustdevil"
+   ]
+  },
+  {
+   "n": 47,
+   "text": "So a cross didn't say, this man is holy.",
+   "device": "halospin",
+   "family": "light",
+   "light": "middle",
+   "look": "pixel",
+   "trans": "whip",
+   "cam": "push",
+   "sound": "why_break",
+   "ideas": [
+    "groundsplit",
+    "fireword",
+    "boltfield",
+    "hailstorm"
+   ]
+  },
+  {
+   "n": 48,
+   "text": "It said, this man is trash, and even heaven doesn't want him.",
+   "device": "brandmark",
+   "family": "fire",
+   "light": "middle",
+   "look": "inside",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "flame_whoosh",
+   "ideas": [
+    "boltfield",
+    "manna",
+    "skyfire",
+    "joyburst"
+   ]
+  },
+  {
+   "n": 49,
+   "text": "Now think about the first Christians.",
+   "device": "glowsea",
+   "family": "water",
+   "light": "dark",
+   "look": "none",
+   "trans": "fade",
+   "cam": "slide",
+   "sound": "sparkle",
+   "ideas": [
+    "bloodriver",
+    "surfacing",
+    "shelf",
+    "chiasm"
+   ]
+  },
+  {
+   "n": 50,
+   "text": "They walked into that world, and they said, our God died on one of those.",
+   "device": "lightpulse",
+   "family": "light",
+   "light": "bright",
+   "look": "none",
+   "trans": "iris",
+   "cam": "push",
+   "sound": "boom_low",
+   "ideas": [
+    "dollyzoom",
+    "waterline",
+    "tidalwave",
+    "teardrop"
+   ]
+  },
+  {
+   "n": 51,
+   "text": "What do you think people did?",
+   "device": "quietline",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "riser",
+   "ideas": [
+    "tidalwave",
+    "shadowtheatre",
+    "poollight",
+    "notes"
+   ]
+  },
+  {
+   "n": 52,
+   "text": "They laughed.",
+   "device": "heads",
+   "family": "kit",
+   "light": "?",
+   "look": "slam",
+   "trans": "flash",
+   "cam": "pull",
+   "sound": "crowd_shout",
+   "ideas": [
+    "boltfield",
+    "hailstorm",
+    "dustdevil",
+    "towercloud"
+   ]
+  },
+  {
+   "n": 53,
+   "text": "And we still have the joke.",
+   "device": "wipefog",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "black",
+   "cam": "rise",
+   "sound": "whoosh_soft",
+   "ideas": [
+    "smolder",
+    "calmsea",
+    "claybody",
+    "wellshaft"
+   ]
+  },
+  {
+   "n": 54,
+   "text": "In Rome, on the Palatine Hill, somebody scratched a picture into the plaster of a wall.",
+   "device": "tiltshift+figure",
+   "family": "edit",
+   "light": "bright",
+   "look": "sign",
+   "trans": "through",
+   "cam": "push",
+   "sound": "whoosh_soft, rock_strike, rock_strike",
+   "ideas": [
+    "cloudshape",
+    "firering",
+    "flamewipe",
+    "firebody"
+   ]
+  },
+  {
+   "n": 55,
+   "text": "It's about eighteen hundred years old.",
+   "device": "hourglass",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "blur",
+   "cam": "pull",
+   "sound": "tick, tick",
+   "ideas": [
+    "dunewind",
+    "treegrow",
+    "timer",
+    "manna"
+   ]
+  },
+  {
+   "n": 56,
+   "text": "It shows a man on a cross. But the man has the head of a donkey.",
+   "device": "chalkboard",
+   "family": "edit",
+   "light": "dark",
+   "look": "inside",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "rock_strike, boing",
+   "ideas": [
+    "coalbed",
+    "anointoil",
+    "groundsplit",
+    "filmstrip"
+   ]
+  },
+  {
+   "n": 57,
+   "text": "Below him stands a young man, with one hand raised.",
+   "device": "laser",
+   "family": "kit",
+   "light": "?",
+   "look": "none",
+   "trans": "fade",
+   "cam": "push",
+   "sound": "why_note1",
+   "ideas": [
+    "waterpour",
+    "fireball",
+    "lavafall",
+    "popupbook"
+   ]
+  },
+  {
+   "n": 58,
+   "text": "And under it, in bad handwriting, it says, Alexamenos worships his god.",
+   "device": "figure",
+   "family": "text",
+   "light": "?",
+   "look": "hand",
+   "trans": "cut",
+   "cam": "travel",
+   "sound": "rock_strike, rock_strike",
+   "ideas": [
+    "waterline",
+    "lavaflow",
+    "dollyzoom",
+    "bubblepic"
+   ]
+  },
+  {
+   "n": 59,
+   "text": "We don't know much about Alexamenos.",
+   "device": "reveal",
+   "family": "kit",
+   "light": "?",
+   "look": "third",
+   "trans": "slide",
+   "cam": "slide",
+   "sound": "wind_gust",
+   "ideas": [
+    "neonword",
+    "giants",
+    "multiply",
+    "wellshaft"
+   ]
+  },
+  {
+   "n": 60,
+   "text": "Maybe he was a servant. Maybe he was still a boy.",
+   "device": "cardflip",
+   "family": "edit",
+   "light": "dark",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "paper_snap",
+   "ideas": [
+    "smolder",
+    "calmsea",
+    "claybody",
+    "boltfield"
+   ]
+  },
+  {
+   "n": 61,
+   "text": "But we know this. He believed in Jesus, and they made him pay for it.",
+   "device": "arrows",
+   "family": "kit",
+   "light": "?",
+   "look": "none",
+   "trans": "whip",
+   "cam": "rise",
+   "sound": "crowd_shout, whip",
+   "ideas": [
+    "firebody",
+    "filmstrip",
+    "watercolour",
+    "popupbook"
+   ]
+  },
+  {
+   "n": 62,
+   "text": "Look at it for a moment.",
+   "device": "desk",
+   "family": "kit",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "paper_snap, tick",
+   "ideas": [
+    "smolder",
+    "dropcrown",
+    "wellshaft",
+    "calmsea"
+   ]
+  },
+  {
+   "n": 63,
+   "text": "This may be the oldest picture of Jesus on the cross that we have.",
+   "device": "timeline",
+   "family": "kit",
+   "light": "?",
+   "look": "none",
+   "trans": "iris",
+   "cam": "pull",
+   "sound": "whoosh_soft, ding",
+   "ideas": [
+    "filmstrip",
+    "deepfall",
+    "hexreveal",
+    "mirrorcrack"
+   ]
+  },
+  {
+   "n": 64,
+   "text": "And it wasn't drawn by a friend. It was drawn by a bully.",
+   "device": "mirrorworld",
+   "family": "edit",
+   "light": "bright",
+   "look": "stack",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "why_shadow",
+   "ideas": [
+    "lighthouse",
+    "boltfield",
+    "hailstorm",
+    "dustdevil"
+   ]
+  },
+  {
+   "n": 65,
+   "text": "Paul knew that laugh very well.",
+   "device": "echo",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "through",
+   "cam": "push",
+   "sound": "crowd_shout, crowd_shout",
+   "ideas": [
+    "wellshaft",
+    "prisonbars",
+    "boltfield",
+    "hailstorm"
+   ]
+  },
+  {
+   "n": 66,
+   "text": "\"But we preach Christ crucified; a stumbling block to Jews, and foolishness to Greeks.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "page_turn",
+   "ideas": [
+    "verse",
+    "filmstrip",
+    "watercolour",
+    "popupbook"
+   ]
+  },
+  {
+   "n": 67,
+   "text": "But here's the part that gives me chills.",
+   "device": "icewalk",
+   "family": "water",
+   "light": "middle",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "amb_ice",
+   "ideas": [
+    "rainshafts",
+    "shelf",
+    "dustdevil",
+    "timer"
+   ]
+  },
+  {
+   "n": 68,
+   "text": "In the next room, somebody scratched an answer. Two words.",
+   "device": "doorlight",
+   "family": "light",
+   "light": "dark",
+   "look": "rank",
+   "trans": "blur",
+   "cam": "pull",
+   "sound": "door_creak, rock_strike",
+   "ideas": [
+    "cloudshape",
+    "firebody",
+    "deepfall",
+    "giants"
+   ]
+  },
+  {
+   "n": 69,
+   "text": "Alexamenos, faithful.",
+   "device": "stonecarve",
+   "family": "earth",
+   "light": "middle",
+   "look": "inside",
+   "trans": "black",
+   "cam": "rise",
+   "sound": "rock_strike, choir_swell",
+   "ideas": [
+    "boltfield",
+    "hailstorm",
+    "dustdevil",
+    "towercloud"
+   ]
+  },
+  {
+   "n": 70,
+   "text": "Did a friend write it? Did he write it himself? Nobody knows.",
+   "device": "chips",
+   "family": "kit",
+   "light": "?",
+   "look": "type",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "pop, pop",
+   "ideas": [
+    "fireball",
+    "firelake",
+    "rockspring",
+    "prisonbars"
+   ]
+  },
+  {
+   "n": 71,
+   "text": "But somebody looked at that cruel cross, and didn't run.",
+   "device": "firering",
+   "family": "fire",
+   "light": "middle",
+   "look": "sign",
+   "trans": "fade",
+   "cam": "pull",
+   "sound": "flame_whoosh, choir_swell",
+   "ideas": [
+    "cloudshape",
+    "firebody",
+    "giants",
+    "peek"
+   ]
+  },
+  {
+   "n": 72,
+   "text": "So did the first Christians wear crosses after that?",
+   "device": "flamewipe",
+   "family": "fire",
+   "light": "bright",
+   "look": "none",
+   "trans": "black",
+   "cam": "slide",
+   "sound": "flame_whoosh",
+   "ideas": [
+    "bloodriver",
+    "surfacing",
+    "manna",
+    "skyfire"
+   ]
+  },
+  {
+   "n": 73,
+   "text": "Not the way you think.",
+   "device": "flutedglass",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "why_note1",
+   "ideas": [
+    "filmstrip",
+    "watercolour",
+    "popupbook",
+    "nightvision"
+   ]
+  },
+  {
+   "n": 74,
+   "text": "Around the year two hundred, a teacher named Clement wrote about the rings on their fingers.",
+   "device": "shelf",
+   "family": "old",
+   "light": "?",
+   "look": "third",
+   "trans": "slide",
+   "cam": "slide",
+   "sound": "thud, coin",
+   "ideas": [
+    "dunewind",
+    "treegrow",
+    "starwheel",
+    "worlds"
+   ]
+  },
+  {
+   "n": 75,
+   "text": "Which picture should a Christian choose?",
+   "device": "fork",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "whip",
+   "ideas": [
+    "firelake",
+    "filmstrip",
+    "deepfall",
+    "hexreveal"
+   ]
+  },
+  {
+   "n": 76,
+   "text": "He says, a dove. A fish. A ship in the wind. Or an anchor.",
+   "device": "whitebirds+fishschool+oceanwaves",
+   "family": "earth",
+   "light": "bright",
+   "look": "slam",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "amb_wings, pop, pop, thud",
+   "ideas": [
+    "bigfish",
+    "netcast",
+    "dustdevil",
+    "wavecrash"
+   ]
+  },
+  {
+   "n": 77,
+   "text": "Now look at his list again. Something is missing.",
+   "device": "magnify",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "whip",
+   "cam": "slide",
+   "sound": "riser",
+   "ideas": [
+    "smolder",
+    "fireeyes",
+    "bigfish",
+    "wellshaft"
+   ]
+  },
+  {
+   "n": 78,
+   "text": "There's no cross.",
+   "device": "strikeout",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "stamp",
+   "ideas": [
+    "groundsplit",
+    "boltfield",
+    "hailstorm",
+    "dustdevil"
+   ]
+  },
+  {
+   "n": 79,
+   "text": "Another Christian writer from that time says it even more clearly.",
+   "device": "woodcut",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "iris",
+   "cam": "slide",
+   "sound": "page_turn",
+   "ideas": [
+    "hailstorm",
+    "skyfire",
+    "sandpour",
+    "serpentcoil"
+   ]
+  },
+  {
+   "n": 80,
+   "text": "Crosses, he says, we neither worship nor wish for.",
+   "device": "pen",
+   "family": "kit",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "amb_pencil, tick",
+   "ideas": [
+    "wellshaft",
+    "anointoil",
+    "potterwheel",
+    "filmstrip"
+   ]
+  },
+  {
+   "n": 81,
+   "text": "Case closed? Not yet.",
+   "device": "gavel",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "through",
+   "cam": "rise",
+   "sound": "hammer_clang",
+   "ideas": [
+    "firesword",
+    "filmstrip",
+    "watercolour",
+    "popupbook"
+   ]
+  },
+  {
+   "n": 82,
+   "text": "Because at the same time, in North Africa, a man named Tertullian lets a secret slip.",
+   "device": "smokereveal",
+   "family": "fire",
+   "light": "bright",
+   "look": "neon",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "whoosh_soft, sparkle",
+   "ideas": [
+    "nightvision",
+    "starflight",
+    "sandpour",
+    "popupbook"
+   ]
+  },
+  {
+   "n": 83,
+   "text": "When we go in and out, he says. When we put on our shoes. When we light the lamps.",
+   "device": "cards",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "blur",
+   "cam": "pull",
+   "sound": "door_creak, thud, flame_whoosh",
+   "ideas": [
+    "hexreveal",
+    "filmburn",
+    "lighthouse",
+    "thunder"
+   ]
+  },
+  {
+   "n": 84,
+   "text": "We trace the sign on our forehead.",
+   "device": "lightwrite",
+   "family": "light",
+   "light": "dark",
+   "look": "inside",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "sparkle",
+   "ideas": [
+    "bloodriver",
+    "bethstar",
+    "wellshaft",
+    "anointoil"
+   ]
+  },
+  {
+   "n": 85,
+   "text": "Do you see it? They had a cross.",
+   "device": "constel",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "fade",
+   "cam": "push",
+   "sound": "choir_swell",
+   "ideas": [
+    "groundsplit",
+    "wellshaft",
+    "anointoil",
+    "potterwheel"
+   ]
+  },
+  {
+   "n": 86,
+   "text": "But it wasn't gold. It wasn't silver. You couldn't buy it, and you couldn't steal it.",
+   "device": "pills",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "pop, pop, pop, pop",
+   "ideas": [
+    "filmstrip",
+    "watercolour",
+    "popupbook",
+    "nightvision"
+   ]
+  },
+  {
+   "n": 87,
+   "text": "They drew it with one finger, on their own skin, and a second later it was gone.",
+   "device": "watercolour",
+   "family": "edit",
+   "light": "bright",
+   "look": "whisper",
+   "trans": "slide",
+   "cam": "pull",
+   "sound": "whoosh_soft",
+   "ideas": [
+    "timer",
+    "reasons",
+    "manna",
+    "skyfire"
+   ]
+  },
+  {
+   "n": 88,
+   "text": "Only God saw it.",
+   "device": "lightstairs",
+   "family": "light",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "choir_swell",
+   "ideas": [
+    "boltfield",
+    "hailstorm",
+    "dustdevil",
+    "towercloud"
+   ]
+  },
+  {
+   "n": 89,
+   "text": "And there was one more hiding place. Their books.",
+   "device": "seabed",
+   "family": "water",
+   "light": "middle",
+   "look": "type",
+   "trans": "whip",
+   "cam": "push",
+   "sound": "amb_deep",
+   "ideas": [
+    "firelake",
+    "poollight",
+    "serpentcoil",
+    "filmburn"
+   ]
+  },
+  {
+   "n": 90,
+   "text": "In some of the oldest copies of the Gospels, the writers did something strange with the word cross.",
+   "device": "burnedge",
+   "family": "fire",
+   "light": "bright",
+   "look": "stack",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "amb_pencil",
+   "ideas": [
+    "fireeyes",
+    "bigfish",
+    "waterpour",
+    "bloodriver"
+   ]
+  },
+  {
+   "n": 91,
+   "text": "They didn't just write it. They squeezed two Greek letters into one little drawing.",
+   "device": "puzzle",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "iris",
+   "cam": "slide",
+   "sound": "paper_snap, paper_snap, ding",
+   "ideas": [
+    "towercloud",
+    "multiply",
+    "timer",
+    "orbit"
+   ]
+  },
+  {
+   "n": 92,
+   "text": "A straight pole, with a loop on top.",
+   "device": "figure",
+   "family": "text",
+   "light": "?",
+   "look": "hand",
+   "trans": "cut",
+   "cam": "travel",
+   "sound": "amb_pencil, tick, tick",
+   "ideas": [
+    "bouldercrush",
+    "boltfield",
+    "hailstorm",
+    "dustdevil"
+   ]
+  },
+  {
+   "n": 93,
+   "text": "Look at it closely. It looks like a man, hanging on a cross.",
+   "device": "liquidmorph",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "through",
+   "cam": "push",
+   "sound": "choir_swell",
+   "ideas": [
+    "smolder",
+    "saltpillar",
+    "wellshaft",
+    "nightvision"
+   ]
+  },
+  {
+   "n": 94,
+   "text": "It's tiny. It's smaller than your fingernail.",
+   "device": "wordcloud",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "pop, pop",
+   "ideas": [
+    "serpentcoil",
+    "giants",
+    "wellshaft",
+    "anointoil"
+   ]
+  },
+  {
+   "n": 95,
+   "text": "Hidden inside the word, on the page, where no bully would ever look.",
+   "device": "nightvision",
+   "family": "edit",
+   "light": "middle",
+   "look": "sign",
+   "trans": "blur",
+   "cam": "pull",
+   "sound": "amb_scan",
+   "ideas": [
+    "smolder",
+    "orbit",
+    "firewheel",
+    "nightvision"
+   ]
+  },
+  {
+   "n": 96,
+   "text": "So how did an invisible sign become a golden necklace?",
+   "device": "goldmelt",
+   "family": "earth",
+   "light": "dark",
+   "look": "inside",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "riser, sparkle",
+   "ideas": [
+    "bloodriver",
+    "towercloud",
+    "icemelt",
+    "wineturn"
+   ]
+  },
+  {
+   "n": 97,
+   "text": "For that, we need an emperor.",
+   "device": "curtain",
+   "family": "kit",
+   "light": "?",
+   "look": "none",
+   "trans": "fade",
+   "cam": "push",
+   "sound": "curtain_whoosh, shofar",
+   "ideas": [
+    "wellshaft",
+    "anointoil",
+    "potterwheel",
+    "filmstrip"
+   ]
+  },
+  {
+   "n": 98,
+   "text": "The year is three hundred and twelve.",
+   "device": "starflight",
+   "family": "light",
+   "light": "dark",
+   "look": "giant",
+   "trans": "black",
+   "cam": "pull",
+   "sound": "riser, hit",
+   "ideas": [
+    "dunewind",
+    "treegrow",
+    "drought",
+    "timer"
+   ]
+  },
+  {
+   "n": 99,
+   "text": "Constantine stands outside Rome, and tomorrow he has to fight for his life.",
+   "device": "rainshafts",
+   "family": "sky",
+   "light": "bright",
+   "look": "third",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "amb_wind, heartbeat",
+   "ideas": [
+    "waterline",
+    "fountain",
+    "bloodink",
+    "witheredtree"
+   ]
+  },
+  {
+   "n": 100,
+   "text": "The old writers tell us that he saw a sign. They don't agree on what he saw, or when.",
+   "device": "bethstar+tug",
+   "family": "light",
+   "light": "dark",
+   "look": "none",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "choir_swell, door_creak, door_creak",
+   "ideas": [
+    "bloodriver",
+    "bethstar",
+    "wellshaft",
+    "anointoil"
+   ]
+  },
+  {
+   "n": 101,
+   "text": "But he won.",
+   "device": "joyburst",
+   "family": "fire",
+   "light": "middle",
+   "look": "slam",
+   "trans": "flash",
+   "cam": "pull",
+   "sound": "shofar, crowd_shout",
+   "ideas": [
+    "filmstrip",
+    "popupbook",
+    "deepfall",
+    "hexreveal"
+   ]
+  },
+  {
+   "n": 102,
+   "text": "His helper Eusebius says it was a cross of light, above the sun.",
+   "device": "constel",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "whip",
+   "cam": "rise",
+   "sound": "choir_swell",
+   "ideas": [
+    "hailstorm",
+    "riverbend",
+    "planetrise",
+    "lighthouse"
+   ]
+  },
+  {
+   "n": 103,
+   "text": "Another writer says it was only a dream, the night before the battle.",
+   "device": "moonroom",
+   "family": "light",
+   "light": "dark",
+   "look": "third",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "crickets_night",
+   "ideas": [
+    "torchline",
+    "inferno",
+    "neonword",
+    "moonwater"
+   ]
+  },
+  {
+   "n": 104,
+   "text": "And suddenly, the sign of the criminals was the sign of the emperor.",
+   "device": "flap",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "iris",
+   "cam": "pull",
+   "sound": "tick, ding",
+   "ideas": [
+    "boltstrike",
+    "bloodriver",
+    "towercloud",
+    "icemelt"
+   ]
+  },
+  {
+   "n": 105,
+   "text": "Then something happened that almost nobody talks about.",
+   "device": "peek",
+   "family": "old",
+   "light": "?",
+   "look": "hand",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "pop",
+   "ideas": [
+    "flood",
+    "moonwater",
+    "fireball",
+    "fireeyes"
+   ]
+  },
+  {
+   "n": 106,
+   "text": "Later writers tell us that he put an end to it. No more crucifixions.",
+   "device": "sunriser",
+   "family": "light",
+   "light": "bright",
+   "look": "stack",
+   "trans": "through",
+   "cam": "push",
+   "sound": "choir_swell",
+   "ideas": [
+    "serpentcoil",
+    "lightrain",
+    "manna",
+    "skyfire"
+   ]
+  },
+  {
+   "n": 107,
+   "text": "Think about what that means.",
+   "device": "dropcrown",
+   "family": "water",
+   "light": "dark",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "why_note2",
+   "ideas": [
+    "orbit",
+    "boltfield",
+    "hailstorm",
+    "dustdevil"
+   ]
+  },
+  {
+   "n": 108,
+   "text": "Children grew up who had never seen a man on a cross.",
+   "device": "grassgrow",
+   "family": "earth",
+   "light": "bright",
+   "look": "none",
+   "trans": "blur",
+   "cam": "pull",
+   "sound": "sparkle",
+   "ideas": [
+    "riverbend",
+    "planetrise",
+    "groundsplit",
+    "boltfield"
+   ]
+  },
+  {
+   "n": 109,
+   "text": "They had never heard it. They had never smelled it.",
+   "device": "ravens",
+   "family": "sky",
+   "light": "middle",
+   "look": "none",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "amb_wings, wind_gust",
+   "ideas": [
+    "boltfield",
+    "hailstorm",
+    "dustdevil",
+    "towercloud"
+   ]
+  },
+  {
+   "n": 110,
+   "text": "And only then, when the real thing was gone from the roads, could the small thing become beautiful.",
+   "device": "rewind",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "fade",
+   "cam": "push",
+   "sound": "whip, whoosh_soft, sparkle",
+   "ideas": [
+    "towercloud",
+    "dustdevil",
+    "tidalwave",
+    "icemelt"
+   ]
+  },
+  {
+   "n": 111,
+   "text": "Even so, artists waited.",
+   "device": "potterwheel",
+   "family": "earth",
+   "light": "dark",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "amb_stone",
+   "ideas": [
+    "skyfire",
+    "boltfield",
+    "hailstorm",
+    "dustdevil"
+   ]
+  },
+  {
+   "n": 112,
+   "text": "The first church pictures we have of Jesus on the cross come about four hundred years after he died.",
+   "device": "stainedglass",
+   "family": "edit",
+   "light": "middle",
+   "look": "rank",
+   "trans": "slide",
+   "cam": "slide",
+   "sound": "choir_swell",
+   "ideas": [
+    "mosaic",
+    "lighthouse",
+    "dunewind",
+    "treegrow"
+   ]
+  },
+  {
+   "n": 113,
+   "text": "Four hundred years.",
+   "device": "rings",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "tick, tick, ding",
+   "ideas": [
+    "dunewind",
+    "treegrow",
+    "timer",
+    "manna"
+   ]
+  },
+  {
+   "n": 114,
+   "text": "That's how long it took to look at it.",
+   "device": "teardrop",
+   "family": "water",
+   "light": "middle",
+   "look": "none",
+   "trans": "whip",
+   "cam": "slide",
+   "sound": "why_note3",
+   "ideas": [
+    "smolder",
+    "wellshaft",
+    "riverbend",
+    "mountainpass"
+   ]
+  },
+  {
+   "n": 115,
+   "text": "And even today, Christians don't all wear the same one.",
+   "device": "duel",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "slide",
+   "cam": "pull",
+   "sound": "whoosh_soft, whip",
+   "ideas": [
+    "skyfire",
+    "neonword",
+    "timer",
+    "swap"
+   ]
+  },
+  {
+   "n": 116,
+   "text": "Look closely at the next cross you see. Is somebody on it?",
+   "device": "hologram",
+   "family": "edit",
+   "light": "dark",
+   "look": "type",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "amb_scan, tick",
+   "ideas": [
+    "wellshaft",
+    "deepfall",
+    "furnace",
+    "cloudshape"
+   ]
+  },
+  {
+   "n": 117,
+   "text": "Many Catholics keep Jesus on the cross, because they say, never forget what it cost him.",
+   "device": "stainedlight",
+   "family": "light",
+   "light": "middle",
+   "look": "hand",
+   "trans": "iris",
+   "cam": "push",
+   "sound": "choir_swell",
+   "ideas": [
+    "moonwater",
+    "groundsplit",
+    "wall",
+    "prisonbars"
+   ]
+  },
+  {
+   "n": 118,
+   "text": "Many Protestants leave it empty, because they say, he isn't there anymore.",
+   "device": "rollstone",
+   "family": "earth",
+   "light": "bright",
+   "look": "giant",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "stone_roll",
+   "ideas": [
+    "dustdevil",
+    "wall",
+    "prisonbars",
+    "ascension"
+   ]
+  },
+  {
+   "n": 119,
+   "text": "One cross remembers Friday. The other one remembers Sunday.",
+   "device": "daynight",
+   "family": "light",
+   "light": "middle",
+   "look": "banner",
+   "trans": "through",
+   "cam": "slide",
+   "sound": "boom_low, choir_swell",
+   "ideas": [
+    "giants",
+    "groundsplit",
+    "wipe",
+    "swap"
+   ]
+  },
+  {
+   "n": 120,
+   "text": "And you need both days.",
+   "device": "stitch",
+   "family": "sig",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "paper_snap",
+   "ideas": [
+    "flood",
+    "manna",
+    "skyfire",
+    "torchline"
+   ]
+  },
+  {
+   "n": 121,
+   "text": "So is that the answer? Did an emperor hang it around our necks?",
+   "device": "chalkboard",
+   "family": "edit",
+   "light": "dark",
+   "look": "inside",
+   "trans": "blur",
+   "cam": "slide",
+   "sound": "amb_pencil, why_break",
+   "ideas": [
+    "serpentcoil",
+    "whirlwind",
+    "wellshaft",
+    "anointoil"
+   ]
+  },
+  {
+   "n": 122,
+   "text": "If that were the whole story, I would take it off right now.",
+   "device": "icecrack",
+   "family": "water",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "glass",
+   "ideas": [
+    "cloudshape",
+    "cityfire",
+    "netcast",
+    "ascension"
+   ]
+  },
+  {
+   "n": 123,
+   "text": "But then I met a woman named Macrina.",
+   "device": "firstlight",
+   "family": "light",
+   "light": "bright",
+   "look": "inside",
+   "trans": "fade",
+   "cam": "rise",
+   "sound": "choir_swell",
+   "ideas": [
+    "manna",
+    "skyfire",
+    "torchline",
+    "inferno"
+   ]
+  },
+  {
+   "n": 124,
+   "text": "She was no queen. She could have been rich, and she gave it all away.",
+   "device": "waterpour",
+   "family": "water",
+   "light": "bright",
+   "look": "stack",
+   "trans": "black",
+   "cam": "push",
+   "sound": "coin, whoosh_soft",
+   "ideas": [
+    "sandpour",
+    "dollyzoom",
+    "wipe",
+    "towercloud"
+   ]
+  },
+  {
+   "n": 125,
+   "text": "She shared one table with the women who used to be her servants.",
+   "device": "cupfill",
+   "family": "water",
+   "light": "dark",
+   "look": "sign",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "sparkle",
+   "ideas": [
+    "timer",
+    "boltfield",
+    "hailstorm",
+    "dustdevil"
+   ]
+  },
+  {
+   "n": 126,
+   "text": "In the year three hundred and seventy-nine, she died on a hard bed on the floor.",
+   "device": "candleglow",
+   "family": "fire",
+   "light": "dark",
+   "look": "third",
+   "trans": "slide",
+   "cam": "slide",
+   "sound": "flame_whoosh, wind_gust",
+   "ideas": [
+    "inferno",
+    "hailstorm",
+    "dunewind",
+    "treegrow"
+   ]
+  },
+  {
+   "n": 127,
+   "text": "Her brother was there. He was a famous bishop, and he wrote it all down.",
+   "device": "inkwater",
+   "family": "water",
+   "light": "bright",
+   "look": "hand",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "amb_pencil",
+   "ideas": [
+    "firetongues",
+    "volcano",
+    "whirlpool",
+    "wellshaft"
+   ]
+  },
+  {
+   "n": 128,
+   "text": "They wanted to dress her for the grave, but they couldn't find one good dress.",
+   "device": "embroidery",
+   "family": "edit",
+   "light": "bright",
+   "look": "pixel",
+   "trans": "whip",
+   "cam": "slide",
+   "sound": "whoosh_soft",
+   "ideas": [
+    "bloodriver",
+    "thorncreep",
+    "grapes",
+    "deepfall"
+   ]
+  },
+  {
+   "n": 129,
+   "text": "And then a friend put her hand on Macrina's neck.",
+   "device": "heart",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "heartbeat",
+   "ideas": [
+    "lighthouse",
+    "fireball",
+    "manna",
+    "skyfire"
+   ]
+  },
+  {
+   "n": 130,
+   "text": "Look, she said. Look what was hanging there.",
+   "device": "bubblepic",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "iris",
+   "cam": "rise",
+   "sound": "pop",
+   "ideas": [
+    "smolder",
+    "wellshaft",
+    "saltpillar",
+    "boltfield"
+   ]
+  },
+  {
+   "n": 131,
+   "text": "It was a thin little string.",
+   "device": "spiderweb",
+   "family": "earth",
+   "light": "dark",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "why_note1",
+   "ideas": [
+    "towercloud",
+    "multiply",
+    "boltfield",
+    "hailstorm"
+   ]
+  },
+  {
+   "n": 132,
+   "text": "And on it, a cross. Not of gold. Of iron.",
+   "device": "forge",
+   "family": "fire",
+   "light": "dark",
+   "look": "hollow",
+   "trans": "through",
+   "cam": "pull",
+   "sound": "hammer_clang, choir_swell",
+   "ideas": [
+    "groundsplit",
+    "jewelcity",
+    "filmstrip",
+    "popupbook"
+   ]
+  },
+  {
+   "n": 133,
+   "text": "Her own brother hadn't known.",
+   "device": "underwater",
+   "family": "water",
+   "light": "dark",
+   "look": "whisper",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "amb_deep",
+   "ideas": [
+    "boltfield",
+    "hailstorm",
+    "dustdevil",
+    "towercloud"
+   ]
+  },
+  {
+   "n": 134,
+   "text": "She never showed it. She never talked about it. She wore it under her clothes, on her heart, where only she could feel it.",
+   "device": "xray",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "blur",
+   "cam": "push",
+   "sound": "whoosh_soft, heartbeat",
+   "ideas": [
+    "lavaflow",
+    "icemelt",
+    "waterline",
+    "poollight"
+   ]
+  },
+  {
+   "n": 135,
+   "text": "Now ask yourself, judge. Was that an idol?",
+   "device": "kaleido",
+   "family": "edit",
+   "light": "bright",
+   "look": "slam",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "why_break",
+   "ideas": [
+    "wellshaft",
+    "furnace",
+    "boltfield",
+    "hailstorm"
+   ]
+  },
+  {
+   "n": 136,
+   "text": "Was that fashion?",
+   "device": "neonword",
+   "family": "light",
+   "light": "middle",
+   "look": "inside",
+   "trans": "fade",
+   "cam": "pull",
+   "sound": "pop",
+   "ideas": [
+    "furnace",
+    "boltfield",
+    "hailstorm",
+    "dustdevil"
+   ]
+  },
+  {
+   "n": 137,
+   "text": "Or was it something else?",
+   "device": "window",
+   "family": "sig",
+   "light": "?",
+   "look": "hand",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "glass, why_note3",
+   "ideas": [
+    "fireeyes",
+    "bigfish",
+    "bloodriver",
+    "well"
+   ]
+  },
+  {
+   "n": 138,
+   "text": "Keep her in your mind, because now it gets dangerous.",
+   "device": "shadowpass",
+   "family": "light",
+   "light": "middle",
+   "look": "none",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "why_shadow",
+   "ideas": [
+    "cage",
+    "firewall",
+    "polaroid",
+    "wellshaft"
+   ]
+  },
+  {
+   "n": 139,
+   "text": "The prosecutor stands up. And he has a very strong case.",
+   "device": "blast",
+   "family": "fire",
+   "light": "middle",
+   "look": "chapter",
+   "trans": "black",
+   "cam": "pull",
+   "sound": "door_creak, boom_low",
+   "ideas": [
+    "popupbook",
+    "giants",
+    "furnace",
+    "boltfield"
+   ]
+  },
+  {
+   "n": 140,
+   "text": "He opens the Ten Commandments.",
+   "device": "volcano",
+   "family": "fire",
+   "light": "middle",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "thunder",
+   "ideas": [
+    "firewall",
+    "groundsplit",
+    "timer",
+    "boltfield"
+   ]
+  },
+  {
+   "n": 141,
+   "text": "\"You shall not make for yourselves an idol, nor any image of anything that is in the heavens above.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "page_turn",
+   "ideas": [
+    "verse",
+    "cloudsea",
+    "wellshaft",
+    "boltfield"
+   ]
+  },
+  {
+   "n": 142,
+   "text": "And then the next line.",
+   "device": "boltfield",
+   "family": "sky",
+   "light": "dark",
+   "look": "hand",
+   "trans": "whip",
+   "cam": "rise",
+   "sound": "thunder",
+   "ideas": [
+    "deepfall",
+    "manna",
+    "skyfire",
+    "torchline"
+   ]
+  },
+  {
+   "n": 143,
+   "text": "\"You shall not bow yourself down to them, nor serve them.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "tear",
+   "cam": "push",
+   "sound": "page_turn",
+   "ideas": [
+    "verse",
+    "wellshaft",
+    "firetongues",
+    "whirlpool"
+   ]
+  },
+  {
+   "n": 144,
+   "text": "Now, he says, look at your people.",
+   "device": "whippan",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "whip",
+   "ideas": [
+    "tidalwave",
+    "wellshaft",
+    "shadowtheatre",
+    "smolder"
+   ]
+  },
+  {
+   "n": 145,
+   "text": "They kiss it before the game. They squeeze it in the airplane.",
+   "device": "freezeframe+cloudsea",
+   "family": "edit",
+   "light": "bright",
+   "look": "inside",
+   "trans": "iris",
+   "cam": "slide",
+   "sound": "crowd_shout, click, wind_gust, heartbeat",
+   "ideas": [
+    "manna",
+    "skyfire",
+    "torchline",
+    "inferno"
+   ]
+  },
+  {
+   "n": 146,
+   "text": "They hang it in the car, and then they drive like the devil.",
+   "device": "vhs",
+   "family": "edit",
+   "light": "bright",
+   "look": "slam",
+   "trans": "through",
+   "cam": "rise",
+   "sound": "whip, boing",
+   "ideas": [
+    "torchline",
+    "inferno",
+    "manna",
+    "skyfire"
+   ]
+  },
+  {
+   "n": 147,
+   "text": "They're afraid to take it off, because something bad might happen.",
+   "device": "cage",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "door_creak, thud",
+   "ideas": [
+    "ascension",
+    "cloudshape",
+    "fireeyes",
+    "bigfish"
+   ]
+  },
+  {
+   "n": 148,
+   "text": "What do you call a thing that you trust to protect you?",
+   "device": "smolder",
+   "family": "fire",
+   "light": "middle",
+   "look": "hollow",
+   "trans": "blur",
+   "cam": "pull",
+   "sound": "amb_fire_soft",
+   "ideas": [
+    "wellshaft",
+    "anointoil",
+    "filmstrip",
+    "popupbook"
+   ]
+  },
+  {
+   "n": 149,
+   "text": "In the Bible, that has a name.",
+   "device": "lavafall",
+   "family": "fire",
+   "light": "middle",
+   "look": "giant",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "boom_low",
+   "ideas": [
+    "fireword",
+    "hailstorm",
+    "dustdevil",
+    "towercloud"
+   ]
+  },
+  {
+   "n": 150,
+   "text": "And he isn't finished.",
+   "device": "avalanche",
+   "family": "earth",
+   "light": "middle",
+   "look": "none",
+   "trans": "fade",
+   "cam": "push",
+   "sound": "amb_quake",
+   "ideas": [
+    "claybody",
+    "hailstorm",
+    "dustdevil",
+    "towercloud"
+   ]
+  },
+  {
+   "n": 151,
+   "text": "Soldiers sewed this sign on their clothes, and killed in the name of the man who said, love your enemies.",
+   "device": "wildfire+smokebody",
+   "family": "fire",
+   "light": "bright",
+   "look": "third",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "sword_ring, sword_ring, why_note3",
+   "ideas": [
+    "planetrise",
+    "bloodriver",
+    "emberheart",
+    "heartbeat"
+   ]
+  },
+  {
+   "n": 152,
+   "text": "People have worn it on the outside, and hated on the inside.",
+   "device": "mask",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "whip",
+   "ideas": [
+    "shadowtheatre",
+    "tidalwave",
+    "firewheel",
+    "poollight"
+   ]
+  },
+  {
+   "n": 153,
+   "text": "And then he plays the card that you've probably seen online.",
+   "device": "phone",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "whip",
+   "cam": "push",
+   "sound": "pop, pop",
+   "ideas": [
+    "planetrise",
+    "riverbend",
+    "manna",
+    "skyfire"
+   ]
+  },
+  {
+   "n": 154,
+   "text": "The cross is pagan, he says. It's older than Jesus.",
+   "device": "glitch",
+   "family": "edit",
+   "light": "middle",
+   "look": "pixel",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "why_break",
+   "ideas": [
+    "serpentcoil",
+    "giants",
+    "moonwater",
+    "groundsplit"
+   ]
+  },
+  {
+   "n": 155,
+   "text": "And in sixteen thirty-four, in Salem, Massachusetts, a leader named John Endecott had enough.",
+   "device": "blizzard+firebody",
+   "family": "sky",
+   "light": "bright",
+   "look": "third",
+   "trans": "iris",
+   "cam": "slide",
+   "sound": "amb_wind, flame_whoosh",
+   "ideas": [
+    "manna",
+    "coalbed",
+    "torchline",
+    "netcast"
+   ]
+  },
+  {
+   "n": 156,
+   "text": "He looked at the English flag. There was a red cross on it.",
+   "device": "ring",
+   "family": "kit",
+   "light": "?",
+   "look": "none",
+   "trans": "through",
+   "cam": "travel",
+   "sound": "amb_flag, tick",
+   "ideas": [
+    "groundsplit",
+    "hailstorm",
+    "dustdevil",
+    "towercloud"
+   ]
+  },
+  {
+   "n": 157,
+   "text": "To him, that cross was an idol. So he had it cut out of the flag.",
+   "device": "sliceslide",
+   "family": "edit",
+   "light": "bright",
+   "look": "sign",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "paper_snap, whip",
+   "ideas": [
+    "groundsplit",
+    "hailstorm",
+    "dustdevil",
+    "towercloud"
+   ]
+  },
+  {
+   "n": 158,
+   "text": "They punished him for it. For one year, he was not allowed to hold any office.",
+   "device": "prisonbars",
+   "family": "light",
+   "light": "dark",
+   "look": "rank",
+   "trans": "blur",
+   "cam": "pull",
+   "sound": "door_creak",
+   "ideas": [
+    "dunewind",
+    "treegrow",
+    "fireball",
+    "timer"
+   ]
+  },
+  {
+   "n": 159,
+   "text": "But he had asked a question that still hurts.",
+   "device": "coalbed",
+   "family": "fire",
+   "light": "middle",
+   "look": "whisper",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "amb_fire_soft",
+   "ideas": [
+    "calmsea",
+    "claybody",
+    "filmstrip",
+    "popupbook"
+   ]
+  },
+  {
+   "n": 160,
+   "text": "Can a cross become an idol?",
+   "device": "fireword",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "fade",
+   "cam": "push",
+   "sound": "flame_whoosh",
+   "ideas": [
+    "towercloud",
+    "icemelt",
+    "bloodriver",
+    "wineturn"
+   ]
+  },
+  {
+   "n": 161,
+   "text": "Be honest. Have you ever trusted the necklace more than the man?",
+   "device": "mirror",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "glass",
+   "ideas": [
+    "serpentcoil",
+    "lightrain",
+    "firetongues",
+    "wavecrash"
+   ]
+  },
+  {
+   "n": 162,
+   "text": "If you still wear it only for luck, the prosecutor has already won.",
+   "device": "sandpour",
+   "family": "earth",
+   "light": "dark",
+   "look": "giant",
+   "trans": "slide",
+   "cam": "slide",
+   "sound": "amb_stone, stamp",
+   "ideas": [
+    "calmsea",
+    "claybody",
+    "wellshaft",
+    "anointoil"
+   ]
+  },
+  {
+   "n": 163,
+   "text": "But wait. Now the defender stands up.",
+   "device": "lensflare",
+   "family": "light",
+   "light": "bright",
+   "look": "chapter",
+   "trans": "black",
+   "cam": "push",
+   "sound": "door_creak, choir_swell",
+   "ideas": [
+    "popupbook",
+    "furnace",
+    "filmstrip",
+    "deepfall"
+   ]
+  },
+  {
+   "n": 164,
+   "text": "He opens the same Bible.",
+   "device": "scrollopen",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "page_turn",
+   "ideas": [
+    "firewall",
+    "groundsplit",
+    "swap",
+    "hailstorm"
+   ]
+  },
+  {
+   "n": 165,
+   "text": "But first, that rumor. Is the cross pagan?",
+   "device": "hexes",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "whip",
+   "cam": "pull",
+   "sound": "pop, pop, pop",
+   "ideas": [
+    "bloodriver",
+    "groundsplit",
+    "surfacing",
+    "filmstrip"
+   ]
+  },
+  {
+   "n": 166,
+   "text": "People have always drawn two lines that cross. The old Egyptians even had one with a loop on top.",
+   "device": "sandwriting+dustdevil",
+   "family": "earth",
+   "light": "bright",
+   "look": "inside",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "amb_pencil, why_note2",
+   "ideas": [
+    "tidalwave",
+    "skyfire",
+    "poollight",
+    "notes"
+   ]
+  },
+  {
+   "n": 167,
+   "text": "But the first Christians never pointed to Egypt.",
+   "device": "compass",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "tick, tick",
+   "ideas": [
+    "bloodriver",
+    "surfacing",
+    "filmstrip",
+    "popupbook"
+   ]
+  },
+  {
+   "n": 168,
+   "text": "They pointed to a Friday, a hill, and a Roman governor with a name.",
+   "device": "eclipse",
+   "family": "light",
+   "light": "dark",
+   "look": "stack",
+   "trans": "through",
+   "cam": "slide",
+   "sound": "thunder, stamp",
+   "ideas": [
+    "hailstorm",
+    "towercloud",
+    "cloudshape",
+    "manna"
+   ]
+  },
+  {
+   "n": 169,
+   "text": "And the bully with his donkey? He knew exactly which cross they meant.",
+   "device": "tv",
+   "family": "kit",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "boing, ding",
+   "ideas": [
+    "groundsplit",
+    "hailstorm",
+    "towercloud",
+    "cloudshape"
+   ]
+  },
+  {
+   "n": 170,
+   "text": "So that charge falls.",
+   "device": "wall2",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "blur",
+   "cam": "slide",
+   "sound": "stone_roll",
+   "ideas": [
+    "firehail",
+    "hailstorm",
+    "towercloud",
+    "cloudshape"
+   ]
+  },
+  {
+   "n": 171,
+   "text": "Now the big one. Did God forbid every sign? No.",
+   "device": "thunder",
+   "family": "sky",
+   "light": "dark",
+   "look": "slam",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "thunder, stamp",
+   "ideas": [
+    "bloodriver",
+    "timer",
+    "hailstorm",
+    "towercloud"
+   ]
+  },
+  {
+   "n": 172,
+   "text": "In the book of Numbers, God tells his people to put fringes on their clothes, with a blue cord.",
+   "device": "rackfocus",
+   "family": "edit",
+   "light": "middle",
+   "look": "sign",
+   "trans": "fade",
+   "cam": "rise",
+   "sound": "whoosh_soft, sparkle",
+   "ideas": [
+    "tidalwave",
+    "locusts",
+    "poollight",
+    "popupbook"
+   ]
+  },
+  {
+   "n": 173,
+   "text": "Why? \"That you may look on it, and remember all Yahweh's commandments.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "page_turn",
+   "ideas": [
+    "verse",
+    "wellshaft",
+    "saltpillar",
+    "anointoil"
+   ]
+  },
+  {
+   "n": 174,
+   "text": "Look, and remember.",
+   "device": "echo",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "sparkle",
+   "ideas": [
+    "wellshaft",
+    "saltpillar",
+    "hailstorm",
+    "towercloud"
+   ]
+  },
+  {
+   "n": 175,
+   "text": "So God himself told people to wear a reminder.",
+   "device": "towercloud",
+   "family": "sky",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "choir_swell",
+   "ideas": [
+    "tidalwave",
+    "poollight",
+    "notes",
+    "mirrorcrack"
+   ]
+  },
+  {
+   "n": 176,
+   "text": "Because God knows us. We forget.",
+   "device": "ashfall",
+   "family": "fire",
+   "light": "dark",
+   "look": "hollow",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "wind_gust",
+   "ideas": [
+    "wellshaft",
+    "anointoil",
+    "ascension",
+    "nebula"
+   ]
+  },
+  {
+   "n": 177,
+   "text": "We forget by lunchtime what we promised in the morning.",
+   "device": "timer",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "whip",
+   "cam": "push",
+   "sound": "tick, tick, tick",
+   "ideas": [
+    "morningroom",
+    "dewdrops",
+    "manna",
+    "skyfire"
+   ]
+  },
+  {
+   "n": 178,
+   "text": "And there's more.",
+   "device": "fountain",
+   "family": "water",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "amb_sea",
+   "ideas": [
+    "serpentcoil",
+    "hailstorm",
+    "cloudshape",
+    "manna"
+   ]
+  },
+  {
+   "n": 179,
+   "text": "When Israel crossed the Jordan, God told them to pile up twelve stones.",
+   "device": "partedsea+sunshower",
+   "family": "water",
+   "light": "bright",
+   "look": "third",
+   "trans": "iris",
+   "cam": "pull",
+   "sound": "amb_sea, stone_roll, thud",
+   "ideas": [
+    "dewdrops",
+    "furnace",
+    "hailstorm",
+    "cloudshape"
+   ]
+  },
+  {
+   "n": 180,
+   "text": "Not to pray to the stones.",
+   "device": "peel",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "through",
+   "cam": "push",
+   "sound": "paper_snap",
+   "ideas": [
+    "filmstrip",
+    "popupbook",
+    "deepfall",
+    "hexreveal"
+   ]
+  },
+  {
+   "n": 181,
+   "text": "But so that one day a child would point and ask, \"What do you mean by these stones?\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "page_turn",
+   "ideas": [
+    "verse",
+    "chiasm",
+    "filmstrip",
+    "popupbook"
+   ]
+  },
+  {
+   "n": 182,
+   "text": "And then a father would tell the story.",
+   "device": "popupbook",
+   "family": "edit",
+   "light": "middle",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "paper_snap, choir_swell",
+   "ideas": [
+    "chiasm",
+    "shadowtheatre",
+    "manna",
+    "skyfire"
+   ]
+  },
+  {
+   "n": 183,
+   "text": "So a sign isn't the enemy.",
+   "device": "venn",
+   "family": "kit",
+   "light": "?",
+   "look": "none",
+   "trans": "blur",
+   "cam": "slide",
+   "sound": "pop, pop",
+   "ideas": [
+    "bloodriver",
+    "chess",
+    "hailstorm",
+    "cloudshape"
+   ]
+  },
+  {
+   "n": 184,
+   "text": "Ask the Christians in Egypt.",
+   "device": "dunewind",
+   "family": "earth",
+   "light": "bright",
+   "look": "stack",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "amb_wind",
+   "ideas": [
+    "hailstorm",
+    "cloudshape",
+    "manna",
+    "skyfire"
+   ]
+  },
+  {
+   "n": 185,
+   "text": "Many of them have a small cross tattooed on the inside of the wrist.",
+   "device": "anointoil",
+   "family": "water",
+   "light": "middle",
+   "look": "hand",
+   "trans": "fade",
+   "cam": "slide",
+   "sound": "whoosh_soft, tick",
+   "ideas": [
+    "firewheel",
+    "tidalwave",
+    "dewdrops",
+    "groundsplit"
+   ]
+  },
+  {
+   "n": 186,
+   "text": "Some get it when they're still children.",
+   "device": "poollight",
+   "family": "water",
+   "light": "middle",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "sparkle",
+   "ideas": [
+    "cloudshape",
+    "fireeyes",
+    "bigfish",
+    "calmsea"
+   ]
+  },
+  {
+   "n": 187,
+   "text": "A necklace, you can hide. You can take it off when somebody dangerous asks, are you one of them?",
+   "device": "fireeyes",
+   "family": "fire",
+   "light": "dark",
+   "look": "type",
+   "trans": "slide",
+   "cam": "rise",
+   "sound": "why_shadow, heartbeat",
+   "ideas": [
+    "cloudshape",
+    "deepfall",
+    "furnace",
+    "ascension"
+   ]
+  },
+  {
+   "n": 188,
+   "text": "But not this one.",
+   "device": "crosslight",
+   "family": "light",
+   "light": "middle",
+   "look": "sign",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "boom_low",
+   "ideas": [
+    "filmstrip",
+    "deepfall",
+    "hexreveal",
+    "mirrorcrack"
+   ]
+  },
+  {
+   "n": 189,
+   "text": "For them it isn't jewelry. It's an answer that they gave before anybody asked the question.",
+   "device": "emberheart",
+   "family": "fire",
+   "light": "dark",
+   "look": "giant",
+   "trans": "whip",
+   "cam": "pull",
+   "sound": "amb_fire_soft, choir_swell",
+   "ideas": [
+    "ascension",
+    "nebula",
+    "planetrise",
+    "blackhole"
+   ]
+  },
+  {
+   "n": 190,
+   "text": "A wedding ring isn't your wife. But you don't throw it into the river.",
+   "device": "riverbend",
+   "family": "water",
+   "light": "middle",
+   "look": "hollow",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "coin, amb_sea",
+   "ideas": [
+    "riverbend",
+    "saltpillar",
+    "filmstrip",
+    "deepfall"
+   ]
+  },
+  {
+   "n": 191,
+   "text": "A photo isn't your mother. But if she's gone, you hold it, and you cry.",
+   "device": "filmstrip",
+   "family": "edit",
+   "light": "middle",
+   "look": "hand",
+   "trans": "iris",
+   "cam": "push",
+   "sound": "click, why_note3",
+   "ideas": [
+    "fireball",
+    "filmstrip",
+    "deepfall",
+    "hexreveal"
+   ]
+  },
+  {
+   "n": 192,
+   "text": "You don't love the paper. You love the one behind it.",
+   "device": "vinegrow",
+   "family": "earth",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "choir_swell",
+   "ideas": [
+    "planetrise",
+    "dollyzoom",
+    "icemelt",
+    "wellshaft"
+   ]
+  },
+  {
+   "n": 193,
+   "text": "So who is right? The prosecutor, or the defender?",
+   "device": "cubeturn",
+   "family": "edit",
+   "light": "bright",
+   "look": "slam",
+   "trans": "through",
+   "cam": "pull",
+   "sound": "stone_roll",
+   "ideas": [
+    "netcast",
+    "dial",
+    "furnace",
+    "hailstorm"
+   ]
+  },
+  {
+   "n": 194,
+   "text": "Both of them have the Bible in their hands.",
+   "device": "circles",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "ding",
+   "ideas": [
+    "fireball",
+    "hailstorm",
+    "cloudshape",
+    "manna"
+   ]
+  },
+  {
+   "n": 195,
+   "text": "We need one last witness. And this one is made of bronze.",
+   "device": "moltenpour",
+   "family": "fire",
+   "light": "middle",
+   "look": "chapter",
+   "trans": "blur",
+   "cam": "push",
+   "sound": "flame_whoosh, boom_low",
+   "ideas": [
+    "summit",
+    "wellshaft",
+    "deepfall",
+    "hexreveal"
+   ]
+  },
+  {
+   "n": 196,
+   "text": "Go back, more than a thousand years before that wall in Rome.",
+   "device": "deepfall",
+   "family": "edit",
+   "light": "middle",
+   "look": "none",
+   "trans": "black",
+   "cam": "pull",
+   "sound": "riser",
+   "ideas": [
+    "serpentcoil",
+    "treegrow",
+    "lightrain",
+    "wallshadow"
+   ]
+  },
+  {
+   "n": 197,
+   "text": "The people of Israel are in the desert, and there are snakes everywhere.",
+   "device": "serpentcoil",
+   "family": "earth",
+   "light": "dark",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "why_shadow",
+   "ideas": [
+    "tidalwave",
+    "dewdrops",
+    "notes",
+    "mirage"
+   ]
+  },
+  {
+   "n": 198,
+   "text": "People are bitten. People are dying.",
+   "device": "drybones",
+   "family": "earth",
+   "light": "bright",
+   "look": "stack",
+   "trans": "fade",
+   "cam": "push",
+   "sound": "thud, boom_low",
+   "ideas": [
+    "tidalwave",
+    "notes",
+    "shadowtheatre",
+    "torchline"
+   ]
+  },
+  {
+   "n": 199,
+   "text": "They beg Moses, pray for us.",
+   "device": "incense",
+   "family": "fire",
+   "light": "middle",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "why_note2",
+   "ideas": [
+    "wellshaft",
+    "hexreveal",
+    "skylanterns",
+    "mirrorcrack"
+   ]
+  },
+  {
+   "n": 200,
+   "text": "And God gives him the strangest order in the book.",
+   "device": "sheetlight",
+   "family": "sky",
+   "light": "dark",
+   "look": "none",
+   "trans": "slide",
+   "cam": "pull",
+   "sound": "thunder",
+   "ideas": [
+    "hailstorm",
+    "cloudshape",
+    "manna",
+    "skyfire"
+   ]
+  },
+  {
+   "n": 201,
+   "text": "\"Make a venomous snake, and set it on a pole. It shall happen, that everyone who is bitten, when he sees it, shall live.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "tear",
+   "cam": "push",
+   "sound": "page_turn",
+   "ideas": [
+    "verse",
+    "tidalwave",
+    "torchline",
+    "mirrorcrack"
+   ]
+  },
+  {
+   "n": 202,
+   "text": "Stop. Is this the same God who said, make no image?",
+   "device": "pause",
+   "family": "old",
+   "light": "?",
+   "look": "sign",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "why_break",
+   "ideas": [
+    "whirlwind",
+    "flood",
+    "swap",
+    "furnace"
+   ]
+  },
+  {
+   "n": 203,
+   "text": "Yes. The same God.",
+   "device": "nebula",
+   "family": "light",
+   "light": "middle",
+   "look": "hand",
+   "trans": "whip",
+   "cam": "push",
+   "sound": "choir_swell",
+   "ideas": [
+    "swap",
+    "hailstorm",
+    "cloudshape",
+    "manna"
+   ]
+  },
+  {
+   "n": 204,
+   "text": "So Moses makes a snake out of bronze, and lifts it high.",
+   "device": "forge+firewings",
+   "family": "fire",
+   "light": "dark",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "hammer_clang, hammer_clang, choir_swell",
+   "ideas": [
+    "mountainpass",
+    "fireball",
+    "firewings",
+    "firewheel"
+   ]
+  },
+  {
+   "n": 205,
+   "text": "A mother drags her son out of the tent. Look up, she cries. Just look!",
+   "device": "sandstorm",
+   "family": "sky",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "amb_wind, heartbeat",
+   "ideas": [
+    "wellshaft",
+    "saltpillar",
+    "hailstorm",
+    "cloudshape"
+   ]
+  },
+  {
+   "n": 206,
+   "text": "And he looks. And he lives.",
+   "device": "desertbloom",
+   "family": "earth",
+   "light": "bright",
+   "look": "giant",
+   "trans": "through",
+   "cam": "slide",
+   "sound": "choir_swell, sparkle",
+   "ideas": [
+    "saltpillar",
+    "hailstorm",
+    "cloudshape",
+    "manna"
+   ]
+  },
+  {
+   "n": 207,
+   "text": "It wasn't magic. The bronze did nothing. God did it.",
+   "device": "strikeout",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "stamp, choir_swell",
+   "ideas": [
+    "hailstorm",
+    "cloudshape",
+    "manna",
+    "skyfire"
+   ]
+  },
+  {
+   "n": 208,
+   "text": "The snake was only a finger, pointing up.",
+   "device": "lightstairs",
+   "family": "light",
+   "light": "bright",
+   "look": "hand",
+   "trans": "blur",
+   "cam": "rise",
+   "sound": "whoosh_soft",
+   "ideas": [
+    "fireball",
+    "firewheel",
+    "firesword",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 209,
+   "text": "Now what would you do with that snake?",
+   "device": "stage",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "click, click, click",
+   "ideas": [
+    "furnace",
+    "fireball",
+    "firewheel",
+    "firesword"
+   ]
+  },
+  {
+   "n": 210,
+   "text": "You'd keep it, right? Of course you would.",
+   "device": "polaroid",
+   "family": "edit",
+   "light": "middle",
+   "look": "type",
+   "trans": "fade",
+   "cam": "pull",
+   "sound": "click",
+   "ideas": [
+    "netcast",
+    "wellshaft",
+    "hexreveal",
+    "bookopen"
+   ]
+  },
+  {
+   "n": 211,
+   "text": "And they did. They kept it for hundreds of years.",
+   "device": "treegrow",
+   "family": "earth",
+   "light": "bright",
+   "look": "rank",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "tick, tick",
+   "ideas": [
+    "treegrow",
+    "manna",
+    "skyfire",
+    "torchline"
+   ]
+  },
+  {
+   "n": 212,
+   "text": "And slowly, very slowly, something went wrong.",
+   "device": "thorncreep",
+   "family": "earth",
+   "light": "middle",
+   "look": "none",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "why_shadow",
+   "ideas": [
+    "bigfish",
+    "bloodriver",
+    "firesword",
+    "wavecrash"
+   ]
+  },
+  {
+   "n": 213,
+   "text": "Somebody lit a small fire in front of it.",
+   "device": "oillamp",
+   "family": "fire",
+   "light": "dark",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "flame_whoosh",
+   "ideas": [
+    "cloudshape",
+    "firewheel",
+    "firelake",
+    "inferno"
+   ]
+  },
+  {
+   "n": 214,
+   "text": "Then somebody brought incense.",
+   "device": "incense",
+   "family": "fire",
+   "light": "middle",
+   "look": "whisper",
+   "trans": "whip",
+   "cam": "pull",
+   "sound": "whoosh_soft",
+   "ideas": [
+    "cloudshape",
+    "giants",
+    "furnace",
+    "manna"
+   ]
+  },
+  {
+   "n": 215,
+   "text": "Then somebody bowed.",
+   "device": "whirlpool",
+   "family": "water",
+   "light": "dark",
+   "look": "slam",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "boom_low",
+   "ideas": [
+    "cloudshape",
+    "giants",
+    "manna",
+    "skyfire"
+   ]
+  },
+  {
+   "n": 216,
+   "text": "They gave it a name. And they forgot who had healed them.",
+   "device": "geode",
+   "family": "sig",
+   "light": "?",
+   "look": "none",
+   "trans": "iris",
+   "cam": "push",
+   "sound": "stone_roll, glass",
+   "ideas": [
+    "wavecrash",
+    "tidalwave",
+    "icemelt",
+    "waterline"
+   ]
+  },
+  {
+   "n": 217,
+   "text": "The finger had become a god.",
+   "device": "fireball",
+   "family": "fire",
+   "light": "middle",
+   "look": "hollow",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "thunder",
+   "ideas": [
+    "icemelt",
+    "bloodriver",
+    "wineturn",
+    "dustbreath"
+   ]
+  },
+  {
+   "n": 218,
+   "text": "Then a young king came to the throne. His name was Hezekiah.",
+   "device": "worlds",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "black",
+   "cam": "slide",
+   "sound": "shofar, stamp",
+   "ideas": [
+    "firewheel",
+    "bouldercrush",
+    "goldshine",
+    "firesword"
+   ]
+  },
+  {
+   "n": 219,
+   "text": "Imagine him in front of that snake.",
+   "device": "giants",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "through",
+   "cam": "push",
+   "sound": "thud, boom_low",
+   "ideas": [
+    "firewheel",
+    "firesword",
+    "firetongues",
+    "firelake"
+   ]
+  },
+  {
+   "n": 220,
+   "text": "This isn't some cheap idol from a foreign land.",
+   "device": "crackword",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "glass",
+   "ideas": [
+    "cloudshape",
+    "bigfish",
+    "milkhoney",
+    "furnace"
+   ]
+  },
+  {
+   "n": 221,
+   "text": "Moses made it. God ordered it. Your own family is alive because of it.",
+   "device": "reasons",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "blur",
+   "cam": "pull",
+   "sound": "ding, ding, ding",
+   "ideas": [
+    "wellshaft",
+    "ascension",
+    "planetrise",
+    "blackhole"
+   ]
+  },
+  {
+   "n": 222,
+   "text": "Would you touch it?",
+   "device": "furnace",
+   "family": "fire",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "heartbeat, amb_fire",
+   "ideas": [
+    "wellshaft",
+    "hexreveal",
+    "furnace",
+    "mirrorcrack"
+   ]
+  },
+  {
+   "n": 223,
+   "text": "He took a hammer.",
+   "device": "boltstrike",
+   "family": "sky",
+   "light": "dark",
+   "look": "stack",
+   "trans": "flash",
+   "cam": "push",
+   "sound": "thunder, hammer_clang",
+   "ideas": [
+    "hailstorm",
+    "cloudshape",
+    "manna",
+    "skyfire"
+   ]
+  },
+  {
+   "n": 224,
+   "text": "\"He also broke in pieces the bronze serpent that Moses had made, because in those days the children of Israel burned incense to it.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "page_turn, hammer_clang@:broke",
+   "ideas": [
+    "verse",
+    "lighthouse",
+    "flood",
+    "dewdrops"
+   ]
+  },
+  {
+   "n": 225,
+   "text": "And did God punish him? No.",
+   "device": "hangclouds",
+   "family": "sky",
+   "light": "bright",
+   "look": "sign",
+   "trans": "fade",
+   "cam": "pull",
+   "sound": "riser, ding",
+   "ideas": [
+    "hailstorm",
+    "cloudshape",
+    "manna",
+    "skyfire"
+   ]
+  },
+  {
+   "n": 226,
+   "text": "The Bible says that he did what was right.",
+   "device": "ascension",
+   "family": "light",
+   "light": "bright",
+   "look": "pixel",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "choir_swell",
+   "ideas": [
+    "netcast",
+    "hailstorm",
+    "cloudshape",
+    "manna"
+   ]
+  },
+  {
+   "n": 227,
+   "text": "Do you understand what just happened?",
+   "device": "dollyzoom",
+   "family": "edit",
+   "light": "dark",
+   "look": "none",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "riser",
+   "ideas": [
+    "dollyzoom",
+    "wellshaft",
+    "hexreveal",
+    "contourmap"
+   ]
+  },
+  {
+   "n": 228,
+   "text": "The same thing saved lives in one century, and stole hearts in another.",
+   "device": "splitscreen",
+   "family": "edit",
+   "light": "middle",
+   "look": "banner",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "choir_swell, boom_low",
+   "ideas": [
+    "hailstorm",
+    "surfacing",
+    "swap",
+    "manna"
+   ]
+  },
+  {
+   "n": 229,
+   "text": "The bronze never changed. The people did.",
+   "device": "saltpillar",
+   "family": "earth",
+   "light": "middle",
+   "look": "hand",
+   "trans": "whip",
+   "cam": "pull",
+   "sound": "stone_roll",
+   "ideas": [
+    "tidalwave",
+    "notes",
+    "locusts",
+    "torchline"
+   ]
+  },
+  {
+   "n": 230,
+   "text": "So the question was never, is this object holy?",
+   "device": "redacted",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "tick",
+   "ideas": [
+    "fuse",
+    "hailstorm",
+    "cloudshape",
+    "manna"
+   ]
+  },
+  {
+   "n": 231,
+   "text": "The question is, where are your eyes?",
+   "device": "eyereflect",
+   "family": "edit",
+   "light": "bright",
+   "look": "type",
+   "trans": "iris",
+   "cam": "push",
+   "sound": "why_chord",
+   "ideas": [
+    "rockspring",
+    "moonwater",
+    "sea",
+    "wellshaft"
+   ]
+  },
+  {
+   "n": 232,
+   "text": "Now you can judge every cross in the world. On a church. On a grave. On your own neck.",
+   "device": "roadmap",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "still",
+   "sound": "pop, pop, pop",
+   "ideas": [
+    "waterline",
+    "planetrise",
+    "lighthouse",
+    "tidalwave"
+   ]
+  },
+  {
+   "n": 233,
+   "text": "Does it point to him? Then it's a sign.",
+   "device": "pointers",
+   "family": "old",
+   "light": "?",
+   "look": "giant",
+   "trans": "through",
+   "cam": "pull",
+   "sound": "ding",
+   "ideas": [
+    "starwheel",
+    "chiasm",
+    "bloodriver",
+    "manna"
+   ]
+  },
+  {
+   "n": 234,
+   "text": "Has it taken his place? Then break it.",
+   "device": "glassbreak",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "glass",
+   "ideas": [
+    "firelake",
+    "filmburn",
+    "swap",
+    "manna"
+   ]
+  },
+  {
+   "n": 235,
+   "text": "But the story of the snake has one more page. And it's the page that made me go silent.",
+   "device": "wavecrash",
+   "family": "water",
+   "light": "bright",
+   "look": "none",
+   "trans": "blur",
+   "cam": "push",
+   "sound": "amb_sea",
+   "ideas": [
+    "shadowtheatre",
+    "chiasm",
+    "firewheel",
+    "firesword"
+   ]
+  },
+  {
+   "n": 236,
+   "text": "It's night in Jerusalem.",
+   "device": "moonclouds",
+   "family": "sky",
+   "light": "dark",
+   "look": "third",
+   "trans": "black",
+   "cam": "slide",
+   "sound": "crickets_night",
+   "ideas": [
+    "torchline",
+    "inferno",
+    "moonwater",
+    "jewelcity"
+   ]
+  },
+  {
+   "n": 237,
+   "text": "An old teacher comes in secret, with a head full of questions.",
+   "device": "lamp",
+   "family": "sig",
+   "light": "?",
+   "look": "hand",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "flame_whoosh, door_creak",
+   "ideas": [
+    "firetongues",
+    "bouldercrush",
+    "meteors",
+    "well"
+   ]
+  },
+  {
+   "n": 238,
+   "text": "And Jesus talks to him about the snake.",
+   "device": "campfire",
+   "family": "fire",
+   "light": "dark",
+   "look": "none",
+   "trans": "fade",
+   "cam": "rise",
+   "sound": "amb_fire_soft",
+   "ideas": [
+    "moonwater",
+    "firewheel",
+    "firesword",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 239,
+   "text": "\"As Moses lifted up the serpent in the wilderness, even so must the Son of Man be lifted up.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "page_turn, choir_swell@:Son",
+   "ideas": [
+    "verse",
+    "skyfire",
+    "firewheel",
+    "firesword"
+   ]
+  },
+  {
+   "n": 240,
+   "text": "Did you catch that?",
+   "device": "crashzoom",
+   "family": "edit",
+   "light": "middle",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "whip",
+   "ideas": [
+    "wellshaft",
+    "hexreveal",
+    "mirrorcrack",
+    "filmburn"
+   ]
+  },
+  {
+   "n": 241,
+   "text": "He isn't talking about bronze anymore. He's talking about himself.",
+   "device": "portal",
+   "family": "kit",
+   "light": "?",
+   "look": "slam",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "riser, boom_low",
+   "ideas": [
+    "mirrorcrack",
+    "hailstorm",
+    "cloudshape",
+    "manna"
+   ]
+  },
+  {
+   "n": 242,
+   "text": "Bitten people looked up at a picture of their poison, and lived.",
+   "device": "doublexposure",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "why_note2, choir_swell",
+   "ideas": [
+    "tidalwave",
+    "hexreveal",
+    "notes",
+    "mirrorcrack"
+   ]
+  },
+  {
+   "n": 243,
+   "text": "And on a hill outside Jerusalem, people would look up at a picture of their curse.",
+   "device": "bloodmoon",
+   "family": "light",
+   "light": "dark",
+   "look": "none",
+   "trans": "whip",
+   "cam": "push",
+   "sound": "thunder",
+   "ideas": [
+    "shadowtheatre",
+    "tidalwave",
+    "cityfire",
+    "wellshaft"
+   ]
+  },
+  {
+   "n": 244,
+   "text": "Remember the law? Whoever hangs there is cursed.",
+   "device": "tablet",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "rock_strike, rock_strike, rock_strike",
+   "ideas": [
+    "hailstorm",
+    "cloudshape",
+    "manna",
+    "skyfire"
+   ]
+  },
+  {
+   "n": 245,
+   "text": "He took even that.",
+   "device": "bloodink",
+   "family": "water",
+   "light": "bright",
+   "look": "hand",
+   "trans": "iris",
+   "cam": "pull",
+   "sound": "heartbeat",
+   "ideas": [
+    "skyfire",
+    "hailstorm",
+    "cloudshape",
+    "manna"
+   ]
+  },
+  {
+   "n": 246,
+   "text": "\"The punishment that brought our peace was on him; and by his wounds we are healed.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "tear",
+   "cam": "push",
+   "sound": "page_turn, choir_swell@:healed",
+   "ideas": [
+    "verse",
+    "calmsea",
+    "wellshaft",
+    "tidalwave"
+   ]
+  },
+  {
+   "n": 247,
+   "text": "That's why they stopped being ashamed.",
+   "device": "icemelt",
+   "family": "water",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "sparkle",
+   "ideas": [
+    "planetrise",
+    "blackhole",
+    "lighthouse",
+    "morningroom"
+   ]
+  },
+  {
+   "n": 248,
+   "text": "Rome built the cross to say, you are worth nothing.",
+   "device": "groundsplit",
+   "family": "earth",
+   "light": "middle",
+   "look": "stack",
+   "trans": "through",
+   "cam": "push",
+   "sound": "stone_roll, stamp",
+   "ideas": [
+    "chiasm",
+    "groundsplit",
+    "wellshaft",
+    "hexreveal"
+   ]
+  },
+  {
+   "n": 249,
+   "text": "And Jesus turned the sentence around.",
+   "device": "upsidedown",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "swoosh_up",
+   "ideas": [
+    "moonwater",
+    "witheredtree",
+    "bouldercrush",
+    "mountainpass"
+   ]
+  },
+  {
+   "n": 250,
+   "text": "Now it says, you are worth this.",
+   "device": "supernova",
+   "family": "light",
+   "light": "middle",
+   "look": "inside",
+   "trans": "flash",
+   "cam": "slide",
+   "sound": "choir_swell, why_chord",
+   "ideas": [
+    "wellshaft",
+    "hexreveal",
+    "mirrorcrack",
+    "filmburn"
+   ]
+  },
+  {
+   "n": 251,
+   "text": "So now we understand Paul.",
+   "device": "morningroom",
+   "family": "light",
+   "light": "middle",
+   "look": "none",
+   "trans": "fade",
+   "cam": "push",
+   "sound": "amb_pencil",
+   "ideas": [
+    "wellshaft",
+    "hexreveal",
+    "mirrorcrack",
+    "filmburn"
+   ]
+  },
+  {
+   "n": 252,
+   "text": "Paul had a lot to be proud of. A good family. The best school. A perfect record.",
+   "device": "file",
+   "family": "kit",
+   "light": "?",
+   "look": "none",
+   "trans": "blur",
+   "cam": "slide",
+   "sound": "paper_snap, tick, tick, tick",
+   "ideas": [
+    "grapes",
+    "bloodriver",
+    "well",
+    "dove"
+   ]
+  },
+  {
+   "n": 253,
+   "text": "He put it all in the trash, and kept one thing.",
+   "device": "flamewipe",
+   "family": "fire",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "flame_whoosh, why_note3",
+   "ideas": [
+    "hailstorm",
+    "cloudshape",
+    "manna",
+    "skyfire"
+   ]
+  },
+  {
+   "n": 254,
+   "text": "\"But far be it from me to boast, except in the cross of our Lord Jesus Christ.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "page_turn, choir_swell@:cross",
+   "ideas": [
+    "verse",
+    "skyfire",
+    "hexreveal",
+    "moonwater"
+   ]
+  },
+  {
+   "n": 255,
+   "text": "Now be careful. What did Paul mean?",
+   "device": "mountainpass",
+   "family": "earth",
+   "light": "middle",
+   "look": "sign",
+   "trans": "fade",
+   "cam": "rise",
+   "sound": "wind_gust",
+   "ideas": [
+    "hailstorm",
+    "cloudshape",
+    "manna",
+    "skyfire"
+   ]
+  },
+  {
+   "n": 256,
+   "text": "He had no necklace. He had scars.",
+   "device": "hailstorm",
+   "family": "sky",
+   "light": "middle",
+   "look": "banner",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "rock_strike, rock_strike",
+   "ideas": [
+    "hailstorm",
+    "cloudshape",
+    "manna",
+    "skyfire"
+   ]
+  },
+  {
+   "n": 257,
+   "text": "He wasn't proud of wood, or gold, or iron.",
+   "device": "boxes",
+   "family": "kit",
+   "light": "?",
+   "look": "none",
+   "trans": "slide",
+   "cam": "pull",
+   "sound": "tick, tick, tick",
+   "ideas": [
+    "jewelcity",
+    "cloudshape",
+    "manna",
+    "skyfire"
+   ]
+  },
+  {
+   "n": 258,
+   "text": "He was proud of what happened there.",
+   "device": "veiltear",
+   "family": "edit",
+   "light": "middle",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "curtain_whoosh, thunder",
+   "ideas": [
+    "cloudshape",
+    "manna",
+    "skyfire",
+    "skyroll"
+   ]
+  },
+  {
+   "n": 259,
+   "text": "And if somebody had put a golden cross in his hand, I think he would have asked one question.",
+   "device": "tv",
+   "family": "kit",
+   "light": "?",
+   "look": "none",
+   "trans": "whip",
+   "cam": "push",
+   "sound": "click, coin",
+   "ideas": [
+    "cloudshape",
+    "manna",
+    "skyfire",
+    "skyroll"
+   ]
+  },
+  {
+   "n": 260,
+   "text": "Do you know what this cost?",
+   "device": "silhouette",
+   "family": "light",
+   "light": "bright",
+   "look": "type",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "heartbeat, why_chord",
+   "ideas": [
+    "wellshaft",
+    "hexreveal",
+    "mirrorcrack",
+    "filmburn"
+   ]
+  },
+  {
+   "n": 261,
+   "text": "So that's why Christians wear it.",
+   "device": "window",
+   "family": "sig",
+   "light": "?",
+   "look": "hand",
+   "trans": "iris",
+   "cam": "pull",
+   "sound": "glass",
+   "ideas": [
+    "planetrise",
+    "blackhole",
+    "lighthouse",
+    "jewelcity"
+   ]
+  },
+  {
+   "n": 262,
+   "text": "Not because the Bible commands it. It doesn't.",
+   "device": "truth",
+   "family": "sig",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "stamp",
+   "ideas": [
+    "planetrise",
+    "blackhole",
+    "lighthouse",
+    "hexreveal"
+   ]
+  },
+  {
+   "n": 263,
+   "text": "But because somebody turned the worst thing in the world into the best news in the world, and they never want to forget it.",
+   "device": "hexreveal",
+   "family": "edit",
+   "light": "bright",
+   "look": "stack",
+   "trans": "through",
+   "cam": "push",
+   "sound": "boom_low, choir_swell",
+   "ideas": [
+    "planetrise",
+    "wipe",
+    "cloudshape",
+    "waterline"
+   ]
+  },
+  {
+   "n": 264,
+   "text": "And if you leave yours in the drawer, you haven't lost anything. You're just as free.",
+   "device": "whitebirds",
+   "family": "earth",
+   "light": "bright",
+   "look": "hollow",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "amb_wings",
+   "ideas": [
+    "wellshaft",
+    "lighthouse",
+    "chess",
+    "mirrorcrack"
+   ]
+  },
+  {
+   "n": 265,
+   "text": "But I promised you something, didn't I?",
+   "device": "knock",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "blur",
+   "cam": "slide",
+   "sound": "thud, thud, thud",
+   "ideas": [
+    "rainbow",
+    "bigfish",
+    "bloodriver",
+    "bookopen"
+   ]
+  },
+  {
+   "n": 266,
+   "text": "One command. About a cross. From his own mouth.",
+   "device": "lock",
+   "family": "kit",
+   "light": "?",
+   "look": "neon",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "tick, door_creak",
+   "ideas": [
+    "cloudshape",
+    "manna",
+    "skyfire",
+    "skyroll"
+   ]
+  },
+  {
+   "n": 267,
+   "text": "He's on the road with his friends. Nobody is dying yet. Nobody understands.",
+   "device": "oceanwaves",
+   "family": "water",
+   "light": "bright",
+   "look": "none",
+   "trans": "black",
+   "cam": "slide",
+   "sound": "amb_sea",
+   "ideas": [
+    "rockspring",
+    "flood",
+    "moonwater",
+    "firelake"
+   ]
+  },
+  {
+   "n": 268,
+   "text": "And he says it to all of them.",
+   "device": "grassgrow",
+   "family": "earth",
+   "light": "bright",
+   "look": "whisper",
+   "trans": "fade",
+   "cam": "pull",
+   "sound": "wind_gust",
+   "ideas": [
+    "cloudshape",
+    "manna",
+    "skyfire",
+    "skyroll"
+   ]
+  },
+  {
+   "n": 269,
+   "text": "\"If anyone desires to come after me, let him deny himself, take up his cross, and follow me.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "tear",
+   "cam": "push",
+   "sound": "page_turn, boom_low@:take",
+   "ideas": [
+    "verse",
+    "cloudshape",
+    "mirrorcrack",
+    "manna"
+   ]
+  },
+  {
+   "n": 270,
+   "text": "Did you hear where he puts it?",
+   "device": "fogmirror",
+   "family": "water",
+   "light": "bright",
+   "look": "inside",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "why_note2",
+   "ideas": [
+    "rockspring",
+    "lavaflow",
+    "moonwater",
+    "sea"
+   ]
+  },
+  {
+   "n": 271,
+   "text": "Not around your neck. On your shoulder.",
+   "device": "mirrorcrack",
+   "family": "edit",
+   "light": "bright",
+   "look": "slam",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "glass, boom_low",
+   "ideas": [
+    "firelake",
+    "mirrorcrack",
+    "filmburn",
+    "shadowtheatre"
+   ]
+  },
+  {
+   "n": 272,
+   "text": "And one man really did it.",
+   "device": "sunriser",
+   "family": "light",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "shofar",
+   "ideas": [
+    "firewheel",
+    "cloudshape",
+    "manna",
+    "skyfire"
+   ]
+  },
+  {
+   "n": 273,
+   "text": "His name was Simon, and he came from Cyrene, in Africa.",
+   "device": "planetrise",
+   "family": "light",
+   "light": "dark",
+   "look": "third",
+   "trans": "whip",
+   "cam": "slide",
+   "sound": "whoosh_soft, ding",
+   "ideas": [
+    "firesword",
+    "tidalwave",
+    "waterline",
+    "bigfish"
+   ]
+  },
+  {
+   "n": 274,
+   "text": "He was just walking into the city that morning. Wrong street. Wrong time.",
+   "device": "maze",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "thud, thud, thud",
+   "ideas": [
+    "cityfire",
+    "dewdrops",
+    "torchline",
+    "filmburn"
+   ]
+  },
+  {
+   "n": 275,
+   "text": "The soldiers \"laid on him the cross, to carry it after Jesus.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "page_turn, thud@:cross",
+   "ideas": [
+    "verse",
+    "moonwater",
+    "manna",
+    "skyfire"
+   ]
+  },
+  {
+   "n": 276,
+   "text": "He didn't choose it. He didn't understand it.",
+   "device": "whirlwind",
+   "family": "sky",
+   "light": "middle",
+   "look": "none",
+   "trans": "iris",
+   "cam": "slide",
+   "sound": "amb_wind",
+   "ideas": [
+    "cloudshape",
+    "manna",
+    "skyfire",
+    "skyroll"
+   ]
+  },
+  {
+   "n": 277,
+   "text": "But he felt how heavy it was. And he saw whose back he was walking behind.",
+   "device": "longshadow",
+   "family": "light",
+   "light": "bright",
+   "look": "hand",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "thud, choir_swell",
+   "ideas": [
+    "firesword",
+    "tidalwave",
+    "floodgates",
+    "filmburn"
+   ]
+  },
+  {
+   "n": 278,
+   "text": "Years later, the Gospel of Mark names his two sons, as if everybody in the church knew them.",
+   "device": "web",
+   "family": "kit",
+   "light": "?",
+   "look": "type",
+   "trans": "through",
+   "cam": "rise",
+   "sound": "pop, pop, pop",
+   "ideas": [
+    "lighthouse",
+    "calmsea",
+    "witheredtree",
+    "manna"
+   ]
+  },
+  {
+   "n": 279,
+   "text": "I wonder what that father told his boys.",
+   "device": "smolder",
+   "family": "fire",
+   "light": "middle",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "amb_fire_soft",
+   "ideas": [
+    "wineturn",
+    "cloudshape",
+    "manna",
+    "skyfire"
+   ]
+  },
+  {
+   "n": 280,
+   "text": "He never told us to wear a cross. He told us to carry one.",
+   "device": "cardflip",
+   "family": "edit",
+   "light": "dark",
+   "look": "banner",
+   "trans": "blur",
+   "cam": "pull",
+   "sound": "paper_snap, why_chord",
+   "ideas": [
+    "wellshaft",
+    "mosaic",
+    "filmburn",
+    "shadowtheatre"
+   ]
+  },
+  {
+   "n": 281,
+   "text": "In his world, a man who carried a cross had stopped living for himself.",
+   "device": "dustroad",
+   "family": "earth",
+   "light": "bright",
+   "look": "sign",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "thud, thud",
+   "ideas": [
+    "waterline",
+    "waterfall",
+    "wipe",
+    "torchline"
+   ]
+  },
+  {
+   "n": 282,
+   "text": "It's forgiving the person who isn't even sorry.",
+   "device": "chain",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "fade",
+   "cam": "push",
+   "sound": "glass",
+   "ideas": [
+    "skyfire",
+    "swap",
+    "cloudshape",
+    "manna"
+   ]
+  },
+  {
+   "n": 283,
+   "text": "It's telling the truth when a lie would be easier.",
+   "device": "stairs",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "tick, tick, tick",
+   "ideas": [
+    "cloudshape",
+    "manna",
+    "skyfire",
+    "skyroll"
+   ]
+  },
+  {
+   "n": 284,
+   "text": "It's sitting next to somebody in a hospital at three in the morning, when you'd rather sleep.",
+   "device": "rainfall",
+   "family": "sky",
+   "light": "middle",
+   "look": "neon",
+   "trans": "slide",
+   "cam": "pull",
+   "sound": "amb_rain_soft",
+   "ideas": [
+    "cloudshape",
+    "dewdrops",
+    "manna",
+    "skyfire"
+   ]
+  },
+  {
+   "n": 285,
+   "text": "Nobody sees that cross. You can't buy it. And nobody can steal it.",
+   "device": "keyhole",
+   "family": "our",
+   "light": "?",
+   "look": "whisper",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "why_note1",
+   "ideas": [
+    "thermal",
+    "firelake",
+    "tidalwave",
+    "rockspring"
+   ]
+  },
+  {
+   "n": 286,
+   "text": "Do you remember the finger on the forehead, and the drawing in the word?",
+   "device": "bokehfade",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "whip",
+   "cam": "push",
+   "sound": "sparkle, sparkle",
+   "ideas": [
+    "orbit",
+    "rain",
+    "wellshaft",
+    "filmburn"
+   ]
+  },
+  {
+   "n": 287,
+   "text": "Do you remember the iron under the dress?",
+   "device": "emberheart",
+   "family": "fire",
+   "light": "dark",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "heartbeat",
+   "ideas": [
+    "waterline",
+    "lavaflow",
+    "wellshaft",
+    "filmburn"
+   ]
+  },
+  {
+   "n": 288,
+   "text": "They knew.",
+   "device": "bethstar",
+   "family": "light",
+   "light": "dark",
+   "look": "hollow",
+   "trans": "iris",
+   "cam": "slide",
+   "sound": "choir_swell",
+   "ideas": [
+    "cloudshape",
+    "manna",
+    "skyfire",
+    "skyroll"
+   ]
+  },
+  {
+   "n": 289,
+   "text": "The cross on the neck is easy. It weighs almost nothing.",
+   "device": "dove",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "amb_wings",
+   "ideas": [
+    "cloudshape",
+    "manna",
+    "skyfire",
+    "skyroll"
+   ]
+  },
+  {
+   "n": 290,
+   "text": "It's only honest if there's another one on your back.",
+   "device": "burden",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "through",
+   "cam": "slide",
+   "sound": "thud, thud, thud",
+   "ideas": [
+    "firesword",
+    "tidalwave",
+    "floodgates",
+    "wellshaft"
+   ]
+  },
+  {
+   "n": 291,
+   "text": "So, judge. The necklace is still on the table.",
+   "device": "searchbeam",
+   "family": "light",
+   "light": "dark",
+   "look": "none",
+   "trans": "black",
+   "cam": "pull",
+   "sound": "boom_low",
+   "ideas": [
+    "calmsea",
+    "claybody",
+    "cloudshape",
+    "manna"
+   ]
+  },
+  {
+   "n": 292,
+   "text": "Before you pick it up again, ask it three questions.",
+   "device": "three",
+   "family": "kit",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "pop, pop, pop",
+   "ideas": [
+    "manna",
+    "skyfire",
+    "torchline",
+    "inferno"
+   ]
+  },
+  {
+   "n": 293,
+   "text": "Do I trust you, or do I trust him?",
+   "device": "duel",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "blur",
+   "cam": "push",
+   "sound": "whoosh_soft, whip",
+   "ideas": [
+    "wellshaft",
+    "filmburn",
+    "shadowtheatre",
+    "cloudshape"
+   ]
+  },
+  {
+   "n": 294,
+   "text": "Do I wear you to be seen, or to remember?",
+   "device": "filmburn",
+   "family": "edit",
+   "light": "bright",
+   "look": "stack",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "click, whoosh_soft",
+   "ideas": [
+    "wellshaft",
+    "filmburn",
+    "shadowtheatre",
+    "cloudshape"
+   ]
+  },
+  {
+   "n": 295,
+   "text": "And if I lost you tonight, would I lose him too?",
+   "device": "candleglow",
+   "family": "fire",
+   "light": "dark",
+   "look": "none",
+   "trans": "fade",
+   "cam": "slide",
+   "sound": "amb_wind",
+   "ideas": [
+    "lighthouse",
+    "manna",
+    "skyfire",
+    "torchline"
+   ]
+  },
+  {
+   "n": 296,
+   "text": "If the answer is no, then put it on, and wear it without fear.",
+   "device": "desertbloom",
+   "family": "earth",
+   "light": "bright",
+   "look": "pixel",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "choir_swell",
+   "ideas": [
+    "inferno",
+    "witheredtree",
+    "blackhole",
+    "lighthouse"
+   ]
+  },
+  {
+   "n": 297,
+   "text": "And tomorrow, when it touches your skin, let it say one thing.",
+   "device": "morningroom",
+   "family": "light",
+   "light": "middle",
+   "look": "none",
+   "trans": "slide",
+   "cam": "slide",
+   "sound": "sparkle",
+   "ideas": [
+    "wellshaft",
+    "shadowtheatre",
+    "cloudshape",
+    "manna"
+   ]
+  },
+  {
+   "n": 298,
+   "text": "Somebody carried this for me.",
+   "device": "crosslight",
+   "family": "light",
+   "light": "middle",
+   "look": "giant",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "choir_swell, why_chord",
+   "ideas": [
+    "cloudshape",
+    "manna",
+    "skyfire",
+    "skyroll"
+   ]
+  },
+  {
+   "n": 299,
+   "text": "And somewhere in Rome, on a broken wall, a boy still lifts his hand.",
+   "device": "mosaic",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "whip",
+   "cam": "rise",
+   "sound": "choir_swell",
+   "ideas": [
+    "calmsea",
+    "claybody",
+    "cloudshape",
+    "manna"
+   ]
+  },
+  {
+   "n": 300,
+   "text": "They laughed at him for a cross. Now two billion people know that sign.",
+   "device": "disc",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "crowd_shout",
+   "ideas": [
+    "tidalwave",
+    "notes",
+    "woodcarve",
+    "bloodriver"
+   ]
+  },
+  {
+   "n": 301,
+   "text": "So what's your verdict now? Symbol, idol, or something more?",
+   "device": "poll",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "iris",
+   "cam": "push",
+   "sound": "pop, pop, pop",
+   "ideas": [
+    "bigfish",
+    "bloodriver",
+    "wellshaft",
+    "well"
+   ]
+  },
+  {
+   "n": 302,
+   "text": "Did it change? Tell me in the comments.",
+   "device": "=",
+   "family": "",
+   "light": "",
+   "look": "hand",
+   "trans": "cut",
+   "cam": "still",
+   "sound": "typing",
+   "ideas": [
+    "cloudshape",
+    "manna",
+    "skyfire",
+    "skyroll"
+   ]
+  },
+  {
+   "n": 303,
+   "text": "And if that little cross looks different to you than it did twenty minutes ago, then we had a deal. Subscribe.",
+   "device": "btn",
+   "family": "old",
+   "light": "?",
+   "look": "sign",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "coin, ding",
+   "ideas": [
+    "wallshadow",
+    "multiply",
+    "lightrain",
+    "manna"
+   ]
+  },
+  {
+   "n": 304,
+   "text": "Because there's one thing on that hill that I still can't explain easily.",
+   "device": "hurricane",
+   "family": "sky",
+   "light": "middle",
+   "look": "none",
+   "trans": "through",
+   "cam": "slide",
+   "sound": "amb_storm",
+   "ideas": [
+    "calmsea",
+    "claybody",
+    "blackhole",
+    "lighthouse"
+   ]
+  },
+  {
+   "n": 305,
+   "text": "If this was the plan all along, then why did Jesus cry out, \"My God, my God, why have you forsaken me?\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "fade",
+   "cam": "push",
+   "sound": "thunder",
+   "ideas": [
+    "verse",
+    "moonwater",
+    "manna",
+    "skyfire"
+   ]
+  },
+  {
+   "n": 306,
+   "text": "That question is next.",
+   "device": "eclipse",
+   "family": "light",
+   "light": "dark",
+   "look": "hollow",
+   "trans": "black",
+   "cam": "push",
+   "sound": "riser, why_chord",
+   "ideas": [
+    "cloudshape",
+    "manna",
+    "skyfire",
+    "skyroll"
+   ]
+  }
+ ]
+}

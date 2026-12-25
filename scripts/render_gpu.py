@@ -7,7 +7,15 @@ V = json.loads(Path(a.json).read_text(encoding="utf8")); v = V["video"]; fps = v
 out = Path(a.out).resolve(); out.parent.mkdir(parents=True, exist_ok=True); W = out.parent / f"_{out.stem}_pieces"; shutil.rmtree(W, ignore_errors=True); W.mkdir(); (W / "v.json").write_text(json.dumps(V), encoding="utf8")
 try: nv = "NVIDIA" in subprocess.run(["nvidia-smi", "-L"], capture_output=True, text=True).stdout or bool(shutil.which("nvidia-smi"))
 except OSError: nv = False
-linux = sys.platform.startswith("linux"); cpu = os.cpu_count() or 8; C = [("linux", "swangle", max(2, cpu // 2))] if linux else [c for c in [("nvidia", "vulkan", a.conc or min(10, cpu // 2)), ("intel", "angle", 4)] if (a.cards == "both" or c[0] == a.cards) and (c[0] != "nvidia" or nv)] or [("graphics card", "angle", min(8, cpu // 2))]
+# FULL POWER, LOCKED (owner, 2026-12-26). Measured on the RTX 4050 laptop: on battery Windows holds the card at 780 MHz and 10 watt, and MORE windows are slower (300 frames: 6 windows 35 s, 10 windows 85 s).
+def on_battery():
+    try:
+        import ctypes; b = (ctypes.c_ubyte * 12)(); return bool(ctypes.windll.kernel32.GetSystemPowerStatus(b)) and b[0] == 0
+    except (AttributeError, OSError): return False
+BAT = on_battery(); print("POWER: " + ("BATTERY! The graphics card runs at half speed. Plug in the charger." if BAT else "plugged in, the graphics card may use its full power"), flush=True)
+try: import ctypes; ctypes.windll.kernel32.SetThreadExecutionState(0x80000001)  # the PC does not fall asleep during a render
+except (AttributeError, OSError): pass
+linux = sys.platform.startswith("linux"); cpu = os.cpu_count() or 8; C = [("linux", "swangle", max(2, cpu // 2))] if linux else [c for c in [("nvidia", "vulkan", a.conc or (6 if BAT else min(10, cpu // 2))), ("intel", "angle", 4)] if (a.cards == "both" or c[0] == a.cards) and (c[0] != "nvidia" or nv)] or [("graphics card", "angle", min(8, cpu // 2))]
 n = f1 - f0 + 1; size = a.piece or (n if len(C) == 1 else max(90, n // 12)); P = [(k, min(f1, k + size - 1)) for k in range(f0, f1 + 1, size)]; P = P[:-1] if len(P) > 1 and P[-1][1] - P[-1][0] < 30 and not P.__setitem__(-2, (P[-2][0], P[-1][1])) else P
 todo = list(enumerate(P)); lock = threading.Lock(); bad = []; did = {}
 def card(name, gl, conc):
