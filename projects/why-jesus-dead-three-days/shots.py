@@ -74,7 +74,7 @@ A(59, "quietline", "sad", "the disciples didn't know, on that Saturday nobody wa
 A(60, "oldfilm", "sad", "have you ever thought about that day", "upper-room", "disciples-sad 50 46 4", tr="black", sfx=["amb_film"])
 A(61, "prisonbars", "sad", "the Sabbath, nobody could work, nobody could go to the tomb: closed", "tomb-night", "", X=[SG("THE SABBATH", 960, 180, 110, ":Sabbath", 0)], sfx=["door_creak@:Nobody"])
 A(62, "windowbeam", "sad", "they sat there behind closed doors: one thin beam", "upper-room", "disciples-sad 50 42 4", sfx=["wind_gust"])
-A(63, "burden", "shame", "Peter heard a rooster in his head again and again", "upper-room", img=art("peter-cry"), drop=99, items=[dict(t="ONCE", at=":rooster"), dict(t="TWICE", at=":again"), dict(t="THREE TIMES", at=":again+.5")], blur=4, sfx=["rooster@:rooster", "thud@:again", "thud@:again+.5"])
+A(63, "burden", "shame", "Peter heard a rooster in his head again and again", "upper-room", img=art("peter-cry"), drop=99, items=[dict(t="ONCE", at=":rooster"), dict(t="TWICE", at=":again"), dict(t="THREE TIMES", at=":again+.5")], blur=4, sfx=["why_break@:rooster", "thud@:again", "thud@:again+.5"])
 A(64, "incense", "sad", "Mary had her spices ready and nobody to give them to: sweet smoke", "upper-room", "women-spices 50 48 4", sfx=["why_note3@:nobody"])
 A(65, "dustroad", "sad", "two of his friends will say the saddest sentence", "desert-road", "three-men 50 50 5", sfx=["thud", "why_note3@:saddest"])
 VV(66, "Luke 24:21", "we were hoping that it was he", [1, 2], "sad", "the saddest grammar in the Bible: were hoping", "#b8c0cc", [F("disciples-sad", 960, 1080, 380, "up", 0)], y=330, s=110, cols=30, tr="fade", sfx=["page_turn", "why_note3@:hoping"])

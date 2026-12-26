@@ -140,3 +140,4 @@
 - Second shot inside a sentence (`B`): the word must be the first of its kind in the sentence ("Then they wrapped ... They laid": `:They` cuts at the first "they"). Long sentences (over 6.5 s) get one.
 - `chapter` text needs y 290 or more, or the title above the number is cut. `typewriter` words need v=26 in short shots. Text in `columns`, `strips`, `rails`, `context`, `constel`: `cam="still"`.
 - `scripts/new_sheet.py` (in the film folder) shows all new pictures of a film on one page.
+- Every sound name in `sfx=[...]` must exist in `library/sfx`: `words_test.py` checks it now ("rooster" did not exist and film 11 stopped at the mix). Moving people lifted the films from 3.8 to 4.5; the reference is 5.35.
