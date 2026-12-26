@@ -133,3 +133,4 @@
 - `subtitles/make_srt.py` breaks long Spanish lines by itself and measures the disclaimer page by itself. `scripts/seo_pack.py` writes the upload texts from `seo.json` with the right chapter times.
 
 - 2026-12-26 · Topic search numbers from the list must be measured again before a film: "why do christians wear a cross" was listed with 20,000 searches, now vidIQ says under 750. Such a film lives from the thumbnail and suggestions, not from search.
+- Camera zoom 1.12 in place of 1.06 and slides of 58 in place of 26 (film 9) lifted the movement from 3.8 to 4.1 only. The reference is 5.35 to 6.13: the figures themselves must move more, not only the camera.
