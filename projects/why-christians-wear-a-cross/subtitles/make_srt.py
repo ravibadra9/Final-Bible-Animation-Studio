@@ -29,6 +29,9 @@ def wrap(s):
     if len(s) <= 42: return s
     w = s.split(); best = min(range(1, len(w)), key=lambda i: abs(len(" ".join(w[:i])) - len(" ".join(w[i:]))) - (8 if w[i - 1][-1] in ",.:;" else 0) + (100 if max(len(" ".join(w[:i])), len(" ".join(w[i:]))) > 42 else 0) + (6 if w[i - 1].lower() in "de del la el los las un una a al en y que con por su sus se le no".split() else 0))
     return " ".join(w[:best]) + "\n" + " ".join(w[best:])
+PAGE = 188 / 30   # the black disclaimer page in front of the film (scripts/disclaimer.py)
+for c in C: c[0] += PAGE; c[1] += PAGE
+C.insert(0, [.25, PAGE - .3, "Video educativo. Imágenes y voz hechas con IA. No va contra ninguna iglesia.", -1])
 f = lambda x: "%02d:%02d:%02d,%03d" % (x // 3600, x // 60 % 60, x % 60, min(999, round(x % 1 * 1000)))
 O = H / (H.parent.name + "_ES.srt"); O.write_text("\n".join(f"{i}\n{f(c[0])} --> {f(c[1])}\n{wrap(c[2])}\n" for i, c in enumerate(C, 1)), encoding="utf8", newline="\n")
 cps = [(round(len(c[2]) / (c[1] - c[0]), 1), round(c[1] - c[0], 2), c[3], c[2]) for c in C]; print(len(C), "subtitles, average letters/s", round(sum(x[0] for x in cps) / len(cps), 1))
