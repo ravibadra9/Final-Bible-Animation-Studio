@@ -1,0 +1,4793 @@
+{
+ "film": {
+  "one_line": "The viewer ticks seven boxes in every love story at a well, and then Jesus sits down at a well.",
+  "master_picture": "A game card with seven empty boxes and an old stone well, first in evening gold, then in white noon light.",
+  "secret": "The wedding does happen: at the same hour, with the same thirst, at the cross, and the bride is all of us.",
+  "feeling_curve": "funny, warm, funny, joyful, funny, curious, mysterious, serious, sad, wonder, joy, tense, awe, joy, gentle, smiling",
+  "colours": "evening gold for the old stories, white noon light for Samaria, dark red for Friday, lamps for the wedding",
+  "speed": "quick and light for the first five acts, slow with the woman, very quiet at the sixth hour"
+ },
+ "lines": [
+  {
+   "n": 0,
+   "act": 1,
+   "text": "If you were single in the Bible, there was one place where you had to go.",
+   "ref": null,
+   "seconds": 3.6,
+   "signals": [
+    "number",
+    "you",
+    "proof",
+    "person",
+    "command"
+   ],
+   "role": "HOOK",
+   "ideas": [
+    "rackfocus",
+    "hologram",
+    "freezeframe",
+    "doublexposure",
+    "file",
+    "wellshaft"
+   ],
+   "meaning": "if you were single in the Bible there was one place to go",
+   "feeling": "funny",
+   "shows": "well in well evening; in street",
+   "device": "joyburst+figure",
+   "why": "if you were single in the Bible there was one place to go: fireworks over a well",
+   "moves": "the camera goes closer",
+   "sound": "sparkle, why_note1"
+  },
+  {
+   "n": 1,
+   "act": 1,
+   "text": "Not a party. Not a temple. A hole in the ground, with water in it.",
+   "ref": null,
+   "seconds": 3.7,
+   "signals": [
+    "contrast",
+    "person"
+   ],
+   "role": "HOOK",
+   "ideas": [
+    "zoomthrough",
+    "wordcloud",
+    "woodcut",
+    "wipefog",
+    "whippan",
+    "watercolour"
+   ],
+   "meaning": "not a party",
+   "feeling": "funny",
+   "shows": "well in well evening; in well evening",
+   "device": "speedramp+figure",
+   "why": "not a party, not a temple, a hole in the ground with water in it",
+   "moves": "the camera goes along",
+   "sound": "boing, why_note1"
+  },
+  {
+   "n": 2,
+   "act": 1,
+   "text": "Isaac's wife? Found at a well. Jacob's wife? At a well. Moses? At a well.",
+   "ref": null,
+   "seconds": 5.0,
+   "signals": [
+    "person"
+   ],
+   "role": "HOOK",
+   "ideas": [
+    "pointers",
+    "reveal",
+    "file",
+    "figure",
+    "bubblepic",
+    "wordcloud"
+   ],
+   "meaning": "Isaac's wife",
+   "feeling": "funny",
+   "shows": "in well evening",
+   "device": "three",
+   "why": "Isaac's wife, Jacob's wife, Moses: three wells",
+   "moves": "the camera shows more and more",
+   "sound": "pop, pop, pop"
+  },
+  {
+   "n": 3,
+   "act": 1,
+   "text": "Is that a coincidence? Or did nobody have a better idea?",
+   "ref": null,
+   "seconds": 3.1,
+   "signals": [
+    "question",
+    "choice",
+    "hidden",
+    "person"
+   ],
+   "role": "HOOK",
+   "ideas": [
+    "sunface",
+    "stainedlight",
+    "smolder",
+    "smokereveal",
+    "sheetlight",
+    "seabed"
+   ],
+   "meaning": "a coincidence",
+   "feeling": "curious",
+   "shows": "in hills judea",
+   "device": "dial",
+   "why": "a coincidence, or did nobody have a better idea: the wheel turns",
+   "moves": "the camera rises",
+   "sound": "tick, ding"
+  },
+  {
+   "n": 4,
+   "act": 1,
+   "text": "And then, one hot day, a man sits down at a well, all alone. And a woman comes.",
+   "ref": null,
+   "seconds": 5.2,
+   "signals": [
+    "time",
+    "number"
+   ],
+   "role": "HOOK",
+   "ideas": [
+    "windowbeam",
+    "sunriser",
+    "neonword",
+    "moonroom",
+    "longshadow",
+    "goldenhour"
+   ],
+   "meaning": "one hot day a man sits down at a well all alone",
+   "feeling": "tense",
+   "shows": "jesus sit well, samaritan jar in well noon; in well noon",
+   "device": "lensflare+figure",
+   "why": "one hot day a man sits down at a well all alone, and a woman comes",
+   "moves": "the camera goes closer",
+   "sound": "wind_gust, why_note3"
+  },
+  {
+   "n": 5,
+   "act": 1,
+   "text": "And every reader who knew the old stories sat up straight. Wait. We know how this goes.",
+   "ref": null,
+   "seconds": 4.4,
+   "signals": [
+    "you",
+    "person"
+   ],
+   "role": "HOOK",
+   "ideas": [
+    "freezeframe",
+    "doublexposure",
+    "rackfocus",
+    "hologram",
+    "wellshaft",
+    "searchbeam"
+   ],
+   "meaning": "every reader sat up straight",
+   "feeling": "funny",
+   "shows": "in library; in wedding hall",
+   "device": "peek+figure",
+   "why": "every reader sat up straight, wait, we know how this goes",
+   "moves": "the camera shows more and more",
+   "sound": "boing, choir_swell"
+  },
+  {
+   "n": 6,
+   "act": 1,
+   "text": "But the man is Jesus. So what is he doing there?",
+   "ref": null,
+   "seconds": 2.6,
+   "signals": [
+    "question",
+    "contrast",
+    "cause",
+    "person"
+   ],
+   "role": "HOOK",
+   "ideas": [
+    "fuse",
+    "furnace",
+    "woodcut",
+    "wipefog",
+    "window",
+    "whippan"
+   ],
+   "meaning": "but the man is Jesus",
+   "feeling": "shock",
+   "shows": "samaritan jar in well noon",
+   "device": "cardflip",
+   "why": "but the man is Jesus: the card turns",
+   "moves": "the camera goes along",
+   "sound": "paper_snap, why_break"
+  },
+  {
+   "n": 7,
+   "act": 1,
+   "text": "Tonight, we play a game. I'll give you a card with seven boxes.",
+   "ref": null,
+   "seconds": 3.3,
+   "signals": [
+    "time",
+    "number",
+    "you",
+    "person"
+   ],
+   "role": "HOOK",
+   "ideas": [
+    "daynight",
+    "woodcut",
+    "timetunnel",
+    "searchbeam",
+    "outline",
+    "neonword"
+   ],
+   "meaning": "we play a game",
+   "feeling": "funny",
+   "shows": "in well evening",
+   "device": "figure",
+   "why": "we play a game, a card with seven boxes",
+   "moves": "the camera walks from point to point",
+   "sound": "pop"
+  },
+  {
+   "n": 8,
+   "act": 1,
+   "text": "And every time the same thing happens, you tick a box.",
+   "ref": null,
+   "seconds": 2.4,
+   "signals": [
+    "again",
+    "you"
+   ],
+   "role": "HOOK",
+   "ideas": [
+    "rackfocus",
+    "hologram",
+    "freezeframe",
+    "wellshaft",
+    "searchbeam",
+    "potterwheel"
+   ],
+   "meaning": "every time the same thing happens you tick a box",
+   "feeling": "funny",
+   "shows": "in street, boxes",
+   "device": "boxes",
+   "why": "every time the same thing happens you tick a box",
+   "moves": "the camera goes closer",
+   "sound": "pop, ding"
+  },
+  {
+   "n": 9,
+   "act": 1,
+   "text": "You'll be surprised how fast it goes. It's like a film that you've already seen.",
+   "ref": null,
+   "seconds": 3.2,
+   "signals": [
+    "you",
+    "person"
+   ],
+   "role": "HOOK",
+   "ideas": [
+    "freezeframe",
+    "wellshaft",
+    "searchbeam",
+    "potterwheel",
+    "potshatter",
+    "outline"
+   ],
+   "meaning": "it's like a film that you've already seen",
+   "feeling": "funny",
+   "shows": "wedding pair in well evening",
+   "device": "oldfilm",
+   "why": "it's like a film that you've already seen",
+   "moves": "the camera goes along",
+   "sound": "amb_film"
+  },
+  {
+   "n": 10,
+   "act": 1,
+   "text": "And then we take the card, and we walk with it into the Gospel of John. And something will happen that you've probably never been told.",
+   "ref": null,
+   "seconds": 6.0,
+   "signals": [
+    "time",
+    "you",
+    "journey",
+    "person"
+   ],
+   "role": "HOOK",
+   "ideas": [
+    "daynight",
+    "wipefog",
+    "underwater",
+    "timetunnel",
+    "starflight",
+    "speedramp"
+   ],
+   "meaning": "we walk with the card into the Gospel of John",
+   "feeling": "curious",
+   "shows": "viewer walk in well evening; in well noon",
+   "device": "bookopen+figure",
+   "why": "we walk with the card into the Gospel of John, something you've never been told",
+   "moves": "the camera shows more and more",
+   "sound": "page_turn, why_note3, why_note4"
+  },
+  {
+   "n": 11,
+   "act": 1,
+   "text": "Do you want to know what it is? Then don't lose the card.",
+   "ref": null,
+   "seconds": 2.5,
+   "signals": [
+    "time",
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "timetunnel",
+    "searchbeam",
+    "outline",
+    "neonword",
+    "moonroom",
+    "longshadow"
+   ],
+   "meaning": "don't lose the card",
+   "feeling": "curious",
+   "shows": "in library",
+   "device": "seal",
+   "why": "don't lose the card: closed with a red seal",
+   "moves": "the camera rises",
+   "sound": "stamp"
+  },
+  {
+   "n": 12,
+   "act": 1,
+   "text": "First, a question for the comments. Where did you meet your husband or your wife? Or where do you hope to? One word.",
+   "ref": null,
+   "seconds": 6.2,
+   "signals": [
+    "number",
+    "you",
+    "choice",
+    "word",
+    "person",
+    "structure"
+   ],
+   "role": "",
+   "ideas": [
+    "stage",
+    "poll",
+    "fork",
+    "btn",
+    "arches",
+    "medal"
+   ],
+   "meaning": "where did you meet your husband or wife",
+   "feeling": "funny",
+   "shows": "in bedroom; in garden",
+   "device": "poll+figure",
+   "why": "where did you meet your husband or wife, one word",
+   "moves": "the camera goes closer",
+   "sound": "pop, typing, why_note1"
+  },
+  {
+   "n": 13,
+   "act": 1,
+   "text": "And here's my deal with you.",
+   "ref": null,
+   "seconds": 1.0,
+   "signals": [
+    "you"
+   ],
+   "role": "",
+   "ideas": [
+    "potterwheel",
+    "potshatter",
+    "outline",
+    "oillamp",
+    "lightrain",
+    "fireflies"
+   ],
+   "meaning": "my deal with you at a small fire",
+   "feeling": "warm",
+   "shows": "host explain in desert road",
+   "device": "bonfire",
+   "why": "my deal with you at a small fire",
+   "moves": "the camera shows more and more",
+   "sound": "flame_whoosh, coin"
+  },
+  {
+   "n": 14,
+   "act": 1,
+   "text": "If one box is still empty at the end, you owe me nothing.",
+   "ref": null,
+   "seconds": 2.7,
+   "signals": [
+    "number",
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "outline",
+    "oillamp",
+    "lightrain",
+    "fireflies",
+    "doorlight",
+    "dissolvedust"
+   ],
+   "meaning": "if one box is still empty you owe me nothing",
+   "feeling": "serious",
+   "shows": "in hills judea",
+   "device": "scale",
+   "why": "if one box is still empty you owe me nothing",
+   "moves": "the camera goes along",
+   "sound": "stone_roll, coin"
+  },
+  {
+   "n": 15,
+   "act": 1,
+   "text": "But if all seven are ticked, you subscribe. Ready? Then somebody has to saddle ten camels.",
+   "ref": null,
+   "seconds": 5.4,
+   "signals": [
+    "contrast",
+    "time",
+    "number",
+    "you",
+    "person"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "nightvision",
+    "woodcut",
+    "timetunnel",
+    "neonword",
+    "moonroom",
+    "longshadow"
+   ],
+   "meaning": "if all seven are ticked you subscribe",
+   "feeling": "hope",
+   "shows": "in street, btn",
+   "device": "btn",
+   "why": "if all seven are ticked you subscribe, somebody has to saddle ten camels",
+   "moves": "the camera goes closer",
+   "sound": "pop, ding"
+  },
+  {
+   "n": 16,
+   "act": 2,
+   "text": "Abraham is old, and his son Isaac is still alone. So he sends his servant on a trip, to find a wife for him.",
+   "ref": null,
+   "seconds": 6.3,
+   "signals": [
+    "cause",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "domino",
+    "file",
+    "figure",
+    "rewind",
+    "reasons",
+    "bubblepic"
+   ],
+   "meaning": "Abraham sends his servant on a trip to find a wife for Isaac",
+   "feeling": "warm",
+   "shows": "abraham mourn, servant pray in desert road; in desert road",
+   "device": "dunewind+figure",
+   "why": "Abraham sends his servant on a trip to find a wife for Isaac",
+   "moves": "the camera goes along",
+   "sound": "wind_gust, why_note1"
+  },
+  {
+   "n": 17,
+   "act": 2,
+   "text": "A man travels to a far country. That's box number one. Tick it.",
+   "ref": null,
+   "seconds": 3.9,
+   "signals": [
+    "number",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "multiply",
+    "figure",
+    "timer",
+    "stairs",
+    "reasons",
+    "hourglass"
+   ],
+   "meaning": "a man travels to a far country",
+   "feeling": "funny",
+   "shows": "servant pray in desert road",
+   "device": "dustroad",
+   "why": "a man travels to a far country, box number one",
+   "moves": "the camera shows more and more",
+   "sound": "thud, ding"
+  },
+  {
+   "n": 18,
+   "act": 2,
+   "text": "And where does he stop? Outside the city, at the well, in the evening. Box number two.",
+   "ref": null,
+   "seconds": 4.7,
+   "signals": [
+    "number",
+    "many",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "disc",
+    "tiltshift",
+    "multiply",
+    "whitebirds",
+    "torchline",
+    "tidalwave"
+   ],
+   "meaning": "he stops outside the city at the well in the evening",
+   "feeling": "warm",
+   "shows": "servant pray in well evening",
+   "device": "skylanterns",
+   "why": "he stops outside the city at the well in the evening, box number two",
+   "moves": "the camera rises",
+   "sound": "crickets_night, ding"
+  },
+  {
+   "n": 19,
+   "act": 2,
+   "text": "And he's nervous. What do you say to a stranger? So he prays, and he makes a plan.",
+   "ref": null,
+   "seconds": 4.7,
+   "signals": [
+    "cause",
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "lightrain",
+    "fireflies",
+    "doorlight",
+    "dissolvedust",
+    "anointoil",
+    "doublexposure"
+   ],
+   "meaning": "he's nervous",
+   "feeling": "funny",
+   "shows": "servant pray in well evening",
+   "device": "sketchin",
+   "why": "he's nervous, so he prays and makes a plan: a drawing",
+   "moves": "the camera goes closer",
+   "sound": "amb_pencil, why_note1"
+  },
+  {
+   "n": 20,
+   "act": 2,
+   "text": "If I ask a girl for water, and she says, I'll give your camels a drink, too, then she's the one.",
+   "ref": null,
+   "seconds": 4.8,
+   "signals": [
+    "time",
+    "number",
+    "you",
+    "proof",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "neonword",
+    "moonroom",
+    "longshadow",
+    "goldenhour",
+    "doorlight",
+    "daynight"
+   ],
+   "meaning": "if she says I'll give your camels a drink too",
+   "feeling": "curious",
+   "shows": "in well evening",
+   "device": "bubblepic",
+   "why": "if she says I'll give your camels a drink too, she's the one",
+   "moves": "the camera shows more and more",
+   "sound": "pop, why_note2"
+  },
+  {
+   "n": 21,
+   "act": 2,
+   "text": "Do you know how much a camel drinks after a long trip? It can be twenty-five gallons. And he has ten of them.",
+   "ref": null,
+   "seconds": 5.7,
+   "signals": [
+    "time",
+    "number",
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "longshadow",
+    "goldenhour",
+    "doorlight",
+    "daynight",
+    "timer",
+    "leaflight"
+   ],
+   "meaning": "how much a camel drinks",
+   "feeling": "funny",
+   "shows": "in well evening",
+   "device": "meter",
+   "why": "how much a camel drinks, twenty-five gallons, and he has ten",
+   "moves": "the camera goes along",
+   "sound": "amb_sea, boing"
+  },
+  {
+   "n": 22,
+   "act": 2,
+   "text": "That isn't a small favor. That's hours of work. He's not looking for a pretty face. He's looking for a big heart.",
+   "ref": null,
+   "seconds": 6.1,
+   "signals": [
+    "contrast",
+    "heart",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "mirrorworld",
+    "heartbeat",
+    "xray",
+    "thunder",
+    "stormfront",
+    "planetrise"
+   ],
+   "meaning": "not a pretty face but a big heart",
+   "feeling": "warm",
+   "shows": "in garden, heart",
+   "device": "heart",
+   "why": "not a pretty face but a big heart",
+   "moves": "the camera goes closer",
+   "sound": "heartbeat"
+  },
+  {
+   "n": 23,
+   "act": 2,
+   "text": "And the Bible smiles here. Because he hasn't even finished praying.",
+   "ref": null,
+   "seconds": 3.0,
+   "signals": [
+    "cause",
+    "proof",
+    "person",
+    "answer"
+   ],
+   "role": "",
+   "ideas": [
+    "supernova",
+    "silhouette",
+    "projector",
+    "prisonbars",
+    "prism",
+    "ophanim"
+   ],
+   "meaning": "the Bible smiles",
+   "feeling": "warm",
+   "shows": "servant pray in desert road",
+   "device": "sunriser",
+   "why": "the Bible smiles, he hasn't even finished praying",
+   "moves": "the camera goes along",
+   "sound": "sparkle"
+  },
+  {
+   "n": 24,
+   "act": 2,
+   "text": "\"Before he had finished speaking, behold, Rebekah came out.\"",
+   "ref": "Genesis 24:15",
+   "seconds": 3.1,
+   "signals": [
+    "quote",
+    "time",
+    "journey",
+    "person",
+    "quote"
+   ],
+   "role": "",
+   "ideas": [
+    "underwater",
+    "starword",
+    "starflight",
+    "sinking",
+    "sandwriting",
+    "riverbend"
+   ],
+   "meaning": "the answer is faster than the prayer",
+   "feeling": "joy",
+   "shows": "the page Genesis 24:15, the words light up with the voice",
+   "device": "verse",
+   "why": "the answer is faster than the prayer: behold, Rebekah",
+   "moves": "the camera goes closer",
+   "sound": "page_turn, sparkle@:Rebekah"
+  },
+  {
+   "n": 25,
+   "act": 2,
+   "text": "A girl comes to the well. Box number three.",
+   "ref": null,
+   "seconds": 2.3,
+   "signals": [
+    "number",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "timer",
+    "stairs",
+    "reasons",
+    "hourglass",
+    "flap",
+    "bubblepic"
+   ],
+   "meaning": "a girl comes to the well",
+   "feeling": "joy",
+   "shows": "rebekah jar in well evening",
+   "device": "butterflies",
+   "why": "a girl comes to the well, box number three",
+   "moves": "the camera shows more and more",
+   "sound": "magic, ding"
+  },
+  {
+   "n": 26,
+   "act": 2,
+   "text": "And she says it. All by herself. I'll draw for your camels, too.",
+   "ref": null,
+   "seconds": 3.7,
+   "signals": [
+    "you",
+    "proof",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "doorlight",
+    "dissolvedust",
+    "anointoil",
+    "doublexposure",
+    "rackfocus",
+    "hologram"
+   ],
+   "meaning": "she says it all by herself",
+   "feeling": "warm",
+   "shows": "rebekah jar in well evening",
+   "device": "lightpulse",
+   "why": "she says it all by herself, I'll draw for your camels too",
+   "moves": "the camera rises",
+   "sound": "choir_swell"
+  },
+  {
+   "n": 27,
+   "act": 2,
+   "text": "And she runs. Up and down, with that jar. And the servant just stands there with his mouth open. Somebody draws water. Box number four.",
+   "ref": null,
+   "seconds": 8.3,
+   "signals": [
+    "number",
+    "run",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "reasons",
+    "hourglass",
+    "flap",
+    "compass",
+    "bubblepic",
+    "wordcloud"
+   ],
+   "meaning": "she runs up and down with that jar",
+   "feeling": "joy",
+   "shows": "rebekah jar; in well evening",
+   "device": "waterfall+figure",
+   "why": "she runs up and down with that jar, somebody draws water, box four",
+   "moves": "the camera goes closer",
+   "sound": "amb_sea, ding, boing"
+  },
+  {
+   "n": 28,
+   "act": 3,
+   "text": "And what does she do then? She runs home to tell everybody. Box number five.",
+   "ref": null,
+   "seconds": 4.7,
+   "signals": [
+    "time",
+    "number",
+    "run",
+    "opinion",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "leaflight",
+    "windowbeam",
+    "sunriser",
+    "neonword",
+    "moonroom",
+    "longshadow"
+   ],
+   "meaning": "she runs home to tell everybody",
+   "feeling": "funny",
+   "shows": "rebekah jar in street",
+   "device": "whirlwind",
+   "why": "she runs home to tell everybody, box number five",
+   "moves": "the camera shows more and more",
+   "sound": "wind_gust, ding"
+  },
+  {
+   "n": 29,
+   "act": 3,
+   "text": "And her brother Laban comes running. He's seen the golden ring on her nose, and suddenly he's very friendly.",
+   "ref": null,
+   "seconds": 5.1,
+   "signals": [
+    "change",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "goldbody",
+    "dustbreath",
+    "witheredtree",
+    "wallcrumble",
+    "vinegrow",
+    "upsidedown"
+   ],
+   "meaning": "Laban comes running",
+   "feeling": "funny",
+   "shows": "laban in street",
+   "device": "goldshine",
+   "why": "Laban comes running, he's seen the golden ring",
+   "moves": "the camera goes along",
+   "sound": "coin, boing"
+  },
+  {
+   "n": 30,
+   "act": 3,
+   "text": "Come in! Why are you standing outside? And there's food on the table. A meal with the family. Box number six.",
+   "ref": null,
+   "seconds": 5.9,
+   "signals": [
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "anointoil",
+    "doublexposure",
+    "rackfocus",
+    "hologram",
+    "freezeframe",
+    "whippan"
+   ],
+   "meaning": "come in",
+   "feeling": "warm",
+   "shows": "table feast in upper room",
+   "device": "candlerow",
+   "why": "come in, a meal with the family, box number six",
+   "moves": "the camera goes closer",
+   "sound": "amb_fire_soft, ding"
+  },
+  {
+   "n": 31,
+   "act": 3,
+   "text": "And the servant can't even eat. He has to tell the story first.",
+   "ref": null,
+   "seconds": 2.9,
+   "signals": [
+    "person",
+    "structure"
+   ],
+   "role": "",
+   "ideas": [
+    "medal",
+    "gift",
+    "chiasm",
+    "board",
+    "window",
+    "shelf"
+   ],
+   "meaning": "the servant can't even eat",
+   "feeling": "funny",
+   "shows": "in upper room",
+   "device": "stage",
+   "why": "the servant can't even eat, he has to tell the story first",
+   "moves": "the camera goes along",
+   "sound": "click, click, click"
+  },
+  {
+   "n": 32,
+   "act": 3,
+   "text": "And some time later, she's sitting on a camel. And she sees a man in a field, in the evening light.",
+   "ref": null,
+   "seconds": 4.8,
+   "signals": [
+    "time"
+   ],
+   "role": "",
+   "ideas": [
+    "sunriser",
+    "neonword",
+    "moonroom",
+    "longshadow",
+    "goldenhour",
+    "treegrow"
+   ],
+   "meaning": "she sits on a camel and sees a man in a field in the evening light",
+   "feeling": "warm",
+   "shows": "camels drink, joseph staff in field",
+   "device": "silhouette",
+   "why": "she sits on a camel and sees a man in a field in the evening light",
+   "moves": "the camera shows more and more",
+   "sound": "amb_leaves"
+  },
+  {
+   "n": 33,
+   "act": 3,
+   "text": "And he sees her. And the story ends like this.",
+   "ref": null,
+   "seconds": 3.0,
+   "signals": [
+    "structure"
+   ],
+   "role": "",
+   "ideas": [
+    "chiasm",
+    "board",
+    "window",
+    "shelf",
+    "score",
+    "arches"
+   ],
+   "meaning": "and he sees her",
+   "feeling": "joy",
+   "shows": "joseph staff in field",
+   "device": "liquidmorph",
+   "why": "and he sees her, the story ends like this: two become one picture",
+   "moves": "the camera rises",
+   "sound": "choir_swell"
+  },
+  {
+   "n": 34,
+   "act": 3,
+   "text": "\"He loved her. Isaac was comforted after his mother's death.\"",
+   "ref": "Genesis 24:67",
+   "seconds": 2.9,
+   "signals": [
+    "quote",
+    "time",
+    "danger",
+    "person",
+    "quote"
+   ],
+   "role": "",
+   "ideas": [
+    "torchline",
+    "redsky",
+    "wildfire",
+    "wallshadow",
+    "sunshower",
+    "skyfire"
+   ],
+   "meaning": "three short words",
+   "feeling": "warm",
+   "shows": "the page Genesis 24:67, the words light up with the voice",
+   "device": "verse",
+   "why": "three short words: he loved her",
+   "moves": "the camera goes closer",
+   "sound": "page_turn, choir_swell@:loved"
+  },
+  {
+   "n": 35,
+   "act": 3,
+   "text": "A wedding. Box number seven.",
+   "ref": null,
+   "seconds": 1.8,
+   "signals": [
+    "number",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "flap",
+    "bubblepic",
+    "wordcloud",
+    "pointers",
+    "multiply",
+    "ruler"
+   ],
+   "meaning": "a wedding",
+   "feeling": "joy",
+   "shows": "in wedding hall",
+   "device": "rainbow",
+   "why": "a wedding, box number seven",
+   "moves": "the camera goes closer",
+   "sound": "choir_swell, ding"
+  },
+  {
+   "n": 36,
+   "act": 3,
+   "text": "Now look at your card. A trip. A well. A girl. Water. She runs home. A meal. A wedding.",
+   "ref": null,
+   "seconds": 7.0,
+   "signals": [
+    "you",
+    "run",
+    "person"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "rackfocus",
+    "hologram",
+    "freezeframe",
+    "whippan",
+    "watercolour",
+    "vhs"
+   ],
+   "meaning": "look at your card",
+   "feeling": "funny",
+   "shows": "in map, roadmap",
+   "device": "roadmap",
+   "why": "look at your card, seven things in a row: the road",
+   "moves": "only the picture itself moves",
+   "sound": "pop, pop, pop, pop, pop, pop, ding"
+  },
+  {
+   "n": 37,
+   "act": 3,
+   "text": "Seven out of seven. And now, let's see if it was only luck.",
+   "ref": null,
+   "seconds": 2.9,
+   "signals": [
+    "number",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "wordcloud",
+    "pointers",
+    "multiply",
+    "ruler",
+    "meter",
+    "reveal"
+   ],
+   "meaning": "seven out of seven",
+   "feeling": "curious",
+   "shows": "in street the words \"7 / 7\"",
+   "device": "neonword",
+   "why": "seven out of seven, was it only luck: a shop sign",
+   "moves": "the camera shows more and more",
+   "sound": "ding, why_note2"
+  },
+  {
+   "n": 38,
+   "act": 4,
+   "text": "One generation later. Isaac's son Jacob is on the run. He's cheated his brother, and he has nothing but a stick.",
+   "ref": null,
+   "seconds": 6.6,
+   "signals": [
+    "contrast",
+    "time",
+    "number",
+    "run",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "timetunnel",
+    "moonroom",
+    "longshadow",
+    "goldenhour",
+    "treegrow",
+    "skyfire"
+   ],
+   "meaning": "Isaac's son Jacob is on the run",
+   "feeling": "tense",
+   "shows": "joseph staff in hills judea; in hills judea",
+   "device": "hurricane+figure",
+   "why": "Isaac's son Jacob is on the run, he has nothing but a stick",
+   "moves": "the camera goes along",
+   "sound": "thunder, wind_gust"
+  },
+  {
+   "n": 39,
+   "act": 4,
+   "text": "He travels to a far country. Tick. And what's the first thing that he sees? A well. Tick.",
+   "ref": null,
+   "seconds": 5.0,
+   "signals": [
+    "person",
+    "structure"
+   ],
+   "role": "",
+   "ideas": [
+    "medal",
+    "window",
+    "shelf",
+    "score",
+    "arches",
+    "gift"
+   ],
+   "meaning": "a far country",
+   "feeling": "funny",
+   "shows": "joseph staff in desert road",
+   "device": "filmburn",
+   "why": "a far country, tick, and the first thing he sees is a well, tick",
+   "moves": "the camera goes closer",
+   "sound": "ding, flame_whoosh"
+  },
+  {
+   "n": 40,
+   "act": 4,
+   "text": "There are three shepherds, and they're sitting around. There's a big stone on the well, and they're waiting until enough men are there to move it.",
+   "ref": null,
+   "seconds": 5.9,
+   "signals": [
+    "list",
+    "number",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "reasons",
+    "strips",
+    "shelf",
+    "pills",
+    "wordcloud",
+    "three"
+   ],
+   "meaning": "three shepherds sit around and wait because of the big stone",
+   "feeling": "funny",
+   "shows": "in field; in field",
+   "device": "chess+figure",
+   "why": "three shepherds sit around and wait because of the big stone",
+   "moves": "the camera goes along",
+   "sound": "thud, thud"
+  },
+  {
+   "n": 41,
+   "act": 4,
+   "text": "And then somebody says, look, there comes Rachel. Tick.",
+   "ref": null,
+   "seconds": 2.8,
+   "signals": [
+    "time",
+    "proof",
+    "person"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "longshadow",
+    "goldenhour",
+    "treegrow",
+    "skyfire",
+    "rainfall",
+    "moonclouds"
+   ],
+   "meaning": "look",
+   "feeling": "joy",
+   "shows": "rachel sheep in field",
+   "device": "leaflight",
+   "why": "look, there comes Rachel, tick: light through the leaves",
+   "moves": "the camera shows more and more",
+   "sound": "choir_swell"
+  },
+  {
+   "n": 42,
+   "act": 4,
+   "text": "And Jacob looks up. And something happens to him.",
+   "ref": null,
+   "seconds": 2.7,
+   "signals": [
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "reveal",
+    "file",
+    "figure",
+    "wordburn",
+    "woodcarve",
+    "witheredtree"
+   ],
+   "meaning": "Jacob looks up and something happens to him",
+   "feeling": "warm",
+   "shows": "jacob stone in field",
+   "device": "heartbeat",
+   "why": "Jacob looks up and something happens to him",
+   "moves": "the camera rises",
+   "sound": "heartbeat"
+  },
+  {
+   "n": 43,
+   "act": 4,
+   "text": "He walks to that stone. The one for which you need several men. And he rolls it away. Alone.",
+   "ref": null,
+   "seconds": 4.9,
+   "signals": [
+    "number",
+    "you",
+    "run",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "freezeframe",
+    "whippan",
+    "watercolour",
+    "vhs",
+    "veiltear",
+    "upsidedown"
+   ],
+   "meaning": "he rolls the stone away",
+   "feeling": "funny",
+   "shows": "jacob stone in field",
+   "device": "earthquake",
+   "why": "he rolls the stone away, alone",
+   "moves": "the camera goes closer",
+   "sound": "stone_roll, boom_low"
+  },
+  {
+   "n": 44,
+   "act": 4,
+   "text": "Have you ever seen a man who wants to impress a girl? That's it. That's in the Bible.",
+   "ref": null,
+   "seconds": 3.8,
+   "signals": [
+    "you",
+    "proof",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "watercolour",
+    "vhs",
+    "veiltear",
+    "upsidedown",
+    "truth",
+    "tileflip"
+   ],
+   "meaning": "a man who wants to impress a girl",
+   "feeling": "funny",
+   "shows": "in field, medal",
+   "device": "medal",
+   "why": "a man who wants to impress a girl: he gets a medal",
+   "moves": "the camera shows more and more",
+   "sound": "boing, ding"
+  },
+  {
+   "n": 45,
+   "act": 4,
+   "text": "And he gives water to all her sheep. Tick. And then he kisses her, and he starts to cry. In that order.",
+   "ref": null,
+   "seconds": 5.6,
+   "signals": [
+    "time",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "treegrow",
+    "skyfire",
+    "rainfall",
+    "moonclouds",
+    "manna",
+    "leavesfall"
+   ],
+   "meaning": "he gives water to her sheep",
+   "feeling": "warm",
+   "shows": "rachel sheep",
+   "device": "rockspring",
+   "why": "he gives water to her sheep, he kisses her and he cries, in that order",
+   "moves": "the camera goes along",
+   "sound": "amb_sea, why_note3"
+  },
+  {
+   "n": 46,
+   "act": 4,
+   "text": "And she runs home. Tick. And her father takes him in. Tick. And there's a wedding.",
+   "ref": null,
+   "seconds": 4.5,
+   "signals": [
+    "run",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "compass",
+    "figure",
+    "wordburn",
+    "woodcarve",
+    "witheredtree",
+    "wineturn"
+   ],
+   "meaning": "she runs home",
+   "feeling": "funny",
+   "shows": "in field, shelf",
+   "device": "shelf",
+   "why": "she runs home, tick, a meal, tick, a wedding",
+   "moves": "the camera goes closer",
+   "sound": "ding, ding, ding"
+  },
+  {
+   "n": 47,
+   "act": 4,
+   "text": "Well. In fact, there are two. Because he wakes up next to the wrong sister. But that's another story.",
+   "ref": null,
+   "seconds": 5.8,
+   "signals": [
+    "contrast",
+    "cause",
+    "number",
+    "person",
+    "answer"
+   ],
+   "role": "",
+   "ideas": [
+    "projector",
+    "prisonbars",
+    "prism",
+    "ophanim",
+    "morningroom",
+    "moonphases"
+   ],
+   "meaning": "in fact there are two",
+   "feeling": "funny",
+   "shows": "wedding pair in bedroom",
+   "device": "mirrorworld",
+   "why": "in fact there are two, he wakes up next to the wrong sister",
+   "moves": "the camera goes along",
+   "sound": "boing"
+  },
+  {
+   "n": 48,
+   "act": 4,
+   "text": "Seven out of seven. Again.",
+   "ref": null,
+   "seconds": 2.4,
+   "signals": [
+    "number",
+    "again",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "scroll",
+    "pulse",
+    "echo",
+    "multiply",
+    "swap",
+    "ruler"
+   ],
+   "meaning": "seven out of seven",
+   "feeling": "funny",
+   "shows": "the words \"7 / 7\"",
+   "device": "stonecarve",
+   "why": "seven out of seven, again: in stone",
+   "moves": "the camera shows more and more",
+   "sound": "rock_strike, ding"
+  },
+  {
+   "n": 49,
+   "act": 5,
+   "text": "And now Moses. He's killed an Egyptian, and he runs into the desert. A far country. Tick.",
+   "ref": null,
+   "seconds": 5.8,
+   "signals": [
+    "run",
+    "danger",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "wildfire",
+    "sunshower",
+    "hangclouds",
+    "firetext",
+    "firehail",
+    "boltfield"
+   ],
+   "meaning": "Moses runs into the desert",
+   "feeling": "tense",
+   "shows": "the picture stays and the words land",
+   "device": "footprints",
+   "why": "Moses runs into the desert, a far country",
+   "moves": "the camera rises",
+   "sound": "wind_gust, ding"
+  },
+  {
+   "n": 50,
+   "act": 5,
+   "text": "\"He sat down by a well.\"",
+   "ref": "Exodus 2:15",
+   "seconds": 1.1,
+   "signals": [
+    "quote",
+    "person",
+    "quote"
+   ],
+   "role": "",
+   "ideas": [
+    "woodcarve",
+    "stonecarve",
+    "scrollopen",
+    "sandwriting",
+    "lightwrite",
+    "forge"
+   ],
+   "meaning": "you know the place already",
+   "feeling": "funny",
+   "shows": "the page Exodus 2:15, the words light up with the voice",
+   "device": "verse",
+   "why": "you know the place already: a well",
+   "moves": "the camera goes closer",
+   "sound": "page_turn, boing@:well"
+  },
+  {
+   "n": 51,
+   "act": 5,
+   "text": "Of course he did. Where else?",
+   "ref": null,
+   "seconds": 1.3,
+   "signals": [
+    "question",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "quietline",
+    "depth",
+    "sunface",
+    "fuse",
+    "furnace",
+    "pause"
+   ],
+   "meaning": "of course he did",
+   "feeling": "funny",
+   "shows": "moses defend in well evening",
+   "device": "newsprint",
+   "why": "of course he did, where else",
+   "moves": "the camera goes closer",
+   "sound": "boing"
+  },
+  {
+   "n": 52,
+   "act": 5,
+   "text": "And now there isn't one girl. There are seven. Seven sisters, with their father's sheep. Tick, tick, tick.",
+   "ref": null,
+   "seconds": 6.4,
+   "signals": [
+    "number",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "multiply",
+    "ruler",
+    "meter",
+    "wordburn",
+    "witheredtree",
+    "wineturn"
+   ],
+   "meaning": "not one girl but seven sisters",
+   "feeling": "funny",
+   "shows": "in desert road",
+   "device": "strips",
+   "why": "not one girl but seven sisters, tick, tick, tick",
+   "moves": "only the picture itself moves",
+   "sound": "pop, ding"
+  },
+  {
+   "n": 53,
+   "act": 5,
+   "text": "And some rough shepherds come, and they push the girls away. And Moses stands up. One man, against all of them.",
+   "ref": null,
+   "seconds": 6.2,
+   "signals": [
+    "number",
+    "run",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "meter",
+    "wordburn",
+    "witheredtree",
+    "wineturn",
+    "windlines",
+    "whitebirds"
+   ],
+   "meaning": "rough shepherds push the girls away and Moses stands up",
+   "feeling": "tense",
+   "shows": "shepherds, moses defend in field",
+   "device": "stormfront",
+   "why": "rough shepherds push the girls away and Moses stands up, one against all",
+   "moves": "the camera shows more and more",
+   "sound": "thunder, sword_ring"
+  },
+  {
+   "n": 54,
+   "act": 5,
+   "text": "And then he draws the water for them. The prince of Egypt carries buckets for sheep. Tick.",
+   "ref": null,
+   "seconds": 4.5,
+   "signals": [
+    "time",
+    "person"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "rainfall",
+    "moonclouds",
+    "manna",
+    "leavesfall",
+    "inferno",
+    "flood"
+   ],
+   "meaning": "the prince of Egypt carries buckets for sheep",
+   "feeling": "funny",
+   "shows": "in well evening",
+   "device": "waterpour",
+   "why": "the prince of Egypt carries buckets for sheep",
+   "moves": "the camera goes along",
+   "sound": "amb_sea, boing"
+  },
+  {
+   "n": 55,
+   "act": 5,
+   "text": "And they run home. And their father asks, why are you back so early today?",
+   "ref": null,
+   "seconds": 3.5,
+   "signals": [
+    "question",
+    "cause",
+    "time",
+    "you",
+    "run"
+   ],
+   "role": "",
+   "ideas": [
+    "daynight",
+    "godrays",
+    "glassword",
+    "sunface",
+    "searchbeam",
+    "outline"
+   ],
+   "meaning": "their father asks",
+   "feeling": "curious",
+   "shows": "in huts, timer",
+   "device": "timer",
+   "why": "their father asks, why are you back so early today",
+   "moves": "the camera goes closer",
+   "sound": "tick, why_note2"
+  },
+  {
+   "n": 56,
+   "act": 5,
+   "text": "An Egyptian saved us. And he even gave water to the sheep.",
+   "ref": null,
+   "seconds": 2.7,
+   "signals": [
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "veiltear",
+    "upsidedown",
+    "tileflip",
+    "thermal",
+    "step",
+    "stainedglass"
+   ],
+   "meaning": "an Egyptian saved us and gave water to the sheep",
+   "feeling": "funny",
+   "shows": "seven sisters in huts",
+   "device": "cloudrace",
+   "why": "an Egyptian saved us and gave water to the sheep: the girls tell it like a wind",
+   "moves": "the camera goes along",
+   "sound": "crowd_shout, boing"
+  },
+  {
+   "n": 57,
+   "act": 5,
+   "text": "And now comes the best line of the whole story. The father looks at his seven unmarried daughters, and he says.",
+   "ref": null,
+   "seconds": 5.4,
+   "signals": [
+    "number",
+    "proof",
+    "many"
+   ],
+   "role": "",
+   "ideas": [
+    "bookstacks",
+    "disc",
+    "whitebirds",
+    "truth",
+    "tidalwave",
+    "stampede"
+   ],
+   "meaning": "the best line of the whole story",
+   "feeling": "funny",
+   "shows": "father reuel in huts",
+   "device": "kaleido",
+   "why": "the best line of the whole story, he looks at his seven unmarried daughters",
+   "moves": "the camera shows more and more",
+   "sound": "why_note4"
+  },
+  {
+   "n": 58,
+   "act": 5,
+   "text": "\"Where is he? Why is it that you have left the man? Call him, that he may eat bread.\"",
+   "ref": "Exodus 2:20",
+   "seconds": 3.8,
+   "signals": [
+    "quote",
+    "you",
+    "journey",
+    "miracle",
+    "person",
+    "quote"
+   ],
+   "role": "",
+   "ideas": [
+    "wineturn",
+    "sinking",
+    "riverbend",
+    "partedsea",
+    "oceanwaves",
+    "moonwater"
+   ],
+   "meaning": "you can hear the father",
+   "feeling": "funny",
+   "shows": "the page Exodus 2:20, the words light up with the voice",
+   "device": "verse",
+   "why": "you can hear the father: you have left the man",
+   "moves": "the camera goes closer",
+   "sound": "page_turn, boing@:left"
+  },
+  {
+   "n": 59,
+   "act": 5,
+   "text": "You can hear it, can't you? Seven daughters! And you left him at the well?",
+   "ref": null,
+   "seconds": 3.9,
+   "signals": [
+    "question",
+    "number",
+    "you",
+    "journey",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "speedramp",
+    "riverbend",
+    "partedsea",
+    "paintmelt",
+    "oceanwaves",
+    "dollyzoom"
+   ],
+   "meaning": "seven daughters",
+   "feeling": "funny",
+   "shows": "in huts, echo",
+   "device": "echo",
+   "why": "seven daughters, and you left him at the well: it comes back",
+   "moves": "the camera rises",
+   "sound": "crowd_shout"
+  },
+  {
+   "n": 60,
+   "act": 5,
+   "text": "A meal. Tick. And a wedding. Tick.",
+   "ref": null,
+   "seconds": 2.7,
+   "signals": [
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "witheredtree",
+    "windlines",
+    "whitebirds",
+    "whirlwind",
+    "whirlpool",
+    "wetglass"
+   ],
+   "meaning": "a meal",
+   "feeling": "funny",
+   "shows": "in hills judea",
+   "device": "hexes",
+   "why": "a meal, tick, and a wedding, tick",
+   "moves": "the camera goes closer",
+   "sound": "ding, ding"
+  },
+  {
+   "n": 61,
+   "act": 5,
+   "text": "Three stories. Twenty-one boxes. All full.",
+   "ref": null,
+   "seconds": 2.9,
+   "signals": [
+    "number",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "whitebirds",
+    "whirlwind",
+    "whirlpool",
+    "wetglass",
+    "wavecrash",
+    "waterword"
+   ],
+   "meaning": "three stories",
+   "feeling": "joy",
+   "shows": "in field, summit",
+   "device": "summit",
+   "why": "three stories, twenty-one boxes, all full",
+   "moves": "the camera shows more and more",
+   "sound": "ding, ding, ding"
+  },
+  {
+   "n": 62,
+   "act": 6,
+   "text": "So why always a well? There's a simple answer, and there's a deep one.",
+   "ref": null,
+   "seconds": 4.5,
+   "signals": [
+    "cause",
+    "number",
+    "again",
+    "deep",
+    "person",
+    "answer"
+   ],
+   "role": "",
+   "ideas": [
+    "surfacing",
+    "prism",
+    "ophanim",
+    "morningroom",
+    "moonphases",
+    "lightstairs"
+   ],
+   "meaning": "why always a well",
+   "feeling": "curious",
+   "shows": "well in well evening",
+   "device": "deepcamera",
+   "why": "why always a well, a simple answer and a deep one: we look in",
+   "moves": "the camera goes along",
+   "sound": "why_note1"
+  },
+  {
+   "n": 63,
+   "act": 6,
+   "text": "The simple one first. There was no running water. Every day, somebody had to go and get it.",
+   "ref": null,
+   "seconds": 5.0,
+   "signals": [
+    "time",
+    "number",
+    "person",
+    "command",
+    "structure"
+   ],
+   "role": "",
+   "ideas": [
+    "manna",
+    "leavesfall",
+    "inferno",
+    "flood",
+    "cloudburst",
+    "timer"
+   ],
+   "meaning": "no running water",
+   "feeling": "serious",
+   "shows": "samaritan jar in desert road",
+   "device": "desertbloom",
+   "why": "no running water, every day somebody had to get it",
+   "moves": "the camera goes closer",
+   "sound": "amb_wind"
+  },
+  {
+   "n": 64,
+   "act": 6,
+   "text": "And in many places, that was the work of the young women. So if you were a stranger, and you wanted to meet the whole town, you sat down at the well.",
+   "ref": null,
+   "seconds": 6.9,
+   "signals": [
+    "cause",
+    "list",
+    "you",
+    "many",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "tiltshift",
+    "tileflip",
+    "tidalwave",
+    "thermal",
+    "step",
+    "stampede"
+   ],
+   "meaning": "the young women's work",
+   "feeling": "serious",
+   "shows": "in well evening; viewer in well evening",
+   "device": "heads+goldenhour",
+   "why": "the young women's work, so if you wanted to meet the whole town you sat down at the well",
+   "moves": "the camera goes along",
+   "sound": "crowd_shout, why_note1"
+  },
+  {
+   "n": 65,
+   "act": 6,
+   "text": "It was the coffee machine of the old world.",
+   "ref": null,
+   "seconds": 1.6,
+   "signals": [
+    "many",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "tidalwave",
+    "stampede",
+    "spread",
+    "locusts",
+    "wall",
+    "crowd"
+   ],
+   "meaning": "it was the coffee machine of the old world",
+   "feeling": "funny",
+   "shows": "well in well evening",
+   "device": "brushpaint",
+   "why": "it was the coffee machine of the old world",
+   "moves": "the camera rises",
+   "sound": "click, boing"
+  },
+  {
+   "n": 66,
+   "act": 6,
+   "text": "And no, it wasn't everyone. Ruth met Boaz in a field. David saw Abigail on a mountain road. So the title of this film is a little bit cheeky.",
+   "ref": null,
+   "seconds": 8.5,
+   "signals": [
+    "cause",
+    "journey",
+    "many",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "partedsea",
+    "oceanwaves",
+    "underwater",
+    "sinking",
+    "riverbend",
+    "wavecrash"
+   ],
+   "meaning": "it wasn't everyone",
+   "feeling": "serious",
+   "shows": "in field; in library",
+   "device": "cards+figure",
+   "why": "it wasn't everyone, Ruth in a field, David on a mountain road",
+   "moves": "the camera goes closer",
+   "sound": "paper_snap, paper_snap, boing"
+  },
+  {
+   "n": 67,
+   "act": 6,
+   "text": "But here's the deep answer. These writers could have left the well out. They tell us so little. No hair color. No weather.",
+   "ref": null,
+   "seconds": 6.8,
+   "signals": [
+    "contrast",
+    "cause",
+    "you",
+    "journey",
+    "deep",
+    "person",
+    "answer"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "underwater",
+    "starflight",
+    "paintmelt",
+    "floodgates",
+    "dollyzoom",
+    "bethstar"
+   ],
+   "meaning": "they tell us so little",
+   "feeling": "curious",
+   "shows": "in library",
+   "device": "redacted",
+   "why": "they tell us so little, no hair color, no weather: black lines",
+   "moves": "the camera shows more and more",
+   "sound": "paper_snap, why_note2"
+  },
+  {
+   "n": 68,
+   "act": 6,
+   "text": "And still, they tell us about the well. Every time. In the same order.",
+   "ref": null,
+   "seconds": 4.1,
+   "signals": [
+    "again",
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "thermal",
+    "step",
+    "stainedglass",
+    "splitscreen",
+    "sonarping",
+    "sliceslide"
+   ],
+   "meaning": "the well every time",
+   "feeling": "curious",
+   "shows": "in map, loop",
+   "device": "loop",
+   "why": "the well every time, in the same order",
+   "moves": "the camera goes along",
+   "sound": "ding, whoosh_soft"
+  },
+  {
+   "n": 69,
+   "act": 6,
+   "text": "A scholar called Robert Alter gave it a name. He called it a type scene. You know it from the movies.",
+   "ref": null,
+   "seconds": 4.8,
+   "signals": [
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "stainedglass",
+    "splitscreen",
+    "sonarping",
+    "sliceslide",
+    "sketchin",
+    "shadowtheatre"
+   ],
+   "meaning": "a scholar called it a type scene",
+   "feeling": "serious",
+   "shows": "the words \"TYPE SCENE\"",
+   "device": "chalkboard",
+   "why": "a scholar called it a type scene: it stands on the board",
+   "moves": "the camera goes closer",
+   "sound": "amb_pencil, why_note1"
+  },
+  {
+   "n": 70,
+   "act": 6,
+   "text": "A dusty street. Two men. The clock strikes twelve. And nobody has to explain to you what happens now.",
+   "ref": null,
+   "seconds": 5.9,
+   "signals": [
+    "number",
+    "you",
+    "hidden",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "glassword",
+    "glassbreak",
+    "doublexposure",
+    "nightvision",
+    "smolder",
+    "smokereveal"
+   ],
+   "meaning": "a dusty street",
+   "feeling": "tense",
+   "shows": "joseph staff in street",
+   "device": "splitscreen",
+   "why": "a dusty street, two men, the clock strikes twelve",
+   "moves": "the camera goes along",
+   "sound": "wind_gust, tick, ding"
+  },
+  {
+   "n": 71,
+   "act": 6,
+   "text": "And for a Jewish listener, a well was that street. A stranger. A well. A woman comes. And everybody in the room grins. There's going to be a wedding.",
+   "ref": null,
+   "seconds": 9.4,
+   "signals": [
+    "opinion",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "truth",
+    "magnify",
+    "whirlpool",
+    "wetglass",
+    "wavecrash",
+    "waterword"
+   ],
+   "meaning": "a stranger",
+   "feeling": "joy",
+   "shows": "in well evening; in street",
+   "device": "curtain+figure",
+   "why": "a stranger, a well, a woman comes, and everybody grins, there's going to be a wedding",
+   "moves": "the camera shows more and more",
+   "sound": "curtain_whoosh, crowd_shout, choir_swell"
+  },
+  {
+   "n": 72,
+   "act": 6,
+   "text": "And that's why it matters so much when somebody changes one little thing.",
+   "ref": null,
+   "seconds": 3.8,
+   "signals": [
+    "cause",
+    "number",
+    "answer"
+   ],
+   "role": "",
+   "ideas": [
+    "ophanim",
+    "morningroom",
+    "moonphases",
+    "lightstairs",
+    "lightpulse",
+    "lighthouse"
+   ],
+   "meaning": "it matters so much when somebody changes one little thing",
+   "feeling": "tense",
+   "shows": "in library",
+   "device": "tangle",
+   "why": "it matters so much when somebody changes one little thing: a thread",
+   "moves": "the camera rises",
+   "sound": "why_break"
+  },
+  {
+   "n": 73,
+   "act": 7,
+   "text": "And now take your card. We're going into the Gospel of John. Chapter four.",
+   "ref": null,
+   "seconds": 4.7,
+   "signals": [
+    "number",
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "sonarping",
+    "sliceslide",
+    "sketchin",
+    "shadowtheatre",
+    "scrollopen",
+    "popupbook"
+   ],
+   "meaning": "take your card",
+   "feeling": "curious",
+   "shows": "scribe in library",
+   "device": "pagefold",
+   "why": "take your card, the Gospel of John, chapter four",
+   "moves": "the camera goes closer",
+   "sound": "page_turn"
+  },
+  {
+   "n": 74,
+   "act": 7,
+   "text": "Jesus is on a trip. And he goes through Samaria. For a Jew, that was enemy land. A far country. Tick.",
+   "ref": null,
+   "seconds": 6.8,
+   "signals": [
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "whirlpool",
+    "wetglass",
+    "wavecrash",
+    "waterword",
+    "waterpour",
+    "waterline"
+   ],
+   "meaning": "Jesus goes through Samaria",
+   "feeling": "tense",
+   "shows": "jesus walk in desert road",
+   "device": "mountainpass",
+   "why": "Jesus goes through Samaria, enemy land, a far country, tick",
+   "moves": "the camera shows more and more",
+   "sound": "wind_gust, ding"
+  },
+  {
+   "n": 75,
+   "act": 7,
+   "text": "He's tired. His friends have gone to buy food. And he sits down.",
+   "ref": null,
+   "seconds": 3.4,
+   "signals": [
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "wavecrash",
+    "waterword",
+    "waterpour",
+    "waterline",
+    "waterfall",
+    "wallshadow"
+   ],
+   "meaning": "he's tired",
+   "feeling": "warm",
+   "shows": "the picture stays and the words land",
+   "device": "longshadow",
+   "why": "he's tired, his friends have gone to buy food, he sits down",
+   "moves": "the camera shows more and more",
+   "sound": "why_note1"
+  },
+  {
+   "n": 76,
+   "act": 7,
+   "text": "\"Jacob's well was there. Jesus therefore, being tired from his journey, sat down by the well.\"",
+   "ref": "John 4:6",
+   "seconds": 4.7,
+   "signals": [
+    "quote",
+    "cause",
+    "person",
+    "quote"
+   ],
+   "role": "",
+   "ideas": [
+    "scrollopen",
+    "sandwriting",
+    "lightwrite",
+    "forge",
+    "fogmirror",
+    "bubblepic"
+   ],
+   "meaning": "God is tired",
+   "feeling": "warm",
+   "shows": "the page John 4:6, the words light up with the voice",
+   "device": "verse",
+   "why": "God is tired: being tired",
+   "moves": "the camera goes closer",
+   "sound": "page_turn, why_note1@:tired"
+  },
+  {
+   "n": 77,
+   "act": 7,
+   "text": "And whose well is it? Jacob's well. The one with the kiss and the stone and the tears was his, too. Tick.",
+   "ref": null,
+   "seconds": 6.0,
+   "signals": [
+    "number",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "waterpour",
+    "waterline",
+    "waterfall",
+    "wallshadow",
+    "wallcrumble",
+    "volcano"
+   ],
+   "meaning": "Jacob's well",
+   "feeling": "wonder",
+   "shows": "the picture stays and the words land",
+   "device": "stitch",
+   "why": "Jacob's well, the one with the kiss and the stone: the old story sewn to the new one",
+   "moves": "the camera goes along",
+   "sound": "paper_snap, ding"
+  },
+  {
+   "n": 78,
+   "act": 7,
+   "text": "And John adds one more thing. \"It was about the sixth hour.\"",
+   "ref": "John 4:6",
+   "seconds": 3.2,
+   "signals": [
+    "quote",
+    "time",
+    "number",
+    "person",
+    "quote"
+   ],
+   "role": "",
+   "ideas": [
+    "lightwrite",
+    "starword",
+    "inferno",
+    "forge",
+    "fogmirror",
+    "flood"
+   ],
+   "meaning": "John looks at the clock",
+   "feeling": "curious",
+   "shows": "the page John 4:6, the words light up with the voice",
+   "device": "verse",
+   "why": "John looks at the clock: the sixth hour",
+   "moves": "the camera goes closer",
+   "sound": "page_turn, tick@:sixth"
+  },
+  {
+   "n": 79,
+   "act": 7,
+   "text": "That's noon. The sun stands right above your head. Remember that hour. John doesn't write it down for fun.",
+   "ref": null,
+   "seconds": 5.4,
+   "signals": [
+    "time",
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "searchbeam",
+    "outline",
+    "lightrain",
+    "fireflies",
+    "doorlight",
+    "daynight"
+   ],
+   "meaning": "noon",
+   "feeling": "tense",
+   "shows": "jesus sit well in well noon",
+   "device": "sunface",
+   "why": "noon, the sun right above your head, remember that hour",
+   "moves": "the camera goes closer",
+   "sound": "wind_gust, why_note4"
+  },
+  {
+   "n": 80,
+   "act": 7,
+   "text": "And then a woman comes to draw water. Tick.",
+   "ref": null,
+   "seconds": 2.4,
+   "signals": [
+    "time",
+    "person"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "inferno",
+    "flood",
+    "cloudburst",
+    "leaflight",
+    "windowbeam",
+    "sunriser"
+   ],
+   "meaning": "and then a woman comes to draw water",
+   "feeling": "curious",
+   "shows": "samaritan jar in well noon the words \"3.\"",
+   "device": "freezeframe",
+   "why": "and then a woman comes to draw water, tick",
+   "moves": "the camera goes along",
+   "sound": "click, ding"
+  },
+  {
+   "n": 81,
+   "act": 7,
+   "text": "And he says to her, \"Give me a drink.\"",
+   "ref": "John 4:7",
+   "seconds": 1.5,
+   "signals": [
+    "quote",
+    "proof",
+    "person",
+    "quote"
+   ],
+   "role": "",
+   "ideas": [
+    "page",
+    "forge",
+    "fogmirror",
+    "bubblepic",
+    "bookstacks",
+    "seal"
+   ],
+   "meaning": "the sentence of the old stories",
+   "feeling": "warm",
+   "shows": "the page John 4:7, the words light up with the voice",
+   "device": "verse",
+   "why": "the sentence of the old stories: give me a drink",
+   "moves": "the camera goes closer",
+   "sound": "page_turn, why_note2@:drink"
+  },
+  {
+   "n": 82,
+   "act": 7,
+   "text": "It's almost the same sentence that the servant said to Rebekah. Can you feel how everybody leans forward now?",
+   "ref": null,
+   "seconds": 5.0,
+   "signals": [
+    "question",
+    "you",
+    "proof",
+    "opinion",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "knock",
+    "heart",
+    "truth",
+    "poll",
+    "sketchin",
+    "shadowtheatre"
+   ],
+   "meaning": "almost the same sentence that the servant said to Rebekah",
+   "feeling": "curious",
+   "shows": "in well evening",
+   "device": "duel",
+   "why": "almost the same sentence that the servant said to Rebekah",
+   "moves": "the camera shows more and more",
+   "sound": "pop, pop"
+  },
+  {
+   "n": 83,
+   "act": 7,
+   "text": "Three boxes. In four verses.",
+   "ref": null,
+   "seconds": 1.8,
+   "signals": [
+    "number",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "waterfall",
+    "wallshadow",
+    "wallcrumble",
+    "volcano",
+    "vinegrow",
+    "towercloud"
+   ],
+   "meaning": "three boxes in four verses",
+   "feeling": "curious",
+   "shows": "in well noon",
+   "device": "arches",
+   "why": "three boxes in four verses: three doors open",
+   "moves": "the camera rises",
+   "sound": "ding, ding, ding"
+  },
+  {
+   "n": 84,
+   "act": 8,
+   "text": "But everything about her is wrong.",
+   "ref": null,
+   "seconds": 1.6,
+   "signals": [
+    "contrast"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "sketchin",
+    "shadowtheatre",
+    "popupbook",
+    "polaroid",
+    "pixelsort",
+    "papercut"
+   ],
+   "meaning": "everything about her is wrong",
+   "feeling": "shock",
+   "shows": "samaritan jar in well noon",
+   "device": "glassbreak",
+   "why": "everything about her is wrong: the picture breaks",
+   "moves": "the camera goes closer",
+   "sound": "glass"
+  },
+  {
+   "n": 85,
+   "act": 8,
+   "text": "Rebekah was young. This woman has a long life behind her. Rebekah was from the right family. This woman is from the enemy.",
+   "ref": null,
+   "seconds": 7.2,
+   "signals": [
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "wallcrumble",
+    "volcano",
+    "vinegrow",
+    "towercloud",
+    "torchlight",
+    "thunder"
+   ],
+   "meaning": "Rebekah was young and from the right family",
+   "feeling": "serious",
+   "shows": "in map; in desert road",
+   "device": "columns+figure",
+   "why": "Rebekah was young and from the right family, this woman isn't",
+   "moves": "only the picture itself moves",
+   "sound": "pop, pop, pop, pop, why_note3"
+  },
+  {
+   "n": 86,
+   "act": 8,
+   "text": "And she knows it. She says, you're a Jew, and I'm a Samaritan. And you ask me for a drink?",
+   "ref": null,
+   "seconds": 5.3,
+   "signals": [
+    "question",
+    "list",
+    "you",
+    "proof",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "evidence",
+    "redacted",
+    "poll",
+    "shelf",
+    "rec",
+    "popupbook"
+   ],
+   "meaning": "you're a Jew and I'm a Samaritan",
+   "feeling": "tense",
+   "shows": "jesus sit well, samaritan talk in well noon",
+   "device": "groundsplit",
+   "why": "you're a Jew and I'm a Samaritan: a crack between them",
+   "moves": "the camera shows more and more",
+   "sound": "stone_roll"
+  },
+  {
+   "n": 87,
+   "act": 8,
+   "text": "And he starts to talk about another water. Whoever drinks from this well will be thirsty again.",
+   "ref": null,
+   "seconds": 4.7,
+   "signals": [
+    "again",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "echo",
+    "scroll",
+    "pulse",
+    "swap",
+    "cinema",
+    "vinegrow"
+   ],
+   "meaning": "another water",
+   "feeling": "wonder",
+   "shows": "well, drought",
+   "device": "drought",
+   "why": "another water, whoever drinks from this well will be thirsty again",
+   "moves": "the camera goes along",
+   "sound": "amb_sea"
+  },
+  {
+   "n": 88,
+   "act": 8,
+   "text": "\"But whoever drinks of the water that I will give him will never thirst again.\"",
+   "ref": "John 4:14",
+   "seconds": 3.2,
+   "signals": [
+    "quote",
+    "contrast",
+    "again",
+    "quote"
+   ],
+   "role": "",
+   "ideas": [
+    "scrollopen",
+    "fogmirror",
+    "echo",
+    "seal",
+    "popupbook",
+    "polaroid"
+   ],
+   "meaning": "a promise that no well can make",
+   "feeling": "awe",
+   "shows": "the page John 4:14, the words light up with the voice",
+   "device": "verse",
+   "why": "a promise that no well can make: never thirst again",
+   "moves": "the camera goes closer",
+   "sound": "page_turn, choir_swell@:never"
+  },
+  {
+   "n": 89,
+   "act": 8,
+   "text": "And she says, sir, give me that water. Then I don't have to come here every day.",
+   "ref": null,
+   "seconds": 4.2,
+   "signals": [
+    "time",
+    "proof",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "cloudburst",
+    "leaflight",
+    "windowbeam",
+    "sunriser",
+    "neonword",
+    "moonroom"
+   ],
+   "meaning": "she's tired of the daily walk",
+   "feeling": "hope",
+   "shows": "samaritan talk in well noon",
+   "device": "lightrain",
+   "why": "she's tired of the daily walk, so she wants that water at once: soft rain begins",
+   "moves": "the camera goes closer",
+   "sound": "sparkle"
+  },
+  {
+   "n": 90,
+   "act": 8,
+   "text": "And now, in every old story, he'd ask her, whose daughter are you? That's what the servant asked Rebekah.",
+   "ref": null,
+   "seconds": 5.6,
+   "signals": [
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "popupbook",
+    "polaroid",
+    "pixelsort",
+    "papercut",
+    "paintmelt",
+    "pagefold"
+   ],
+   "meaning": "in every old story he'd ask whose daughter are you",
+   "feeling": "curious",
+   "shows": "the picture stays and the words land",
+   "device": "rewind",
+   "why": "in every old story he'd ask whose daughter are you: back in time",
+   "moves": "the camera goes along",
+   "sound": "whip"
+  },
+  {
+   "n": 91,
+   "act": 8,
+   "text": "But Jesus asks something else. \"Go, call your husband, and come here.\"",
+   "ref": "John 4:16",
+   "seconds": 4.0,
+   "signals": [
+    "quote",
+    "contrast",
+    "list",
+    "you",
+    "person",
+    "command",
+    "quote"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "scrollopen",
+    "tablet",
+    "seal",
+    "pixelsort",
+    "papercut",
+    "paintmelt"
+   ],
+   "meaning": "he says the word",
+   "feeling": "shock",
+   "shows": "the page John 4:16, the words light up with the voice",
+   "device": "verse",
+   "why": "he says the word: husband",
+   "moves": "the camera goes closer",
+   "sound": "page_turn, boom_low@:husband"
+  },
+  {
+   "n": 92,
+   "act": 8,
+   "text": "Husband. Suddenly, that word is lying on the table. In a well story, that's the word that everybody was waiting for.",
+   "ref": null,
+   "seconds": 6.6,
+   "signals": [
+    "opinion",
+    "change",
+    "word",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "goldbody",
+    "dustbreath",
+    "vinegrow",
+    "towercloud",
+    "thorncreep",
+    "starwheel"
+   ],
+   "meaning": "husband",
+   "feeling": "tense",
+   "shows": "in tyre house",
+   "device": "crackword",
+   "why": "husband, suddenly that word lies on the table and cracks",
+   "moves": "the camera shows more and more",
+   "sound": "why_note4, glass"
+  },
+  {
+   "n": 93,
+   "act": 8,
+   "text": "And she looks at the ground. I have no husband.",
+   "ref": null,
+   "seconds": 2.7,
+   "signals": [],
+   "role": "",
+   "ideas": [
+    "vinegrow",
+    "towercloud",
+    "torchlight",
+    "thunder",
+    "thorncreep",
+    "teardrop"
+   ],
+   "meaning": "she looks at the ground",
+   "feeling": "shame",
+   "shows": "samaritan jar in huts",
+   "device": "wetglass",
+   "why": "she looks at the ground, I have no husband",
+   "moves": "the camera rises",
+   "sound": "amb_rain_soft, why_note3"
+  },
+  {
+   "n": 94,
+   "act": 8,
+   "text": "And he says, that's true. You've had five. And the man you have now isn't your husband.",
+   "ref": null,
+   "seconds": 5.1,
+   "signals": [
+    "number",
+    "you",
+    "proof",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "rec",
+    "pixelsort",
+    "papercut",
+    "paintmelt",
+    "pagefold",
+    "oldfilm"
+   ],
+   "meaning": "you've had five",
+   "feeling": "sad",
+   "shows": "in library",
+   "device": "rings",
+   "why": "you've had five, and the man you have now isn't your husband",
+   "moves": "the camera goes closer",
+   "sound": "tick, why_note3"
+  },
+  {
+   "n": 95,
+   "act": 9,
+   "text": "And here, many preachers have made a bad woman out of her. But wait. Look at what the text doesn't say.",
+   "ref": null,
+   "seconds": 5.9,
+   "signals": [
+    "contrast",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "papercut",
+    "paintmelt",
+    "pagefold",
+    "oldfilm",
+    "oilpaint",
+    "newsprint"
+   ],
+   "meaning": "many preachers have made a bad woman out of her",
+   "feeling": "serious",
+   "shows": "in church old",
+   "device": "strikeout",
+   "why": "many preachers have made a bad woman out of her, but wait",
+   "moves": "the camera shows more and more",
+   "sound": "stamp"
+  },
+  {
+   "n": 96,
+   "act": 9,
+   "text": "It doesn't say that she was a sinner who changed men like shoes. Jesus never says that to her.",
+   "ref": null,
+   "seconds": 4.9,
+   "signals": [
+    "proof",
+    "change",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "thorncreep",
+    "starwheel",
+    "spiderweb",
+    "seedsprout",
+    "saltpillar",
+    "pitview"
+   ],
+   "meaning": "the text doesn't say that she was a sinner",
+   "feeling": "serious",
+   "shows": "samaritan jar in street",
+   "device": "hillmist",
+   "why": "the text doesn't say that she was a sinner, Jesus never says that to her",
+   "moves": "the camera goes along",
+   "sound": "why_note1"
+  },
+  {
+   "n": 97,
+   "act": 9,
+   "text": "In that world, it was the man who could send his wife away. And men died young.",
+   "ref": null,
+   "seconds": 4.3,
+   "signals": [
+    "run",
+    "danger",
+    "many",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "torchline",
+    "locusts",
+    "hangclouds",
+    "firetext",
+    "firehail",
+    "boltfield"
+   ],
+   "meaning": "the man could send his wife away",
+   "feeling": "sad",
+   "shows": "samaritan jar in huts",
+   "device": "doorlight",
+   "why": "the man could send his wife away, and men died young: she stands outside the door",
+   "moves": "the camera goes closer",
+   "sound": "door_creak"
+  },
+  {
+   "n": 98,
+   "act": 9,
+   "text": "So maybe five times, she stood at a grave. Or five times, she stood outside the door with a bag in her hand.",
+   "ref": null,
+   "seconds": 5.3,
+   "signals": [
+    "cause",
+    "number",
+    "choice",
+    "deep",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "floodgates",
+    "surfacing",
+    "whirlpool",
+    "well",
+    "teardrop",
+    "strobe"
+   ],
+   "meaning": "five times at a grave",
+   "feeling": "sad",
+   "shows": "the picture stays and the words land",
+   "device": "slices",
+   "why": "five times at a grave, or five times outside the door",
+   "moves": "the camera goes along",
+   "sound": "why_note3, thud"
+  },
+  {
+   "n": 99,
+   "act": 9,
+   "text": "We don't know. The Bible doesn't tell us. And I think we should be careful with her.",
+   "ref": null,
+   "seconds": 3.8,
+   "signals": [
+    "you",
+    "proof",
+    "opinion",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "truth",
+    "pagefold",
+    "oldfilm",
+    "oilpaint",
+    "newsprint",
+    "mosaic"
+   ],
+   "meaning": "we don't know",
+   "feeling": "calm",
+   "shows": "in garden, quietline",
+   "device": "quietline",
+   "why": "we don't know, and I think we should be careful with her",
+   "moves": "the camera shows more and more",
+   "sound": "why_note1"
+  },
+  {
+   "n": 100,
+   "act": 9,
+   "text": "But one thing is sure. Five times, somebody said, you're mine. And five times, it was over.",
+   "ref": null,
+   "seconds": 6.3,
+   "signals": [
+    "contrast",
+    "number",
+    "you",
+    "proof",
+    "person"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "oldfilm",
+    "oilpaint",
+    "newsprint",
+    "mosaic",
+    "mirrorcrack",
+    "mirror"
+   ],
+   "meaning": "five times somebody said you're mine",
+   "feeling": "sad",
+   "shows": "in hills judea",
+   "device": "domino",
+   "why": "five times somebody said you're mine, and five times it was over",
+   "moves": "the camera rises",
+   "sound": "thud"
+  },
+  {
+   "n": 101,
+   "act": 9,
+   "text": "And now she lives with a man who doesn't even say it anymore.",
+   "ref": null,
+   "seconds": 2.2,
+   "signals": [],
+   "role": "",
+   "ideas": [
+    "torchlight",
+    "thunder",
+    "teardrop",
+    "strobe",
+    "stormsea",
+    "stormfront"
+   ],
+   "meaning": "now she lives with a man who doesn't even say it anymore",
+   "feeling": "sad",
+   "shows": "samaritan jar in huts",
+   "device": "blizzard",
+   "why": "now she lives with a man who doesn't even say it anymore: cold",
+   "moves": "the camera goes closer",
+   "sound": "wind_gust, why_note3"
+  },
+  {
+   "n": 102,
+   "act": 9,
+   "text": "How thirsty do you have to be, until you stop hoping for water?",
+   "ref": null,
+   "seconds": 3.0,
+   "signals": [
+    "question",
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "poll",
+    "newsprint",
+    "mosaic",
+    "mirrorcrack",
+    "mirror",
+    "liquidmorph"
+   ],
+   "meaning": "how thirsty do you have to be until you stop hoping for water",
+   "feeling": "sad",
+   "shows": "samaritan jar in desert road",
+   "device": "witheredtree",
+   "why": "how thirsty do you have to be until you stop hoping for water: a dry tree",
+   "moves": "the camera shows more and more",
+   "sound": "why_note4"
+  },
+  {
+   "n": 103,
+   "act": 9,
+   "text": "She comes to that well every day. And every day, the jar is empty again.",
+   "ref": null,
+   "seconds": 3.9,
+   "signals": [
+    "time",
+    "again",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "windowbeam",
+    "sunriser",
+    "neonword",
+    "moonroom",
+    "longshadow",
+    "goldenhour"
+   ],
+   "meaning": "every day she comes and every day the jar is empty again",
+   "feeling": "sad",
+   "shows": "in huts, hourglass",
+   "device": "hourglass",
+   "why": "every day she comes and every day the jar is empty again",
+   "moves": "the camera goes along",
+   "sound": "tick, why_note3"
+  },
+  {
+   "n": 104,
+   "act": 9,
+   "text": "And Jesus isn't telling her that to hurt her. He's telling her, I know. I know all of it. And I'm still sitting here.",
+   "ref": null,
+   "seconds": 6.6,
+   "signals": [
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "teardrop",
+    "strobe",
+    "stormsea",
+    "stormfront",
+    "starfall",
+    "spiderweb"
+   ],
+   "meaning": "I know all of it",
+   "feeling": "warm",
+   "shows": "jesus sit well, samaritan talk in well noon; in well noon",
+   "device": "godrays+figure",
+   "why": "I know all of it, and I'm still sitting here",
+   "moves": "the camera goes closer",
+   "sound": "choir_swell, choir_swell"
+  },
+  {
+   "n": 105,
+   "act": 10,
+   "text": "And now comes the thing that I promised you. Because John has been giving us hints the whole time.",
+   "ref": null,
+   "seconds": 4.9,
+   "signals": [
+    "cause",
+    "you",
+    "prophecy",
+    "many",
+    "person",
+    "answer"
+   ],
+   "role": "",
+   "ideas": [
+    "lightrain",
+    "fireflies",
+    "doorlight",
+    "moonphases",
+    "lightstairs",
+    "lightpulse"
+   ],
+   "meaning": "John has been giving us hints the whole time",
+   "feeling": "curious",
+   "shows": "in library",
+   "device": "scrollopen",
+   "why": "John has been giving us hints the whole time: the scroll opens",
+   "moves": "the camera goes along",
+   "sound": "page_turn, why_note4"
+  },
+  {
+   "n": 106,
+   "act": 10,
+   "text": "Turn back two pages. Where does Jesus do his very first sign? At a wedding. In Cana. And he makes the wine.",
+   "ref": null,
+   "seconds": 6.7,
+   "signals": [
+    "number",
+    "person",
+    "structure"
+   ],
+   "role": "",
+   "ideas": [
+    "shelf",
+    "score",
+    "arches",
+    "medal",
+    "gift",
+    "chiasm"
+   ],
+   "meaning": "his very first sign is at a wedding",
+   "feeling": "joy",
+   "shows": "in wedding hall the words \"CANA\"",
+   "device": "wineturn",
+   "why": "his very first sign is at a wedding, he makes the wine",
+   "moves": "the camera shows more and more",
+   "sound": "amb_sea, choir_swell"
+  },
+  {
+   "n": 107,
+   "act": 10,
+   "text": "And who has to bring the wine at a wedding? The bridegroom.",
+   "ref": null,
+   "seconds": 2.6,
+   "signals": [],
+   "role": "",
+   "ideas": [
+    "stormsea",
+    "stormfront",
+    "starfall",
+    "spiderweb",
+    "sparkshower",
+    "snowfall"
+   ],
+   "meaning": "who has to bring the wine at a wedding",
+   "feeling": "curious",
+   "shows": "the picture stays and the words land",
+   "device": "keyhole",
+   "why": "who has to bring the wine at a wedding, the bridegroom",
+   "moves": "the camera rises",
+   "sound": "why_note2"
+  },
+  {
+   "n": 108,
+   "act": 10,
+   "text": "And then turn back only one page. People ask John the Baptist about Jesus. And what does he call him?",
+   "ref": null,
+   "seconds": 5.2,
+   "signals": [
+    "question",
+    "time",
+    "number",
+    "many",
+    "person"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "sunface",
+    "timer",
+    "hourglass",
+    "neonword",
+    "moonroom",
+    "longshadow"
+   ],
+   "meaning": "only one page back",
+   "feeling": "curious",
+   "shows": "john baptist in jordan river",
+   "device": "sliceslide",
+   "why": "only one page back, what does John the Baptist call him",
+   "moves": "the camera goes closer",
+   "sound": "page_turn"
+  },
+  {
+   "n": 109,
+   "act": 10,
+   "text": "\"He who has the bride is the bridegroom.\"",
+   "ref": "John 3:29",
+   "seconds": 2.2,
+   "signals": [
+    "quote",
+    "person",
+    "quote"
+   ],
+   "role": "",
+   "ideas": [
+    "bubblepic",
+    "seal",
+    "context",
+    "woodcarve",
+    "stonecarve",
+    "sandwriting"
+   ],
+   "meaning": "one page before the well",
+   "feeling": "wonder",
+   "shows": "the page John 3:29, the words light up with the voice",
+   "device": "verse",
+   "why": "one page before the well: the bridegroom",
+   "moves": "the camera goes closer",
+   "sound": "page_turn, choir_swell@:bridegroom"
+  },
+  {
+   "n": 110,
+   "act": 10,
+   "text": "The bridegroom. That's what he calls him. And the very next story is a man at a well.",
+   "ref": null,
+   "seconds": 4.5,
+   "signals": [
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "starfall",
+    "spiderweb",
+    "sparkshower",
+    "snowfall",
+    "smolder",
+    "smokereveal"
+   ],
+   "meaning": "the bridegroom",
+   "feeling": "wonder",
+   "shows": "the picture stays and the words land",
+   "device": "goldleaf",
+   "why": "the bridegroom, and the very next story is a man at a well",
+   "moves": "the camera shows more and more",
+   "sound": "choir_swell"
+  },
+  {
+   "n": 111,
+   "act": 10,
+   "text": "Do you see what John is doing? He puts the wedding music on. And then he opens the curtain, and there's a well.",
+   "ref": null,
+   "seconds": 5.6,
+   "signals": [
+    "time",
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "doorlight",
+    "daynight",
+    "nightvision",
+    "godrays",
+    "glassword",
+    "woodcut"
+   ],
+   "meaning": "John puts the wedding music on and opens the curtain",
+   "feeling": "joy",
+   "shows": "in wedding hall",
+   "device": "notes",
+   "why": "John puts the wedding music on and opens the curtain",
+   "moves": "the camera goes along",
+   "sound": "magic, curtain_whoosh"
+  },
+  {
+   "n": 112,
+   "act": 10,
+   "text": "So who's the bride? Not this one woman. He doesn't marry her. This isn't a secret love story, and the Bible never says so.",
+   "ref": null,
+   "seconds": 6.4,
+   "signals": [
+    "contrast",
+    "cause",
+    "number",
+    "heart",
+    "hidden",
+    "proof",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "smolder",
+    "peel",
+    "nightvision",
+    "mirrorworld",
+    "glassbreak",
+    "xray"
+   ],
+   "meaning": "who's the bride",
+   "feeling": "serious",
+   "shows": "in library",
+   "device": "pills",
+   "why": "who's the bride, not this one woman, this isn't a secret love story",
+   "moves": "the camera goes closer",
+   "sound": "pop, pop"
+  },
+  {
+   "n": 113,
+   "act": 10,
+   "text": "But she stands there for somebody. For everyone who was sent away. For everyone from the wrong side.",
+   "ref": null,
+   "seconds": 5.1,
+   "signals": [
+    "contrast",
+    "run",
+    "many",
+    "person"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "tiltshift",
+    "spread",
+    "mosaic",
+    "mirrorcrack",
+    "liquidmorph",
+    "kaleido"
+   ],
+   "meaning": "she stands there for everyone who was sent away",
+   "feeling": "warm",
+   "shows": "in hills judea",
+   "device": "crowd",
+   "why": "she stands there for everyone who was sent away",
+   "moves": "the camera goes along",
+   "sound": "choir_swell"
+  },
+  {
+   "n": 114,
+   "act": 10,
+   "text": "In the old books, God always spoke about his people like that. As a bride, who had run after other men. And he still wanted her back.",
+   "ref": null,
+   "seconds": 8.0,
+   "signals": [
+    "time",
+    "again",
+    "run",
+    "many",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "neonword",
+    "moonroom",
+    "longshadow",
+    "goldenhour",
+    "worlds",
+    "sundial"
+   ],
+   "meaning": "in the old books God spoke about his people as a bride who had run away",
+   "feeling": "sad",
+   "shows": "in hills judea",
+   "device": "redsky+figure",
+   "why": "in the old books God spoke about his people as a bride who had run away",
+   "moves": "the camera shows more and more",
+   "sound": "why_note3, choir_swell, choir_swell"
+  },
+  {
+   "n": 115,
+   "act": 10,
+   "text": "And now he's sitting at the well himself. And he's come a long way.",
+   "ref": null,
+   "seconds": 3.4,
+   "signals": [],
+   "role": "",
+   "ideas": [
+    "sparkshower",
+    "snowfall",
+    "smokereveal",
+    "smokecolumn",
+    "smokebody",
+    "skyroll"
+   ],
+   "meaning": "now he's sitting at the well himself",
+   "feeling": "warm",
+   "shows": "jesus sit well in jordan river",
+   "device": "cloudbreak",
+   "why": "now he's sitting at the well himself, he's come a long way",
+   "moves": "the camera rises",
+   "sound": "choir_swell"
+  },
+  {
+   "n": 116,
+   "act": 11,
+   "text": "And how does the story go on? You know it already. What does the girl do after the talk at the well?",
+   "ref": null,
+   "seconds": 4.9,
+   "signals": [
+    "question",
+    "time",
+    "you",
+    "person",
+    "command"
+   ],
+   "role": "",
+   "ideas": [
+    "nightvision",
+    "godrays",
+    "glassword",
+    "woodcut",
+    "timetunnel",
+    "sunface"
+   ],
+   "meaning": "how does it go on",
+   "feeling": "funny",
+   "shows": "samaritan run in street",
+   "device": "rackfocus",
+   "why": "how does it go on, what does the girl do: the focus jumps",
+   "moves": "the camera goes closer",
+   "sound": "whip"
+  },
+  {
+   "n": 117,
+   "act": 11,
+   "text": "She runs home. And there's one little thing that John noticed.",
+   "ref": null,
+   "seconds": 3.1,
+   "signals": [
+    "number",
+    "run",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "smokereveal",
+    "smokecolumn",
+    "smokebody",
+    "skyroll",
+    "skyrift",
+    "skylanterns"
+   ],
+   "meaning": "she runs home",
+   "feeling": "joy",
+   "shows": "samaritan run in desert road",
+   "device": "windlines",
+   "why": "she runs home, and one little thing that John noticed",
+   "moves": "the camera shows more and more",
+   "sound": "amb_wind, ding, why_note2"
+  },
+  {
+   "n": 118,
+   "act": 11,
+   "text": "\"So the woman left her water pot, and went away into the city.\"",
+   "ref": "John 4:28",
+   "seconds": 3.0,
+   "signals": [
+    "quote",
+    "cause",
+    "run",
+    "journey",
+    "many",
+    "person",
+    "quote"
+   ],
+   "role": "",
+   "ideas": [
+    "sinking",
+    "sandwriting",
+    "riverbend",
+    "partedsea",
+    "oceanwaves",
+    "fogmirror"
+   ],
+   "meaning": "a detail that nobody needed",
+   "feeling": "wonder",
+   "shows": "the page John 4:28, the words light up with the voice",
+   "device": "verse",
+   "why": "a detail that nobody needed: left her water pot",
+   "moves": "the camera goes closer",
+   "sound": "page_turn, thud@:pot"
+  },
+  {
+   "n": 119,
+   "act": 11,
+   "text": "She left the jar. She'd come only for that jar. It was the reason for the whole walk in the heat. And she forgets it.",
+   "ref": null,
+   "seconds": 6.3,
+   "signals": [
+    "journey",
+    "hidden",
+    "many",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "seabed",
+    "riverbend",
+    "partedsea",
+    "oceanwaves",
+    "sheetlight",
+    "sandstorm"
+   ],
+   "meaning": "she'd come only for that jar",
+   "feeling": "wonder",
+   "shows": "jar in well noon; in desert road",
+   "device": "candleglow+figure",
+   "why": "she'd come only for that jar, and she forgets it",
+   "moves": "the camera goes along",
+   "sound": "why_note4, why_note4"
+  },
+  {
+   "n": 120,
+   "act": 11,
+   "text": "Do you forget your water when you're thirsty? No. Only when you've stopped being thirsty.",
+   "ref": null,
+   "seconds": 4.0,
+   "signals": [
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "mosaic",
+    "mirrorcrack",
+    "mirror",
+    "liquidmorph",
+    "kaleido",
+    "hexreveal"
+   ],
+   "meaning": "only when you've stopped being thirsty",
+   "feeling": "joy",
+   "shows": "samaritan talk in garden",
+   "device": "poollight",
+   "why": "only when you've stopped being thirsty",
+   "moves": "the camera goes closer",
+   "sound": "amb_sea, choir_swell"
+  },
+  {
+   "n": 121,
+   "act": 11,
+   "text": "And she runs through the streets, and she shouts it. Come, see a man who told me everything that I did!",
+   "ref": null,
+   "seconds": 5.1,
+   "signals": [
+    "run",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "smokebody",
+    "skyroll",
+    "skyrift",
+    "skylanterns",
+    "sheetlight",
+    "shadowpass"
+   ],
+   "meaning": "she runs through the streets and shouts it",
+   "feeling": "joy",
+   "shows": "samaritan run in street",
+   "device": "tidalwave",
+   "why": "she runs through the streets and shouts it",
+   "moves": "the camera goes along",
+   "sound": "crowd_shout"
+  },
+  {
+   "n": 122,
+   "act": 11,
+   "text": "The woman who came at noon, all alone, is standing in the middle of the town. And everybody's listening to her. Tick. Box number five.",
+   "ref": null,
+   "seconds": 7.8,
+   "signals": [
+    "number",
+    "journey",
+    "opinion",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "partedsea",
+    "oceanwaves",
+    "sandstorm",
+    "sandpour",
+    "rollstone",
+    "rockspring"
+   ],
+   "meaning": "the woman who came alone stands in the middle and everybody listens",
+   "feeling": "joy",
+   "shows": "in street; in street",
+   "device": "giants+figure",
+   "why": "the woman who came alone stands in the middle and everybody listens, box five",
+   "moves": "the camera shows more and more",
+   "sound": "thud, ding, ding"
+  },
+  {
+   "n": 123,
+   "act": 11,
+   "text": "And what comes next on your card? A meal. The disciples come back with bread, and they say, eat something.",
+   "ref": null,
+   "seconds": 5.1,
+   "signals": [
+    "you",
+    "miracle"
+   ],
+   "role": "",
+   "ideas": [
+    "moonwater",
+    "glowsea",
+    "footprints",
+    "wineturn",
+    "wellshaft",
+    "anointoil"
+   ],
+   "meaning": "a meal",
+   "feeling": "funny",
+   "shows": "in field, evidence",
+   "device": "evidence",
+   "why": "a meal, the disciples come back with bread",
+   "moves": "the camera rises",
+   "sound": "stamp, stamp"
+  },
+  {
+   "n": 124,
+   "act": 11,
+   "text": "And he says, \"I have food to eat that you don't know about.\"",
+   "ref": "John 4:32",
+   "seconds": 2.9,
+   "signals": [
+    "quote",
+    "you",
+    "proof",
+    "quote"
+   ],
+   "role": "",
+   "ideas": [
+    "forge",
+    "page",
+    "bookstacks",
+    "mirror",
+    "liquidmorph",
+    "kaleido"
+   ],
+   "meaning": "he isn't hungry for bread",
+   "feeling": "curious",
+   "shows": "the page John 4:32, the words light up with the voice",
+   "device": "verse",
+   "why": "he isn't hungry for bread, another riddle for his friends: food",
+   "moves": "the camera goes closer",
+   "sound": "page_turn, why_note2@:know"
+  },
+  {
+   "n": 125,
+   "act": 11,
+   "text": "And then the whole town invites him. Stay with us. And he stays for two days. Two days, at the tables of the enemy. Tick. Box number six.",
+   "ref": null,
+   "seconds": 9.3,
+   "signals": [
+    "time",
+    "number",
+    "you",
+    "many",
+    "person"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "hourglass",
+    "glassword",
+    "woodcut",
+    "timetunnel",
+    "searchbeam",
+    "outline"
+   ],
+   "meaning": "two days at the tables of the enemy",
+   "feeling": "warm",
+   "shows": "jesus table in huts; in huts",
+   "device": "fireflies+figure",
+   "why": "two days at the tables of the enemy, box number six",
+   "moves": "the camera goes closer",
+   "sound": "amb_fire_soft, pop, ding"
+  },
+  {
+   "n": 126,
+   "act": 11,
+   "text": "And they say something about him that nobody in Jerusalem had said. The savior of the world.",
+   "ref": null,
+   "seconds": 5.0,
+   "signals": [
+    "hidden",
+    "proof",
+    "many",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "sheetlight",
+    "roofdrip",
+    "fogbank",
+    "campfire",
+    "bookstacks",
+    "firewheel"
+   ],
+   "meaning": "the savior of the world",
+   "feeling": "awe",
+   "shows": "the words \"SAVIOR OF\nTHE WORLD\"",
+   "device": "firstlight",
+   "why": "the savior of the world: the word full of light",
+   "moves": "the camera shows more and more",
+   "sound": "choir_swell, why_chord"
+  },
+  {
+   "n": 127,
+   "act": 12,
+   "text": "And now look at your card. Six boxes are ticked. A trip. A well. A woman. Water. She runs home. A meal.",
+   "ref": null,
+   "seconds": 8.6,
+   "signals": [
+    "you",
+    "run",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "mirror",
+    "liquidmorph",
+    "kaleido",
+    "hexreveal",
+    "goldleaf",
+    "glitch"
+   ],
+   "meaning": "look at your card",
+   "feeling": "serious",
+   "shows": "in library",
+   "device": "file",
+   "why": "look at your card, six boxes are ticked",
+   "moves": "the camera goes along",
+   "sound": "paper_snap, stamp"
+  },
+  {
+   "n": 128,
+   "act": 12,
+   "text": "And one box is empty. Number seven. The wedding.",
+   "ref": null,
+   "seconds": 3.3,
+   "signals": [
+    "number",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "skyrift",
+    "skylanterns",
+    "shadowpass",
+    "serpentcoil",
+    "seedsprout",
+    "sandstorm"
+   ],
+   "meaning": "one box is empty",
+   "feeling": "tense",
+   "shows": "the picture stays and the words land",
+   "device": "blackhole",
+   "why": "one box is empty, number seven, the wedding",
+   "moves": "the camera goes closer",
+   "sound": "amb_deep, why_break"
+  },
+  {
+   "n": 129,
+   "act": 12,
+   "text": "John doesn't tell us about one. Jesus gets up, and he goes on. The end of the chapter.",
+   "ref": null,
+   "seconds": 4.8,
+   "signals": [
+    "number",
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "kaleido",
+    "hexreveal",
+    "goldleaf",
+    "glitch",
+    "footprints",
+    "flutedglass"
+   ],
+   "meaning": "Jesus gets up and goes on",
+   "feeling": "sad",
+   "shows": "jesus walk in desert road",
+   "device": "mistwalk",
+   "why": "Jesus gets up and goes on, the end of the chapter",
+   "moves": "the camera goes along",
+   "sound": "wind_gust"
+  },
+  {
+   "n": 130,
+   "act": 12,
+   "text": "So did I lose our bet? Did John forget the last box?",
+   "ref": null,
+   "seconds": 3.0,
+   "signals": [
+    "question",
+    "cause",
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "goldleaf",
+    "glitch",
+    "footprints",
+    "flutedglass",
+    "filmstrip",
+    "filmburn"
+   ],
+   "meaning": "did I lose our bet",
+   "feeling": "curious",
+   "shows": "the picture stays and the words land",
+   "device": "fork",
+   "why": "did I lose our bet, did John forget the last box",
+   "moves": "only the picture itself moves",
+   "sound": "whip, whip"
+  },
+  {
+   "n": 131,
+   "act": 12,
+   "text": "A writer who tells us about a jar doesn't forget a wedding.",
+   "ref": null,
+   "seconds": 3.2,
+   "signals": [
+    "you"
+   ],
+   "role": "",
+   "ideas": [
+    "footprints",
+    "flutedglass",
+    "filmstrip",
+    "filmburn",
+    "eyereflect",
+    "embroidery"
+   ],
+   "meaning": "a writer who tells us about a jar doesn't forget a wedding",
+   "feeling": "serious",
+   "shows": "scribe in library",
+   "device": "tiltshift",
+   "why": "a writer who tells us about a jar doesn't forget a wedding: the small thing is sharp, the rest is soft",
+   "moves": "the camera shows more and more",
+   "sound": "why_note4"
+  },
+  {
+   "n": 132,
+   "act": 12,
+   "text": "He only makes us wait. Fifteen chapters.",
+   "ref": null,
+   "seconds": 2.5,
+   "signals": [
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "filmstrip",
+    "filmburn",
+    "eyereflect",
+    "embroidery",
+    "dollyzoom",
+    "deepfall"
+   ],
+   "meaning": "he only makes us wait",
+   "feeling": "tense",
+   "shows": "in library",
+   "device": "stairs",
+   "why": "he only makes us wait, fifteen chapters: step by step",
+   "moves": "the camera rises",
+   "sound": "pop, pop, ding"
+  },
+  {
+   "n": 133,
+   "act": 13,
+   "text": "So turn the pages. Turn them to the end. It's a Friday. And Jesus is standing in front of Pilate.",
+   "ref": null,
+   "seconds": 5.8,
+   "signals": [
+    "cause",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "rewind",
+    "domino",
+    "shadowpass",
+    "serpentcoil",
+    "seedsprout",
+    "sandstorm"
+   ],
+   "meaning": "turn the pages to the end",
+   "feeling": "tense",
+   "shows": "in well noon",
+   "device": "timetunnel",
+   "why": "turn the pages to the end, a Friday, Jesus stands in front of Pilate",
+   "moves": "the camera goes closer",
+   "sound": "page_turn, whoosh_soft"
+  },
+  {
+   "n": 134,
+   "act": 13,
+   "text": "And John looks at the sun, and he writes something down. He does that only twice in his whole book with that hour.",
+   "ref": null,
+   "seconds": 5.3,
+   "signals": [
+    "time",
+    "many",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "longshadow",
+    "goldenhour",
+    "worlds",
+    "sundial",
+    "shadowpass",
+    "rip"
+   ],
+   "meaning": "John looks at the sun and writes something down",
+   "feeling": "tense",
+   "shows": "in rome sun",
+   "device": "sundial",
+   "why": "John looks at the sun and writes something down",
+   "moves": "the camera shows more and more",
+   "sound": "tick, amb_pencil"
+  },
+  {
+   "n": 135,
+   "act": 13,
+   "text": "\"It was the Preparation Day of the Passover, at about the sixth hour.\"",
+   "ref": "John 19:14",
+   "seconds": 3.3,
+   "signals": [
+    "quote",
+    "time",
+    "person",
+    "quote"
+   ],
+   "role": "",
+   "ideas": [
+    "lightwrite",
+    "starword",
+    "worlds",
+    "sundial",
+    "shadowpass",
+    "rip"
+   ],
+   "meaning": "the same hour again",
+   "feeling": "shock",
+   "shows": "the page John 19:14, the words light up with the voice",
+   "device": "verse",
+   "why": "the same hour again: the sixth hour",
+   "moves": "the camera goes closer",
+   "sound": "page_turn, boom_low@:sixth"
+  },
+  {
+   "n": 136,
+   "act": 13,
+   "text": "The sixth hour. Noon. The hour of the well.",
+   "ref": null,
+   "seconds": 3.4,
+   "signals": [
+    "time",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "worlds",
+    "sundial",
+    "shadowpass",
+    "rip",
+    "rails",
+    "planetrise"
+   ],
+   "meaning": "noon",
+   "feeling": "awe",
+   "shows": "jesus cross in golgotha",
+   "device": "eclipse",
+   "why": "noon, the hour of the well: the sun gets dark",
+   "moves": "the camera goes along",
+   "sound": "boom_low, why_note4"
+  },
+  {
+   "n": 137,
+   "act": 13,
+   "text": "And then they nail him to the wood. And he says one short sentence that only John has kept for us.",
+   "ref": null,
+   "seconds": 4.8,
+   "signals": [
+    "time",
+    "number",
+    "you",
+    "proof",
+    "person"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "woodcut",
+    "timetunnel",
+    "searchbeam",
+    "outline",
+    "lightrain",
+    "fireflies"
+   ],
+   "meaning": "they nail him to the wood",
+   "feeling": "sad",
+   "shows": "jesus cross in golgotha",
+   "device": "boltstrike",
+   "why": "they nail him to the wood, and he says one short sentence",
+   "moves": "the camera goes closer",
+   "sound": "hammer_clang, thunder"
+  },
+  {
+   "n": 138,
+   "act": 13,
+   "text": "\"I am thirsty.\"",
+   "ref": "John 19:28",
+   "seconds": 0.5,
+   "signals": [
+    "quote",
+    "quote"
+   ],
+   "role": "",
+   "ideas": [
+    "context",
+    "woodcarve",
+    "stonecarve",
+    "fogmirror",
+    "verse",
+    "letter"
+   ],
+   "meaning": "he asked for water at the well",
+   "feeling": "awe",
+   "shows": "the page John 19:28, the words light up with the voice",
+   "device": "verse",
+   "why": "he asked for water at the well, and now again: thirsty",
+   "moves": "the camera goes closer",
+   "sound": "page_turn, why_note3@:thirsty"
+  },
+  {
+   "n": 139,
+   "act": 13,
+   "text": "Give me a drink, he said to a woman, at noon. And now it's noon again. And he's thirsty again. And nobody brings him water.",
+   "ref": null,
+   "seconds": 7.0,
+   "signals": [
+    "again",
+    "hidden",
+    "proof",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "fogbank",
+    "campfire",
+    "firewheel",
+    "stainedlight",
+    "smolder",
+    "smokereveal"
+   ],
+   "meaning": "give me a drink",
+   "feeling": "sad",
+   "shows": "in golgotha",
+   "device": "doublexposure+figure",
+   "why": "give me a drink, he said at noon, and now it's noon again",
+   "moves": "the camera goes along",
+   "sound": "why_note3, why_note3"
+  },
+  {
+   "n": 140,
+   "act": 13,
+   "text": "The man who promised that you'd never be thirsty again is dying of thirst.",
+   "ref": null,
+   "seconds": 3.5,
+   "signals": [
+    "again",
+    "you",
+    "prophecy"
+   ],
+   "role": "",
+   "ideas": [
+    "stitch",
+    "eyereflect",
+    "embroidery",
+    "dollyzoom",
+    "deepfall",
+    "deepcamera"
+   ],
+   "meaning": "the man who promised that you'd never be thirsty is dying of thirst",
+   "feeling": "sad",
+   "shows": "jesus cross in golgotha",
+   "device": "mirage",
+   "why": "the man who promised that you'd never be thirsty is dying of thirst, the air burns like in a desert",
+   "moves": "the camera shows more and more",
+   "sound": "amb_wind, why_note3"
+  },
+  {
+   "n": 141,
+   "act": 13,
+   "text": "And then a soldier takes a spear. And what comes out of his side? John says it so carefully, as if he were putting his hand on the Bible.",
+   "ref": null,
+   "seconds": 6.5,
+   "signals": [
+    "cause",
+    "time",
+    "proof",
+    "person"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "shadowpass",
+    "rip",
+    "rails",
+    "planetrise",
+    "nebula",
+    "moonphases"
+   ],
+   "meaning": "a soldier takes a spear",
+   "feeling": "tense",
+   "shows": "soldiers tomb in golgotha; in golgotha",
+   "device": "fogbank+figure",
+   "why": "a soldier takes a spear, and what comes out of his side",
+   "moves": "the camera rises",
+   "sound": "sword_ring, why_note4, heartbeat"
+  },
+  {
+   "n": 142,
+   "act": 13,
+   "text": "\"Immediately blood and water came out.\"",
+   "ref": "John 19:34",
+   "seconds": 2.1,
+   "signals": [
+    "quote",
+    "journey",
+    "person",
+    "quote"
+   ],
+   "role": "",
+   "ideas": [
+    "fogmirror",
+    "sandstorm",
+    "sandpour",
+    "rollstone",
+    "rockspring",
+    "ripples"
+   ],
+   "meaning": "one word that he promised at the well",
+   "feeling": "awe",
+   "shows": "the page John 19:34, the words light up with the voice",
+   "device": "verse",
+   "why": "one word that he promised at the well: water",
+   "moves": "the camera goes closer",
+   "sound": "page_turn, amb_sea@:water"
+  },
+  {
+   "n": 143,
+   "act": 13,
+   "text": "Water. There it is. The well. It was never in the ground.",
+   "ref": null,
+   "seconds": 3.9,
+   "signals": [
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "serpentcoil",
+    "seedsprout",
+    "sandpour",
+    "saltpillar",
+    "rootspread",
+    "rollstone"
+   ],
+   "meaning": "water",
+   "feeling": "awe",
+   "shows": "jesus cross",
+   "device": "surfacing",
+   "why": "water, there it is, the well was never in the ground: it breaks up",
+   "moves": "the camera goes closer",
+   "sound": "amb_sea, choir_swell"
+  },
+  {
+   "n": 144,
+   "act": 14,
+   "text": "And do you know what a bridegroom had to do in those days? He had to pay a price for the bride.",
+   "ref": null,
+   "seconds": 4.3,
+   "signals": [
+    "time",
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "searchbeam",
+    "outline",
+    "lightrain",
+    "fireflies",
+    "doorlight",
+    "rails"
+   ],
+   "meaning": "a bridegroom had to pay a price for the bride",
+   "feeling": "serious",
+   "shows": "in wedding hall",
+   "device": "ledger",
+   "why": "a bridegroom had to pay a price for the bride",
+   "moves": "the camera shows more and more",
+   "sound": "paper_snap, coin"
+  },
+  {
+   "n": 145,
+   "act": 14,
+   "text": "Jacob worked seven years for Rachel. And the Bible says that they felt like a few days, because he loved her so much.",
+   "ref": null,
+   "seconds": 6.2,
+   "signals": [
+    "cause",
+    "time",
+    "number",
+    "proof",
+    "person",
+    "answer"
+   ],
+   "role": "",
+   "ideas": [
+    "moonphases",
+    "lightstairs",
+    "lightpulse",
+    "lighthouse",
+    "lensflare",
+    "jewelcity"
+   ],
+   "meaning": "Jacob worked seven years for Rachel",
+   "feeling": "warm",
+   "shows": "jacob stone in field",
+   "device": "treegrow",
+   "why": "Jacob worked seven years for Rachel, and it felt like a few days",
+   "moves": "the camera goes along",
+   "sound": "amb_leaves, tick"
+  },
+  {
+   "n": 146,
+   "act": 14,
+   "text": "And what did this bridegroom pay? Everything.",
+   "ref": null,
+   "seconds": 2.2,
+   "signals": [
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "sandpour",
+    "saltpillar",
+    "rootspread",
+    "rollstone",
+    "rockspring",
+    "ripples"
+   ],
+   "meaning": "what did this bridegroom pay",
+   "feeling": "awe",
+   "shows": "jesus cross in golgotha",
+   "device": "crosslight",
+   "why": "what did this bridegroom pay, everything",
+   "moves": "the camera goes closer",
+   "sound": "choir_swell, why_chord"
+  },
+  {
+   "n": 147,
+   "act": 14,
+   "text": "And the wedding? Turn to the last pages of the Bible. There's music there. And a table that never ends.",
+   "ref": null,
+   "seconds": 5.2,
+   "signals": [
+    "proof",
+    "person",
+    "structure"
+   ],
+   "role": "",
+   "ideas": [
+    "desk",
+    "arches",
+    "medal",
+    "file",
+    "rec",
+    "gift"
+   ],
+   "meaning": "the last pages of the Bible",
+   "feeling": "joy",
+   "shows": "the picture stays and the words land",
+   "device": "jewelcity",
+   "why": "the last pages of the Bible, music and a table that never ends",
+   "moves": "the camera goes along",
+   "sound": "choir_swell"
+  },
+  {
+   "n": 148,
+   "act": 14,
+   "text": "\"For the marriage of the Lamb has come, and his wife has made herself ready.\"",
+   "ref": "Revelation 19:7",
+   "seconds": 3.3,
+   "signals": [
+    "quote",
+    "person",
+    "quote"
+   ],
+   "role": "",
+   "ideas": [
+    "stonecarve",
+    "bubblepic",
+    "verse",
+    "letter",
+    "seal",
+    "echo"
+   ],
+   "meaning": "the wedding that we waited for",
+   "feeling": "joy",
+   "shows": "the page Revelation 19:7, the words light up with the voice",
+   "device": "verse",
+   "why": "the wedding that we waited for: the marriage of the Lamb",
+   "moves": "the camera goes closer",
+   "sound": "page_turn, choir_swell@:marriage"
+  },
+  {
+   "n": 149,
+   "act": 14,
+   "text": "And the bride isn't one woman. She's a crowd that nobody can count. From every village. From the wrong side, too.",
+   "ref": null,
+   "seconds": 5.9,
+   "signals": [
+    "number",
+    "hidden",
+    "many",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "firewheel",
+    "stainedlight",
+    "smolder",
+    "smokereveal",
+    "sheetlight",
+    "seabed"
+   ],
+   "meaning": "the bride isn't one woman but a crowd that nobody can count",
+   "feeling": "awe",
+   "shows": "the picture stays and the words land",
+   "device": "galaxy",
+   "why": "the bride isn't one woman but a crowd that nobody can count",
+   "moves": "the camera shows more and more",
+   "sound": "choir_swell"
+  },
+  {
+   "n": 150,
+   "act": 14,
+   "text": "And I'm sure that there's somebody in the first row without her jar.",
+   "ref": null,
+   "seconds": 2.6,
+   "signals": [
+    "structure"
+   ],
+   "role": "",
+   "ideas": [
+    "gift",
+    "chiasm",
+    "journey",
+    "board",
+    "rootspread",
+    "rollstone"
+   ],
+   "meaning": "somebody in the first row without her jar",
+   "feeling": "joy",
+   "shows": "samaritan run in wedding hall",
+   "device": "prism",
+   "why": "somebody in the first row without her jar",
+   "moves": "the camera rises",
+   "sound": "choir_swell, sparkle"
+  },
+  {
+   "n": 151,
+   "act": 14,
+   "text": "So take your pen. Box number seven. Tick.",
+   "ref": null,
+   "seconds": 2.1,
+   "signals": [
+    "cause",
+    "number",
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "embroidery",
+    "dollyzoom",
+    "deepfall",
+    "deepcamera",
+    "cubeturn",
+    "crashzoom"
+   ],
+   "meaning": "take your pen",
+   "feeling": "joy",
+   "shows": "in wedding hall",
+   "device": "pen",
+   "why": "take your pen, box number seven, tick",
+   "moves": "the camera goes closer",
+   "sound": "amb_pencil, ding"
+  },
+  {
+   "n": 152,
+   "act": 15,
+   "text": "And now I have to ask you something. What's your jar?",
+   "ref": null,
+   "seconds": 3.1,
+   "signals": [
+    "question",
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "deepfall",
+    "deepcamera",
+    "cubeturn",
+    "crashzoom",
+    "contourmap",
+    "comicpop"
+   ],
+   "meaning": "what's your jar",
+   "feeling": "calm",
+   "shows": "the picture stays and the words land",
+   "device": "eyereflect",
+   "why": "what's your jar: it's in your eye",
+   "moves": "the camera shows more and more",
+   "sound": "why_note1"
+  },
+  {
+   "n": 153,
+   "act": 15,
+   "text": "What do you carry to the same place every day, and in the evening, it's empty again?",
+   "ref": null,
+   "seconds": 4.2,
+   "signals": [
+    "question",
+    "time",
+    "again",
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "sunface",
+    "lightrain",
+    "fireflies",
+    "doorlight",
+    "rails",
+    "planetrise"
+   ],
+   "meaning": "you carry it every day",
+   "feeling": "sad",
+   "shows": "in bedroom",
+   "device": "burden",
+   "why": "you carry it every day, and in the evening it's empty again",
+   "moves": "the camera goes along",
+   "sound": "thud, thud, thud"
+  },
+  {
+   "n": 154,
+   "act": 15,
+   "text": "For one, it's the next relationship. For another one, it's work. Or a number on a screen.",
+   "ref": null,
+   "seconds": 5.5,
+   "signals": [
+    "number",
+    "choice",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "hexes",
+    "fork",
+    "tug",
+    "duel",
+    "dial",
+    "columns"
+   ],
+   "meaning": "the next relationship",
+   "feeling": "sad",
+   "shows": "in bedroom",
+   "device": "phone",
+   "why": "the next relationship, work, a number on a screen",
+   "moves": "the camera goes closer",
+   "sound": "pop, pop, pop"
+  },
+  {
+   "n": 155,
+   "act": 15,
+   "text": "None of that is bad. Water is good. But it doesn't last until tomorrow.",
+   "ref": null,
+   "seconds": 4.0,
+   "signals": [
+    "contrast",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "duel",
+    "cubeturn",
+    "crashzoom",
+    "contourmap",
+    "comicpop",
+    "columns"
+   ],
+   "meaning": "it's not bad",
+   "feeling": "calm",
+   "shows": "the words \"UNTIL TOMORROW\"",
+   "device": "sandwriting",
+   "why": "it's not bad, but it doesn't last until tomorrow: written in the sand",
+   "moves": "the camera goes along",
+   "sound": "amb_sea"
+  },
+  {
+   "n": 156,
+   "act": 15,
+   "text": "And maybe you've been sent away, too. Once. Or five times. And you come at noon, so that nobody sees you.",
+   "ref": null,
+   "seconds": 5.9,
+   "signals": [
+    "cause",
+    "number",
+    "you",
+    "choice",
+    "run",
+    "hidden",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "doublexposure",
+    "btn",
+    "glassbreak",
+    "tileflip",
+    "stage",
+    "fork"
+   ],
+   "meaning": "maybe you've been sent away too",
+   "feeling": "sad",
+   "shows": "viewer sad in street",
+   "device": "coldbreath",
+   "why": "maybe you've been sent away too, and you come at noon so that nobody sees you",
+   "moves": "the camera shows more and more",
+   "sound": "wind_gust, why_note3"
+  },
+  {
+   "n": 157,
+   "act": 15,
+   "text": "Then look at who's sitting there. He was there before you. He's tired from the long way. And he isn't in a hurry.",
+   "ref": null,
+   "seconds": 5.8,
+   "signals": [
+    "time",
+    "you",
+    "person"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "fireflies",
+    "doorlight",
+    "rails",
+    "planetrise",
+    "nebula",
+    "lightpulse"
+   ],
+   "meaning": "look at who's sitting there",
+   "feeling": "warm",
+   "shows": "jesus sit well in jordan river; in well noon",
+   "device": "wipefog+figure",
+   "why": "look at who's sitting there, he was there before you",
+   "moves": "the camera rises",
+   "sound": "whoosh_soft, choir_swell, why_note1"
+  },
+  {
+   "n": 158,
+   "act": 15,
+   "text": "And he doesn't start with your mistakes. He starts with, could you give me some water?",
+   "ref": null,
+   "seconds": 3.6,
+   "signals": [
+    "question",
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "crashzoom",
+    "contourmap",
+    "comicpop",
+    "clothwave",
+    "chalkboard",
+    "cardflip"
+   ],
+   "meaning": "he doesn't start with your mistakes",
+   "feeling": "warm",
+   "shows": "jesus sit well in beach",
+   "device": "mirrorlake",
+   "why": "he doesn't start with your mistakes, he asks you for a little water: a quiet lake",
+   "moves": "the camera goes closer",
+   "sound": "amb_sea, why_note1"
+  },
+  {
+   "n": 159,
+   "act": 15,
+   "text": "He lets you give him something first. So gentle.",
+   "ref": null,
+   "seconds": 2.5,
+   "signals": [
+    "cause",
+    "you",
+    "person",
+    "structure"
+   ],
+   "role": "",
+   "ideas": [
+    "comicpop",
+    "clothwave",
+    "chalkboard",
+    "cardflip",
+    "brushpaint",
+    "bookopen"
+   ],
+   "meaning": "he lets you give him something first",
+   "feeling": "warm",
+   "shows": "jesus sit well, viewer in well noon",
+   "device": "featherfall",
+   "why": "he lets you give him something first, so gentle",
+   "moves": "the camera shows more and more",
+   "sound": "whoosh_soft"
+  },
+  {
+   "n": 160,
+   "act": 16,
+   "text": "So why does everyone in the Bible meet his wife at a well?",
+   "ref": null,
+   "seconds": 2.7,
+   "signals": [
+    "question",
+    "cause",
+    "proof",
+    "many",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "bookstacks",
+    "fuse",
+    "furnace",
+    "wall",
+    "crowd",
+    "pause"
+   ],
+   "meaning": "why does everyone in the Bible meet his wife at a well",
+   "feeling": "joy",
+   "shows": "in hills judea",
+   "device": "flap",
+   "why": "why does everyone in the Bible meet his wife at a well: the letters turn",
+   "moves": "the camera goes along",
+   "sound": "tick"
+  },
+  {
+   "n": 161,
+   "act": 16,
+   "text": "Because that's where the people were. Because the writers loved that scene.",
+   "ref": null,
+   "seconds": 3.1,
+   "signals": [
+    "cause",
+    "many",
+    "person",
+    "answer"
+   ],
+   "role": "",
+   "ideas": [
+    "lightpulse",
+    "lighthouse",
+    "lensflare",
+    "jewelcity",
+    "galaxy",
+    "firstlight"
+   ],
+   "meaning": "because that's where the people were",
+   "feeling": "funny",
+   "shows": "rebekah jar in well evening",
+   "device": "mosaic",
+   "why": "because that's where the people were, because the writers loved that scene",
+   "moves": "the camera goes closer",
+   "sound": "paper_snap, sparkle"
+  },
+  {
+   "n": 162,
+   "act": 16,
+   "text": "And because, in the end, all those old stories were practicing. For the one where God himself sits down at the well.",
+   "ref": null,
+   "seconds": 6.3,
+   "signals": [
+    "cause",
+    "number",
+    "person",
+    "answer"
+   ],
+   "role": "",
+   "ideas": [
+    "lensflare",
+    "jewelcity",
+    "galaxy",
+    "firstlight",
+    "eclipse",
+    "crosslight"
+   ],
+   "meaning": "the old stories were practicing for the one where God himself sits down at the well",
+   "feeling": "awe",
+   "shows": "jesus sit well; in field",
+   "device": "lightstairs+figure",
+   "why": "the old stories were practicing for the one where God himself sits down at the well",
+   "moves": "the camera goes along",
+   "sound": "choir_swell, why_chord, choir_swell"
+  },
+  {
+   "n": 163,
+   "act": 16,
+   "text": "Did John plan it like that? Many scholars think so. Some say, be careful, don't push it too far. And that's fair.",
+   "ref": null,
+   "seconds": 6.0,
+   "signals": [
+    "cause",
+    "opinion",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "rootspread",
+    "rollstone",
+    "rockspring",
+    "ripples",
+    "ravens",
+    "rainshafts"
+   ],
+   "meaning": "did John plan it like that",
+   "feeling": "serious",
+   "shows": "in library",
+   "device": "venn",
+   "why": "did John plan it like that, many think so, some say be careful",
+   "moves": "the camera shows more and more",
+   "sound": "pop, pop, ding"
+  },
+  {
+   "n": 164,
+   "act": 16,
+   "text": "But I can't walk past a well anymore without smiling.",
+   "ref": null,
+   "seconds": 2.1,
+   "signals": [
+    "contrast",
+    "journey"
+   ],
+   "role": "END",
+   "ideas": [
+    "wipefog",
+    "speedramp",
+    "paintmelt",
+    "dollyzoom",
+    "rockspring",
+    "ripples"
+   ],
+   "meaning": "I can't walk past a well anymore without smiling",
+   "feeling": "funny",
+   "shows": "host explain in wheat",
+   "device": "goldenfield",
+   "why": "I can't walk past a well anymore without smiling",
+   "moves": "the camera rises",
+   "sound": "amb_leaves, sparkle"
+  },
+  {
+   "n": 165,
+   "act": 16,
+   "text": "So, how many boxes are on your card? If it's seven, we had a deal. Subscribe.",
+   "ref": null,
+   "seconds": 4.0,
+   "signals": [
+    "cause",
+    "number",
+    "you",
+    "person"
+   ],
+   "role": "END",
+   "ideas": [
+    "chalkboard",
+    "cardflip",
+    "brushpaint",
+    "bookopen",
+    "bokehfade",
+    "blueprint"
+   ],
+   "meaning": "if it's seven we had a deal",
+   "feeling": "joy",
+   "shows": "in wedding hall",
+   "device": "btn",
+   "why": "if it's seven we had a deal: the button is pressed",
+   "moves": "the camera goes closer",
+   "sound": "coin, ding"
+  },
+  {
+   "n": 166,
+   "act": 16,
+   "text": "And now I'm curious. Where did you meet yours? Or where are you still waiting?",
+   "ref": null,
+   "seconds": 3.7,
+   "signals": [
+    "question",
+    "you",
+    "choice",
+    "person"
+   ],
+   "role": "END",
+   "ideas": [
+    "poll",
+    "stage",
+    "fork",
+    "btn",
+    "brushpaint",
+    "bookopen"
+   ],
+   "meaning": "tell me where you met yours or where you're still waiting",
+   "feeling": "warm",
+   "shows": "the picture stays and the words land",
+   "device": "window",
+   "why": "tell me where you met yours or where you're still waiting: our window lights up",
+   "moves": "only the picture itself moves",
+   "sound": "glass, why_note4"
+  },
+  {
+   "n": 167,
+   "act": 16,
+   "text": "And next time, we leave the wedding. And it gets serious.",
+   "ref": null,
+   "seconds": 2.6,
+   "signals": [
+    "you"
+   ],
+   "role": "END",
+   "ideas": [
+    "brushpaint",
+    "bookopen",
+    "bokehfade",
+    "blueprint",
+    "wellshaft",
+    "potterwheel"
+   ],
+   "meaning": "next time we leave the wedding and it gets serious",
+   "feeling": "serious",
+   "shows": "in wedding hall",
+   "device": "truth",
+   "why": "next time we leave the wedding and it gets serious: the stamp",
+   "moves": "the camera shows more and more",
+   "sound": "stamp"
+  },
+  {
+   "n": 168,
+   "act": 16,
+   "text": "A man reaches out his hand to save a holy thing. And he falls down dead.",
+   "ref": null,
+   "seconds": 3.6,
+   "signals": [],
+   "role": "END",
+   "ideas": [
+    "rockspring",
+    "ripples",
+    "ravens",
+    "rainshafts",
+    "puddlerain",
+    "poollight"
+   ],
+   "meaning": "a man reaches out his hand to save a holy thing and falls down dead",
+   "feeling": "shock",
+   "shows": "uzzah reach in hills judea",
+   "device": "mirrorcrack",
+   "why": "a man reaches out his hand to save a holy thing and falls down dead: a flash",
+   "moves": "the camera goes along",
+   "sound": "thunder, boom_low"
+  },
+  {
+   "n": 169,
+   "act": 16,
+   "text": "He only wanted to help. So why did God do that? That's next.",
+   "ref": null,
+   "seconds": 3.7,
+   "signals": [
+    "cause",
+    "person"
+   ],
+   "role": "END",
+   "ideas": [
+    "ravens",
+    "rainshafts",
+    "puddlerain",
+    "poollight",
+    "planetrise",
+    "pitview"
+   ],
+   "meaning": "he only wanted to help",
+   "feeling": "tense",
+   "shows": "in hills judea the words \"WHY?\"",
+   "device": "ashword",
+   "why": "he only wanted to help, so why did God do that: the word burns",
+   "moves": "the camera goes closer",
+   "sound": "flame_whoosh, why_chord"
+  }
+ ]
+}

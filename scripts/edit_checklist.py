@@ -34,7 +34,7 @@ def main():
     P = Path(sys.argv[1]).resolve(); F = P / "checklist.json"; AF = P / "analysis.json"; run = lambda *a: subprocess.run([sys.executable, "-X", "utf8", str(R / "scripts/analyse_script.py"), str(P), *a], capture_output=True, text=True, encoding="utf8")
     if "--check" not in sys.argv and "--built" not in sys.argv: run()
     if not AF.exists(): sys.exit("CHECKLIST NOT READY: write script.md, then run scripts/edit_checklist.py " + P.name)
-    A = json.loads(AF.read_text(encoding="utf8")); L = A["lines"]; others = [f for f in films() if f[1] != P.name]; use = Cn(x for *_, d in others for x in d); last = set(others[-1][2]) - FIXED if others else set(); openings = {d[0] for *_, d in others}
+    A = json.loads(AF.read_text(encoding="utf8")); L = A["lines"]; others = [f for f in films() if f[1] != P.name]; use = Cn(x for *_, d in others for x in d); mine = json.loads(F.read_text(encoding="utf8")).get("made", 0) if F.exists() else 0; older = [f for f in others if not mine or f[0] < mine] or others; last = set(older[-1][2]) - FIXED if older else set(); openings = {d[0] for *_, d in others}
     if "--check" not in sys.argv and "--built" not in sys.argv:
         import time; short = fmt(P) == "9:16"
         old = json.loads(F.read_text(encoding="utf8")) if F.exists() else {}; _n = Cn(); _m = Cn(); nth = lambda c, t: (c.update([t]), (t, c[t]))[1]; O = {nth(_n, q["text"]): q for q in old.get("lines", [])}; out = []; hist = []; tl = []; tr = []; cm = []; when = {}; tuse = Cn()
@@ -85,7 +85,7 @@ def main():
     H = [d for _, d in M[:3]]
     if len({group(d) for d in H}) < min(2, len(H)) or sum(d in CINE for d in H) < min(2, len(H)): bad.append(f"weak hook: the first 3 devices {H} (2 cinema devices from different families)")
     if M and M[0][1] in openings and M[0][1] not in FIXED: bad.append(f"another film already opens with '{M[0][1]}'")
-    if V and last and len(set(V) & last) > .4 * len(set(V)): bad.append(f"{len(set(V) & last)} of {len(set(V))} devices were also in the last film ({others[-1][1]}): choose new ones (limit 40 %)")
+    if V and last and len(set(V) & last) > .4 * len(set(V)): bad.append(f"{len(set(V) & last)} of {len(set(V))} devices were also in the last film ({older[-1][1]}): choose new ones (limit 40 %)")
     X = [q for q in C if q["look"] not in ("none", "verse")]; T = Cn(q["look"] for q in X)
     for a, b in zip(X, X[1:]):
         if a["look"] == b["look"] != "inside": bad.append(f"sentences {a['n']} and {b['n']}: text look '{a['look']}' twice in a row")

@@ -1,0 +1,2895 @@
+{
+ "made": 1798303545,
+ "lines": [
+  {
+   "n": 0,
+   "text": "If you were single in the Bible, there was one place where you had to go.",
+   "device": "joyburst+figure",
+   "family": "fire",
+   "light": "middle",
+   "look": "slam",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "sparkle, why_note1",
+   "ideas": [
+    "poollight",
+    "firetongues",
+    "rockspring",
+    "contourmap"
+   ]
+  },
+  {
+   "n": 1,
+   "text": "Not a party. Not a temple. A hole in the ground, with water in it.",
+   "device": "speedramp+figure",
+   "family": "edit",
+   "light": "middle",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "boing, why_note1",
+   "ideas": [
+    "rockspring",
+    "icewalk",
+    "ripples",
+    "wineturn"
+   ]
+  },
+  {
+   "n": 2,
+   "text": "Isaac's wife? Found at a well. Jacob's wife? At a well. Moses? At a well.",
+   "device": "three",
+   "family": "kit",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "pop, pop, pop",
+   "ideas": [
+    "saltpillar",
+    "firetongues",
+    "riverbend",
+    "rockspring"
+   ]
+  },
+  {
+   "n": 3,
+   "text": "Is that a coincidence? Or did nobody have a better idea?",
+   "device": "dial",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "whip",
+   "cam": "rise",
+   "sound": "tick, ding",
+   "ideas": [
+    "rockspring",
+    "fireball",
+    "firelake",
+    "ophanim"
+   ]
+  },
+  {
+   "n": 4,
+   "text": "And then, one hot day, a man sits down at a well, all alone. And a woman comes.",
+   "device": "lensflare+figure",
+   "family": "light",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "wind_gust, why_note3",
+   "ideas": [
+    "firetongues",
+    "avalanche",
+    "drybones",
+    "puddlerain"
+   ]
+  },
+  {
+   "n": 5,
+   "text": "And every reader who knew the old stories sat up straight. Wait. We know how this goes.",
+   "device": "peek+figure",
+   "family": "old",
+   "light": "?",
+   "look": "hand",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "boing, choir_swell",
+   "ideas": [
+    "anointoil",
+    "firetongues",
+    "riverbend",
+    "rockspring"
+   ]
+  },
+  {
+   "n": 6,
+   "text": "But the man is Jesus. So what is he doing there?",
+   "device": "cardflip",
+   "family": "edit",
+   "light": "dark",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "paper_snap, why_break",
+   "ideas": [
+    "firetongues",
+    "riverbend",
+    "rockspring",
+    "ascension"
+   ]
+  },
+  {
+   "n": 7,
+   "text": "Tonight, we play a game. I'll give you a card with seven boxes.",
+   "device": "figure",
+   "family": "text",
+   "light": "?",
+   "look": "type",
+   "trans": "blur",
+   "cam": "travel",
+   "sound": "pop",
+   "ideas": [
+    "ascension",
+    "anointoil",
+    "ophanim",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 8,
+   "text": "And every time the same thing happens, you tick a box.",
+   "device": "boxes",
+   "family": "kit",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "pop, ding",
+   "ideas": [
+    "scroll",
+    "contourmap",
+    "smokecolumn",
+    "anointoil"
+   ]
+  },
+  {
+   "n": 9,
+   "text": "You'll be surprised how fast it goes. It's like a film that you've already seen.",
+   "device": "oldfilm",
+   "family": "edit",
+   "light": "middle",
+   "look": "none",
+   "trans": "fade",
+   "cam": "slide",
+   "sound": "amb_film",
+   "ideas": [
+    "riverbend",
+    "smokecolumn",
+    "anointoil",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 10,
+   "text": "And then we take the card, and we walk with it into the Gospel of John. And something will happen that you've probably never been told.",
+   "device": "bookopen+figure",
+   "family": "edit",
+   "light": "middle",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "page_turn, why_note3, why_note4",
+   "ideas": [
+    "waterpour",
+    "smokecolumn",
+    "ascension",
+    "bigfish"
+   ]
+  },
+  {
+   "n": 11,
+   "text": "Do you want to know what it is? Then don't lose the card.",
+   "device": "seal",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "stamp",
+   "ideas": [
+    "ascension",
+    "anointoil",
+    "ophanim",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 12,
+   "text": "First, a question for the comments. Where did you meet your husband or your wife? Or where do you hope to? One word.",
+   "device": "poll+figure",
+   "family": "old",
+   "light": "?",
+   "look": "sign",
+   "trans": "whip",
+   "cam": "push",
+   "sound": "pop, typing, why_note1",
+   "ideas": [
+    "poollight",
+    "rockspring",
+    "contourmap",
+    "saltpillar"
+   ]
+  },
+  {
+   "n": 13,
+   "text": "And here's my deal with you.",
+   "device": "bonfire",
+   "family": "fire",
+   "light": "dark",
+   "look": "giant",
+   "trans": "black",
+   "cam": "pull",
+   "sound": "flame_whoosh, coin",
+   "ideas": [
+    "anointoil",
+    "firetongues",
+    "riverbend",
+    "rockspring"
+   ]
+  },
+  {
+   "n": 14,
+   "text": "If one box is still empty at the end, you owe me nothing.",
+   "device": "scale",
+   "family": "kit",
+   "light": "?",
+   "look": "none",
+   "trans": "iris",
+   "cam": "slide",
+   "sound": "stone_roll, coin",
+   "ideas": [
+    "lavafall",
+    "claybody",
+    "ripples",
+    "anointoil"
+   ]
+  },
+  {
+   "n": 15,
+   "text": "But if all seven are ticked, you subscribe. Ready? Then somebody has to saddle ten camels.",
+   "device": "btn",
+   "family": "old",
+   "light": "?",
+   "look": "sign",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "pop, ding",
+   "ideas": [
+    "ascension",
+    "cloudshape",
+    "nightvision",
+    "pixelsort"
+   ]
+  },
+  {
+   "n": 16,
+   "text": "Abraham is old, and his son Isaac is still alone. So he sends his servant on a trip, to find a wife for him.",
+   "device": "dunewind+figure",
+   "family": "earth",
+   "light": "bright",
+   "look": "third",
+   "trans": "black",
+   "cam": "slide",
+   "sound": "wind_gust, why_note1",
+   "ideas": [
+    "claybody",
+    "saltpillar",
+    "ripples",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 17,
+   "text": "A man travels to a far country. That's box number one. Tick it.",
+   "device": "dustroad",
+   "family": "earth",
+   "light": "bright",
+   "look": "rank",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "thud, ding",
+   "ideas": [
+    "multiply",
+    "firetongues",
+    "riverbend",
+    "rockspring"
+   ]
+  },
+  {
+   "n": 18,
+   "text": "And where does he stop? Outside the city, at the well, in the evening. Box number two.",
+   "device": "skylanterns",
+   "family": "light",
+   "light": "dark",
+   "look": "slam",
+   "trans": "blur",
+   "cam": "rise",
+   "sound": "crickets_night, ding",
+   "ideas": [
+    "rockspring",
+    "multiply",
+    "poollight",
+    "contourmap"
+   ]
+  },
+  {
+   "n": 19,
+   "text": "And he's nervous. What do you say to a stranger? So he prays, and he makes a plan.",
+   "device": "sketchin",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "amb_pencil, why_note1",
+   "ideas": [
+    "anointoil",
+    "firetongues",
+    "riverbend",
+    "rockspring"
+   ]
+  },
+  {
+   "n": 20,
+   "text": "If I ask a girl for water, and she says, I'll give your camels a drink, too, then she's the one.",
+   "device": "bubblepic",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "fade",
+   "cam": "pull",
+   "sound": "pop, why_note2",
+   "ideas": [
+    "rockspring",
+    "ascension",
+    "ripples",
+    "wineturn"
+   ]
+  },
+  {
+   "n": 21,
+   "text": "Do you know how much a camel drinks after a long trip? It can be twenty-five gallons. And he has ten of them.",
+   "device": "meter",
+   "family": "kit",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "amb_sea, boing",
+   "ideas": [
+    "riverbend",
+    "pixelsort",
+    "multiply",
+    "ascension"
+   ]
+  },
+  {
+   "n": 22,
+   "text": "That isn't a small favor. That's hours of work. He's not looking for a pretty face. He's looking for a big heart.",
+   "device": "heart",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "heartbeat",
+   "ideas": [
+    "lavaflow",
+    "flutedglass",
+    "claybody",
+    "emberheart"
+   ]
+  },
+  {
+   "n": 23,
+   "text": "And the Bible smiles here. Because he hasn't even finished praying.",
+   "device": "sunriser",
+   "family": "light",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "sparkle",
+   "ideas": [
+    "claybody",
+    "ascension",
+    "ophanim",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 24,
+   "text": "\"Before he had finished speaking, behold, Rebekah came out.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "tear",
+   "cam": "push",
+   "sound": "page_turn, sparkle@:Rebekah",
+   "ideas": [
+    "verse",
+    "claybody",
+    "riverbend",
+    "rockspring"
+   ]
+  },
+  {
+   "n": 25,
+   "text": "A girl comes to the well. Box number three.",
+   "device": "butterflies",
+   "family": "earth",
+   "light": "bright",
+   "look": "hand",
+   "trans": "whip",
+   "cam": "pull",
+   "sound": "magic, ding",
+   "ideas": [
+    "firetongues",
+    "drybones",
+    "multiply",
+    "avalanche"
+   ]
+  },
+  {
+   "n": 26,
+   "text": "And she says it. All by herself. I'll draw for your camels, too.",
+   "device": "lightpulse",
+   "family": "light",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "choir_swell",
+   "ideas": [
+    "anointoil",
+    "firetongues",
+    "riverbend",
+    "rockspring"
+   ]
+  },
+  {
+   "n": 27,
+   "text": "And she runs. Up and down, with that jar. And the servant just stands there with his mouth open. Somebody draws water. Box number four.",
+   "device": "waterfall+figure",
+   "family": "water",
+   "light": "bright",
+   "look": "giant",
+   "trans": "iris",
+   "cam": "push",
+   "sound": "amb_sea, ding, boing",
+   "ideas": [
+    "firetongues",
+    "rockspring",
+    "puddlerain",
+    "firewings"
+   ]
+  },
+  {
+   "n": 28,
+   "text": "And what does she do then? She runs home to tell everybody. Box number five.",
+   "device": "whirlwind",
+   "family": "sky",
+   "light": "middle",
+   "look": "sign",
+   "trans": "black",
+   "cam": "pull",
+   "sound": "wind_gust, ding",
+   "ideas": [
+    "multiply",
+    "ascension",
+    "flamewipe",
+    "pixelsort"
+   ]
+  },
+  {
+   "n": 29,
+   "text": "And her brother Laban comes running. He's seen the golden ring on her nose, and suddenly he's very friendly.",
+   "device": "goldshine",
+   "family": "light",
+   "light": "dark",
+   "look": "third",
+   "trans": "through",
+   "cam": "slide",
+   "sound": "coin, boing",
+   "ideas": [
+    "drybones",
+    "firetongues",
+    "riverbend",
+    "avalanche"
+   ]
+  },
+  {
+   "n": 30,
+   "text": "Come in! Why are you standing outside? And there's food on the table. A meal with the family. Box number six.",
+   "device": "candlerow",
+   "family": "fire",
+   "light": "middle",
+   "look": "slam",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "amb_fire_soft, ding",
+   "ideas": [
+    "multiply",
+    "anointoil",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 31,
+   "text": "And the servant can't even eat. He has to tell the story first.",
+   "device": "stage",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "blur",
+   "cam": "slide",
+   "sound": "click, click, click",
+   "ideas": [
+    "chiasm",
+    "mosaic",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 32,
+   "text": "And some time later, she's sitting on a camel. And she sees a man in a field, in the evening light.",
+   "device": "silhouette",
+   "family": "light",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "amb_leaves",
+   "ideas": [
+    "hexreveal",
+    "bigfish",
+    "waterpour",
+    "filmburn"
+   ]
+  },
+  {
+   "n": 33,
+   "text": "And he sees her. And the story ends like this.",
+   "device": "liquidmorph",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "fade",
+   "cam": "rise",
+   "sound": "choir_swell",
+   "ideas": [
+    "chiasm",
+    "burnpaper",
+    "flutedglass",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 34,
+   "text": "\"He loved her. Isaac was comforted after his mother's death.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "page_turn, choir_swell@:loved",
+   "ideas": [
+    "verse",
+    "waterline",
+    "firetongues",
+    "ascension"
+   ]
+  },
+  {
+   "n": 35,
+   "text": "A wedding. Box number seven.",
+   "device": "rainbow",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "choir_swell, ding",
+   "ideas": [
+    "multiply",
+    "firetongues",
+    "riverbend",
+    "rockspring"
+   ]
+  },
+  {
+   "n": 36,
+   "text": "Now look at your card. A trip. A well. A girl. Water. She runs home. A meal. A wedding.",
+   "device": "roadmap",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "still",
+   "sound": "pop, pop, pop, pop, pop, pop, ding",
+   "ideas": [
+    "rockspring",
+    "pixelsort",
+    "saltpillar",
+    "wellshaft"
+   ]
+  },
+  {
+   "n": 37,
+   "text": "Seven out of seven. And now, let's see if it was only luck.",
+   "device": "neonword",
+   "family": "light",
+   "light": "middle",
+   "look": "inside",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "ding, why_note2",
+   "ideas": [
+    "firetongues",
+    "riverbend",
+    "rockspring",
+    "ascension"
+   ]
+  },
+  {
+   "n": 38,
+   "text": "One generation later. Isaac's son Jacob is on the run. He's cheated his brother, and he has nothing but a stick.",
+   "device": "hurricane+figure",
+   "family": "sky",
+   "light": "middle",
+   "look": "third",
+   "trans": "black",
+   "cam": "slide",
+   "sound": "thunder, wind_gust",
+   "ideas": [
+    "lavafall",
+    "ascension",
+    "ophanim",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 39,
+   "text": "He travels to a far country. Tick. And what's the first thing that he sees? A well. Tick.",
+   "device": "filmburn",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "ding, flame_whoosh",
+   "ideas": [
+    "flutedglass",
+    "firetongues",
+    "riverbend",
+    "rockspring"
+   ]
+  },
+  {
+   "n": 40,
+   "text": "There are three shepherds, and they're sitting around. There's a big stone on the well, and they're waiting until enough men are there to move it.",
+   "device": "chess+figure",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "iris",
+   "cam": "slide",
+   "sound": "thud, thud",
+   "ideas": [
+    "saltpillar",
+    "manna",
+    "firering",
+    "serpentcoil"
+   ]
+  },
+  {
+   "n": 41,
+   "text": "And then somebody says, look, there comes Rachel. Tick.",
+   "device": "leaflight",
+   "family": "light",
+   "light": "middle",
+   "look": "hand",
+   "trans": "through",
+   "cam": "pull",
+   "sound": "choir_swell",
+   "ideas": [
+    "firetongues",
+    "drybones",
+    "saltpillar",
+    "ascension"
+   ]
+  },
+  {
+   "n": 42,
+   "text": "And Jacob looks up. And something happens to him.",
+   "device": "heartbeat",
+   "family": "edit",
+   "light": "middle",
+   "look": "none",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "heartbeat",
+   "ideas": [
+    "smokecolumn",
+    "bigfish",
+    "waterpour",
+    "saltpillar"
+   ]
+  },
+  {
+   "n": 43,
+   "text": "He walks to that stone. The one for which you need several men. And he rolls it away. Alone.",
+   "device": "earthquake",
+   "family": "earth",
+   "light": "bright",
+   "look": "none",
+   "trans": "blur",
+   "cam": "push",
+   "sound": "stone_roll, boom_low",
+   "ideas": [
+    "wipe",
+    "paintmelt",
+    "smokecolumn",
+    "anointoil"
+   ]
+  },
+  {
+   "n": 44,
+   "text": "Have you ever seen a man who wants to impress a girl? That's it. That's in the Bible.",
+   "device": "medal",
+   "family": "kit",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "boing, ding",
+   "ideas": [
+    "firetongues",
+    "riverbend",
+    "smokecolumn",
+    "avalanche"
+   ]
+  },
+  {
+   "n": 45,
+   "text": "And he gives water to all her sheep. Tick. And then he kisses her, and he starts to cry. In that order.",
+   "device": "rockspring",
+   "family": "water",
+   "light": "middle",
+   "look": "stack",
+   "trans": "fade",
+   "cam": "slide",
+   "sound": "amb_sea, why_note3",
+   "ideas": [
+    "rockspring",
+    "ascension",
+    "ripples",
+    "wineturn"
+   ]
+  },
+  {
+   "n": 46,
+   "text": "And she runs home. Tick. And her father takes him in. Tick. And there's a wedding.",
+   "device": "shelf",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "ding, ding, ding",
+   "ideas": [
+    "cloudshape",
+    "flamewipe",
+    "pixelsort",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 47,
+   "text": "Well. In fact, there are two. Because he wakes up next to the wrong sister. But that's another story.",
+   "device": "mirrorworld",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "slide",
+   "cam": "slide",
+   "sound": "boing",
+   "ideas": [
+    "deepfall",
+    "icewalk",
+    "burnpaper",
+    "ascension"
+   ]
+  },
+  {
+   "n": 48,
+   "text": "Seven out of seven. Again.",
+   "device": "stonecarve",
+   "family": "earth",
+   "light": "middle",
+   "look": "inside",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "rock_strike, ding",
+   "ideas": [
+    "drybones",
+    "firetongues",
+    "riverbend",
+    "ascension"
+   ]
+  },
+  {
+   "n": 49,
+   "text": "And now Moses. He's killed an Egyptian, and he runs into the desert. A far country. Tick.",
+   "device": "footprints",
+   "family": "earth",
+   "light": "bright",
+   "look": "third",
+   "trans": "black",
+   "cam": "rise",
+   "sound": "wind_gust, ding",
+   "ideas": [
+    "flamewipe",
+    "firetongues",
+    "fuse",
+    "pixelsort"
+   ]
+  },
+  {
+   "n": 50,
+   "text": "\"He sat down by a well.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "page_turn, boing@:well",
+   "ideas": [
+    "verse",
+    "firetongues",
+    "puddlerain",
+    "whirlpool"
+   ]
+  },
+  {
+   "n": 51,
+   "text": "Of course he did. Where else?",
+   "device": "newsprint",
+   "family": "edit",
+   "light": "middle",
+   "look": "slam",
+   "trans": "whip",
+   "cam": "push",
+   "sound": "boing",
+   "ideas": [
+    "poollight",
+    "contourmap",
+    "sea",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 52,
+   "text": "And now there isn't one girl. There are seven. Seven sisters, with their father's sheep. Tick, tick, tick.",
+   "device": "strips",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "still",
+   "sound": "pop, ding",
+   "ideas": [
+    "firetongues",
+    "riverbend",
+    "ascension",
+    "drybones"
+   ]
+  },
+  {
+   "n": 53,
+   "text": "And some rough shepherds come, and they push the girls away. And Moses stands up. One man, against all of them.",
+   "device": "stormfront",
+   "family": "sky",
+   "light": "bright",
+   "look": "none",
+   "trans": "iris",
+   "cam": "pull",
+   "sound": "thunder, sword_ring",
+   "ideas": [
+    "wipe",
+    "smokecolumn",
+    "bigfish",
+    "waterpour"
+   ]
+  },
+  {
+   "n": 54,
+   "text": "And then he draws the water for them. The prince of Egypt carries buckets for sheep. Tick.",
+   "device": "waterpour",
+   "family": "water",
+   "light": "bright",
+   "look": "type",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "amb_sea, boing",
+   "ideas": [
+    "ascension",
+    "ripples",
+    "wineturn",
+    "ophanim"
+   ]
+  },
+  {
+   "n": 55,
+   "text": "And they run home. And their father asks, why are you back so early today?",
+   "device": "timer",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "through",
+   "cam": "push",
+   "sound": "tick, why_note2",
+   "ideas": [
+    "floodgates",
+    "saltpillar",
+    "ascension",
+    "firesword"
+   ]
+  },
+  {
+   "n": 56,
+   "text": "An Egyptian saved us. And he even gave water to the sheep.",
+   "device": "cloudrace",
+   "family": "sky",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "crowd_shout, boing",
+   "ideas": [
+    "surfacing",
+    "ripples",
+    "wineturn",
+    "anointoil"
+   ]
+  },
+  {
+   "n": 57,
+   "text": "And now comes the best line of the whole story. The father looks at his seven unmarried daughters, and he says.",
+   "device": "kaleido",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "blur",
+   "cam": "pull",
+   "sound": "why_note4",
+   "ideas": [
+    "firetongues",
+    "drybones",
+    "saltpillar",
+    "inkwater"
+   ]
+  },
+  {
+   "n": 58,
+   "text": "\"Where is he? Why is it that you have left the man? Call him, that he may eat bread.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "page_turn, boing@:left",
+   "ideas": [
+    "verse",
+    "poollight",
+    "anointoil",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 59,
+   "text": "You can hear it, can't you? Seven daughters! And you left him at the well?",
+   "device": "echo",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "crowd_shout",
+   "ideas": [
+    "anointoil",
+    "riverbend",
+    "icemelt",
+    "lavaflow"
+   ]
+  },
+  {
+   "n": 60,
+   "text": "A meal. Tick. And a wedding. Tick.",
+   "device": "hexes",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "fade",
+   "cam": "push",
+   "sound": "ding, ding",
+   "ideas": [
+    "firetongues",
+    "riverbend",
+    "ascension",
+    "drybones"
+   ]
+  },
+  {
+   "n": 61,
+   "text": "Three stories. Twenty-one boxes. All full.",
+   "device": "summit",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "ding, ding, ding",
+   "ideas": [
+    "ophanim",
+    "fishschool",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 62,
+   "text": "So why always a well? There's a simple answer, and there's a deep one.",
+   "device": "deepcamera",
+   "family": "edit",
+   "light": "bright",
+   "look": "stack",
+   "trans": "black",
+   "cam": "slide",
+   "sound": "why_note1",
+   "ideas": [
+    "floodgates",
+    "ascension",
+    "whirlpool",
+    "deepfall"
+   ]
+  },
+  {
+   "n": 63,
+   "text": "The simple one first. There was no running water. Every day, somebody had to go and get it.",
+   "device": "desertbloom",
+   "family": "earth",
+   "light": "bright",
+   "look": "none",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "amb_wind",
+   "ideas": [
+    "surfacing",
+    "ascension",
+    "ripples",
+    "wineturn"
+   ]
+  },
+  {
+   "n": 64,
+   "text": "And in many places, that was the work of the young women. So if you were a stranger, and you wanted to meet the whole town, you sat down at the well.",
+   "device": "heads+goldenhour",
+   "family": "kit",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "crowd_shout, why_note1",
+   "ideas": [
+    "firetongues",
+    "puddlerain",
+    "claybody",
+    "tiltshift"
+   ]
+  },
+  {
+   "n": 65,
+   "text": "It was the coffee machine of the old world.",
+   "device": "brushpaint",
+   "family": "edit",
+   "light": "bright",
+   "look": "whisper",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "click, boing",
+   "ideas": [
+    "puddlerain",
+    "waterline",
+    "wipe",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 66,
+   "text": "And no, it wasn't everyone. Ruth met Boaz in a field. David saw Abigail on a mountain road. So the title of this film is a little bit cheeky.",
+   "device": "cards+figure",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "iris",
+   "cam": "push",
+   "sound": "paper_snap, paper_snap, boing",
+   "ideas": [
+    "anointoil",
+    "multiply",
+    "riverbend",
+    "towercloud"
+   ]
+  },
+  {
+   "n": 67,
+   "text": "But here's the deep answer. These writers could have left the well out. They tell us so little. No hair color. No weather.",
+   "device": "redacted",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "through",
+   "cam": "pull",
+   "sound": "paper_snap, why_note2",
+   "ideas": [
+    "deepfall",
+    "floodgates",
+    "whirlpool",
+    "anointoil"
+   ]
+  },
+  {
+   "n": 68,
+   "text": "And still, they tell us about the well. Every time. In the same order.",
+   "device": "loop",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "ding, whoosh_soft",
+   "ideas": [
+    "claybody",
+    "ripples",
+    "anointoil",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 69,
+   "text": "A scholar called Robert Alter gave it a name. He called it a type scene. You know it from the movies.",
+   "device": "chalkboard",
+   "family": "edit",
+   "light": "dark",
+   "look": "inside",
+   "trans": "blur",
+   "cam": "push",
+   "sound": "amb_pencil, why_note1",
+   "ideas": [
+    "oilpaint",
+    "anointoil",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 70,
+   "text": "A dusty street. Two men. The clock strikes twelve. And nobody has to explain to you what happens now.",
+   "device": "splitscreen",
+   "family": "edit",
+   "light": "middle",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "wind_gust, tick, ding",
+   "ideas": [
+    "ophanim",
+    "contourmap",
+    "puddlerain",
+    "fireball"
+   ]
+  },
+  {
+   "n": 71,
+   "text": "And for a Jewish listener, a well was that street. A stranger. A well. A woman comes. And everybody in the room grins. There's going to be a wedding.",
+   "device": "curtain+figure",
+   "family": "kit",
+   "light": "?",
+   "look": "none",
+   "trans": "fade",
+   "cam": "pull",
+   "sound": "curtain_whoosh, crowd_shout, choir_swell",
+   "ideas": [
+    "firetongues",
+    "drybones",
+    "puddlerain",
+    "avalanche"
+   ]
+  },
+  {
+   "n": 72,
+   "text": "And that's why it matters so much when somebody changes one little thing.",
+   "device": "tangle",
+   "family": "kit",
+   "light": "?",
+   "look": "none",
+   "trans": "slide",
+   "cam": "rise",
+   "sound": "why_break",
+   "ideas": [
+    "multiply",
+    "ascension",
+    "towercloud",
+    "cloudshape"
+   ]
+  },
+  {
+   "n": 73,
+   "text": "And now take your card. We're going into the Gospel of John. Chapter four.",
+   "device": "pagefold",
+   "family": "edit",
+   "light": "bright",
+   "look": "type",
+   "trans": "black",
+   "cam": "push",
+   "sound": "page_turn",
+   "ideas": [
+    "ascension",
+    "coalbed",
+    "netcast",
+    "poollight"
+   ]
+  },
+  {
+   "n": 74,
+   "text": "Jesus is on a trip. And he goes through Samaria. For a Jew, that was enemy land. A far country. Tick.",
+   "device": "mountainpass",
+   "family": "earth",
+   "light": "middle",
+   "look": "sign",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "wind_gust, ding",
+   "ideas": [
+    "riverbend",
+    "milkhoney",
+    "mountainpass",
+    "flutedglass"
+   ]
+  },
+  {
+   "n": 75,
+   "text": "He's tired. His friends have gone to buy food. And he sits down.",
+   "device": "longshadow",
+   "family": "light",
+   "light": "bright",
+   "look": "none",
+   "trans": "whip",
+   "cam": "pull",
+   "sound": "why_note1",
+   "ideas": [
+    "firetongues",
+    "puddlerain",
+    "whirlpool",
+    "avalanche"
+   ]
+  },
+  {
+   "n": 76,
+   "text": "\"Jacob's well was there. Jesus therefore, being tired from his journey, sat down by the well.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "page_turn, why_note1@:tired",
+   "ideas": [
+    "verse",
+    "firetongues",
+    "wellshaft",
+    "puddlerain"
+   ]
+  },
+  {
+   "n": 77,
+   "text": "And whose well is it? Jacob's well. The one with the kiss and the stone and the tears was his, too. Tick.",
+   "device": "stitch",
+   "family": "sig",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "paper_snap, ding",
+   "ideas": [
+    "firetongues",
+    "riverbend",
+    "ascension",
+    "drybones"
+   ]
+  },
+  {
+   "n": 78,
+   "text": "And John adds one more thing. \"It was about the sixth hour.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "tear",
+   "cam": "push",
+   "sound": "page_turn, tick@:sixth",
+   "ideas": [
+    "verse",
+    "coalbed",
+    "netcast",
+    "poollight"
+   ]
+  },
+  {
+   "n": 79,
+   "text": "That's noon. The sun stands right above your head. Remember that hour. John doesn't write it down for fun.",
+   "device": "sunface",
+   "family": "light",
+   "light": "bright",
+   "look": "hand",
+   "trans": "iris",
+   "cam": "push",
+   "sound": "wind_gust, why_note4",
+   "ideas": [
+    "coalbed",
+    "netcast",
+    "anointoil",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 80,
+   "text": "And then a woman comes to draw water. Tick.",
+   "device": "freezeframe",
+   "family": "edit",
+   "light": "bright",
+   "look": "inside",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "click, ding",
+   "ideas": [
+    "firetongues",
+    "drybones",
+    "inkwater",
+    "ascension"
+   ]
+  },
+  {
+   "n": 81,
+   "text": "And he says to her, \"Give me a drink.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "page_turn, why_note2@:drink",
+   "ideas": [
+    "verse",
+    "firetongues",
+    "riverbend",
+    "ascension"
+   ]
+  },
+  {
+   "n": 82,
+   "text": "It's almost the same sentence that the servant said to Rebekah. Can you feel how everybody leans forward now?",
+   "device": "duel",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "pop, pop",
+   "ideas": [
+    "anointoil",
+    "firetongues",
+    "riverbend",
+    "ascension"
+   ]
+  },
+  {
+   "n": 83,
+   "text": "Three boxes. In four verses.",
+   "device": "arches",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "through",
+   "cam": "rise",
+   "sound": "ding, ding, ding",
+   "ideas": [
+    "firetongues",
+    "riverbend",
+    "ascension",
+    "drybones"
+   ]
+  },
+  {
+   "n": 84,
+   "text": "But everything about her is wrong.",
+   "device": "glassbreak",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "black",
+   "cam": "push",
+   "sound": "glass",
+   "ideas": [
+    "icewalk",
+    "avalanche",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 85,
+   "text": "Rebekah was young. This woman has a long life behind her. Rebekah was from the right family. This woman is from the enemy.",
+   "device": "columns+figure",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "still",
+   "sound": "pop, pop, pop, pop, why_note3",
+   "ideas": [
+    "riverbend",
+    "waterline",
+    "netcast",
+    "ripples"
+   ]
+  },
+  {
+   "n": 86,
+   "text": "And she knows it. She says, you're a Jew, and I'm a Samaritan. And you ask me for a drink?",
+   "device": "groundsplit",
+   "family": "earth",
+   "light": "middle",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "stone_roll",
+   "ideas": [
+    "anointoil",
+    "firetongues",
+    "riverbend",
+    "ascension"
+   ]
+  },
+  {
+   "n": 87,
+   "text": "And he starts to talk about another water. Whoever drinks from this well will be thirsty again.",
+   "device": "drought",
+   "family": "earth",
+   "light": "bright",
+   "look": "none",
+   "trans": "fade",
+   "cam": "slide",
+   "sound": "amb_sea",
+   "ideas": [
+    "drybones",
+    "ripples",
+    "wineturn",
+    "waterword"
+   ]
+  },
+  {
+   "n": 88,
+   "text": "\"But whoever drinks of the water that I will give him will never thirst again.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "page_turn, choir_swell@:never",
+   "ideas": [
+    "verse",
+    "ripples",
+    "wineturn",
+    "waterword"
+   ]
+  },
+  {
+   "n": 89,
+   "text": "And she says, sir, give me that water. Then I don't have to come here every day.",
+   "device": "lightrain",
+   "family": "light",
+   "light": "middle",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "sparkle",
+   "ideas": [
+    "ascension",
+    "ripples",
+    "wineturn",
+    "ophanim"
+   ]
+  },
+  {
+   "n": 90,
+   "text": "And now, in every old story, he'd ask her, whose daughter are you? That's what the servant asked Rebekah.",
+   "device": "rewind",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "whip",
+   "ideas": [
+    "chiasm",
+    "anointoil",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 91,
+   "text": "But Jesus asks something else. \"Go, call your husband, and come here.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "tear",
+   "cam": "push",
+   "sound": "page_turn, boom_low@:husband",
+   "ideas": [
+    "verse",
+    "bigfish",
+    "smokecolumn",
+    "pixelsort"
+   ]
+  },
+  {
+   "n": 92,
+   "text": "Husband. Suddenly, that word is lying on the table. In a well story, that's the word that everybody was waiting for.",
+   "device": "crackword",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "why_note4, glass",
+   "ideas": [
+    "rain",
+    "drybones",
+    "orbit",
+    "waterword"
+   ]
+  },
+  {
+   "n": 93,
+   "text": "And she looks at the ground. I have no husband.",
+   "device": "wetglass",
+   "family": "sky",
+   "light": "middle",
+   "look": "none",
+   "trans": "whip",
+   "cam": "rise",
+   "sound": "amb_rain_soft, why_note3",
+   "ideas": [
+    "icewalk",
+    "saltpillar",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 94,
+   "text": "And he says, that's true. You've had five. And the man you have now isn't your husband.",
+   "device": "rings",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "tick, why_note3",
+   "ideas": [
+    "anointoil",
+    "firetongues",
+    "riverbend",
+    "ascension"
+   ]
+  },
+  {
+   "n": 95,
+   "text": "And here, many preachers have made a bad woman out of her. But wait. Look at what the text doesn't say.",
+   "device": "strikeout",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "black",
+   "cam": "pull",
+   "sound": "stamp",
+   "ideas": [
+    "saltpillar",
+    "nightvision",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 96,
+   "text": "It doesn't say that she was a sinner who changed men like shoes. Jesus never says that to her.",
+   "device": "hillmist",
+   "family": "sky",
+   "light": "bright",
+   "look": "banner",
+   "trans": "iris",
+   "cam": "slide",
+   "sound": "why_note1",
+   "ideas": [
+    "drybones",
+    "claybody",
+    "saltpillar",
+    "grapes"
+   ]
+  },
+  {
+   "n": 97,
+   "text": "In that world, it was the man who could send his wife away. And men died young.",
+   "device": "doorlight",
+   "family": "light",
+   "light": "dark",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "door_creak",
+   "ideas": [
+    "wipe",
+    "puddlerain",
+    "smokecolumn",
+    "waterline"
+   ]
+  },
+  {
+   "n": 98,
+   "text": "So maybe five times, she stood at a grave. Or five times, she stood outside the door with a bag in her hand.",
+   "device": "slices",
+   "family": "kit",
+   "light": "?",
+   "look": "whisper",
+   "trans": "through",
+   "cam": "slide",
+   "sound": "why_note3, thud",
+   "ideas": [
+    "fireball",
+    "riverbend",
+    "ascension",
+    "waterline"
+   ]
+  },
+  {
+   "n": 99,
+   "text": "We don't know. The Bible doesn't tell us. And I think we should be careful with her.",
+   "device": "quietline",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "why_note1",
+   "ideas": [
+    "firelake",
+    "anointoil",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 100,
+   "text": "But one thing is sure. Five times, somebody said, you're mine. And five times, it was over.",
+   "device": "domino",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "blur",
+   "cam": "rise",
+   "sound": "thud",
+   "ideas": [
+    "cloudshape",
+    "pixelsort",
+    "contourmap",
+    "deepfall"
+   ]
+  },
+  {
+   "n": 101,
+   "text": "And now she lives with a man who doesn't even say it anymore.",
+   "device": "blizzard",
+   "family": "sky",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "wind_gust, why_note3",
+   "ideas": [
+    "firetongues",
+    "riverbend",
+    "ascension",
+    "drybones"
+   ]
+  },
+  {
+   "n": 102,
+   "text": "How thirsty do you have to be, until you stop hoping for water?",
+   "device": "witheredtree",
+   "family": "earth",
+   "light": "middle",
+   "look": "none",
+   "trans": "fade",
+   "cam": "pull",
+   "sound": "why_note4",
+   "ideas": [
+    "ripples",
+    "wineturn",
+    "waterword",
+    "anointoil"
+   ]
+  },
+  {
+   "n": 103,
+   "text": "She comes to that well every day. And every day, the jar is empty again.",
+   "device": "hourglass",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "tick, why_note3",
+   "ideas": [
+    "drybones",
+    "firetongues",
+    "ascension",
+    "avalanche"
+   ]
+  },
+  {
+   "n": 104,
+   "text": "And Jesus isn't telling her that to hurt her. He's telling her, I know. I know all of it. And I'm still sitting here.",
+   "device": "godrays+figure",
+   "family": "light",
+   "light": "bright",
+   "look": "none",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "choir_swell, choir_swell",
+   "ideas": [
+    "claybody",
+    "ripples",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 105,
+   "text": "And now comes the thing that I promised you. Because John has been giving us hints the whole time.",
+   "device": "scrollopen",
+   "family": "edit",
+   "light": "bright",
+   "look": "stack",
+   "trans": "black",
+   "cam": "slide",
+   "sound": "page_turn, why_note4",
+   "ideas": [
+    "firetongues",
+    "drybones",
+    "planetrise",
+    "coalbed"
+   ]
+  },
+  {
+   "n": 106,
+   "text": "Turn back two pages. Where does Jesus do his very first sign? At a wedding. In Cana. And he makes the wine.",
+   "device": "wineturn",
+   "family": "water",
+   "light": "middle",
+   "look": "inside",
+   "trans": "whip",
+   "cam": "pull",
+   "sound": "amb_sea, choir_swell",
+   "ideas": [
+    "bloodriver",
+    "poollight",
+    "floodgates",
+    "saltpillar"
+   ]
+  },
+  {
+   "n": 107,
+   "text": "And who has to bring the wine at a wedding? The bridegroom.",
+   "device": "keyhole",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "why_note2",
+   "ideas": [
+    "grapes",
+    "firetongues",
+    "riverbend",
+    "ascension"
+   ]
+  },
+  {
+   "n": 108,
+   "text": "And then turn back only one page. People ask John the Baptist about Jesus. And what does he call him?",
+   "device": "sliceslide",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "iris",
+   "cam": "push",
+   "sound": "page_turn",
+   "ideas": [
+    "poollight",
+    "tidalwave",
+    "goldbody",
+    "coalbed"
+   ]
+  },
+  {
+   "n": 109,
+   "text": "\"He who has the bride is the bridegroom.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "page_turn, choir_swell@:bridegroom",
+   "ideas": [
+    "verse",
+    "firetongues",
+    "riverbend",
+    "ascension"
+   ]
+  },
+  {
+   "n": 110,
+   "text": "The bridegroom. That's what he calls him. And the very next story is a man at a well.",
+   "device": "goldleaf",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "choir_swell",
+   "ideas": [
+    "deepfall",
+    "chiasm",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 111,
+   "text": "Do you see what John is doing? He puts the wedding music on. And then he opens the curtain, and there's a well.",
+   "device": "notes",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "through",
+   "cam": "slide",
+   "sound": "magic, curtain_whoosh",
+   "ideas": [
+    "coalbed",
+    "netcast",
+    "poollight",
+    "ascension"
+   ]
+  },
+  {
+   "n": 112,
+   "text": "So who's the bride? Not this one woman. He doesn't marry her. This isn't a secret love story, and the Bible never says so.",
+   "device": "pills",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "pop, pop",
+   "ideas": [
+    "nightvision",
+    "smolder",
+    "chiasm",
+    "rain"
+   ]
+  },
+  {
+   "n": 113,
+   "text": "But she stands there for somebody. For everyone who was sent away. For everyone from the wrong side.",
+   "device": "crowd",
+   "family": "kit",
+   "light": "?",
+   "look": "none",
+   "trans": "blur",
+   "cam": "slide",
+   "sound": "choir_swell",
+   "ideas": [
+    "wipe",
+    "netcast",
+    "icewalk",
+    "paintmelt"
+   ]
+  },
+  {
+   "n": 114,
+   "text": "In the old books, God always spoke about his people like that. As a bride, who had run after other men. And he still wanted her back.",
+   "device": "redsky+figure",
+   "family": "sky",
+   "light": "middle",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "why_note3, choir_swell, choir_swell",
+   "ideas": [
+    "tidalwave",
+    "poollight",
+    "floodgates",
+    "claybody"
+   ]
+  },
+  {
+   "n": 115,
+   "text": "And now he's sitting at the well himself. And he's come a long way.",
+   "device": "cloudbreak",
+   "family": "sky",
+   "light": "middle",
+   "look": "none",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "choir_swell",
+   "ideas": [
+    "riverbend",
+    "ripples",
+    "pixelsort",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 116,
+   "text": "And how does the story go on? You know it already. What does the girl do after the talk at the well?",
+   "device": "rackfocus",
+   "family": "edit",
+   "light": "middle",
+   "look": "hand",
+   "trans": "black",
+   "cam": "push",
+   "sound": "whip",
+   "ideas": [
+    "ascension",
+    "chiasm",
+    "anointoil",
+    "ophanim"
+   ]
+  },
+  {
+   "n": 117,
+   "text": "She runs home. And there's one little thing that John noticed.",
+   "device": "windlines",
+   "family": "sky",
+   "light": "bright",
+   "look": "none",
+   "trans": "slide",
+   "cam": "pull",
+   "sound": "amb_wind, ding, why_note2",
+   "ideas": [
+    "coalbed",
+    "netcast",
+    "poollight",
+    "multiply"
+   ]
+  },
+  {
+   "n": 118,
+   "text": "\"So the woman left her water pot, and went away into the city.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "tear",
+   "cam": "push",
+   "sound": "page_turn, thud@:pot",
+   "ideas": [
+    "verse",
+    "ripples",
+    "smokecolumn",
+    "wipe"
+   ]
+  },
+  {
+   "n": 119,
+   "text": "She left the jar. She'd come only for that jar. It was the reason for the whole walk in the heat. And she forgets it.",
+   "device": "candleglow+figure",
+   "family": "fire",
+   "light": "dark",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "why_note4, why_note4",
+   "ideas": [
+    "riverbend",
+    "firewheel",
+    "waterline",
+    "bigfish"
+   ]
+  },
+  {
+   "n": 120,
+   "text": "Do you forget your water when you're thirsty? No. Only when you've stopped being thirsty.",
+   "device": "poollight",
+   "family": "water",
+   "light": "middle",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "amb_sea, choir_swell",
+   "ideas": [
+    "ripples",
+    "waterword",
+    "anointoil",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 121,
+   "text": "And she runs through the streets, and she shouts it. Come, see a man who told me everything that I did!",
+   "device": "tidalwave",
+   "family": "water",
+   "light": "middle",
+   "look": "none",
+   "trans": "iris",
+   "cam": "slide",
+   "sound": "crowd_shout",
+   "ideas": [
+    "riverbend",
+    "puddlerain",
+    "flamewipe",
+    "avalanche"
+   ]
+  },
+  {
+   "n": 122,
+   "text": "The woman who came at noon, all alone, is standing in the middle of the town. And everybody's listening to her. Tick. Box number five.",
+   "device": "giants+figure",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "thud, ding, ding",
+   "ideas": [
+    "multiply",
+    "chiasm",
+    "firetongues",
+    "ascension"
+   ]
+  },
+  {
+   "n": 123,
+   "text": "And what comes next on your card? A meal. The disciples come back with bread, and they say, eat something.",
+   "device": "evidence",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "stamp, stamp",
+   "ideas": [
+    "bigfish",
+    "floodgates",
+    "firetongues",
+    "drybones"
+   ]
+  },
+  {
+   "n": 124,
+   "text": "And he says, \"I have food to eat that you don't know about.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "page_turn, why_note2@:know",
+   "ideas": [
+    "verse",
+    "anointoil",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 125,
+   "text": "And then the whole town invites him. Stay with us. And he stays for two days. Two days, at the tables of the enemy. Tick. Box number six.",
+   "device": "fireflies+figure",
+   "family": "light",
+   "light": "dark",
+   "look": "rank",
+   "trans": "blur",
+   "cam": "push",
+   "sound": "amb_fire_soft, pop, ding",
+   "ideas": [
+    "multiply",
+    "worlds",
+    "tiltshift",
+    "ascension"
+   ]
+  },
+  {
+   "n": 126,
+   "text": "And they say something about him that nobody in Jerusalem had said. The savior of the world.",
+   "device": "firstlight",
+   "family": "light",
+   "light": "bright",
+   "look": "inside",
+   "trans": "flash",
+   "cam": "pull",
+   "sound": "choir_swell, why_chord",
+   "ideas": [
+    "puddlerain",
+    "fireball",
+    "firelake",
+    "waterline"
+   ]
+  },
+  {
+   "n": 127,
+   "text": "And now look at your card. Six boxes are ticked. A trip. A well. A woman. Water. She runs home. A meal.",
+   "device": "file",
+   "family": "kit",
+   "light": "?",
+   "look": "none",
+   "trans": "black",
+   "cam": "slide",
+   "sound": "paper_snap, stamp",
+   "ideas": [
+    "pixelsort",
+    "saltpillar",
+    "wellshaft",
+    "nightvision"
+   ]
+  },
+  {
+   "n": 128,
+   "text": "And one box is empty. Number seven. The wedding.",
+   "device": "blackhole",
+   "family": "light",
+   "light": "dark",
+   "look": "hollow",
+   "trans": "fade",
+   "cam": "push",
+   "sound": "amb_deep, why_break",
+   "ideas": [
+    "multiply",
+    "firetongues",
+    "riverbend",
+    "ascension"
+   ]
+  },
+  {
+   "n": 129,
+   "text": "John doesn't tell us about one. Jesus gets up, and he goes on. The end of the chapter.",
+   "device": "mistwalk",
+   "family": "sky",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "wind_gust",
+   "ideas": [
+    "coalbed",
+    "netcast",
+    "stops",
+    "anointoil"
+   ]
+  },
+  {
+   "n": 130,
+   "text": "So did I lose our bet? Did John forget the last box?",
+   "device": "fork",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "slide",
+   "cam": "still",
+   "sound": "whip, whip",
+   "ideas": [
+    "coalbed",
+    "netcast",
+    "anointoil",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 131,
+   "text": "A writer who tells us about a jar doesn't forget a wedding.",
+   "device": "tiltshift",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "why_note4",
+   "ideas": [
+    "anointoil",
+    "firetongues",
+    "riverbend",
+    "ascension"
+   ]
+  },
+  {
+   "n": 132,
+   "text": "He only makes us wait. Fifteen chapters.",
+   "device": "stairs",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "whip",
+   "cam": "rise",
+   "sound": "pop, pop, ding",
+   "ideas": [
+    "anointoil",
+    "firetongues",
+    "riverbend",
+    "ascension"
+   ]
+  },
+  {
+   "n": 133,
+   "text": "So turn the pages. Turn them to the end. It's a Friday. And Jesus is standing in front of Pilate.",
+   "device": "timetunnel",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "black",
+   "cam": "push",
+   "sound": "page_turn, whoosh_soft",
+   "ideas": [
+    "firetongues",
+    "riverbend",
+    "ascension",
+    "drybones"
+   ]
+  },
+  {
+   "n": 134,
+   "text": "And John looks at the sun, and he writes something down. He does that only twice in his whole book with that hour.",
+   "device": "sundial",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "tick, amb_pencil",
+   "ideas": [
+    "firetongues",
+    "planetrise",
+    "puddlerain",
+    "coalbed"
+   ]
+  },
+  {
+   "n": 135,
+   "text": "\"It was the Preparation Day of the Passover, at about the sixth hour.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "tear",
+   "cam": "push",
+   "sound": "page_turn, boom_low@:sixth",
+   "ideas": [
+    "verse",
+    "bigfish",
+    "ascension",
+    "ophanim"
+   ]
+  },
+  {
+   "n": 136,
+   "text": "The sixth hour. Noon. The hour of the well.",
+   "device": "eclipse",
+   "family": "light",
+   "light": "dark",
+   "look": "none",
+   "trans": "iris",
+   "cam": "slide",
+   "sound": "boom_low, why_note4",
+   "ideas": [
+    "ascension",
+    "ophanim",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 137,
+   "text": "And then they nail him to the wood. And he says one short sentence that only John has kept for us.",
+   "device": "boltstrike",
+   "family": "sky",
+   "light": "dark",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "hammer_clang, thunder",
+   "ideas": [
+    "coalbed",
+    "netcast",
+    "ascension",
+    "note"
+   ]
+  },
+  {
+   "n": 138,
+   "text": "\"I am thirsty.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "fade",
+   "cam": "push",
+   "sound": "page_turn, why_note3@:thirsty",
+   "ideas": [
+    "verse",
+    "waterword",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 139,
+   "text": "Give me a drink, he said to a woman, at noon. And now it's noon again. And he's thirsty again. And nobody brings him water.",
+   "device": "doublexposure+figure",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "through",
+   "cam": "slide",
+   "sound": "why_note3, why_note3",
+   "ideas": [
+    "drybones",
+    "fireball",
+    "firelake",
+    "ophanim"
+   ]
+  },
+  {
+   "n": 140,
+   "text": "The man who promised that you'd never be thirsty again is dying of thirst.",
+   "device": "mirage",
+   "family": "earth",
+   "light": "bright",
+   "look": "none",
+   "trans": "blur",
+   "cam": "pull",
+   "sound": "amb_wind, why_note3",
+   "ideas": [
+    "waterword",
+    "drybones",
+    "anointoil",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 141,
+   "text": "And then a soldier takes a spear. And what comes out of his side? John says it so carefully, as if he were putting his hand on the Bible.",
+   "device": "fogbank+figure",
+   "family": "sky",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "sword_ring, why_note4, heartbeat",
+   "ideas": [
+    "netcast",
+    "firetongues",
+    "drybones",
+    "fireball"
+   ]
+  },
+  {
+   "n": 142,
+   "text": "\"Immediately blood and water came out.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "tear",
+   "cam": "push",
+   "sound": "page_turn, amb_sea@:water",
+   "ideas": [
+    "verse",
+    "ripples",
+    "riverbend",
+    "surfacing"
+   ]
+  },
+  {
+   "n": 143,
+   "text": "Water. There it is. The well. It was never in the ground.",
+   "device": "surfacing",
+   "family": "water",
+   "light": "bright",
+   "look": "giant",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "amb_sea, choir_swell",
+   "ideas": [
+    "icewalk",
+    "ripples",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 144,
+   "text": "And do you know what a bridegroom had to do in those days? He had to pay a price for the bride.",
+   "device": "ledger",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "black",
+   "cam": "pull",
+   "sound": "paper_snap, coin",
+   "ideas": [
+    "ascension",
+    "lighthouse",
+    "anointoil",
+    "ophanim"
+   ]
+  },
+  {
+   "n": 145,
+   "text": "Jacob worked seven years for Rachel. And the Bible says that they felt like a few days, because he loved her so much.",
+   "device": "treegrow",
+   "family": "earth",
+   "light": "bright",
+   "look": "hand",
+   "trans": "slide",
+   "cam": "slide",
+   "sound": "amb_leaves, tick",
+   "ideas": [
+    "ascension",
+    "multiply",
+    "ophanim",
+    "planetrise"
+   ]
+  },
+  {
+   "n": 146,
+   "text": "And what did this bridegroom pay? Everything.",
+   "device": "crosslight",
+   "family": "light",
+   "light": "middle",
+   "look": "slam",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "choir_swell, why_chord",
+   "ideas": [
+    "avalanche",
+    "firetongues",
+    "riverbend",
+    "ascension"
+   ]
+  },
+  {
+   "n": 147,
+   "text": "And the wedding? Turn to the last pages of the Bible. There's music there. And a table that never ends.",
+   "device": "jewelcity",
+   "family": "light",
+   "light": "bright",
+   "look": "none",
+   "trans": "whip",
+   "cam": "slide",
+   "sound": "choir_swell",
+   "ideas": [
+    "firetongues",
+    "riverbend",
+    "ascension",
+    "drybones"
+   ]
+  },
+  {
+   "n": 148,
+   "text": "\"For the marriage of the Lamb has come, and his wife has made herself ready.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "page_turn, choir_swell@:marriage",
+   "ideas": [
+    "verse",
+    "saltpillar",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 149,
+   "text": "And the bride isn't one woman. She's a crowd that nobody can count. From every village. From the wrong side, too.",
+   "device": "galaxy",
+   "family": "light",
+   "light": "dark",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "choir_swell",
+   "ideas": [
+    "fireball",
+    "firelake",
+    "netcast",
+    "icewalk"
+   ]
+  },
+  {
+   "n": 150,
+   "text": "And I'm sure that there's somebody in the first row without her jar.",
+   "device": "prism",
+   "family": "light",
+   "light": "dark",
+   "look": "none",
+   "trans": "iris",
+   "cam": "rise",
+   "sound": "choir_swell, sparkle",
+   "ideas": [
+    "cloudshape",
+    "inferno",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 151,
+   "text": "So take your pen. Box number seven. Tick.",
+   "device": "pen",
+   "family": "kit",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "amb_pencil, ding",
+   "ideas": [
+    "multiply",
+    "cloudshape",
+    "anointoil",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 152,
+   "text": "And now I have to ask you something. What's your jar?",
+   "device": "eyereflect",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "black",
+   "cam": "pull",
+   "sound": "why_note1",
+   "ideas": [
+    "bigfish",
+    "smokecolumn",
+    "anointoil",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 153,
+   "text": "What do you carry to the same place every day, and in the evening, it's empty again?",
+   "device": "burden",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "through",
+   "cam": "slide",
+   "sound": "thud, thud, thud",
+   "ideas": [
+    "drybones",
+    "swap",
+    "firelake",
+    "scroll"
+   ]
+  },
+  {
+   "n": 154,
+   "text": "For one, it's the next relationship. For another one, it's work. Or a number on a screen.",
+   "device": "phone",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "pop, pop, pop",
+   "ideas": [
+    "claybody",
+    "multiply",
+    "deepfall",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 155,
+   "text": "None of that is bad. Water is good. But it doesn't last until tomorrow.",
+   "device": "sandwriting",
+   "family": "earth",
+   "light": "bright",
+   "look": "inside",
+   "trans": "blur",
+   "cam": "slide",
+   "sound": "amb_sea",
+   "ideas": [
+    "grapes",
+    "ripples",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 156,
+   "text": "And maybe you've been sent away, too. Once. Or five times. And you come at noon, so that nobody sees you.",
+   "device": "coldbreath",
+   "family": "sky",
+   "light": "dark",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "wind_gust, why_note3",
+   "ideas": [
+    "flutedglass",
+    "fireball",
+    "firelake",
+    "ophanim"
+   ]
+  },
+  {
+   "n": 157,
+   "text": "Then look at who's sitting there. He was there before you. He's tired from the long way. And he isn't in a hurry.",
+   "device": "wipefog+figure",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "fade",
+   "cam": "rise",
+   "sound": "whoosh_soft, choir_swell, why_note1",
+   "ideas": [
+    "riverbend",
+    "nightvision",
+    "pixelsort",
+    "saltpillar"
+   ]
+  },
+  {
+   "n": 158,
+   "text": "And he doesn't start with your mistakes. He starts with, could you give me some water?",
+   "device": "mirrorlake",
+   "family": "water",
+   "light": "bright",
+   "look": "none",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "amb_sea, why_note1",
+   "ideas": [
+    "bigfish",
+    "ripples",
+    "cloudshape",
+    "smokecolumn"
+   ]
+  },
+  {
+   "n": 159,
+   "text": "He lets you give him something first. So gentle.",
+   "device": "featherfall",
+   "family": "sky",
+   "light": "middle",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "whoosh_soft",
+   "ideas": [
+    "bloodriver",
+    "bigfish",
+    "smokecolumn",
+    "anointoil"
+   ]
+  },
+  {
+   "n": 160,
+   "text": "So why does everyone in the Bible meet his wife at a well?",
+   "device": "flap",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "black",
+   "cam": "slide",
+   "sound": "tick",
+   "ideas": [
+    "saltpillar",
+    "firetongues",
+    "riverbend",
+    "ascension"
+   ]
+  },
+  {
+   "n": 161,
+   "text": "Because that's where the people were. Because the writers loved that scene.",
+   "device": "mosaic",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "whip",
+   "cam": "push",
+   "sound": "paper_snap, sparkle",
+   "ideas": [
+    "ascension",
+    "contourmap",
+    "sea",
+    "ophanim"
+   ]
+  },
+  {
+   "n": 162,
+   "text": "And because, in the end, all those old stories were practicing. For the one where God himself sits down at the well.",
+   "device": "lightstairs+figure",
+   "family": "light",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "choir_swell, why_chord, choir_swell",
+   "ideas": [
+    "firetongues",
+    "puddlerain",
+    "underwater",
+    "ascension"
+   ]
+  },
+  {
+   "n": 163,
+   "text": "Did John plan it like that? Many scholars think so. Some say, be careful, don't push it too far. And that's fair.",
+   "device": "venn",
+   "family": "kit",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "pop, pop, ding",
+   "ideas": [
+    "coalbed",
+    "bigfish",
+    "netcast",
+    "wipe"
+   ]
+  },
+  {
+   "n": 164,
+   "text": "But I can't walk past a well anymore without smiling.",
+   "device": "goldenfield",
+   "family": "earth",
+   "light": "bright",
+   "look": "none",
+   "trans": "through",
+   "cam": "rise",
+   "sound": "amb_leaves, sparkle",
+   "ideas": [
+    "pixelsort",
+    "riverbend",
+    "inferno",
+    "waterline"
+   ]
+  },
+  {
+   "n": 165,
+   "text": "So, how many boxes are on your card? If it's seven, we had a deal. Subscribe.",
+   "device": "btn",
+   "family": "old",
+   "light": "?",
+   "look": "sign",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "coin, ding",
+   "ideas": [
+    "anointoil",
+    "firetongues",
+    "riverbend",
+    "ascension"
+   ]
+  },
+  {
+   "n": 166,
+   "text": "And now I'm curious. Where did you meet yours? Or where are you still waiting?",
+   "device": "window",
+   "family": "sig",
+   "light": "?",
+   "look": "none",
+   "trans": "blur",
+   "cam": "still",
+   "sound": "glass, why_note4",
+   "ideas": [
+    "contourmap",
+    "claybody",
+    "ripples",
+    "sea"
+   ]
+  },
+  {
+   "n": 167,
+   "text": "And next time, we leave the wedding. And it gets serious.",
+   "device": "truth",
+   "family": "sig",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "stamp",
+   "ideas": [
+    "deepfall",
+    "flamewipe",
+    "stops",
+    "anointoil"
+   ]
+  },
+  {
+   "n": 168,
+   "text": "A man reaches out his hand to save a holy thing. And he falls down dead.",
+   "device": "mirrorcrack",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "fade",
+   "cam": "slide",
+   "sound": "thunder, boom_low",
+   "ideas": [
+    "firetongues",
+    "drybones",
+    "puddlerain",
+    "fireball"
+   ]
+  },
+  {
+   "n": 169,
+   "text": "He only wanted to help. So why did God do that? That's next.",
+   "device": "ashword",
+   "family": "fire",
+   "light": "dark",
+   "look": "inside",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "flame_whoosh, why_chord",
+   "ideas": [
+    "deepfall",
+    "firetongues",
+    "riverbend",
+    "ascension"
+   ]
+  }
+ ]
+}

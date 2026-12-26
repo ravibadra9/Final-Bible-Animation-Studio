@@ -141,3 +141,13 @@
 - `chapter` text needs y 290 or more, or the title above the number is cut. `typewriter` words need v=26 in short shots. Text in `columns`, `strips`, `rails`, `context`, `constel`: `cam="still"`.
 - `scripts/new_sheet.py` (in the film folder) shows all new pictures of a film on one page.
 - Every sound name in `sfx=[...]` must exist in `library/sfx`: `words_test.py` checks it now ("rooster" did not exist and film 11 stopped at the mix). Moving people lifted the films from 3.8 to 4.5; the reference is 5.35.
+
+**2026-12-26, films 12-14 (Lazarus, Well, Uzzah), three at once**
+- Plan first, voice later: `scripts/start_plan.py "Title (16 minutes"` (in the film folder, after `shots.py` and `plan.json`) makes guessed times, so `film.py` and `sheets.py` can draw every shot BEFORE the voice is there. All faults of the pictures are found while the voice is still being made.
+- `prep.py` takes every picture of `library/cast` by itself now; nothing has to be copied by hand. After new pictures are cut: `scripts/cast_library.py save`.
+- "The last film" in the checklist is the film made BEFORE this one (`edit_checklist.py`), so several films can be planned at the same time.
+- Text of an earlier shot stayed on some check pictures. Every scene is mounted anew now (`key` in `Flat.tsx`).
+- `pr-ark` is NOAH'S ark (a ship). The Ark of the Covenant is `ark-poles` or `ark-cart`.
+- `waterline`, `flood` put people under water; `calmsea` is a storm with waves; `ripples` hides people; `sheetlight`, `searchbeam`, `goldshine`, `waterword` are very dark; `smolder`/`coalbed` behind the cross look like hell (use `mirage`, `ashfall`); black `SL` text cannot be read (use yellow).
+- The free pictures have a daily limit (about 90). Three films need about 75: order them first.
+- The daily limit (200) opens again at midnight, Indian time.

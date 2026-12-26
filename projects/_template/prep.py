@@ -20,6 +20,11 @@ import shutil
 OLD=H.parent/"why-god-created-lucifer/build"  # our whole cast so far
 for f in (OLD/"public/art").iterdir(): shutil.copy2(f,P/f.name)
 A.update(json.loads((OLD/"art.json").read_text())); shutil.copy2(OLD/"public/logo.png",P.parent/"logo.png")
+LC=H.parents[1]/"library/cast"; LA=json.loads((LC/"art.json").read_text(encoding="utf8"))   # every finished picture of all films
+for f in LC.iterdir():
+    if f.name[:3] in ("ch-","pr-","bg-"):
+        if not (P/f.name).exists(): shutil.copy2(f,P/f.name)
+        if f.stem in LA: A.setdefault(f.stem,LA[f.stem])
 for f in sorted((H/"new").glob("*.png")):
     if f.stem.startswith("bg-"): cv2.imwrite(str(P/f"{f.stem}.jpg"),cv2.resize(cv2.imread(str(f)),(2240,1260),interpolation=cv2.INTER_AREA),[1,92])
     else: o=(cut2 if f.stem in GREEN else cut)(f); cv2.imwrite(str(P/f"{f.stem}.png"),o); A[f.stem]=round(o.shape[1]/o.shape[0],4)
