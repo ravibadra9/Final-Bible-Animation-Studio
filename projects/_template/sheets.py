@@ -1,6 +1,6 @@
 """Pictures of the shots, 3 moments each, 24 shots a page. usage: sheets.py [first last | 3,17,40 = only these, page 900]  -> build/pg_*.jpg"""
 import json, subprocess, sys, shutil, cv2, numpy as np; from pathlib import Path
-H = Path(__file__).parent; R = H.parents[1]; V = json.loads((H / "build/film.json").read_text(encoding="utf8")); S = V["video"]["scenes"]; a, b = (int(sys.argv[1]), int(sys.argv[2])) if len(sys.argv) > 2 else (0, len(S) - 1); I = [int(x) for x in sys.argv[1].split(",")] if len(sys.argv) == 2 else list(range(a, b + 1)); a = 900 if len(sys.argv) == 2 else a; S = [S[i] for i in I]; N = [f"{i}" for i in I]
+H = Path(__file__).parent; R = H.parents[1]; V = json.loads((H / "build/film.json").read_text(encoding="utf8")); S = V["video"]["scenes"]; a, b = (int(sys.argv[1]), int(sys.argv[2])) if len(sys.argv) > 2 else (0, len(S) - 1); I = [int(x) for x in sys.argv[1].split(",")] if len(sys.argv) == 2 else list(range(a, min(b + 1, len(S)))); a = 900 if len(sys.argv) == 2 else a; S = [S[i] for i in I]; N = [f"{i}" for i in I]
 import re; st = json.loads((H / "build/film_sfx.json").read_text())["starts"]; st = [st[i] for i in I]; W = json.loads((H / "build/words.json").read_text(encoding="utf8"))["lines"]
 V["video"].update(scenes=S); V["video"].pop("audio", None); t = f"p{a}"; (H / f"build/{t}.json").write_text(json.dumps(V), encoding="utf8"); tot = sum(s["d"] for s in S); fps = 30; F = []; c = 0
 for s in S: F += [round((c + s["d"] * k) * fps) for k in (.22, .55, .93)]; c += s["d"]

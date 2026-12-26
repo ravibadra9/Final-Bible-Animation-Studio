@@ -2,11 +2,19 @@
 import json, re; from pathlib import Path
 H = Path(__file__).parent; L = json.loads((H.parent / "build/words.json").read_text(encoding="utf8"))["lines"]; T = (H / "es.txt").read_text(encoding="utf8").strip().split("\n"); assert len(T) == len(L), (len(T), len(L))
 C = []; import functools
+def parts(t):   # " / " by hand, else after a sentence, then at commas, then in the middle
+    o = []
+    for p in (t.split(" / ") if " / " in t else re.split(r"(?<=[.?!;])(?<!\.\.\.) (?=\S)", t)):
+        while not fit(p) or len(p) > 78:
+            c = [m.end() for m in re.finditer(r"[,:] | (?=(?:y|que|pero|porque|para|con|en|de|cuando|si) )", p) if 15 < m.end() < len(p) - 12] or [m.end() for m in re.finditer(" ", p)]
+            k = min(c, key=lambda i: abs(i - len(p) / 2) - (14 if p[i - 2] in ",:" else 0)); o.append(p[:k].strip()); p = p[k:].strip()
+        o.append(p.strip())
+    return [x for x in o if x]
 def fit(p):
     if len(p) <= 42: return True
     w = p.split(); return any(max(len(" ".join(w[:i])), len(" ".join(w[i:]))) <= 42 for i in range(1, len(w)))
 for q, (l, t) in enumerate(zip(L, T)):   # best mix of joining / splitting: readable speed, breaks on spoken pauses, close to the meaning
-    P = [p.strip() for p in t.split(" / ")]; W = l["words"]; n = len(W); tot = sum(map(len, P)); pre = [sum(map(len, P[:k])) / tot for k in range(len(P) + 1)]
+    P = parts(t); W = l["words"]; n = len(W); tot = sum(map(len, P)); pre = [sum(map(len, P[:k])) / tot for k in range(len(P) + 1)]
     end = min(l["e"] + .45, (L[q + 1]["s"] if q + 1 < len(L) else l["e"] + 1.5) - .06); at = lambda i: W[i][1] if i < n else end
     @functools.lru_cache(None)
     def go(a, i):
@@ -29,6 +37,11 @@ def wrap(s):
     if len(s) <= 42: return s
     w = s.split(); best = min(range(1, len(w)), key=lambda i: abs(len(" ".join(w[:i])) - len(" ".join(w[i:]))) - (8 if w[i - 1][-1] in ",.:;" else 0) + (100 if max(len(" ".join(w[:i])), len(" ".join(w[i:]))) > 42 else 0) + (6 if w[i - 1].lower() in "de del la el los las un una a al en y que con por su sus se le no".split() else 0))
     return " ".join(w[:best]) + "\n" + " ".join(w[best:])
+import subprocess; dur = lambda f: float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(H.parent / "out" / f)], capture_output=True, text=True).stdout)
+PAGE = dur("film_1080p.mp4") - dur("_without_page.mp4")   # the black disclaimer page in front of the film (scripts/disclaimer.py)
+assert 5 < PAGE < 12, PAGE
+for c in C: c[0] += PAGE; c[1] += PAGE
+C.insert(0, [.25, PAGE - .3, "Video educativo. Imágenes y voz hechas con IA. No va contra ninguna iglesia.", -1])
 f = lambda x: "%02d:%02d:%02d,%03d" % (x // 3600, x // 60 % 60, x % 60, min(999, round(x % 1 * 1000)))
 O = H / (H.parent.name + "_ES.srt"); O.write_text("\n".join(f"{i}\n{f(c[0])} --> {f(c[1])}\n{wrap(c[2])}\n" for i, c in enumerate(C, 1)), encoding="utf8", newline="\n")
 cps = [(round(len(c[2]) / (c[1] - c[0]), 1), round(c[1] - c[0], 2), c[3], c[2]) for c in C]; print(len(C), "subtitles, average letters/s", round(sum(x[0] for x in cps) / len(cps), 1))

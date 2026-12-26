@@ -11,7 +11,8 @@ for a, act in enumerate(re.split(r"(?m)^=== ", raw)[1:], 1):
     for l in act.split("\n")[1:]:
         t = re.sub(r"\s*\[\[.*?\]\]\s*", " ", l).strip(); m = re.search(r"\[\[PILL: (.*?)\]\]", l)
         if t: L.append(dict(n=len(L), act=a, text=t, ref=m and m[1]))
-old = {(q["text"]): q for q in json.loads(F.read_text(encoding="utf8"))["lines"]} if F.exists() else {}
+import collections; _n = collections.Counter(); nth = lambda c, t: (c.update([t]), (t, c[t]))[1]   # the same sentence can stand in a script twice: the first keeps its plan, the second its own
+old = {nth(_n, q["text"]): q for q in json.loads(F.read_text(encoding="utf8"))["lines"]} if F.exists() else {}; _m = collections.Counter()
 T = {}
 if (P / "build/words.json").exists(): T = {l["n"]: l["e"] - l["s"] for l in json.loads((P / "build/words.json").read_text(encoding="utf8"))["lines"]}
 used = collections.Counter(); OLD = {"why-satan-stop-christmas", "why-celebrate-christmas", "why-celebrate-christmas-v2", "why-god-created-lucifer", "why-god-created-lucifer-v2", "why-not-born-december-25", "jonah-demo", "signature-demo", "why-jesus-chose-peter"}  # made before the cinema kit
@@ -21,8 +22,9 @@ for i, q in enumerate(L):
     sc = {n: sum((3 if j == 0 else 2) for j, t in enumerate(b["tags"]) if t in q["signals"]) - 2.5 * used[n] + (1.6 if b["kit"] == "cine" else .6 if b["kit"] in ("our", "sig", "old") else 0) for n, b in BRAIN.items() if fmt(P) == "16:9" or n in TALL}
     top = sorted((v, n) for n, v in sc.items() if v > .7)[::-1][:6]; q["ideas"] = [n for _, n in top] or ["figure"]
     for n in q["ideas"][:2]: used[n] += .5
-    for k in NEED: q[k] = old.get(s, {}).get(k, "")
-    if old.get(s, {}).get("say"): q["say"] = old[s]["say"]   # special voice tag
+    o = old.get(nth(_m, s), {})
+    for k in NEED: q[k] = o.get(k, "")
+    if o.get("say"): q["say"] = o["say"]   # special voice tag
 if "--check" not in sys.argv:
     head = {k: json.loads(F.read_text(encoding="utf8"))["film"].get(k, "") for k in ("one_line", "master_picture", "secret", "feeling_curve", "colours", "speed")} if F.exists() else dict(one_line="", master_picture="", secret="", feeling_curve="", colours="", speed="")
     F.write_text(json.dumps(dict(film=head, lines=L), ensure_ascii=False, indent=1), encoding="utf8")

@@ -37,9 +37,9 @@ def main():
     A = json.loads(AF.read_text(encoding="utf8")); L = A["lines"]; others = [f for f in films() if f[1] != P.name]; use = Cn(x for *_, d in others for x in d); last = set(others[-1][2]) - FIXED if others else set(); openings = {d[0] for *_, d in others}
     if "--check" not in sys.argv and "--built" not in sys.argv:
         import time; short = fmt(P) == "9:16"
-        old = json.loads(F.read_text(encoding="utf8")) if F.exists() else {}; O = {q["text"]: q for q in old.get("lines", [])}; out = []; hist = []; tl = []; tr = []; cm = []; when = {}; tuse = Cn()
+        old = json.loads(F.read_text(encoding="utf8")) if F.exists() else {}; _n = Cn(); _m = Cn(); nth = lambda c, t: (c.update([t]), (t, c[t]))[1]; O = {nth(_n, q["text"]): q for q in old.get("lines", [])}; out = []; hist = []; tl = []; tr = []; cm = []; when = {}; tuse = Cn()
         for i, q in enumerate(L):
-            o = O.get(q["text"], {}); s = q["text"].lower(); sig = set(q.get("signals", [])) | ({"quote"} if q.get("ref") else set()); wd = set(re.findall(r"[a-z]{4,}", s)) - set("that this with from they them have were what when then only just into your like will over very about because could would there their said come came went after before every never always".split())
+            o = O.get(nth(_m, q["text"]), {}); s = q["text"].lower(); sig = set(q.get("signals", [])) | ({"quote"} if q.get("ref") else set()); wd = set(re.findall(r"[a-z]{4,}", s)) - set("that this with from they them have were what when then only just into your like will over very about because could would there their said come came went after before every never always".split())
             g2 = [group(d) for d in hist[-2:]]; li = [light(d) for d in hist[-3:]]
             def score(d):
                 w = BRAIN[d]["when"].lower(); v = 3.2 * sum(bool(re.search(r"\b" + re.escape(x[:6]), w)) for x in wd) + 1.3 * len(sig & set(BRAIN[d]["tags"])) + (1.5 if d in CINE else 1.4 if BRAIN[d]["kit"] == "old" else 0) - 1.2 * use[d] - (3 if d in last else 0)

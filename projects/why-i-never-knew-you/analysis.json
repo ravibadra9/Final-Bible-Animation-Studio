@@ -1,0 +1,7724 @@
+{
+ "film": {
+  "one_line": "People come to the last door with a suitcase full of proofs, and he says: I never knew you.",
+  "master_picture": "A big wooden door at night with golden light under it, and a brown suitcase. At the end the suitcase is empty and the door is open.",
+  "secret": "Not works for him but being with him: the thief had empty hands and said, remember me.",
+  "feeling_curve": "shock, unease, puzzle, shame, funny, fear, serious, tender, clear, comfort, wonder, honest, sad, awe, light, home",
+  "colours": "night blue and gold for the door, green hill, dusty street for the woman, dark red for Friday",
+  "speed": "fast in the first minute, slow at the woman and at the thief, very quiet before 'daughter' and 'with me'"
+ },
+ "lines": [
+  {
+   "n": 0,
+   "act": 1,
+   "text": "It's night. You knock. And the man at the door doesn't know you.",
+   "ref": null,
+   "seconds": 4.0,
+   "signals": [
+    "time",
+    "you",
+    "person"
+   ],
+   "role": "HOOK",
+   "ideas": [
+    "daynight",
+    "woodcut",
+    "windowbeam",
+    "timetunnel",
+    "sunriser",
+    "searchbeam"
+   ],
+   "meaning": "it's night",
+   "feeling": "tense",
+   "shows": "viewer knock in last door",
+   "device": "moonclouds",
+   "why": "it's night, you knock and the man at the door doesn't know you: the moon hides",
+   "moves": "the camera goes closer",
+   "sound": "thud, boom_low"
+  },
+  {
+   "n": 1,
+   "act": 1,
+   "text": "You smile, because this must be a mistake.",
+   "ref": null,
+   "seconds": 2.3,
+   "signals": [
+    "cause",
+    "you",
+    "person",
+    "command",
+    "answer"
+   ],
+   "role": "HOOK",
+   "ideas": [
+    "searchbeam",
+    "rackfocus",
+    "outline",
+    "lightrain",
+    "hologram",
+    "freezeframe"
+   ],
+   "meaning": "you smile because this must be a mistake",
+   "feeling": "tense",
+   "shows": "viewer knock in last door the words \"MISTAKE?\"",
+   "device": "freezeframe",
+   "why": "you smile because this must be a mistake: the smile freezes",
+   "moves": "the camera goes along",
+   "sound": "click"
+  },
+  {
+   "n": 2,
+   "act": 1,
+   "text": "You know this house. You've talked about it your whole life.",
+   "ref": null,
+   "seconds": 2.5,
+   "signals": [
+    "you",
+    "many",
+    "person"
+   ],
+   "role": "HOOK",
+   "ideas": [
+    "tiltshift",
+    "hologram",
+    "freezeframe",
+    "doublexposure",
+    "rackfocus",
+    "wellshaft"
+   ],
+   "meaning": "you know this house",
+   "feeling": "warm",
+   "shows": "people in last door open",
+   "device": "polaroid",
+   "why": "you know this house, you've talked about it your whole life: an old picture",
+   "moves": "the camera shows more and more",
+   "sound": "click"
+  },
+  {
+   "n": 3,
+   "act": 1,
+   "text": "You sang about it. You brought your friends here.",
+   "ref": null,
+   "seconds": 2.0,
+   "signals": [
+    "you",
+    "person"
+   ],
+   "role": "HOOK",
+   "ideas": [
+    "freezeframe",
+    "doublexposure",
+    "rackfocus",
+    "hologram",
+    "wellshaft",
+    "potterwheel"
+   ],
+   "meaning": "you sang about it",
+   "feeling": "joy",
+   "shows": "people in church old",
+   "device": "stainedlight",
+   "why": "you sang about it, you brought your friends here: coloured light",
+   "moves": "the camera rises",
+   "sound": "choir_swell"
+  },
+  {
+   "n": 4,
+   "act": 1,
+   "text": "You say, Lord, it's me.",
+   "ref": null,
+   "seconds": 1.5,
+   "signals": [
+    "you",
+    "person"
+   ],
+   "role": "HOOK",
+   "ideas": [
+    "rackfocus",
+    "hologram",
+    "freezeframe",
+    "wellshaft",
+    "potterwheel",
+    "potshatter"
+   ],
+   "meaning": "you say Lord",
+   "feeling": "hope",
+   "shows": "viewer knock in last door",
+   "device": "doorlight",
+   "why": "you say Lord, it's me: a line of light at the door",
+   "moves": "the camera goes closer",
+   "sound": "door_creak"
+  },
+  {
+   "n": 5,
+   "act": 1,
+   "text": "And he looks at you, and says four words.",
+   "ref": null,
+   "seconds": 2.1,
+   "signals": [
+    "number",
+    "you",
+    "proof"
+   ],
+   "role": "HOOK",
+   "ideas": [
+    "freezeframe",
+    "wellshaft",
+    "potterwheel",
+    "potshatter",
+    "outline",
+    "oillamp"
+   ],
+   "meaning": "he looks at you and says four words",
+   "feeling": "fear",
+   "shows": "jesus door in last door open",
+   "device": "dollyzoom",
+   "why": "he looks at you and says four words: the world runs away behind him",
+   "moves": "the camera shows more and more",
+   "sound": "riser"
+  },
+  {
+   "n": 6,
+   "act": 1,
+   "text": "I never knew you.",
+   "ref": null,
+   "seconds": 0.8,
+   "signals": [
+    "you"
+   ],
+   "role": "HOOK",
+   "ideas": [
+    "potterwheel",
+    "potshatter",
+    "outline",
+    "oillamp",
+    "lightrain",
+    "fireflies"
+   ],
+   "meaning": "I never knew you",
+   "feeling": "fear",
+   "shows": "the words \"I NEVER\nKNEW YOU\"",
+   "device": "stonecarve",
+   "why": "I never knew you: words like stone",
+   "moves": "the camera goes along",
+   "sound": "boom_low, stone_roll"
+  },
+  {
+   "n": 7,
+   "act": 1,
+   "text": "Those words aren't from a horror film. Jesus said them.",
+   "ref": null,
+   "seconds": 2.6,
+   "signals": [
+    "proof",
+    "person"
+   ],
+   "role": "HOOK",
+   "ideas": [
+    "file",
+    "wordcloud",
+    "truth",
+    "rec",
+    "pointers",
+    "evidence"
+   ],
+   "meaning": "not from a horror film",
+   "feeling": "serious",
+   "shows": "foe loom in palace dark",
+   "device": "filmburn",
+   "why": "not from a horror film, Jesus said them: the film burns away",
+   "moves": "the camera goes closer",
+   "sound": "amb_film, flame_whoosh"
+  },
+  {
+   "n": 8,
+   "act": 1,
+   "text": "Do you know which part should stop your heart?",
+   "ref": null,
+   "seconds": 1.7,
+   "signals": [
+    "question",
+    "you",
+    "heart",
+    "person",
+    "structure"
+   ],
+   "role": "HOOK",
+   "ideas": [
+    "heart",
+    "mirrorworld",
+    "window",
+    "poll",
+    "heartbeat",
+    "medal"
+   ],
+   "meaning": "the part that should stop your heart for a moment",
+   "feeling": "tense",
+   "shows": "in last door",
+   "device": "pulse",
+   "why": "the part that should stop your heart for a moment",
+   "moves": "the camera goes along",
+   "sound": "heartbeat"
+  },
+  {
+   "n": 9,
+   "act": 1,
+   "text": "He doesn't say them to criminals. He doesn't say them to people who hate God.",
+   "ref": null,
+   "seconds": 3.3,
+   "signals": [
+    "heart",
+    "many",
+    "person"
+   ],
+   "role": "HOOK",
+   "ideas": [
+    "thunder",
+    "stormfront",
+    "planetrise",
+    "lavaflow",
+    "emberheart",
+    "drought"
+   ],
+   "meaning": "not to criminals",
+   "feeling": "serious",
+   "shows": "in last door",
+   "device": "pills",
+   "why": "not to criminals, not to people who hate God: two are thrown off the list",
+   "moves": "the camera shows more and more",
+   "sound": "pop, pop"
+  },
+  {
+   "n": 10,
+   "act": 1,
+   "text": "He says them to people who prophesied, who drove out demons, who did miracles. In his name.",
+   "ref": null,
+   "seconds": 5.0,
+   "signals": [
+    "proof",
+    "many",
+    "person"
+   ],
+   "role": "HOOK",
+   "ideas": [
+    "bookstacks",
+    "file",
+    "whitebirds",
+    "truth",
+    "torchline",
+    "tidalwave"
+   ],
+   "meaning": "people who prophesied",
+   "feeling": "shock",
+   "shows": "in courtyard",
+   "device": "strips",
+   "why": "people who prophesied, drove out demons, did miracles in his name: three pictures",
+   "moves": "the camera rises",
+   "sound": "whip, whip, whip"
+  },
+  {
+   "n": 11,
+   "act": 1,
+   "text": "So who are they? And how can you be sure that you're not one of them?",
+   "ref": null,
+   "seconds": 3.0,
+   "signals": [
+    "question",
+    "contrast",
+    "cause",
+    "number",
+    "you",
+    "person"
+   ],
+   "role": "HOOK",
+   "ideas": [
+    "doublexposure",
+    "rackfocus",
+    "hologram",
+    "freezeframe",
+    "zoomthrough",
+    "wipefog"
+   ],
+   "meaning": "who are they",
+   "feeling": "tense",
+   "shows": "door line in last door",
+   "device": "searchbeam",
+   "why": "who are they, and are you one of them: the beam looks for one",
+   "moves": "the camera goes closer",
+   "sound": "why_shadow, riser"
+  },
+  {
+   "n": 12,
+   "act": 1,
+   "text": "Tonight, we'll open the scariest sentence that Jesus ever said.",
+   "ref": null,
+   "seconds": 3.2,
+   "signals": [
+    "time",
+    "you",
+    "proof",
+    "person"
+   ],
+   "role": "HOOK",
+   "ideas": [
+    "daynight",
+    "windowbeam",
+    "timetunnel",
+    "sunriser",
+    "outline",
+    "neonword"
+   ],
+   "meaning": "we open the scariest sentence that Jesus ever said",
+   "feeling": "fear",
+   "shows": "in library",
+   "device": "scrollopen",
+   "why": "we open the scariest sentence that Jesus ever said",
+   "moves": "the camera shows more and more",
+   "sound": "page_turn"
+  },
+  {
+   "n": 13,
+   "act": 1,
+   "text": "We'll find out what was missing. It's one thing. And it isn't what most people think.",
+   "ref": null,
+   "seconds": 4.0,
+   "signals": [
+    "number",
+    "you",
+    "opinion",
+    "many",
+    "person"
+   ],
+   "role": "HOOK",
+   "ideas": [
+    "multiply",
+    "disc",
+    "tiltshift",
+    "outline",
+    "oillamp",
+    "lightrain"
+   ],
+   "meaning": "what was missing",
+   "feeling": "curious",
+   "shows": "in lineup, xray",
+   "device": "xray",
+   "why": "what was missing, one thing: we look inside",
+   "moves": "the camera goes along",
+   "sound": "amb_scan, why_note2"
+  },
+  {
+   "n": 14,
+   "act": 1,
+   "text": "And at the end, you'll meet a man who got in with nothing in his hands.",
+   "ref": null,
+   "seconds": 3.6,
+   "signals": [
+    "you"
+   ],
+   "role": "HOOK",
+   "ideas": [
+    "outline",
+    "oillamp",
+    "lightrain",
+    "fireflies",
+    "doorlight",
+    "dissolvedust"
+   ],
+   "meaning": "at the end a man who got in with nothing in his hands",
+   "feeling": "wonder",
+   "shows": "viewer hands in golgotha",
+   "device": "silhouette",
+   "why": "at the end a man who got in with nothing in his hands: only his shape",
+   "moves": "the camera goes closer",
+   "sound": "choir_swell"
+  },
+  {
+   "n": 15,
+   "act": 1,
+   "text": "But first, take a suitcase.",
+   "ref": null,
+   "seconds": 1.5,
+   "signals": [
+    "contrast",
+    "structure"
+   ],
+   "role": "HOOK",
+   "ideas": [
+    "zoomthrough",
+    "wipefog",
+    "whippan",
+    "watercolour",
+    "vhs",
+    "veiltear"
+   ],
+   "meaning": "but first take a suitcase",
+   "feeling": "calm",
+   "shows": "in lineup, figure",
+   "device": "figure",
+   "why": "but first take a suitcase: it drops in front of you",
+   "moves": "the camera walks from point to point",
+   "sound": "thud"
+  },
+  {
+   "n": 16,
+   "act": 1,
+   "text": "Put one thing inside. The one thing that you would show God at that door.",
+   "ref": null,
+   "seconds": 3.8,
+   "signals": [
+    "number",
+    "you",
+    "person"
+   ],
+   "role": "HOOK",
+   "ideas": [
+    "lightrain",
+    "fireflies",
+    "doorlight",
+    "dissolvedust",
+    "anointoil",
+    "hologram"
+   ],
+   "meaning": "put one thing inside",
+   "feeling": "curious",
+   "shows": "the picture stays and the words land",
+   "device": "keyhole",
+   "why": "put one thing inside, the one thing you would show God at that door",
+   "moves": "the camera goes along",
+   "sound": "why_note1"
+  },
+  {
+   "n": 17,
+   "act": 1,
+   "text": "What is it? Your church? Your good heart? The bad things you never did?",
+   "ref": null,
+   "seconds": 3.5,
+   "signals": [
+    "question",
+    "you",
+    "heart",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "heart",
+    "poll",
+    "heartbeat",
+    "mirrorworld",
+    "sunface",
+    "planetrise"
+   ],
+   "meaning": "your church",
+   "feeling": "funny",
+   "shows": "in lineup, poll",
+   "device": "poll",
+   "why": "your church, your good heart, the bad things you never did: what is it",
+   "moves": "the camera shows more and more",
+   "sound": "pop, pop, pop"
+  },
+  {
+   "n": 18,
+   "act": 1,
+   "text": "Write it in the comments, before you go on.",
+   "ref": null,
+   "seconds": 1.8,
+   "signals": [
+    "time",
+    "you",
+    "person",
+    "command"
+   ],
+   "role": "",
+   "ideas": [
+    "timetunnel",
+    "sunriser",
+    "neonword",
+    "moonroom",
+    "longshadow",
+    "goldenhour"
+   ],
+   "meaning": "write it in the comments before you go on",
+   "feeling": "calm",
+   "shows": "the picture stays and the words land",
+   "device": "=",
+   "why": "write it in the comments before you go on: the list waits",
+   "moves": "only the picture itself moves",
+   "sound": "typing"
+  },
+  {
+   "n": 19,
+   "act": 1,
+   "text": "And here's my deal with you.",
+   "ref": null,
+   "seconds": 0.9,
+   "signals": [
+    "you"
+   ],
+   "role": "",
+   "ideas": [
+    "doorlight",
+    "dissolvedust",
+    "anointoil",
+    "hologram",
+    "freezeframe",
+    "whippan"
+   ],
+   "meaning": "my deal with you",
+   "feeling": "warm",
+   "shows": "host explain, viewer doubt in courtyard",
+   "device": "campfire",
+   "why": "my deal with you: two people at a small fire",
+   "moves": "the camera rises",
+   "sound": "flame_whoosh, coin"
+  },
+  {
+   "n": 20,
+   "act": 1,
+   "text": "At the end, we open that suitcase together. If it isn't lighter, you owe me nothing.",
+   "ref": null,
+   "seconds": 4.2,
+   "signals": [
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "anointoil",
+    "hologram",
+    "freezeframe",
+    "whippan",
+    "watercolour",
+    "vhs"
+   ],
+   "meaning": "we open it at the end",
+   "feeling": "serious",
+   "shows": "in lineup, scale",
+   "device": "scale",
+   "why": "we open it at the end: if it isn't lighter, you owe me nothing",
+   "moves": "the camera goes closer",
+   "sound": "stone_roll, coin"
+  },
+  {
+   "n": 21,
+   "act": 1,
+   "text": "But if you can walk to that door with less fear, you subscribe.",
+   "ref": null,
+   "seconds": 2.7,
+   "signals": [
+    "contrast",
+    "you",
+    "journey",
+    "heart"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "speedramp",
+    "paintmelt",
+    "dollyzoom",
+    "heartbeat",
+    "wipefog",
+    "mirrorworld"
+   ],
+   "meaning": "if you can walk to that door with less fear",
+   "feeling": "hope",
+   "shows": "in last door",
+   "device": "btn",
+   "why": "if you can walk to that door with less fear, you subscribe: the button waits",
+   "moves": "the camera shows more and more",
+   "sound": "pop, ding"
+  },
+  {
+   "n": 22,
+   "act": 1,
+   "text": "Ready? Then pick it up. It's a long line.",
+   "ref": null,
+   "seconds": 2.4,
+   "signals": [
+    "time",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "neonword",
+    "moonroom",
+    "longshadow",
+    "goldenhour",
+    "leaflight",
+    "windowbeam"
+   ],
+   "meaning": "pick it up",
+   "feeling": "tense",
+   "shows": "the picture stays and the words land",
+   "device": "step",
+   "why": "pick it up, it's a long line: you walk into the picture",
+   "moves": "the camera goes along",
+   "sound": "whoosh_soft"
+  },
+  {
+   "n": 23,
+   "act": 2,
+   "text": "Let's go to the hill where he said it.",
+   "ref": null,
+   "seconds": 1.5,
+   "signals": [
+    "proof",
+    "person",
+    "command"
+   ],
+   "role": "",
+   "ideas": [
+    "truth",
+    "tablet",
+    "rec",
+    "pointers",
+    "phone",
+    "evidence"
+   ],
+   "meaning": "the hill where he said it",
+   "feeling": "calm",
+   "shows": "jesus preach in sermon hill",
+   "device": "sunshower",
+   "why": "the hill where he said it: soft light over the grass",
+   "moves": "the camera goes closer",
+   "sound": "amb_leaves"
+  },
+  {
+   "n": 24,
+   "act": 2,
+   "text": "It's the end of his most famous sermon. Thousands of people are sitting in the grass.",
+   "ref": null,
+   "seconds": 4.3,
+   "signals": [
+    "many",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "whitebirds",
+    "torchline",
+    "tidalwave",
+    "stampede",
+    "spread",
+    "pointers"
+   ],
+   "meaning": "the end of his most famous sermon",
+   "feeling": "wonder",
+   "shows": "in sermon hill",
+   "device": "crowd",
+   "why": "the end of his most famous sermon, thousands sit in the grass",
+   "moves": "the camera goes along",
+   "sound": "crowd_shout"
+  },
+  {
+   "n": 25,
+   "act": 2,
+   "text": "He has just said beautiful things. Blessed are the poor. Love your enemies. Don't worry about tomorrow.",
+   "ref": null,
+   "seconds": 5.6,
+   "signals": [
+    "you",
+    "heart",
+    "proof",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "heartbeat",
+    "mirrorworld",
+    "planetrise",
+    "lavaflow",
+    "emberheart",
+    "drought"
+   ],
+   "meaning": "beautiful things",
+   "feeling": "warm",
+   "shows": "jesus preach in sermon hill",
+   "device": "grassgrow",
+   "why": "beautiful things: blessed are the poor, love your enemies, don't worry",
+   "moves": "the camera shows more and more",
+   "sound": "sparkle"
+  },
+  {
+   "n": 26,
+   "act": 2,
+   "text": "Everybody's smiling. And then his voice changes.",
+   "ref": null,
+   "seconds": 2.5,
+   "signals": [
+    "time",
+    "opinion",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "longshadow",
+    "goldenhour",
+    "leaflight",
+    "windowbeam",
+    "sunriser",
+    "neonword"
+   ],
+   "meaning": "everybody's smiling",
+   "feeling": "tense",
+   "shows": "people in sermon hill",
+   "device": "hangclouds",
+   "why": "everybody's smiling, and then his voice changes: the sky gets heavy",
+   "moves": "the camera rises",
+   "sound": "why_shadow"
+  },
+  {
+   "n": 27,
+   "act": 2,
+   "text": "\"Not everyone who says to me, 'Lord, Lord,' will enter into the Kingdom of Heaven.\"",
+   "ref": "Matthew 7:21",
+   "seconds": 3.8,
+   "signals": [
+    "quote",
+    "contrast",
+    "proof",
+    "many",
+    "person",
+    "quote"
+   ],
+   "role": "",
+   "ideas": [
+    "scrollopen",
+    "bookstacks",
+    "page",
+    "bubblepic",
+    "tiltshift",
+    "woodcarve"
+   ],
+   "meaning": "two words stop the whole hill",
+   "feeling": "fear",
+   "shows": "the page Matthew 7:21, the words light up with the voice",
+   "device": "verse",
+   "why": "two words stop the whole hill: not everyone",
+   "moves": "the camera goes closer",
+   "sound": "page_turn, boom_low@:Not"
+  },
+  {
+   "n": 28,
+   "act": 2,
+   "text": "Not everyone. The hill gets very quiet.",
+   "ref": null,
+   "seconds": 2.7,
+   "signals": [
+    "contrast",
+    "many",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "tiltshift",
+    "whippan",
+    "watercolour",
+    "vhs",
+    "veiltear",
+    "upsidedown"
+   ],
+   "meaning": "not everyone",
+   "feeling": "tense",
+   "shows": "people in sermon hill",
+   "device": "snowfall",
+   "why": "not everyone, the hill gets very quiet: silence falls like snow",
+   "moves": "the camera goes closer",
+   "sound": "wind_gust"
+  },
+  {
+   "n": 29,
+   "act": 2,
+   "text": "Listen to that word. Lord. That's not a bad word. It's the right word.",
+   "ref": null,
+   "seconds": 4.4,
+   "signals": [
+    "contrast",
+    "word",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "watercolour",
+    "vhs",
+    "veiltear",
+    "upsidedown",
+    "tileflip",
+    "thermal"
+   ],
+   "meaning": "listen to that word",
+   "feeling": "curious",
+   "shows": "the picture stays and the words land",
+   "device": "geode",
+   "why": "listen to that word, Lord, it's the right word: we open it",
+   "moves": "the camera shows more and more",
+   "sound": "stone_roll, glass"
+  },
+  {
+   "n": 30,
+   "act": 2,
+   "text": "And they say it twice. Lord, Lord.",
+   "ref": null,
+   "seconds": 2.1,
+   "signals": [
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "pointers",
+    "reveal",
+    "figure",
+    "bubblepic",
+    "wordcloud",
+    "medal"
+   ],
+   "meaning": "they say it twice",
+   "feeling": "curious",
+   "shows": "in sermon hill",
+   "device": "echo",
+   "why": "they say it twice, Lord, Lord: the word comes back",
+   "moves": "the camera goes along",
+   "sound": "why_note3"
+  },
+  {
+   "n": 31,
+   "act": 2,
+   "text": "In the Bible, when a name is said twice, it's close. It's warm.",
+   "ref": null,
+   "seconds": 3.3,
+   "signals": [
+    "proof",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "rec",
+    "evidence",
+    "figure",
+    "desk",
+    "redacted",
+    "page"
+   ],
+   "meaning": "a name said twice is close and warm",
+   "feeling": "warm",
+   "shows": "jesus table in bedroom",
+   "device": "embroidery",
+   "why": "a name said twice is close and warm: thread by thread",
+   "moves": "the camera goes closer",
+   "sound": "sparkle"
+  },
+  {
+   "n": 32,
+   "act": 2,
+   "text": "Abraham, Abraham. Samuel, Samuel. Martha, Martha.",
+   "ref": null,
+   "seconds": 3.8,
+   "signals": [
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "figure",
+    "bubblepic",
+    "wordcloud",
+    "pointers",
+    "medal",
+    "reveal"
+   ],
+   "meaning": "Abraham",
+   "feeling": "warm",
+   "shows": "in bethlehem",
+   "device": "cards",
+   "why": "Abraham, Samuel, Martha: three people called twice",
+   "moves": "the camera goes along",
+   "sound": "paper_snap, paper_snap, paper_snap"
+  },
+  {
+   "n": 33,
+   "act": 2,
+   "text": "So these people think that they're close to him.",
+   "ref": null,
+   "seconds": 1.6,
+   "signals": [
+    "cause",
+    "opinion",
+    "many",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "tidalwave",
+    "stampede",
+    "spread",
+    "locusts",
+    "domino",
+    "wall"
+   ],
+   "meaning": "they think that they're close to him",
+   "feeling": "curious",
+   "shows": "door line in last door",
+   "device": "tiltshift",
+   "why": "they think that they're close to him: small people on a big place",
+   "moves": "the camera shows more and more",
+   "sound": "whoosh_soft"
+  },
+  {
+   "n": 34,
+   "act": 2,
+   "text": "And now they open their suitcases. And they're really full.",
+   "ref": null,
+   "seconds": 2.9,
+   "signals": [
+    "hidden"
+   ],
+   "role": "",
+   "ideas": [
+    "stainedlight",
+    "smolder",
+    "smokereveal",
+    "sheetlight",
+    "seabed",
+    "roofdrip"
+   ],
+   "meaning": "they open their suitcases and they're really full",
+   "feeling": "wonder",
+   "shows": "suitcase full in last door",
+   "device": "sparkshower",
+   "why": "they open their suitcases and they're really full: gold sparks",
+   "moves": "the camera rises",
+   "sound": "coin, coin"
+  },
+  {
+   "n": 35,
+   "act": 2,
+   "text": "\"Didn't we prophesy in your name, in your name cast out demons, and in your name do many mighty works?\"",
+   "ref": "Matthew 7:22",
+   "seconds": 5.4,
+   "signals": [
+    "question",
+    "quote",
+    "list",
+    "you",
+    "person",
+    "quote"
+   ],
+   "role": "",
+   "ideas": [
+    "forge",
+    "scrollopen",
+    "woodcarve",
+    "sunface",
+    "stonecarve",
+    "starword"
+   ],
+   "meaning": "the list they bring",
+   "feeling": "shock",
+   "shows": "the page Matthew 7:22, the words light up with the voice",
+   "device": "verse",
+   "why": "the list they bring, word by word: many mighty works",
+   "moves": "the camera goes closer",
+   "sound": "page_turn, coin@:prophesy, coin@:demons, coin@:mighty"
+  },
+  {
+   "n": 36,
+   "act": 2,
+   "text": "Look at that list. Have you ever done one of those things?",
+   "ref": null,
+   "seconds": 3.4,
+   "signals": [
+    "question",
+    "number",
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "sunface",
+    "knock",
+    "fuse",
+    "furnace",
+    "poll",
+    "freezeframe"
+   ],
+   "meaning": "look at that list",
+   "feeling": "curious",
+   "shows": "in lineup, bookstacks",
+   "device": "bookstacks",
+   "why": "look at that list, have you ever done one of those things",
+   "moves": "the camera goes closer",
+   "sound": "thud, thud, thud"
+  },
+  {
+   "n": 37,
+   "act": 2,
+   "text": "If they aren't good enough, who is?",
+   "ref": null,
+   "seconds": 1.7,
+   "signals": [
+    "question",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "fuse",
+    "furnace",
+    "window",
+    "quietline",
+    "depth",
+    "sunface"
+   ],
+   "meaning": "if they aren't good enough",
+   "feeling": "fear",
+   "shows": "viewer in hills judea",
+   "device": "avalanche",
+   "why": "if they aren't good enough, who is: everything comes down",
+   "moves": "the camera shows more and more",
+   "sound": "amb_quake"
+  },
+  {
+   "n": 38,
+   "act": 2,
+   "text": "Feel how the fear moves through the crowd. Maybe it moves through you, too.",
+   "ref": null,
+   "seconds": 3.7,
+   "signals": [
+    "you",
+    "heart",
+    "many",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "planetrise",
+    "lavaflow",
+    "emberheart",
+    "drought",
+    "burnedge",
+    "blossoms"
+   ],
+   "meaning": "the fear moves through the crowd like wind",
+   "feeling": "fear",
+   "shows": "people in sermon hill",
+   "device": "windlines",
+   "why": "the fear moves through the crowd like wind, maybe through you",
+   "moves": "the camera goes along",
+   "sound": "amb_wind"
+  },
+  {
+   "n": 39,
+   "act": 2,
+   "text": "Stay there for a moment. Because there's something strange about that list.",
+   "ref": null,
+   "seconds": 3.3,
+   "signals": [
+    "cause",
+    "person",
+    "answer"
+   ],
+   "role": "",
+   "ideas": [
+    "supernova",
+    "silhouette",
+    "projector",
+    "prisonbars",
+    "prism",
+    "ophanim"
+   ],
+   "meaning": "stay there",
+   "feeling": "curious",
+   "shows": "suitcase full in library",
+   "device": "sonarping",
+   "why": "stay there, something strange about that list: a signal answers",
+   "moves": "the camera goes closer",
+   "sound": "amb_scan, why_note2"
+  },
+  {
+   "n": 40,
+   "act": 2,
+   "text": "Count with me. In your name. In your name. In your name.",
+   "ref": null,
+   "seconds": 4.2,
+   "signals": [
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "freezeframe",
+    "veiltear",
+    "upsidedown",
+    "tileflip",
+    "thermal",
+    "step"
+   ],
+   "meaning": "count with me",
+   "feeling": "curious",
+   "shows": "in lineup, stairs",
+   "device": "stairs",
+   "why": "count with me, in your name, three steps",
+   "moves": "the camera goes along",
+   "sound": "tick, tick, tick"
+  },
+  {
+   "n": 41,
+   "act": 2,
+   "text": "Three times.",
+   "ref": null,
+   "seconds": 0.4,
+   "signals": [
+    "number",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "timer",
+    "stairs",
+    "reasons",
+    "hourglass",
+    "flap",
+    "wordcloud"
+   ],
+   "meaning": "three times",
+   "feeling": "serious",
+   "shows": "the words \"3 TIMES\"",
+   "device": "brandmark",
+   "why": "three times: burnt into wood",
+   "moves": "the camera shows more and more",
+   "sound": "flame_whoosh"
+  },
+  {
+   "n": 42,
+   "act": 2,
+   "text": "And who did it? We. We. We.",
+   "ref": null,
+   "seconds": 3.4,
+   "signals": [
+    "list",
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "wordcloud",
+    "upsidedown",
+    "tileflip",
+    "thermal",
+    "strips",
+    "step"
+   ],
+   "meaning": "who did it? we",
+   "feeling": "shock",
+   "shows": "proud man in last door",
+   "device": "mirrorworld",
+   "why": "who did it? we, we, we: only themselves on both sides",
+   "moves": "the camera rises",
+   "sound": "thud"
+  },
+  {
+   "n": 43,
+   "act": 2,
+   "text": "They came to meet God. And they brought a report about themselves.",
+   "ref": null,
+   "seconds": 3.1,
+   "signals": [
+    "journey",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "underwater",
+    "sinking",
+    "riverbend",
+    "partedsea",
+    "oceanwaves",
+    "wordburn"
+   ],
+   "meaning": "they came to meet God and brought a report about themselves",
+   "feeling": "serious",
+   "shows": "in courtroom",
+   "device": "file",
+   "why": "they came to meet God and brought a report about themselves",
+   "moves": "the camera goes closer",
+   "sound": "paper_snap, stamp"
+  },
+  {
+   "n": 44,
+   "act": 3,
+   "text": "Now you may say, those people were fakes. They lied about the miracles.",
+   "ref": null,
+   "seconds": 3.5,
+   "signals": [
+    "you",
+    "lie",
+    "many",
+    "person"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "glitch",
+    "glassbreak",
+    "whitebirds",
+    "serpentcoil",
+    "hillmist",
+    "tiltshift"
+   ],
+   "meaning": "those people were fakes",
+   "feeling": "tense",
+   "shows": "proud man in last door",
+   "device": "glitch",
+   "why": "those people were fakes, they lied about it: the picture flickers",
+   "moves": "the camera shows more and more",
+   "sound": "why_break"
+  },
+  {
+   "n": 45,
+   "act": 3,
+   "text": "Maybe. But look closely. Jesus never says that.",
+   "ref": null,
+   "seconds": 3.3,
+   "signals": [
+    "contrast",
+    "proof",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "tileflip",
+    "thermal",
+    "stainedglass",
+    "splitscreen",
+    "sonarping",
+    "sliceslide"
+   ],
+   "meaning": "maybe",
+   "feeling": "curious",
+   "shows": "in library",
+   "device": "magnify",
+   "why": "maybe, but look closely, Jesus never says that: a glass over it",
+   "moves": "the camera goes along",
+   "sound": "amb_scan, why_note2"
+  },
+  {
+   "n": 46,
+   "act": 3,
+   "text": "He doesn't say, you didn't do it.",
+   "ref": null,
+   "seconds": 1.6,
+   "signals": [
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "step",
+    "stainedglass",
+    "splitscreen",
+    "sonarping",
+    "sliceslide",
+    "sketchin"
+   ],
+   "meaning": "he doesn't say you didn't do it",
+   "feeling": "serious",
+   "shows": "in library",
+   "device": "strikeout",
+   "why": "he doesn't say you didn't do it: the sentence is crossed out",
+   "moves": "the camera goes closer",
+   "sound": "stamp"
+  },
+  {
+   "n": 47,
+   "act": 3,
+   "text": "And the Bible has a name for exactly this case. Judas.",
+   "ref": null,
+   "seconds": 3.3,
+   "signals": [
+    "proof",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "desk",
+    "redacted",
+    "page",
+    "file",
+    "truth",
+    "rec"
+   ],
+   "meaning": "the Bible has a name for this case",
+   "feeling": "fear",
+   "shows": "judas bag in palace dark",
+   "device": "firebody",
+   "why": "the Bible has a name for this case, Judas: he glows in the dark",
+   "moves": "the camera goes along",
+   "sound": "amb_fire_soft, boom_low"
+  },
+  {
+   "n": 48,
+   "act": 3,
+   "text": "Jesus sent out the twelve, with power to heal the sick and to drive out spirits. And Judas was one of the twelve.",
+   "ref": null,
+   "seconds": 6.2,
+   "signals": [
+    "number",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "reasons",
+    "hourglass",
+    "flap",
+    "pointers",
+    "multiply",
+    "ruler"
+   ],
+   "meaning": "twelve sent out with power to heal",
+   "feeling": "wonder",
+   "shows": "in sermon hill",
+   "device": "figure",
+   "why": "twelve sent out with power to heal, and Judas was one of them",
+   "moves": "the camera walks from point to point",
+   "sound": "crowd_shout, why_shadow"
+  },
+  {
+   "n": 49,
+   "act": 3,
+   "text": "Think about that. Somebody was healed, and went home singing, and the hand on his head was the hand of Judas.",
+   "ref": null,
+   "seconds": 5.7,
+   "signals": [
+    "list",
+    "journey",
+    "opinion",
+    "miracle",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "wineturn",
+    "riverbend",
+    "partedsea",
+    "oceanwaves",
+    "moonwater",
+    "glowsea"
+   ],
+   "meaning": "somebody was healed and went home singing by the hand of Judas",
+   "feeling": "joy",
+   "shows": "hands light in narrow street",
+   "device": "lightpulse",
+   "why": "somebody was healed and went home singing by the hand of Judas: rings from a hand",
+   "moves": "the camera shows more and more",
+   "sound": "choir_swell, why_shadow"
+  },
+  {
+   "n": 50,
+   "act": 3,
+   "text": "For three years, he walked so close to Jesus that he could hear him breathe.",
+   "ref": null,
+   "seconds": 3.8,
+   "signals": [
+    "cause",
+    "time",
+    "number",
+    "journey",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "starflight",
+    "partedsea",
+    "oceanwaves",
+    "flood",
+    "firepillar",
+    "dunewind"
+   ],
+   "meaning": "for three years he walked so close that he could hear him breathe",
+   "feeling": "calm",
+   "shows": "jesus walk, judas bag in beach",
+   "device": "foamshore",
+   "why": "for three years he walked so close that he could hear him breathe: two on one beach",
+   "moves": "the camera rises",
+   "sound": "amb_sea, thud"
+  },
+  {
+   "n": 51,
+   "act": 3,
+   "text": "He knew his voice. He knew his jokes. He knew where he slept.",
+   "ref": null,
+   "seconds": 3.3,
+   "signals": [
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "pointers",
+    "medal",
+    "reveal",
+    "figure",
+    "wordburn",
+    "woodcarve"
+   ],
+   "meaning": "his voice",
+   "feeling": "sad",
+   "shows": "in courtyard",
+   "device": "wordcloud",
+   "why": "his voice, his jokes, where he slept: he knew everything about him",
+   "moves": "the camera goes closer",
+   "sound": "pop, pop, pop"
+  },
+  {
+   "n": 52,
+   "act": 3,
+   "text": "And when he came to betray him, he used a sign of love. A kiss.",
+   "ref": null,
+   "seconds": 3.3,
+   "signals": [
+    "journey",
+    "heart"
+   ],
+   "role": "",
+   "ideas": [
+    "oceanwaves",
+    "firewall",
+    "icemelt",
+    "frostover",
+    "underwater",
+    "sinking"
+   ],
+   "meaning": "he betrayed him with a sign of love",
+   "feeling": "sad",
+   "shows": "the picture stays and the words land",
+   "device": "redsky",
+   "why": "he betrayed him with a sign of love, a kiss: a red evening",
+   "moves": "the camera shows more and more",
+   "sound": "why_note3, boom_low"
+  },
+  {
+   "n": 53,
+   "act": 3,
+   "text": "You can stand close enough to kiss him, and still be far away.",
+   "ref": null,
+   "seconds": 3.3,
+   "signals": [
+    "you",
+    "run",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "splitscreen",
+    "sonarping",
+    "sliceslide",
+    "sketchin",
+    "shadowtheatre",
+    "popupbook"
+   ],
+   "meaning": "close enough to kiss him and still far away",
+   "feeling": "shock",
+   "shows": "judas kiss in courtyard",
+   "device": "icecrack",
+   "why": "close enough to kiss him and still far away: cold ice between them",
+   "moves": "the camera goes along",
+   "sound": "amb_ice, glass"
+  },
+  {
+   "n": 54,
+   "act": 3,
+   "text": "So power is not the proof.",
+   "ref": null,
+   "seconds": 1.5,
+   "signals": [
+    "contrast",
+    "cause",
+    "proof",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "sliceslide",
+    "sketchin",
+    "shadowtheatre",
+    "popupbook",
+    "polaroid",
+    "pixelsort"
+   ],
+   "meaning": "so power is not the proof",
+   "feeling": "serious",
+   "shows": "in library",
+   "device": "potshatter",
+   "why": "so power is not the proof: the big jar breaks",
+   "moves": "the camera goes closer",
+   "sound": "glass"
+  },
+  {
+   "n": 55,
+   "act": 3,
+   "text": "God once spoke through a donkey. The donkey didn't get a medal.",
+   "ref": null,
+   "seconds": 2.8,
+   "signals": [
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "reveal",
+    "figure",
+    "wordburn",
+    "woodcarve",
+    "witheredtree",
+    "windlines"
+   ],
+   "meaning": "God once spoke through a donkey and it didn't get a medal",
+   "feeling": "funny",
+   "shows": "family donkey in desert road",
+   "device": "popupbook",
+   "why": "God once spoke through a donkey and it didn't get a medal: a children's book",
+   "moves": "the camera goes along",
+   "sound": "paper_snap, boing"
+  },
+  {
+   "n": 56,
+   "act": 3,
+   "text": "If God uses you, that tells us how good God is. It doesn't tell us how close you are.",
+   "ref": null,
+   "seconds": 5.5,
+   "signals": [
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "shadowtheatre",
+    "popupbook",
+    "polaroid",
+    "pixelsort",
+    "papercut",
+    "pagefold"
+   ],
+   "meaning": "if God uses you that tells us how good God is",
+   "feeling": "awe",
+   "shows": "prophet in desert road",
+   "device": "holyfire",
+   "why": "if God uses you that tells us how good God is, not how close you are",
+   "moves": "the camera shows more and more",
+   "sound": "amb_fire_soft, choir_swell"
+  },
+  {
+   "n": 57,
+   "act": 3,
+   "text": "Paul says it with the strongest words he has.",
+   "ref": null,
+   "seconds": 2.0,
+   "signals": [
+    "proof",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "page",
+    "file",
+    "truth",
+    "rec",
+    "evidence",
+    "desk"
+   ],
+   "meaning": "Paul says it with the strongest words he has",
+   "feeling": "serious",
+   "shows": "paul write in library",
+   "device": "woodcut",
+   "why": "Paul says it with the strongest words he has: like an old print",
+   "moves": "the camera rises",
+   "sound": "page_turn"
+  },
+  {
+   "n": 58,
+   "act": 3,
+   "text": "\"If I have all faith, so as to remove mountains, but don't have love, I am nothing.\"",
+   "ref": "1 Corinthians 13:2",
+   "seconds": 4.7,
+   "signals": [
+    "quote",
+    "contrast",
+    "cause",
+    "heart",
+    "person",
+    "quote"
+   ],
+   "role": "",
+   "ideas": [
+    "xray",
+    "woodcarve",
+    "stonecarve",
+    "starword",
+    "sandwriting",
+    "lightwrite"
+   ],
+   "meaning": "the mountains move",
+   "feeling": "serious",
+   "shows": "the page 1 Corinthians 13:2, the words light up with the voice",
+   "device": "verse",
+   "why": "the mountains move, and still: I am nothing",
+   "moves": "the camera goes closer",
+   "sound": "page_turn, boom_low@:nothing"
+  },
+  {
+   "n": 59,
+   "act": 3,
+   "text": "Not a little less. Nothing.",
+   "ref": null,
+   "seconds": 1.5,
+   "signals": [
+    "contrast",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "polaroid",
+    "pixelsort",
+    "papercut",
+    "pagefold",
+    "oldfilm",
+    "oilpaint"
+   ],
+   "meaning": "not a little less",
+   "feeling": "shock",
+   "shows": "the words \"NOTHING\"",
+   "device": "wallcrumble",
+   "why": "not a little less, nothing: the wall falls and it's empty behind",
+   "moves": "the camera goes closer",
+   "sound": "stone_roll"
+  },
+  {
+   "n": 60,
+   "act": 3,
+   "text": "So the miracles can be real. And the person can still be a stranger.",
+   "ref": null,
+   "seconds": 3.3,
+   "signals": [
+    "cause",
+    "hidden",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "smokereveal",
+    "sheetlight",
+    "seabed",
+    "roofdrip",
+    "nightvision",
+    "glassword"
+   ],
+   "meaning": "the miracles can be real and the person still a stranger",
+   "feeling": "tense",
+   "shows": "proud man, hologram",
+   "device": "hologram",
+   "why": "the miracles can be real and the person still a stranger: we turn him around",
+   "moves": "the camera shows more and more",
+   "sound": "amb_scan, why_note3"
+  },
+  {
+   "n": 61,
+   "act": 4,
+   "text": "So what's missing? The key is one small word. Knew.",
+   "ref": null,
+   "seconds": 4.9,
+   "signals": [
+    "cause",
+    "number",
+    "word",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "orbit",
+    "geode",
+    "domino",
+    "reasons",
+    "rewind",
+    "flap"
+   ],
+   "meaning": "the key is one small word",
+   "feeling": "curious",
+   "shows": "in last door",
+   "device": "figure",
+   "why": "the key is one small word, knew: a golden key falls down",
+   "moves": "the camera walks from point to point",
+   "sound": "coin, choir_swell"
+  },
+  {
+   "n": 62,
+   "act": 4,
+   "text": "I never knew you.",
+   "ref": null,
+   "seconds": 0.9,
+   "signals": [
+    "you"
+   ],
+   "role": "",
+   "ideas": [
+    "papercut",
+    "pagefold",
+    "oldfilm",
+    "oilpaint",
+    "nightvision",
+    "newsprint"
+   ],
+   "meaning": "I never knew you",
+   "feeling": "sad",
+   "shows": "in bedroom the words \"NEVER KNEW\"",
+   "device": "fogmirror",
+   "why": "I never knew you: written with a finger on a cold window",
+   "moves": "the camera goes along",
+   "sound": "wind_gust"
+  },
+  {
+   "n": 63,
+   "act": 4,
+   "text": "But wait. Doesn't God know everybody?",
+   "ref": null,
+   "seconds": 1.8,
+   "signals": [
+    "question",
+    "contrast",
+    "opinion",
+    "person"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "window",
+    "quietline",
+    "oldfilm",
+    "oilpaint",
+    "nightvision",
+    "newsprint"
+   ],
+   "meaning": "wait",
+   "feeling": "curious",
+   "shows": "in library",
+   "device": "bubblepic",
+   "why": "wait, doesn't God know everybody: the host asks",
+   "moves": "the camera goes closer",
+   "sound": "pop"
+  },
+  {
+   "n": 64,
+   "act": 4,
+   "text": "He knows how many hairs are on your head. He knows every bird that falls.",
+   "ref": null,
+   "seconds": 3.7,
+   "signals": [
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "oldfilm",
+    "oilpaint",
+    "nightvision",
+    "newsprint",
+    "mosaic",
+    "mirrorcrack"
+   ],
+   "meaning": "every hair on your head",
+   "feeling": "wonder",
+   "shows": "viewer in field",
+   "device": "ravens",
+   "why": "every hair on your head, every bird that falls: birds over the field",
+   "moves": "the camera goes along",
+   "sound": "amb_wings, sparkle"
+  },
+  {
+   "n": 65,
+   "act": 4,
+   "text": "So he can't mean, I have no information about you.",
+   "ref": null,
+   "seconds": 2.5,
+   "signals": [
+    "cause",
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "nightvision",
+    "newsprint",
+    "mosaic",
+    "mirrorcrack",
+    "mirror",
+    "liquidmorph"
+   ],
+   "meaning": "he can't mean I have no information",
+   "feeling": "serious",
+   "shows": "in library",
+   "device": "crackword",
+   "why": "he can't mean I have no information: that idea breaks",
+   "moves": "the camera shows more and more",
+   "sound": "glass"
+  },
+  {
+   "n": 66,
+   "act": 4,
+   "text": "In the Bible, to know somebody is much more than that.",
+   "ref": null,
+   "seconds": 2.8,
+   "signals": [
+    "proof",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "truth",
+    "rec",
+    "evidence",
+    "desk",
+    "wordburn",
+    "witheredtree"
+   ],
+   "meaning": "in the Bible to know somebody is much more",
+   "feeling": "wonder",
+   "shows": "the picture stays and the words land",
+   "device": "glowsea",
+   "why": "in the Bible to know somebody is much more: light in the deep",
+   "moves": "the camera rises",
+   "sound": "amb_deep, choir_swell"
+  },
+  {
+   "n": 67,
+   "act": 4,
+   "text": "On one of its first pages, it says that Adam knew his wife. And they had a son.",
+   "ref": null,
+   "seconds": 4.2,
+   "signals": [
+    "number",
+    "proof",
+    "person",
+    "structure"
+   ],
+   "role": "",
+   "ideas": [
+    "medal",
+    "gift",
+    "chiasm",
+    "board",
+    "shelf",
+    "score"
+   ],
+   "meaning": "Adam knew his wife and they had a son",
+   "feeling": "warm",
+   "shows": "eve seth in garden",
+   "device": "watercolour",
+   "why": "Adam knew his wife and they had a son: soft colours",
+   "moves": "the camera goes closer",
+   "sound": "sparkle"
+  },
+  {
+   "n": 68,
+   "act": 4,
+   "text": "That's not information. That's a life together.",
+   "ref": null,
+   "seconds": 2.3,
+   "signals": [
+    "contrast",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "mosaic",
+    "mirrorcrack",
+    "liquidmorph",
+    "kaleido",
+    "hexreveal",
+    "goldleaf"
+   ],
+   "meaning": "that's not information",
+   "feeling": "warm",
+   "shows": "mary joseph in garden",
+   "device": "vinegrow",
+   "why": "that's not information, that's a life together: it grows",
+   "moves": "the camera shows more and more",
+   "sound": "amb_leaves"
+  },
+  {
+   "n": 69,
+   "act": 4,
+   "text": "You know the name of the president. You know his face, and his age, and his voice.",
+   "ref": null,
+   "seconds": 3.3,
+   "signals": [
+    "list",
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "strips",
+    "shelf",
+    "pills",
+    "mirror",
+    "liquidmorph",
+    "kaleido"
+   ],
+   "meaning": "the name of the president",
+   "feeling": "funny",
+   "shows": "proud man in library",
+   "device": "newsprint",
+   "why": "the name of the president, his face, his age, his voice: you know him from the paper",
+   "moves": "the camera goes along",
+   "sound": "paper_snap, tick, tick, tick"
+  },
+  {
+   "n": 70,
+   "act": 4,
+   "text": "But if you walk up to his front door tonight, what will happen?",
+   "ref": null,
+   "seconds": 2.3,
+   "signals": [
+    "question",
+    "contrast",
+    "time",
+    "you",
+    "journey"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "dollyzoom",
+    "woodcut",
+    "wipefog",
+    "timetunnel",
+    "speedramp",
+    "paintmelt"
+   ],
+   "meaning": "if you walk up to his front door tonight",
+   "feeling": "funny",
+   "shows": "viewer knock in house night",
+   "device": "nightvision",
+   "why": "if you walk up to his front door tonight: guards see you",
+   "moves": "the camera goes closer",
+   "sound": "amb_scan, thud"
+  },
+  {
+   "n": 71,
+   "act": 4,
+   "text": "They won't ask, do you know him?",
+   "ref": null,
+   "seconds": 1.4,
+   "signals": [
+    "question",
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "poll",
+    "mirror",
+    "liquidmorph",
+    "kaleido",
+    "hexreveal",
+    "goldleaf"
+   ],
+   "meaning": "not do you know him",
+   "feeling": "curious",
+   "shows": "in house night",
+   "device": "columns",
+   "why": "not do you know him: we sort the two questions",
+   "moves": "the camera goes along",
+   "sound": "pop"
+  },
+  {
+   "n": 72,
+   "act": 4,
+   "text": "They'll ask, does he know you?",
+   "ref": null,
+   "seconds": 1.4,
+   "signals": [
+    "question",
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "liquidmorph",
+    "kaleido",
+    "hexreveal",
+    "goldleaf",
+    "godrays",
+    "glassword"
+   ],
+   "meaning": "does he know you",
+   "feeling": "shock",
+   "shows": "viewer in house night",
+   "device": "upsidedown",
+   "why": "does he know you: the question turns around",
+   "moves": "the camera shows more and more",
+   "sound": "swoosh_up"
+  },
+  {
+   "n": 73,
+   "act": 4,
+   "text": "You can have a million facts about a person, and not one single evening with him.",
+   "ref": null,
+   "seconds": 4.0,
+   "signals": [
+    "contrast",
+    "number",
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "hexreveal",
+    "goldleaf",
+    "flutedglass",
+    "filmstrip",
+    "filmburn",
+    "eyereflect"
+   ],
+   "meaning": "a million facts and not one evening with him",
+   "feeling": "sad",
+   "shows": "in library",
+   "device": "shelf",
+   "why": "a million facts and not one evening with him: full shelves, one empty chair",
+   "moves": "the camera rises",
+   "sound": "thud, thud"
+  },
+  {
+   "n": 74,
+   "act": 4,
+   "text": "And now read it again. He doesn't say, you never knew me.",
+   "ref": null,
+   "seconds": 2.9,
+   "signals": [
+    "again",
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "scroll",
+    "pulse",
+    "godrays",
+    "glassword",
+    "footprints",
+    "flutedglass"
+   ],
+   "meaning": "read it again",
+   "feeling": "curious",
+   "shows": "jesus door in last door open",
+   "device": "wipefog",
+   "why": "read it again, he doesn't say you never knew me: a hand wipes the glass",
+   "moves": "the camera goes closer",
+   "sound": "page_turn"
+  },
+  {
+   "n": 75,
+   "act": 4,
+   "text": "He says, I never knew you.",
+   "ref": null,
+   "seconds": 1.6,
+   "signals": [
+    "you",
+    "proof",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "godrays",
+    "glassword",
+    "footprints",
+    "flutedglass",
+    "filmstrip",
+    "filmburn"
+   ],
+   "meaning": "he says I never knew you",
+   "feeling": "shock",
+   "shows": "proud man in last door",
+   "device": "cardflip",
+   "why": "he says I never knew you: the card turns over",
+   "moves": "the camera shows more and more",
+   "sound": "paper_snap"
+  },
+  {
+   "n": 76,
+   "act": 4,
+   "text": "You never let me in. You showed me the front of the house, and you kept one door locked.",
+   "ref": null,
+   "seconds": 5.4,
+   "signals": [
+    "number",
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "footprints",
+    "flutedglass",
+    "filmstrip",
+    "filmburn",
+    "eyereflect",
+    "embroidery"
+   ],
+   "meaning": "you never let me in",
+   "feeling": "sad",
+   "shows": "in clean living",
+   "device": "lock",
+   "why": "you never let me in, one door stayed locked",
+   "moves": "the camera goes along",
+   "sound": "tick, thud"
+  },
+  {
+   "n": 77,
+   "act": 4,
+   "text": "And he uses the word never. Not, I forgot you. Not, I threw you out.",
+   "ref": null,
+   "seconds": 4.8,
+   "signals": [
+    "contrast",
+    "you",
+    "word",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "filmstrip",
+    "filmburn",
+    "eyereflect",
+    "embroidery",
+    "deepfall",
+    "deepcamera"
+   ],
+   "meaning": "not I forgot you",
+   "feeling": "serious",
+   "shows": "in night count",
+   "device": "chips",
+   "why": "not I forgot you, not I threw you out: two answers fall away",
+   "moves": "the camera goes closer",
+   "sound": "pop, pop"
+  },
+  {
+   "n": 78,
+   "act": 4,
+   "text": "There was never a day when it was real.",
+   "ref": null,
+   "seconds": 1.7,
+   "signals": [
+    "time",
+    "hidden",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "campfire",
+    "leaflight",
+    "windowbeam",
+    "sunriser",
+    "stainedlight",
+    "nightvision"
+   ],
+   "meaning": "never a day when it was real",
+   "feeling": "sad",
+   "shows": "door line in hills judea",
+   "device": "daynight",
+   "why": "never a day when it was real: days go by over him",
+   "moves": "the camera goes along",
+   "sound": "tick, tick, why_note3"
+  },
+  {
+   "n": 79,
+   "act": 4,
+   "text": "So this isn't a story about people who loved him and lost him.",
+   "ref": null,
+   "seconds": 2.9,
+   "signals": [
+    "cause",
+    "many",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "spread",
+    "locusts",
+    "domino",
+    "wall",
+    "crowd",
+    "rewind"
+   ],
+   "meaning": "not people who loved him and lost him",
+   "feeling": "serious",
+   "shows": "in night count",
+   "device": "venn",
+   "why": "not people who loved him and lost him: two circles that never touched",
+   "moves": "the camera shows more and more",
+   "sound": "pop, pop"
+  },
+  {
+   "n": 80,
+   "act": 4,
+   "text": "It's a story about people who worked for him, and never met him.",
+   "ref": null,
+   "seconds": 3.1,
+   "signals": [
+    "many",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "wall",
+    "crowd",
+    "whitebirds",
+    "torchline",
+    "tidalwave",
+    "stampede"
+   ],
+   "meaning": "people who worked for him and never met him",
+   "feeling": "sad",
+   "shows": "in colonial room",
+   "device": "forge",
+   "why": "people who worked for him and never met him: only hammer and iron",
+   "moves": "the camera rises",
+   "sound": "hammer_clang, why_note3"
+  },
+  {
+   "n": 81,
+   "act": 5,
+   "text": "Let me ask you something, and you don't have to answer out loud.",
+   "ref": null,
+   "seconds": 2.9,
+   "signals": [
+    "you",
+    "person",
+    "answer"
+   ],
+   "role": "",
+   "ideas": [
+    "searchbeam",
+    "outline",
+    "lightrain",
+    "fireflies",
+    "doorlight",
+    "projector"
+   ],
+   "meaning": "let me ask you something",
+   "feeling": "calm",
+   "shows": "in clean living",
+   "device": "quietline",
+   "why": "let me ask you something, you don't have to answer out loud",
+   "moves": "the camera goes closer",
+   "sound": "why_note1"
+  },
+  {
+   "n": 82,
+   "act": 5,
+   "text": "Is there a room in you that nobody's allowed to enter?",
+   "ref": null,
+   "seconds": 2.6,
+   "signals": [
+    "question",
+    "you",
+    "hidden",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "doublexposure",
+    "nightvision",
+    "glassword",
+    "glassbreak",
+    "seabed",
+    "roofdrip"
+   ],
+   "meaning": "a room in you that nobody's allowed to enter",
+   "feeling": "curious",
+   "shows": "in clean living",
+   "device": "zoomthrough",
+   "why": "a room in you that nobody's allowed to enter: in through the dark door",
+   "moves": "the camera shows more and more",
+   "sound": "door_creak"
+  },
+  {
+   "n": 83,
+   "act": 5,
+   "text": "A thing on your phone. A bill. A memory. A name.",
+   "ref": null,
+   "seconds": 3.9,
+   "signals": [
+    "you"
+   ],
+   "role": "",
+   "ideas": [
+    "eyereflect",
+    "embroidery",
+    "deepfall",
+    "deepcamera",
+    "cubeturn",
+    "crashzoom"
+   ],
+   "meaning": "your phone",
+   "feeling": "shame",
+   "shows": "in locked room",
+   "device": "boxes",
+   "why": "your phone, a bill, a memory, a name: we tick them silently",
+   "moves": "the camera goes along",
+   "sound": "tick, tick, tick, tick"
+  },
+  {
+   "n": 84,
+   "act": 5,
+   "text": "We all know how it works. The guests are coming. We clean the living room.",
+   "ref": null,
+   "seconds": 3.3,
+   "signals": [
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "deepfall",
+    "deepcamera",
+    "cubeturn",
+    "crashzoom",
+    "contourmap",
+    "comicpop"
+   ],
+   "meaning": "guests are coming",
+   "feeling": "funny",
+   "shows": "people in street",
+   "device": "whippan",
+   "why": "guests are coming, we clean the living room: quick",
+   "moves": "the camera goes closer",
+   "sound": "whip"
+  },
+  {
+   "n": 85,
+   "act": 5,
+   "text": "We light a candle. We put everything that's ugly behind one door.",
+   "ref": null,
+   "seconds": 3.1,
+   "signals": [
+    "number",
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "cubeturn",
+    "crashzoom",
+    "contourmap",
+    "comicpop",
+    "clothwave",
+    "chalkboard"
+   ],
+   "meaning": "we light a candle and put everything ugly behind one door",
+   "feeling": "calm",
+   "shows": "in clean living",
+   "device": "oillamp",
+   "why": "we light a candle and put everything ugly behind one door",
+   "moves": "the camera goes along",
+   "sound": "flame_whoosh, door_creak"
+  },
+  {
+   "n": 86,
+   "act": 5,
+   "text": "And then we stand in front of that door, and we smile.",
+   "ref": null,
+   "seconds": 2.3,
+   "signals": [
+    "time",
+    "you"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "daynight",
+    "windowbeam",
+    "timetunnel",
+    "sunriser",
+    "neonword",
+    "moonroom"
+   ],
+   "meaning": "we stand in front of that door and we smile",
+   "feeling": "shame",
+   "shows": "the picture stays and the words land",
+   "device": "mask",
+   "why": "we stand in front of that door and we smile: a mask",
+   "moves": "the camera shows more and more",
+   "sound": "whip"
+  },
+  {
+   "n": 87,
+   "act": 5,
+   "text": "Some people do that with God for forty years.",
+   "ref": null,
+   "seconds": 2.2,
+   "signals": [
+    "time",
+    "number",
+    "opinion",
+    "many",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "sunriser",
+    "neonword",
+    "moonroom",
+    "longshadow",
+    "goldenhour",
+    "treegrow"
+   ],
+   "meaning": "some people do that with God for forty years",
+   "feeling": "sad",
+   "shows": "in church old",
+   "device": "rings",
+   "why": "some people do that with God for forty years: ring after ring",
+   "moves": "the camera rises",
+   "sound": "tick, tick, ding"
+  },
+  {
+   "n": 88,
+   "act": 5,
+   "text": "They show him their Sunday. They never show him their Tuesday.",
+   "ref": null,
+   "seconds": 2.7,
+   "signals": [
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "wordburn",
+    "witheredtree",
+    "windlines",
+    "wildfire",
+    "whirlwind",
+    "whirlpool"
+   ],
+   "meaning": "he sees their Sunday",
+   "feeling": "serious",
+   "shows": "mark happy in church old",
+   "device": "splitscreen",
+   "why": "he sees their Sunday, never their Tuesday: two days side by side",
+   "moves": "the camera goes closer",
+   "sound": "choir_swell, why_note3"
+  },
+  {
+   "n": 89,
+   "act": 5,
+   "text": "And do you know what's strange about it? He already knows.",
+   "ref": null,
+   "seconds": 2.6,
+   "signals": [
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "contourmap",
+    "comicpop",
+    "clothwave",
+    "chalkboard",
+    "cardflip",
+    "btn"
+   ],
+   "meaning": "what's strange about it",
+   "feeling": "wonder",
+   "shows": "the picture stays and the words land",
+   "device": "cloudsea",
+   "why": "what's strange about it, he already knows: from above everything is clear",
+   "moves": "the camera shows more and more",
+   "sound": "choir_swell"
+  },
+  {
+   "n": 90,
+   "act": 5,
+   "text": "He isn't waiting for new information. He's waiting to be let in.",
+   "ref": null,
+   "seconds": 3.2,
+   "signals": [
+    "change",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "goldbody",
+    "dustbreath",
+    "wallcrumble",
+    "vinegrow",
+    "towercloud",
+    "thorncreep"
+   ],
+   "meaning": "not new information",
+   "feeling": "warm",
+   "shows": "in clean living",
+   "device": "knock",
+   "why": "not new information, he's waiting to be let in: he knocks",
+   "moves": "the camera goes along",
+   "sound": "thud, thud, thud"
+  },
+  {
+   "n": 91,
+   "act": 5,
+   "text": "Now look at what Jesus calls those people at the door.",
+   "ref": null,
+   "seconds": 2.1,
+   "signals": [
+    "many",
+    "person"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "whitebirds",
+    "torchline",
+    "tidalwave",
+    "stampede",
+    "spread",
+    "locusts"
+   ],
+   "meaning": "look at what Jesus calls those people",
+   "feeling": "curious",
+   "shows": "jesus door in last door",
+   "device": "deepfall",
+   "why": "look at what Jesus calls those people: one picture hides the next",
+   "moves": "the camera goes closer",
+   "sound": "whoosh_soft"
+  },
+  {
+   "n": 92,
+   "act": 5,
+   "text": "\"Depart from me, you who work iniquity.\"",
+   "ref": "Matthew 7:23",
+   "seconds": 2.1,
+   "signals": [
+    "quote",
+    "you",
+    "person",
+    "quote"
+   ],
+   "role": "",
+   "ideas": [
+    "forge",
+    "stonecarve",
+    "starword",
+    "sandwriting",
+    "lightwrite",
+    "fogmirror"
+   ],
+   "meaning": "the hard name he gives them",
+   "feeling": "fear",
+   "shows": "the page Matthew 7:23, the words light up with the voice",
+   "device": "verse",
+   "why": "the hard name he gives them: you who work iniquity",
+   "moves": "the camera goes closer",
+   "sound": "page_turn, boom_low@:Depart"
+  },
+  {
+   "n": 93,
+   "act": 5,
+   "text": "So there was something. A whole life behind the locked door.",
+   "ref": null,
+   "seconds": 3.0,
+   "signals": [
+    "cause",
+    "many",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "domino",
+    "rewind",
+    "tidalwave",
+    "stampede",
+    "spread",
+    "locusts"
+   ],
+   "meaning": "so there was something",
+   "feeling": "shock",
+   "shows": "in clean living",
+   "device": "smokereveal",
+   "why": "so there was something, a whole life behind the locked door",
+   "moves": "the camera goes along",
+   "sound": "door_creak"
+  },
+  {
+   "n": 94,
+   "act": 5,
+   "text": "They told him about the miracles. They didn't tell him about that.",
+   "ref": null,
+   "seconds": 2.8,
+   "signals": [
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "windlines",
+    "wildfire",
+    "whirlwind",
+    "whirlpool",
+    "wetglass",
+    "wavecrash"
+   ],
+   "meaning": "they told him the miracles but not that",
+   "feeling": "serious",
+   "shows": "in library",
+   "device": "redacted",
+   "why": "they told him the miracles but not that: one line stays black",
+   "moves": "the camera shows more and more",
+   "sound": "paper_snap, why_shadow"
+  },
+  {
+   "n": 95,
+   "act": 5,
+   "text": "Even at the very last door, they still showed him only the living room.",
+   "ref": null,
+   "seconds": 3.8,
+   "signals": [
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "whirlwind",
+    "whirlpool",
+    "wetglass",
+    "wavecrash",
+    "waterword",
+    "waterpour"
+   ],
+   "meaning": "even at the very last door they showed only the living room",
+   "feeling": "sad",
+   "shows": "proud man in last door",
+   "device": "sliceslide",
+   "why": "even at the very last door they showed only the living room",
+   "moves": "the camera rises",
+   "sound": "whip"
+  },
+  {
+   "n": 96,
+   "act": 6,
+   "text": "There's a scene in the book of Acts that almost sounds like a comedy.",
+   "ref": null,
+   "seconds": 2.9,
+   "signals": [
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "wetglass",
+    "wavecrash",
+    "waterword",
+    "waterpour",
+    "waterline",
+    "waterfall"
+   ],
+   "meaning": "a scene in Acts that almost sounds like a comedy",
+   "feeling": "funny",
+   "shows": "in ephesus",
+   "device": "curtain",
+   "why": "a scene in Acts that almost sounds like a comedy: the stage opens",
+   "moves": "the camera goes closer",
+   "sound": "curtain_whoosh"
+  },
+  {
+   "n": 97,
+   "act": 6,
+   "text": "In the city of Ephesus, seven brothers had a business. They drove out spirits.",
+   "ref": null,
+   "seconds": 3.5,
+   "signals": [
+    "number",
+    "many",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "multiply",
+    "disc",
+    "flap",
+    "tidalwave",
+    "stampede",
+    "spread"
+   ],
+   "meaning": "seven brothers in Ephesus had a business",
+   "feeling": "curious",
+   "shows": "three men in ephesus",
+   "device": "mosaic",
+   "why": "seven brothers in Ephesus had a business: an old picture of small stones",
+   "moves": "the camera shows more and more",
+   "sound": "amb_stone, coin"
+  },
+  {
+   "n": 98,
+   "act": 6,
+   "text": "They saw how much power there was in the name of Jesus. So they tried it.",
+   "ref": null,
+   "seconds": 4.0,
+   "signals": [
+    "cause",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "domino",
+    "waterword",
+    "waterpour",
+    "waterline",
+    "waterfall",
+    "wallshadow"
+   ],
+   "meaning": "how much power there was in the name of Jesus",
+   "feeling": "wonder",
+   "shows": "in palace dark the words \"JESUS\"",
+   "device": "lightwrite",
+   "why": "how much power there was in the name of Jesus: written in light",
+   "moves": "the camera goes along",
+   "sound": "choir_swell"
+  },
+  {
+   "n": 99,
+   "act": 6,
+   "text": "We command you, by Jesus, whom Paul preaches.",
+   "ref": null,
+   "seconds": 2.4,
+   "signals": [
+    "you",
+    "person",
+    "command"
+   ],
+   "role": "",
+   "ideas": [
+    "phone",
+    "clothwave",
+    "chalkboard",
+    "cardflip",
+    "btn",
+    "brushpaint"
+   ],
+   "meaning": "we command you by Jesus whom Paul preaches",
+   "feeling": "funny",
+   "shows": "in ephesus",
+   "device": "letter",
+   "why": "we command you by Jesus whom Paul preaches: read from a note",
+   "moves": "the camera goes closer",
+   "sound": "page_turn"
+  },
+  {
+   "n": 100,
+   "act": 6,
+   "text": "Did you hear it? Not, by Jesus, my Lord. By the one that Paul talks about.",
+   "ref": null,
+   "seconds": 3.9,
+   "signals": [
+    "contrast",
+    "number",
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "chalkboard",
+    "cardflip",
+    "brushpaint",
+    "bookopen",
+    "bokehfade",
+    "blueprint"
+   ],
+   "meaning": "not my Lord but the one that Paul talks about",
+   "feeling": "serious",
+   "shows": "the words \"MY LORD?\"",
+   "device": "chalkboard",
+   "why": "not my Lord but the one that Paul talks about: the small difference on the board",
+   "moves": "the camera goes along",
+   "sound": "amb_pencil, why_break"
+  },
+  {
+   "n": 101,
+   "act": 6,
+   "text": "A borrowed name. A second-hand God.",
+   "ref": null,
+   "seconds": 1.8,
+   "signals": [
+    "person",
+    "structure"
+   ],
+   "role": "",
+   "ideas": [
+    "chiasm",
+    "board",
+    "score",
+    "arches",
+    "medal",
+    "gift"
+   ],
+   "meaning": "a borrowed name",
+   "feeling": "funny",
+   "shows": "in street the words \"SECOND-HAND\"",
+   "device": "neonword",
+   "why": "a borrowed name, a second-hand God: like a shop sign",
+   "moves": "the camera shows more and more",
+   "sound": "pop"
+  },
+  {
+   "n": 102,
+   "act": 6,
+   "text": "And the evil spirit looked at them, and gave the most embarrassing answer in the Bible.",
+   "ref": null,
+   "seconds": 3.9,
+   "signals": [
+    "sin",
+    "proof",
+    "person",
+    "answer"
+   ],
+   "role": "",
+   "ideas": [
+    "volcano",
+    "strobe",
+    "firetongues",
+    "seabed",
+    "whirlpool",
+    "projector"
+   ],
+   "meaning": "the evil spirit looked at them",
+   "feeling": "fear",
+   "shows": "the picture stays and the words land",
+   "device": "fireeyes",
+   "why": "the evil spirit looked at them: eyes in the dark",
+   "moves": "the camera rises",
+   "sound": "why_shadow"
+  },
+  {
+   "n": 103,
+   "act": 6,
+   "text": "\"Jesus I know, and Paul I know, but who are you?\"",
+   "ref": "Acts 19:15",
+   "seconds": 2.8,
+   "signals": [
+    "question",
+    "quote",
+    "contrast",
+    "you",
+    "person",
+    "quote"
+   ],
+   "role": "",
+   "ideas": [
+    "scrollopen",
+    "brushpaint",
+    "bookopen",
+    "bokehfade",
+    "blueprint",
+    "rackfocus"
+   ],
+   "meaning": "the most embarrassing answer",
+   "feeling": "shock",
+   "shows": "the page Acts 19:15, the words light up with the voice",
+   "device": "verse",
+   "why": "the most embarrassing answer: who are you",
+   "moves": "the camera goes closer",
+   "sound": "page_turn, boom_low@:who"
+  },
+  {
+   "n": 104,
+   "act": 6,
+   "text": "And they ran out of that house, naked and bleeding.",
+   "ref": null,
+   "seconds": 2.1,
+   "signals": [
+    "run"
+   ],
+   "role": "",
+   "ideas": [
+    "compass",
+    "waterpour",
+    "waterline",
+    "waterfall",
+    "wallshadow",
+    "wallcrumble"
+   ],
+   "meaning": "they ran out of that house naked and bleeding",
+   "feeling": "funny",
+   "shows": "seven sons in ephesus",
+   "device": "sandstorm",
+   "why": "they ran out of that house naked and bleeding: a cloud of dust",
+   "moves": "the camera goes closer",
+   "sound": "crowd_shout"
+  },
+  {
+   "n": 105,
+   "act": 6,
+   "text": "It's almost funny. Until you ask yourself one question.",
+   "ref": null,
+   "seconds": 2.8,
+   "signals": [
+    "number",
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "btn",
+    "bookopen",
+    "bokehfade",
+    "blueprint",
+    "wellshaft",
+    "potterwheel"
+   ],
+   "meaning": "almost funny",
+   "feeling": "curious",
+   "shows": "in ephesus",
+   "device": "pause",
+   "why": "almost funny, until you ask yourself one question: the film stops",
+   "moves": "the camera shows more and more",
+   "sound": "boing, why_break"
+  },
+  {
+   "n": 106,
+   "act": 6,
+   "text": "Whose faith are you using?",
+   "ref": null,
+   "seconds": 1.2,
+   "signals": [
+    "question",
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "depth",
+    "bokehfade",
+    "blueprint",
+    "wellshaft",
+    "sunface",
+    "potterwheel"
+   ],
+   "meaning": "whose faith are you using",
+   "feeling": "tense",
+   "shows": "viewer in church old",
+   "device": "rackfocus",
+   "why": "whose faith are you using: the focus jumps to you",
+   "moves": "the camera goes along",
+   "sound": "whip"
+  },
+  {
+   "n": 107,
+   "act": 6,
+   "text": "Is it yours? Or is it your mother's? Your pastor's? Your wife's?",
+   "ref": null,
+   "seconds": 3.8,
+   "signals": [
+    "question",
+    "you",
+    "choice",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "stage",
+    "fork",
+    "poll",
+    "btn",
+    "hexes",
+    "blueprint"
+   ],
+   "meaning": "yours",
+   "feeling": "curious",
+   "shows": "in church old",
+   "device": "roadmap",
+   "why": "yours, your mother's, your pastor's, your wife's: four stops",
+   "moves": "only the picture itself moves",
+   "sound": "pop, pop, pop, pop"
+  },
+  {
+   "n": 108,
+   "act": 6,
+   "text": "You can borrow a book. You can borrow a coat.",
+   "ref": null,
+   "seconds": 2.1,
+   "signals": [
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "blueprint",
+    "wellshaft",
+    "potterwheel",
+    "potshatter",
+    "oillamp",
+    "lightrain"
+   ],
+   "meaning": "you can borrow a book or a coat",
+   "feeling": "calm",
+   "shows": "in living day",
+   "device": "duel",
+   "why": "you can borrow a book or a coat: two things from a friend",
+   "moves": "the camera goes closer",
+   "sound": "pop, pop"
+  },
+  {
+   "n": 109,
+   "act": 6,
+   "text": "You can't borrow a friendship.",
+   "ref": null,
+   "seconds": 1.0,
+   "signals": [
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "potterwheel",
+    "potshatter",
+    "oillamp",
+    "lightrain",
+    "fireflies",
+    "doorlight"
+   ],
+   "meaning": "you can't borrow a friendship",
+   "feeling": "serious",
+   "shows": "in palace dark",
+   "device": "emberheart",
+   "why": "you can't borrow a friendship: it burns only in here",
+   "moves": "the camera goes along",
+   "sound": "heartbeat"
+  },
+  {
+   "n": 110,
+   "act": 7,
+   "text": "And Jesus tells it one more time. In a story about a wedding.",
+   "ref": null,
+   "seconds": 3.5,
+   "signals": [
+    "number",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "flap",
+    "ruler",
+    "meter",
+    "waterline",
+    "waterfall",
+    "wallshadow"
+   ],
+   "meaning": "he tells it one more time",
+   "feeling": "calm",
+   "shows": "bridesmaids in huts",
+   "device": "bethstar",
+   "why": "he tells it one more time, a story about a wedding: a star over the houses",
+   "moves": "the camera shows more and more",
+   "sound": "choir_swell"
+  },
+  {
+   "n": 111,
+   "act": 7,
+   "text": "Ten girls are waiting for the bridegroom. It's late. They all have a lamp.",
+   "ref": null,
+   "seconds": 4.9,
+   "signals": [
+    "number",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "meter",
+    "waterline",
+    "waterfall",
+    "wallshadow",
+    "wallcrumble",
+    "vinegrow"
+   ],
+   "meaning": "ten girls wait for the bridegroom",
+   "feeling": "calm",
+   "shows": "the picture stays and the words land",
+   "device": "longshadow",
+   "why": "ten girls wait for the bridegroom, it's late: the shadows get long",
+   "moves": "the camera rises",
+   "sound": "crickets_night"
+  },
+  {
+   "n": 112,
+   "act": 7,
+   "text": "From far away, you can't see any difference. Ten dresses. Ten lamps. Ten small lights.",
+   "ref": null,
+   "seconds": 6.0,
+   "signals": [
+    "number",
+    "you",
+    "run",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "oillamp",
+    "lightrain",
+    "fireflies",
+    "doorlight",
+    "dissolvedust",
+    "anointoil"
+   ],
+   "meaning": "from far away you can't see any difference",
+   "feeling": "curious",
+   "shows": "in house night",
+   "device": "circles",
+   "why": "from far away you can't see any difference: the same and the same",
+   "moves": "the camera goes closer",
+   "sound": "ding"
+  },
+  {
+   "n": 113,
+   "act": 7,
+   "text": "And they all fall asleep. Even the wise ones.",
+   "ref": null,
+   "seconds": 3.0,
+   "signals": [
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "waterfall",
+    "wallshadow",
+    "wallcrumble",
+    "vinegrow",
+    "treegrow",
+    "towercloud"
+   ],
+   "meaning": "they all fall asleep",
+   "feeling": "calm",
+   "shows": "joseph sleep in house night",
+   "device": "mirage",
+   "why": "they all fall asleep, even the wise ones: the picture swims like a dream",
+   "moves": "the camera shows more and more",
+   "sound": "crickets_night"
+  },
+  {
+   "n": 114,
+   "act": 7,
+   "text": "Then, at midnight, somebody shouts. He's coming!",
+   "ref": null,
+   "seconds": 3.4,
+   "signals": [
+    "time",
+    "person"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "moonroom",
+    "longshadow",
+    "goldenhour",
+    "treegrow",
+    "skyfire",
+    "rainfall"
+   ],
+   "meaning": "at midnight somebody shouts",
+   "feeling": "shock",
+   "shows": "courier in huts",
+   "device": "thunder",
+   "why": "at midnight somebody shouts, he's coming: a flash",
+   "moves": "the camera goes along",
+   "sound": "thunder, crowd_shout"
+  },
+  {
+   "n": 115,
+   "act": 7,
+   "text": "And five of them look down, and their light is dying.",
+   "ref": null,
+   "seconds": 2.9,
+   "signals": [
+    "number"
+   ],
+   "role": "",
+   "ideas": [
+    "wallcrumble",
+    "vinegrow",
+    "treegrow",
+    "towercloud",
+    "torchlight",
+    "thorncreep"
+   ],
+   "meaning": "five of them look down and their light is dying",
+   "feeling": "fear",
+   "shows": "bridesmaids dark in house night",
+   "device": "candleglow",
+   "why": "five of them look down and their light is dying: the flame goes out",
+   "moves": "the camera goes closer",
+   "sound": "wind_gust"
+  },
+  {
+   "n": 116,
+   "act": 7,
+   "text": "There's no oil.",
+   "ref": null,
+   "seconds": 1.1,
+   "signals": [
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "treegrow",
+    "towercloud",
+    "torchlight",
+    "thorncreep",
+    "teardrop",
+    "surfacing"
+   ],
+   "meaning": "there's no oil",
+   "feeling": "fear",
+   "shows": "in house night",
+   "device": "drought",
+   "why": "there's no oil: dry like cracked ground",
+   "moves": "the camera goes along",
+   "sound": "boom_low"
+  },
+  {
+   "n": 117,
+   "act": 7,
+   "text": "They turn to the others. Give us some of yours. Please.",
+   "ref": null,
+   "seconds": 3.2,
+   "signals": [
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "fireflies",
+    "doorlight",
+    "dissolvedust",
+    "anointoil",
+    "rackfocus",
+    "hologram"
+   ],
+   "meaning": "they turn to the others",
+   "feeling": "fear",
+   "shows": "bridesmaids dark, bridesmaids in house night",
+   "device": "whirlpool",
+   "why": "they turn to the others, give us some of yours, please: panic goes round and round",
+   "moves": "the camera shows more and more",
+   "sound": "heartbeat"
+  },
+  {
+   "n": 118,
+   "act": 7,
+   "text": "And the others say, we can't.",
+   "ref": null,
+   "seconds": 2.4,
+   "signals": [
+    "you"
+   ],
+   "role": "",
+   "ideas": [
+    "dissolvedust",
+    "anointoil",
+    "rackfocus",
+    "hologram",
+    "freezeframe",
+    "progress"
+   ],
+   "meaning": "the others say we can't",
+   "feeling": "sad",
+   "shows": "bridesmaids in house night",
+   "device": "blizzard",
+   "why": "the others say we can't: a cold answer",
+   "moves": "the camera rises",
+   "sound": "wind_gust"
+  },
+  {
+   "n": 119,
+   "act": 7,
+   "text": "That isn't cruel. There are things that nobody can give you at midnight.",
+   "ref": null,
+   "seconds": 3.4,
+   "signals": [
+    "you",
+    "hidden",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "glassword",
+    "glassbreak",
+    "doublexposure",
+    "seabed",
+    "roofdrip",
+    "fogbank"
+   ],
+   "meaning": "things that nobody can give you at midnight",
+   "feeling": "serious",
+   "shows": "in house night",
+   "device": "hourglass",
+   "why": "things that nobody can give you at midnight: the sand runs",
+   "moves": "the camera goes closer",
+   "sound": "tick, tick"
+  },
+  {
+   "n": 120,
+   "act": 7,
+   "text": "Your grandmother can pray for you. But she can't know him for you.",
+   "ref": null,
+   "seconds": 3.8,
+   "signals": [
+    "contrast",
+    "you",
+    "prayer",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "rackfocus",
+    "hologram",
+    "freezeframe",
+    "skylanterns",
+    "incense",
+    "candlerow"
+   ],
+   "meaning": "your grandmother can pray for you",
+   "feeling": "warm",
+   "shows": "monica in church old",
+   "device": "incense",
+   "why": "your grandmother can pray for you, but she can't know him for you",
+   "moves": "the camera shows more and more",
+   "sound": "whoosh_soft"
+  },
+  {
+   "n": 121,
+   "act": 7,
+   "text": "So they run to buy some. And while they're away, the bridegroom comes.",
+   "ref": null,
+   "seconds": 3.7,
+   "signals": [
+    "cause",
+    "run",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "torchlight",
+    "thorncreep",
+    "teardrop",
+    "surfacing",
+    "sunshower",
+    "stormsea"
+   ],
+   "meaning": "they run to buy",
+   "feeling": "tense",
+   "shows": "in night count",
+   "device": "loop",
+   "why": "they run to buy, and while they're away the bridegroom comes: two ways that miss each other",
+   "moves": "the camera goes along",
+   "sound": "thud, choir_swell"
+  },
+  {
+   "n": 122,
+   "act": 7,
+   "text": "And the door is shut.",
+   "ref": null,
+   "seconds": 1.3,
+   "signals": [],
+   "role": "",
+   "ideas": [
+    "teardrop",
+    "surfacing",
+    "sunshower",
+    "stormsea",
+    "starword",
+    "starwheel"
+   ],
+   "meaning": "and the door is shut",
+   "feeling": "fear",
+   "shows": "bridesmaids dark in last door",
+   "device": "earthquake",
+   "why": "and the door is shut: the ground trembles",
+   "moves": "the camera goes closer",
+   "sound": "thud, boom_low"
+  },
+  {
+   "n": 123,
+   "act": 7,
+   "text": "Then they come back. They knock. And listen to what they say.",
+   "ref": null,
+   "seconds": 3.5,
+   "signals": [
+    "time",
+    "person"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "goldenhour",
+    "skyfire",
+    "rainfall",
+    "moonclouds",
+    "manna",
+    "leavesfall"
+   ],
+   "meaning": "they come back and knock",
+   "feeling": "sad",
+   "shows": "bridesmaids dark in last door",
+   "device": "rainfall",
+   "why": "they come back and knock, listen to what they say: rain at the door",
+   "moves": "the camera goes along",
+   "sound": "amb_rain, thud"
+  },
+  {
+   "n": 124,
+   "act": 7,
+   "text": "Lord, Lord, open to us.",
+   "ref": null,
+   "seconds": 2.1,
+   "signals": [
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "freezeframe",
+    "progress",
+    "zoomthrough",
+    "wipefog",
+    "whippan",
+    "watercolour"
+   ],
+   "meaning": "Lord",
+   "feeling": "sad",
+   "shows": "in last door",
+   "device": "flap",
+   "why": "Lord, Lord, open to us: the letters turn",
+   "moves": "the camera shows more and more",
+   "sound": "tick"
+  },
+  {
+   "n": 125,
+   "act": 7,
+   "text": "Twice. Again. The same two words.",
+   "ref": null,
+   "seconds": 3.1,
+   "signals": [
+    "number",
+    "again",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "echo",
+    "scroll",
+    "pulse",
+    "swap",
+    "cinema",
+    "sunshower"
+   ],
+   "meaning": "twice",
+   "feeling": "shock",
+   "shows": "the picture stays and the words land",
+   "device": "rewind",
+   "why": "twice, again, the same two words: the tape runs back to the hill",
+   "moves": "the camera rises",
+   "sound": "whip"
+  },
+  {
+   "n": 126,
+   "act": 7,
+   "text": "\"Most certainly I tell you, I don't know you.\"",
+   "ref": "Matthew 25:12",
+   "seconds": 3.0,
+   "signals": [
+    "quote",
+    "you",
+    "person",
+    "quote"
+   ],
+   "role": "",
+   "ideas": [
+    "starword",
+    "sandwriting",
+    "lightwrite",
+    "fogmirror",
+    "bubblepic",
+    "forge"
+   ],
+   "meaning": "the same answer again",
+   "feeling": "fear",
+   "shows": "the page Matthew 25:12, the words light up with the voice",
+   "device": "verse",
+   "why": "the same answer again: I don't know you",
+   "moves": "the camera goes closer",
+   "sound": "page_turn, boom_low@:don't"
+  },
+  {
+   "n": 127,
+   "act": 7,
+   "text": "Do you see it? The lamp is what everybody can see.",
+   "ref": null,
+   "seconds": 3.3,
+   "signals": [
+    "you",
+    "opinion",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "magnify",
+    "zoomthrough",
+    "wipefog",
+    "whippan",
+    "watercolour",
+    "vhs"
+   ],
+   "meaning": "the lamp is what everybody can see",
+   "feeling": "curious",
+   "shows": "bridesmaids in house night",
+   "device": "prism",
+   "why": "the lamp is what everybody can see: light in all colours",
+   "moves": "the camera goes closer",
+   "sound": "sparkle"
+  },
+  {
+   "n": 128,
+   "act": 7,
+   "text": "The oil is what only you know about.",
+   "ref": null,
+   "seconds": 2.4,
+   "signals": [
+    "you"
+   ],
+   "role": "",
+   "ideas": [
+    "wipefog",
+    "whippan",
+    "watercolour",
+    "vhs",
+    "veiltear",
+    "upsidedown"
+   ],
+   "meaning": "the oil is what only you know about",
+   "feeling": "serious",
+   "shows": "the picture stays and the words land",
+   "device": "rootspread",
+   "why": "the oil is what only you know about: deep under the ground",
+   "moves": "the camera shows more and more",
+   "sound": "amb_stone"
+  },
+  {
+   "n": 129,
+   "act": 7,
+   "text": "And nobody noticed that it was missing. Until it got dark.",
+   "ref": null,
+   "seconds": 3.5,
+   "signals": [
+    "hidden",
+    "deep",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "seabed",
+    "floodgates",
+    "well",
+    "surfacing",
+    "stainedlight",
+    "roofdrip"
+   ],
+   "meaning": "nobody noticed that it was missing until it got dark",
+   "feeling": "fear",
+   "shows": "the picture stays and the words land",
+   "device": "blackhole",
+   "why": "nobody noticed that it was missing until it got dark: the dark swallows the light",
+   "moves": "the camera goes along",
+   "sound": "amb_deep, boom_low"
+  },
+  {
+   "n": 130,
+   "act": 8,
+   "text": "Now go back to the hill. Jesus isn't finished.",
+   "ref": null,
+   "seconds": 2.6,
+   "signals": [
+    "person",
+    "command"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "seal",
+    "tablet",
+    "phone",
+    "sunshower",
+    "stormsea",
+    "starwheel"
+   ],
+   "meaning": "back to the hill",
+   "feeling": "calm",
+   "shows": "in last door",
+   "device": "timetunnel",
+   "why": "back to the hill, Jesus isn't finished: through the tunnel",
+   "moves": "the camera goes closer",
+   "sound": "whoosh_soft"
+  },
+  {
+   "n": 131,
+   "act": 8,
+   "text": "Right after the scariest sentence, he tells a story about two builders.",
+   "ref": null,
+   "seconds": 3.4,
+   "signals": [
+    "time",
+    "number",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "rainfall",
+    "moonclouds",
+    "manna",
+    "leavesfall",
+    "inferno",
+    "flood"
+   ],
+   "meaning": "right after the scariest sentence a story about two builders",
+   "feeling": "curious",
+   "shows": "the picture stays and the words land",
+   "device": "blueprint",
+   "why": "right after the scariest sentence a story about two builders: two plans",
+   "moves": "the camera goes along",
+   "sound": "amb_pencil, tick"
+  },
+  {
+   "n": 132,
+   "act": 8,
+   "text": "They build two houses. From the street, they look the same. The same door. The same roof.",
+   "ref": null,
+   "seconds": 4.7,
+   "signals": [
+    "number",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "sunshower",
+    "stormsea",
+    "starwheel",
+    "starfall",
+    "spiderweb",
+    "sparkshower"
+   ],
+   "meaning": "two houses",
+   "feeling": "calm",
+   "shows": "in sermon hill",
+   "device": "hexes",
+   "why": "two houses, from the street the same door, the same roof: side by side",
+   "moves": "the camera shows more and more",
+   "sound": "pop, pop"
+  },
+  {
+   "n": 133,
+   "act": 8,
+   "text": "Maybe the second one is even a little bit nicer.",
+   "ref": null,
+   "seconds": 1.9,
+   "signals": [
+    "number",
+    "person",
+    "structure"
+   ],
+   "role": "",
+   "ideas": [
+    "score",
+    "arches",
+    "medal",
+    "gift",
+    "chiasm",
+    "journey"
+   ],
+   "meaning": "maybe the second one is even a little bit nicer",
+   "feeling": "funny",
+   "shows": "house rock in sermon hill",
+   "device": "fountain",
+   "why": "maybe the second one is even a little bit nicer: with a fountain in the garden",
+   "moves": "the camera rises",
+   "sound": "sparkle"
+  },
+  {
+   "n": 134,
+   "act": 8,
+   "text": "But one stands on rock. And the other one stands on sand.",
+   "ref": null,
+   "seconds": 3.1,
+   "signals": [
+    "contrast",
+    "number"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "duel",
+    "columns",
+    "scale",
+    "tug",
+    "strikeout",
+    "peel"
+   ],
+   "meaning": "one stands on rock and the other one on sand",
+   "feeling": "serious",
+   "shows": "house rock, house sand in sermon hill",
+   "device": "groundsplit",
+   "why": "one stands on rock and the other one on sand: the ground shows the difference",
+   "moves": "the camera goes closer",
+   "sound": "stone_roll, whoosh_soft"
+  },
+  {
+   "n": 135,
+   "act": 8,
+   "text": "And nobody can see that. Because the most important part of a house is under the ground.",
+   "ref": null,
+   "seconds": 4.3,
+   "signals": [
+    "cause",
+    "hidden",
+    "person",
+    "structure",
+    "answer"
+   ],
+   "role": "",
+   "ideas": [
+    "stainedlight",
+    "roofdrip",
+    "projector",
+    "prisonbars",
+    "prism",
+    "ophanim"
+   ],
+   "meaning": "nobody can see that",
+   "feeling": "serious",
+   "shows": "house sand in sermon hill",
+   "device": "sandpour",
+   "why": "nobody can see that, the most important part is under the ground: sand runs",
+   "moves": "the camera shows more and more",
+   "sound": "amb_stone"
+  },
+  {
+   "n": 136,
+   "act": 8,
+   "text": "Then the rain comes. And the river. And the wind.",
+   "ref": null,
+   "seconds": 2.7,
+   "signals": [
+    "time",
+    "person"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "manna",
+    "leavesfall",
+    "inferno",
+    "flood",
+    "cloudburst",
+    "leaflight"
+   ],
+   "meaning": "then the rain comes",
+   "feeling": "fear",
+   "shows": "house rock in road storm",
+   "device": "cloudburst",
+   "why": "then the rain comes, and the river, and the wind",
+   "moves": "the camera goes along",
+   "sound": "amb_storm, thunder"
+  },
+  {
+   "n": 137,
+   "act": 8,
+   "text": "Notice that the storm hits both of them.",
+   "ref": null,
+   "seconds": 1.8,
+   "signals": [
+    "danger",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "redsky",
+    "hangclouds",
+    "firetext",
+    "firehail",
+    "boltfield",
+    "wildfire"
+   ],
+   "meaning": "notice that the storm hits both of them",
+   "feeling": "tense",
+   "shows": "house rock, house sand in road storm",
+   "device": "boltfield",
+   "why": "notice that the storm hits both of them: lightning on both sides",
+   "moves": "the camera goes closer",
+   "sound": "thunder"
+  },
+  {
+   "n": 138,
+   "act": 8,
+   "text": "Knowing him doesn't mean that there's no storm. It means that you'll still be there in the morning.",
+   "ref": null,
+   "seconds": 4.3,
+   "signals": [
+    "time",
+    "you",
+    "danger",
+    "word",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "redsky",
+    "inferno",
+    "firetext",
+    "firehail",
+    "cloudburst",
+    "boltfield"
+   ],
+   "meaning": "not no storm",
+   "feeling": "hope",
+   "shows": "house rock in sermon hill",
+   "device": "sunriser",
+   "why": "not no storm, but you'll still be there in the morning: the sun comes",
+   "moves": "the camera goes along",
+   "sound": "choir_swell"
+  },
+  {
+   "n": 139,
+   "act": 8,
+   "text": "\"Everyone therefore who hears these words of mine, and does them, I will liken him to a wise man.\"",
+   "ref": "Matthew 7:24",
+   "seconds": 4.8,
+   "signals": [
+    "quote",
+    "cause",
+    "many",
+    "person",
+    "quote"
+   ],
+   "role": "",
+   "ideas": [
+    "lightwrite",
+    "fogmirror",
+    "bubblepic",
+    "context",
+    "woodcarve",
+    "stonecarve"
+   ],
+   "meaning": "three small words in it",
+   "feeling": "serious",
+   "shows": "the page Matthew 7:24, the words light up with the voice",
+   "device": "verse",
+   "why": "three small words in it: and does them",
+   "moves": "the camera goes closer",
+   "sound": "page_turn, stamp@:does"
+  },
+  {
+   "n": 140,
+   "act": 8,
+   "text": "Hears them, and does them.",
+   "ref": null,
+   "seconds": 1.9,
+   "signals": [
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "starwheel",
+    "starfall",
+    "spiderweb",
+    "sparkshower",
+    "snowfall",
+    "smokecolumn"
+   ],
+   "meaning": "hears them and does them",
+   "feeling": "serious",
+   "shows": "in sermon hill",
+   "device": "potterwheel",
+   "why": "hears them and does them: hands that make something",
+   "moves": "the camera shows more and more",
+   "sound": "amb_stone, hammer_clang"
+  },
+  {
+   "n": 141,
+   "act": 8,
+   "text": "So does it depend on what we do, after all? Do I have to earn it?",
+   "ref": null,
+   "seconds": 3.5,
+   "signals": [
+    "question",
+    "cause",
+    "time",
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "timetunnel",
+    "sunface",
+    "daynight",
+    "flood",
+    "cloudburst",
+    "leaflight"
+   ],
+   "meaning": "does it depend on what we do",
+   "feeling": "curious",
+   "shows": "the picture stays and the words land",
+   "device": "fork",
+   "why": "does it depend on what we do, do I have to earn it: the road splits",
+   "moves": "the camera rises",
+   "sound": "whip"
+  },
+  {
+   "n": 142,
+   "act": 8,
+   "text": "Be careful. This is the place where many people take the wrong road.",
+   "ref": null,
+   "seconds": 3.6,
+   "signals": [
+    "journey",
+    "many",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "underwater",
+    "sinking",
+    "riverbend",
+    "partedsea",
+    "oceanwaves",
+    "smokecolumn"
+   ],
+   "meaning": "be careful",
+   "feeling": "tense",
+   "shows": "viewer walk",
+   "device": "mountainpass",
+   "why": "be careful, here many people take the wrong road: a narrow way",
+   "moves": "the camera goes closer",
+   "sound": "wind_gust"
+  },
+  {
+   "n": 143,
+   "act": 8,
+   "text": "An apple tree doesn't grow apples to become a tree.",
+   "ref": null,
+   "seconds": 2.6,
+   "signals": [
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "spiderweb",
+    "sparkshower",
+    "snowfall",
+    "smokecolumn",
+    "smokebody",
+    "skyroll"
+   ],
+   "meaning": "an apple tree doesn't grow apples to become a tree",
+   "feeling": "calm",
+   "shows": "farmer in garden",
+   "device": "treegrow",
+   "why": "an apple tree doesn't grow apples to become a tree",
+   "moves": "the camera shows more and more",
+   "sound": "amb_leaves"
+  },
+  {
+   "n": 144,
+   "act": 8,
+   "text": "It grows them because it is one.",
+   "ref": null,
+   "seconds": 1.6,
+   "signals": [
+    "cause",
+    "number",
+    "person",
+    "answer"
+   ],
+   "role": "",
+   "ideas": [
+    "projector",
+    "prisonbars",
+    "prism",
+    "ophanim",
+    "morningroom",
+    "moonphases"
+   ],
+   "meaning": "it grows them because it is one",
+   "feeling": "warm",
+   "shows": "in garden, stainedglass",
+   "device": "stainedglass",
+   "why": "it grows them because it is one: light through the picture",
+   "moves": "the camera goes along",
+   "sound": "choir_swell"
+  },
+  {
+   "n": 145,
+   "act": 8,
+   "text": "You don't obey him so that he'll know you.",
+   "ref": null,
+   "seconds": 1.9,
+   "signals": [
+    "cause",
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "watercolour",
+    "vhs",
+    "veiltear",
+    "upsidedown",
+    "tileflip",
+    "thermal"
+   ],
+   "meaning": "you don't obey him so that he'll know you",
+   "feeling": "hope",
+   "shows": "in sermon hill",
+   "device": "chain",
+   "why": "you don't obey him so that he'll know you: that chain opens",
+   "moves": "the camera goes closer",
+   "sound": "glass"
+  },
+  {
+   "n": 146,
+   "act": 8,
+   "text": "When you know him, it starts to change what you do. Slowly. Sometimes very slowly.",
+   "ref": null,
+   "seconds": 5.1,
+   "signals": [
+    "question",
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "knock",
+    "fuse",
+    "furnace",
+    "poll",
+    "pause",
+    "window"
+   ],
+   "meaning": "when you know him it changes what you do",
+   "feeling": "warm",
+   "shows": "viewer in garden",
+   "device": "icemelt",
+   "why": "when you know him it changes what you do, slowly, sometimes very slowly: the ice melts",
+   "moves": "the camera goes along",
+   "sound": "amb_ice, sparkle"
+  },
+  {
+   "n": 147,
+   "act": 8,
+   "text": "The fruit isn't the ticket. It's the sign of life.",
+   "ref": null,
+   "seconds": 2.3,
+   "signals": [
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "snowfall",
+    "smokecolumn",
+    "smokebody",
+    "skyroll",
+    "skyrift",
+    "skylanterns"
+   ],
+   "meaning": "the fruit isn't the ticket",
+   "feeling": "warm",
+   "shows": "in garden, grapes",
+   "device": "grapes",
+   "why": "the fruit isn't the ticket, it's the sign of life",
+   "moves": "the camera shows more and more",
+   "sound": "stamp, choir_swell"
+  },
+  {
+   "n": 148,
+   "act": 9,
+   "text": "So what does it look like, when he does know somebody?",
+   "ref": null,
+   "seconds": 2.5,
+   "signals": [
+    "question",
+    "cause",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "furnace",
+    "pause",
+    "window",
+    "quietline",
+    "depth",
+    "sunface"
+   ],
+   "meaning": "what does it look like when he does know somebody",
+   "feeling": "warm",
+   "shows": "door line in last door",
+   "device": "hexreveal",
+   "why": "what does it look like when he does know somebody: a new picture opens piece by piece",
+   "moves": "the camera rises",
+   "sound": "sparkle"
+  },
+  {
+   "n": 149,
+   "act": 9,
+   "text": "Come with me into a narrow street. It's full. Everybody's pushing.",
+   "ref": null,
+   "seconds": 3.7,
+   "signals": [
+    "opinion",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "smokebody",
+    "skyroll",
+    "skyrift",
+    "skylanterns",
+    "shadowpass",
+    "serpentcoil"
+   ],
+   "meaning": "into a narrow street",
+   "feeling": "curious",
+   "shows": "people, crowd back in narrow street",
+   "device": "deepcamera",
+   "why": "into a narrow street, it's full, everybody's pushing: the camera goes in",
+   "moves": "the camera goes closer",
+   "sound": "crowd_shout"
+  },
+  {
+   "n": 150,
+   "act": 9,
+   "text": "Hundreds of people are touching Jesus at this moment. Shoulders. Elbows. Hands.",
+   "ref": null,
+   "seconds": 4.4,
+   "signals": [
+    "list",
+    "many",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "pills",
+    "wordcloud",
+    "three",
+    "pile",
+    "chips",
+    "boxes"
+   ],
+   "meaning": "hundreds of people touch Jesus",
+   "feeling": "curious",
+   "shows": "in narrow street",
+   "device": "heads",
+   "why": "hundreds of people touch Jesus, shoulders, elbows, hands: heads everywhere",
+   "moves": "the camera shows more and more",
+   "sound": "crowd_shout, thud, thud, thud"
+  },
+  {
+   "n": 151,
+   "act": 9,
+   "text": "And behind him, there's a woman who shouldn't be there.",
+   "ref": null,
+   "seconds": 2.3,
+   "signals": [],
+   "role": "",
+   "ideas": [
+    "skyrift",
+    "skylanterns",
+    "shadowpass",
+    "serpentcoil",
+    "seedsprout",
+    "sandstorm"
+   ],
+   "meaning": "behind him there's a woman who shouldn't be there",
+   "feeling": "sad",
+   "shows": "the picture stays and the words land",
+   "device": "shadowtheatre",
+   "why": "behind him there's a woman who shouldn't be there: only a shadow",
+   "moves": "the camera goes along",
+   "sound": "why_note3"
+  },
+  {
+   "n": 152,
+   "act": 9,
+   "text": "She's been bleeding for twelve years. By the law, she's unclean. She has no money left. No doctor left.",
+   "ref": null,
+   "seconds": 6.0,
+   "signals": [
+    "time",
+    "number",
+    "journey",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "flood",
+    "firepillar",
+    "dunewind",
+    "bethstar",
+    "moonwater",
+    "glowsea"
+   ],
+   "meaning": "bleeding for twelve years",
+   "feeling": "sad",
+   "shows": "bleeding woman in narrow street",
+   "device": "teardrop+longshadow",
+   "why": "bleeding for twelve years, unclean, no money, no doctor: through one tear",
+   "moves": "the camera goes closer",
+   "sound": "why_note3, whoosh_soft"
+  },
+  {
+   "n": 153,
+   "act": 9,
+   "text": "She thinks, if I just touch his clothes. Then I'll disappear again, and nobody will know.",
+   "ref": null,
+   "seconds": 4.3,
+   "signals": [
+    "list",
+    "time",
+    "again",
+    "hidden",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "rip",
+    "campfire",
+    "fogbank",
+    "cloudburst",
+    "leaflight",
+    "windowbeam"
+   ],
+   "meaning": "if I just touch his clothes",
+   "feeling": "sad",
+   "shows": "bleeding woman in narrow street",
+   "device": "thermal",
+   "why": "if I just touch his clothes, then I'll disappear again: a warm hope that nobody sees",
+   "moves": "the camera shows more and more",
+   "sound": "heartbeat"
+  },
+  {
+   "n": 154,
+   "act": 9,
+   "text": "She stretches out her hand. She touches the edge of his robe.",
+   "ref": null,
+   "seconds": 3.0,
+   "signals": [
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "shadowpass",
+    "serpentcoil",
+    "seedsprout",
+    "sandstorm",
+    "sandpour",
+    "saltpillar"
+   ],
+   "meaning": "she stretches out her hand and touches the edge of his robe",
+   "feeling": "wonder",
+   "shows": "in narrow street; in narrow street",
+   "device": "dropcrown+figure",
+   "why": "she stretches out her hand and touches the edge of his robe: one drop falls",
+   "moves": "the camera rises",
+   "sound": "whoosh_soft, magic, magic"
+  },
+  {
+   "n": 155,
+   "act": 9,
+   "text": "And he stops.",
+   "ref": null,
+   "seconds": 0.5,
+   "signals": [],
+   "role": "",
+   "ideas": [
+    "seedsprout",
+    "sandstorm",
+    "sandpour",
+    "saltpillar",
+    "rootspread",
+    "rollstone"
+   ],
+   "meaning": "and he stops",
+   "feeling": "shock",
+   "shows": "in narrow street",
+   "device": "rec",
+   "why": "and he stops: like a stopped film",
+   "moves": "the camera goes closer",
+   "sound": "why_break"
+  },
+  {
+   "n": 156,
+   "act": 9,
+   "text": "Who touched me?",
+   "ref": null,
+   "seconds": 0.7,
+   "signals": [
+    "question",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "window",
+    "quietline",
+    "depth",
+    "sunface",
+    "fuse",
+    "furnace"
+   ],
+   "meaning": "who touched me",
+   "feeling": "wonder",
+   "shows": "jesus teach in narrow street",
+   "device": "rainshafts",
+   "why": "who touched me: light falls into the street",
+   "moves": "the camera shows more and more",
+   "sound": "choir_swell"
+  },
+  {
+   "n": 157,
+   "act": 9,
+   "text": "His friends almost laugh. Lord, everybody's touching you!",
+   "ref": null,
+   "seconds": 3.2,
+   "signals": [
+    "you",
+    "opinion",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "veiltear",
+    "upsidedown",
+    "tileflip",
+    "thermal",
+    "step",
+    "stainedglass"
+   ],
+   "meaning": "his friends almost laugh",
+   "feeling": "funny",
+   "shows": "three men in narrow street",
+   "device": "comicpop",
+   "why": "his friends almost laugh, Lord, everybody's touching you",
+   "moves": "the camera goes along",
+   "sound": "crowd_shout"
+  },
+  {
+   "n": 158,
+   "act": 9,
+   "text": "But he keeps looking around. For her.",
+   "ref": null,
+   "seconds": 2.0,
+   "signals": [
+    "contrast",
+    "person"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "scale",
+    "tug",
+    "strikeout",
+    "peel",
+    "mask",
+    "crown"
+   ],
+   "meaning": "he keeps looking around for her",
+   "feeling": "curious",
+   "shows": "in narrow street",
+   "device": "lamp",
+   "why": "he keeps looking around for her: a light goes from face to face",
+   "moves": "the camera goes closer",
+   "sound": "flame_whoosh, why_note2"
+  },
+  {
+   "n": 159,
+   "act": 9,
+   "text": "He could have let her go. She was already healed. She had what she wanted.",
+   "ref": null,
+   "seconds": 3.3,
+   "signals": [
+    "miracle",
+    "person",
+    "command"
+   ],
+   "role": "",
+   "ideas": [
+    "moonwater",
+    "glowsea",
+    "wineturn",
+    "grapes",
+    "aurora",
+    "rockspring"
+   ],
+   "meaning": "he could have let her go",
+   "feeling": "calm",
+   "shows": "bleeding woman in hills judea",
+   "device": "whitebirds",
+   "why": "he could have let her go, she had what she wanted: free like birds",
+   "moves": "the camera goes along",
+   "sound": "amb_wings"
+  },
+  {
+   "n": 160,
+   "act": 9,
+   "text": "Why does he stop? Why does he make her come out?",
+   "ref": null,
+   "seconds": 2.3,
+   "signals": [
+    "question",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "depth",
+    "sunface",
+    "fuse",
+    "furnace",
+    "sandpour",
+    "saltpillar"
+   ],
+   "meaning": "why does he stop",
+   "feeling": "curious",
+   "shows": "in narrow street",
+   "device": "reasons",
+   "why": "why does he stop, why does he make her come out: two questions",
+   "moves": "the camera shows more and more",
+   "sound": "thud, thud"
+  },
+  {
+   "n": 161,
+   "act": 9,
+   "text": "Because he didn't only want to heal her. He wanted to know her.",
+   "ref": null,
+   "seconds": 3.2,
+   "signals": [
+    "cause",
+    "person",
+    "answer"
+   ],
+   "role": "",
+   "ideas": [
+    "prism",
+    "ophanim",
+    "morningroom",
+    "moonphases",
+    "lightstairs",
+    "lightpulse"
+   ],
+   "meaning": "not only heal her",
+   "feeling": "awe",
+   "shows": "bleeding woman in narrow street",
+   "device": "halospin",
+   "why": "not only heal her, he wanted to know her: light turns above her",
+   "moves": "the camera rises",
+   "sound": "choir_swell"
+  },
+  {
+   "n": 162,
+   "act": 9,
+   "text": "And now comes the sentence that turns everything around.",
+   "ref": null,
+   "seconds": 2.6,
+   "signals": [],
+   "role": "",
+   "ideas": [
+    "sandpour",
+    "saltpillar",
+    "rootspread",
+    "rollstone",
+    "rockspring",
+    "ripples"
+   ],
+   "meaning": "the sentence that turns everything around",
+   "feeling": "wonder",
+   "shows": "bleeding woman in narrow street",
+   "device": "tileflip",
+   "why": "the sentence that turns everything around: tile by tile",
+   "moves": "the camera goes closer",
+   "sound": "stone_roll"
+  },
+  {
+   "n": 163,
+   "act": 9,
+   "text": "She \"came and fell down before him, and told him all the truth.\"",
+   "ref": "Mark 5:33",
+   "seconds": 3.4,
+   "signals": [
+    "quote",
+    "time",
+    "journey",
+    "person",
+    "quote"
+   ],
+   "role": "",
+   "ideas": [
+    "dunewind",
+    "bethstar",
+    "starword",
+    "starflight",
+    "sandwriting",
+    "riverbend"
+   ],
+   "meaning": "the whole story hangs on it",
+   "feeling": "sad",
+   "shows": "the page Mark 5:33, the words light up with the voice",
+   "device": "verse",
+   "why": "the whole story hangs on it: all the truth",
+   "moves": "the camera goes closer",
+   "sound": "page_turn, choir_swell@:truth"
+  },
+  {
+   "n": 164,
+   "act": 9,
+   "text": "All the truth. The twelve years. The shame. The secret touch.",
+   "ref": null,
+   "seconds": 4.4,
+   "signals": [
+    "time",
+    "number",
+    "sin",
+    "hidden",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "seabed",
+    "firetongues",
+    "campfire",
+    "firewheel",
+    "whirlpool",
+    "volcano"
+   ],
+   "meaning": "all the truth",
+   "feeling": "sad",
+   "shows": "the picture stays and the words land",
+   "device": "inkwater",
+   "why": "all the truth, twelve years, the shame, the secret touch: it comes up like ink",
+   "moves": "the camera shows more and more",
+   "sound": "amb_deep"
+  },
+  {
+   "n": 165,
+   "act": 9,
+   "text": "She opened the locked room. In front of everybody.",
+   "ref": null,
+   "seconds": 2.7,
+   "signals": [
+    "opinion",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "rootspread",
+    "rollstone",
+    "rockspring",
+    "ripples",
+    "ravens",
+    "rainshafts"
+   ],
+   "meaning": "she opened the locked room in front of everybody",
+   "feeling": "awe",
+   "shows": "the picture stays and the words land",
+   "device": "firewall",
+   "why": "she opened the locked room in front of everybody: the wall opens",
+   "moves": "the camera goes along",
+   "sound": "door_creak, flame_whoosh"
+  },
+  {
+   "n": 166,
+   "act": 9,
+   "text": "And what does he call her?",
+   "ref": null,
+   "seconds": 0.8,
+   "signals": [
+    "question"
+   ],
+   "role": "",
+   "ideas": [
+    "fuse",
+    "furnace",
+    "rockspring",
+    "ripples",
+    "ravens",
+    "rainshafts"
+   ],
+   "meaning": "what does he call her",
+   "feeling": "curious",
+   "shows": "the picture stays and the words land",
+   "device": "starflight",
+   "why": "what does he call her: one breath in the silence",
+   "moves": "the camera goes closer",
+   "sound": "riser"
+  },
+  {
+   "n": 167,
+   "act": 9,
+   "text": "Not, stranger. Not, unclean.",
+   "ref": null,
+   "seconds": 2.1,
+   "signals": [
+    "contrast",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "strikeout",
+    "peel",
+    "mask",
+    "crown",
+    "circles",
+    "tileflip"
+   ],
+   "meaning": "not stranger",
+   "feeling": "serious",
+   "shows": "in narrow street the words \"UNCLEAN\"",
+   "device": "wordburn",
+   "why": "not stranger, not unclean: the words burn",
+   "moves": "the camera goes along",
+   "sound": "flame_whoosh"
+  },
+  {
+   "n": 168,
+   "act": 9,
+   "text": "\"Daughter.\"",
+   "ref": "Mark 5:34",
+   "seconds": 0.0,
+   "signals": [
+    "quote",
+    "person",
+    "quote"
+   ],
+   "role": "",
+   "ideas": [
+    "bubblepic",
+    "context",
+    "woodcarve",
+    "stonecarve",
+    "starword",
+    "sandwriting"
+   ],
+   "meaning": "daughter",
+   "feeling": "awe",
+   "shows": "the words \"DAUGHTER\"",
+   "device": "firstlight",
+   "why": "daughter: the word fills everything with light",
+   "moves": "the camera shows more and more",
+   "sound": "choir_swell, why_chord"
+  },
+  {
+   "n": 169,
+   "act": 9,
+   "text": "It's the only time in the Gospels that he looks at one woman and calls her by that word.",
+   "ref": null,
+   "seconds": 4.0,
+   "signals": [
+    "number",
+    "word",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "orbit",
+    "geode",
+    "rain",
+    "rockspring",
+    "ripples",
+    "ravens"
+   ],
+   "meaning": "the only time that he calls one woman by that word",
+   "feeling": "warm",
+   "shows": "daughter in narrow street; in narrow street",
+   "device": "goldbody+truth",
+   "why": "the only time that he calls one woman by that word: she shines like gold",
+   "moves": "the camera rises",
+   "sound": "sparkle, stamp"
+  },
+  {
+   "n": 170,
+   "act": 9,
+   "text": "A whole crowd touched him that day. One of them was known.",
+   "ref": null,
+   "seconds": 3.8,
+   "signals": [
+    "time",
+    "number",
+    "many",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "cloudburst",
+    "timer",
+    "leaflight",
+    "hourglass",
+    "windowbeam",
+    "sunriser"
+   ],
+   "meaning": "a whole crowd touched him",
+   "feeling": "wonder",
+   "shows": "in night count",
+   "device": "constel",
+   "why": "a whole crowd touched him, one of them was known: one sign among many stars",
+   "moves": "the camera shows more and more",
+   "sound": "choir_swell"
+  },
+  {
+   "n": 171,
+   "act": 10,
+   "text": "Now put them next to each other.",
+   "ref": null,
+   "seconds": 1.3,
+   "signals": [
+    "person"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "rockspring",
+    "ripples",
+    "ravens",
+    "rainshafts",
+    "puddlerain",
+    "poollight"
+   ],
+   "meaning": "put them next to each other",
+   "feeling": "calm",
+   "shows": "door line in last door",
+   "device": "cubeturn",
+   "why": "put them next to each other: two sides of one room",
+   "moves": "the camera goes along",
+   "sound": "stone_roll"
+  },
+  {
+   "n": 172,
+   "act": 10,
+   "text": "On one side, the people at the door. They say, Lord, look at what we did.",
+   "ref": null,
+   "seconds": 4.4,
+   "signals": [
+    "number",
+    "you",
+    "many",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "tiltshift",
+    "multiply",
+    "disc",
+    "tileflip",
+    "tidalwave",
+    "thermal"
+   ],
+   "meaning": "on one side",
+   "feeling": "serious",
+   "shows": "suitcase full in palace dark the words \"WE DID\"",
+   "device": "goldmelt",
+   "why": "on one side: look at what we did, gold and gold",
+   "moves": "the camera goes closer",
+   "sound": "coin, coin"
+  },
+  {
+   "n": 173,
+   "act": 10,
+   "text": "On the other side, the woman in the dust. She says, Lord, this is who I am.",
+   "ref": null,
+   "seconds": 5.1,
+   "signals": [
+    "proof",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "evidence",
+    "desk",
+    "ravens",
+    "rainshafts",
+    "puddlerain",
+    "poollight"
+   ],
+   "meaning": "on the other side the woman in the dust",
+   "feeling": "sad",
+   "shows": "bleeding woman in narrow street",
+   "device": "dustbreath",
+   "why": "on the other side the woman in the dust: this is who I am",
+   "moves": "the camera goes along",
+   "sound": "wind_gust"
+  },
+  {
+   "n": 174,
+   "act": 10,
+   "text": "They brought him their best. She brought him the truth.",
+   "ref": null,
+   "seconds": 2.6,
+   "signals": [
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "ravens",
+    "rainshafts",
+    "puddlerain",
+    "poollight",
+    "pitview",
+    "netcast"
+   ],
+   "meaning": "their best against the truth",
+   "feeling": "serious",
+   "shows": "in narrow street",
+   "device": "chiasm",
+   "why": "their best against the truth: two sides, and he stands in the middle",
+   "moves": "the camera shows more and more",
+   "sound": "thud, choir_swell"
+  },
+  {
+   "n": 175,
+   "act": 10,
+   "text": "They came with a report. She came with a wound.",
+   "ref": null,
+   "seconds": 2.5,
+   "signals": [
+    "journey",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "riverbend",
+    "partedsea",
+    "oceanwaves",
+    "netcast",
+    "mountainpass",
+    "mirrorlake"
+   ],
+   "meaning": "they came with a report",
+   "feeling": "sad",
+   "shows": "bleeding woman in narrow street",
+   "device": "bloodriver",
+   "why": "they came with a report, she came with a wound",
+   "moves": "the camera rises",
+   "sound": "paper_snap, heartbeat"
+  },
+  {
+   "n": 176,
+   "act": 10,
+   "text": "And he says to them, I never knew you. And he says to her, daughter.",
+   "ref": null,
+   "seconds": 3.9,
+   "signals": [
+    "you",
+    "proof"
+   ],
+   "role": "",
+   "ideas": [
+    "tileflip",
+    "thermal",
+    "step",
+    "stainedglass",
+    "splitscreen",
+    "speedramp"
+   ],
+   "meaning": "to them",
+   "feeling": "awe",
+   "shows": "the picture stays and the words land",
+   "device": "doublexposure",
+   "why": "to them, I never knew you, and to her, daughter: two pictures in one",
+   "moves": "the camera goes closer",
+   "sound": "boom_low, choir_swell"
+  },
+  {
+   "n": 177,
+   "act": 10,
+   "text": "That's what was missing. It wasn't one more miracle. It wasn't one more prayer.",
+   "ref": null,
+   "seconds": 3.9,
+   "signals": [
+    "number",
+    "prayer",
+    "miracle",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "wineturn",
+    "moonwater",
+    "glowsea",
+    "incense",
+    "grapes",
+    "candlerow"
+   ],
+   "meaning": "not one more miracle",
+   "feeling": "curious",
+   "shows": "the picture stays and the words land",
+   "device": "peel",
+   "why": "not one more miracle, not one more prayer: under it is something else",
+   "moves": "the camera shows more and more",
+   "sound": "paper_snap"
+  },
+  {
+   "n": 178,
+   "act": 10,
+   "text": "It was the honest self, standing in front of him, without a costume.",
+   "ref": null,
+   "seconds": 3.4,
+   "signals": [
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "puddlerain",
+    "poollight",
+    "pitview",
+    "netcast",
+    "nebula",
+    "mountainrise"
+   ],
+   "meaning": "the honest self without a costume",
+   "feeling": "awe",
+   "shows": "proud man in clean living",
+   "device": "paintmelt",
+   "why": "the honest self without a costume: the beautiful paint melts",
+   "moves": "the camera goes along",
+   "sound": "whoosh_soft, choir_swell"
+  },
+  {
+   "n": 179,
+   "act": 10,
+   "text": "And that's why it's so easy to miss it.",
+   "ref": null,
+   "seconds": 2.0,
+   "signals": [
+    "cause",
+    "answer"
+   ],
+   "role": "",
+   "ideas": [
+    "morningroom",
+    "moonphases",
+    "lightstairs",
+    "lightpulse",
+    "lighthouse",
+    "lensflare"
+   ],
+   "meaning": "that's why it's so easy to miss it",
+   "feeling": "tense",
+   "shows": "in church old",
+   "device": "spiderweb",
+   "why": "that's why it's so easy to miss it: a web that nobody sees",
+   "moves": "the camera goes closer",
+   "sound": "why_note1"
+  },
+  {
+   "n": 180,
+   "act": 10,
+   "text": "You can be busy for God, and never be alone with him.",
+   "ref": null,
+   "seconds": 2.6,
+   "signals": [
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "step",
+    "stainedglass",
+    "splitscreen",
+    "speedramp",
+    "sonarping",
+    "sliceslide"
+   ],
+   "meaning": "busy for God and never alone with him",
+   "feeling": "serious",
+   "shows": "in church old",
+   "device": "tablet",
+   "why": "busy for God and never alone with him: a list in stone",
+   "moves": "the camera goes along",
+   "sound": "rock_strike, rock_strike, rock_strike"
+  },
+  {
+   "n": 181,
+   "act": 10,
+   "text": "You can defend him online for hours, and not say one honest word to him before you sleep.",
+   "ref": null,
+   "seconds": 4.2,
+   "signals": [
+    "contrast",
+    "time",
+    "number",
+    "you",
+    "word",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "woodcut",
+    "timetunnel",
+    "nightvision",
+    "daynight",
+    "splitscreen",
+    "speedramp"
+   ],
+   "meaning": "defend him online for hours and not one honest word before you sleep",
+   "feeling": "funny",
+   "shows": "in bedroom",
+   "device": "phone",
+   "why": "defend him online for hours and not one honest word before you sleep",
+   "moves": "the camera shows more and more",
+   "sound": "pop, pop, why_note3"
+  },
+  {
+   "n": 182,
+   "act": 10,
+   "text": "You can cry during a song, and lock the door again before you reach your car.",
+   "ref": null,
+   "seconds": 3.4,
+   "signals": [
+    "time",
+    "again",
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "daynight",
+    "leaflight",
+    "godrays",
+    "windowbeam",
+    "sunriser",
+    "searchbeam"
+   ],
+   "meaning": "cry during a song and lock the door again before you reach your car",
+   "feeling": "sad",
+   "shows": "the picture stays and the words land",
+   "device": "underwater",
+   "why": "cry during a song and lock the door again before you reach your car: deep alone",
+   "moves": "the camera rises",
+   "sound": "amb_deep, thud"
+  },
+  {
+   "n": 183,
+   "act": 10,
+   "text": "Do you recognize something? I do.",
+   "ref": null,
+   "seconds": 1.8,
+   "signals": [
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "splitscreen",
+    "speedramp",
+    "sonarping",
+    "sliceslide",
+    "sketchin",
+    "shadowtheatre"
+   ],
+   "meaning": "do you recognize something",
+   "feeling": "calm",
+   "shows": "the picture stays and the words land",
+   "device": "eyereflect",
+   "why": "do you recognize something, I do: it is in your eye",
+   "moves": "the camera goes closer",
+   "sound": "why_note2"
+  },
+  {
+   "n": 184,
+   "act": 10,
+   "text": "But here's what I need you to hear, before we go on.",
+   "ref": null,
+   "seconds": 2.8,
+   "signals": [
+    "contrast",
+    "time",
+    "you",
+    "command"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "nightvision",
+    "woodcut",
+    "timetunnel",
+    "sonarping",
+    "sliceslide",
+    "sketchin"
+   ],
+   "meaning": "here's what I need you to hear before we go on",
+   "feeling": "hope",
+   "shows": "host think in house night",
+   "device": "matchstrike",
+   "why": "here's what I need you to hear before we go on: a small light",
+   "moves": "the camera shows more and more",
+   "sound": "flame_whoosh"
+  },
+  {
+   "n": 185,
+   "act": 11,
+   "text": "Some of you have a stone in your stomach right now.",
+   "ref": null,
+   "seconds": 2.4,
+   "signals": [
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "sonarping",
+    "sliceslide",
+    "sketchin",
+    "shadowtheatre",
+    "popupbook",
+    "polaroid"
+   ],
+   "meaning": "a stone in your stomach right now",
+   "feeling": "fear",
+   "shows": "viewer sad in bedroom",
+   "device": "bouldercrush",
+   "why": "a stone in your stomach right now: it comes straight at you",
+   "moves": "the camera goes along",
+   "sound": "heartbeat, boom_low"
+  },
+  {
+   "n": 186,
+   "act": 11,
+   "text": "You've heard this verse before. Maybe it has kept you awake at night.",
+   "ref": null,
+   "seconds": 3.3,
+   "signals": [
+    "time",
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "godrays",
+    "windowbeam",
+    "sunriser",
+    "searchbeam",
+    "outline",
+    "neonword"
+   ],
+   "meaning": "you've heard this verse before",
+   "feeling": "sad",
+   "shows": "host tired in bedroom",
+   "device": "wavecrash",
+   "why": "you've heard this verse before, it has kept you awake at night: it hits you again and again",
+   "moves": "the camera goes closer",
+   "sound": "amb_sea, crickets_night"
+  },
+  {
+   "n": 187,
+   "act": 11,
+   "text": "What if it's me?",
+   "ref": null,
+   "seconds": 0.7,
+   "signals": [
+    "question",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "pitview",
+    "netcast",
+    "nebula",
+    "mountainrise",
+    "mountainpass",
+    "moltenpour"
+   ],
+   "meaning": "what if it's me",
+   "feeling": "fear",
+   "shows": "viewer in palace dark",
+   "device": "outline",
+   "why": "what if it's me: only an edge of light",
+   "moves": "the camera goes along",
+   "sound": "heartbeat"
+  },
+  {
+   "n": 188,
+   "act": 11,
+   "text": "Then look at the people at the door one more time. How do they come?",
+   "ref": null,
+   "seconds": 3.2,
+   "signals": [
+    "question",
+    "time",
+    "number",
+    "many",
+    "person"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "hourglass",
+    "sunriser",
+    "neonword",
+    "moonroom",
+    "longshadow",
+    "goldenhour"
+   ],
+   "meaning": "look at the people at the door one more time",
+   "feeling": "curious",
+   "shows": "door line in last door",
+   "device": "vhs",
+   "why": "look at the people at the door one more time: we play it again",
+   "moves": "the camera shows more and more",
+   "sound": "click"
+  },
+  {
+   "n": 189,
+   "act": 11,
+   "text": "They're not afraid. They're surprised. They argue.",
+   "ref": null,
+   "seconds": 2.5,
+   "signals": [
+    "contrast",
+    "heart",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "emberheart",
+    "drought",
+    "burnedge",
+    "blossoms",
+    "heartbeat",
+    "mirrorworld"
+   ],
+   "meaning": "not afraid but surprised",
+   "feeling": "serious",
+   "shows": "proud man in last door",
+   "device": "firering",
+   "why": "not afraid but surprised, they argue: heat around them",
+   "moves": "the camera rises",
+   "sound": "flame_whoosh"
+  },
+  {
+   "n": 190,
+   "act": 11,
+   "text": "They never asked that question. Not once. They were completely sure of their suitcase.",
+   "ref": null,
+   "seconds": 4.1,
+   "signals": [
+    "contrast",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "mask",
+    "crown",
+    "circles",
+    "sketchin",
+    "shadowtheatre",
+    "popupbook"
+   ],
+   "meaning": "they never asked that question",
+   "feeling": "serious",
+   "shows": "in library",
+   "device": "ledger",
+   "why": "they never asked that question, not once, sure of their suitcase",
+   "moves": "the camera goes closer",
+   "sound": "paper_snap, coin"
+  },
+  {
+   "n": 191,
+   "act": 11,
+   "text": "But you're asking it.",
+   "ref": null,
+   "seconds": 1.0,
+   "signals": [
+    "contrast",
+    "you"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "sketchin",
+    "shadowtheatre",
+    "popupbook",
+    "polaroid",
+    "pixelsort",
+    "papercut"
+   ],
+   "meaning": "but you're asking it",
+   "feeling": "hope",
+   "shows": "viewer knock in last door",
+   "device": "lensflare",
+   "why": "but you're asking it: light on you",
+   "moves": "the camera shows more and more",
+   "sound": "choir_swell"
+  },
+  {
+   "n": 192,
+   "act": 11,
+   "text": "Someone who doesn't care about him doesn't lie awake because he might lose him.",
+   "ref": null,
+   "seconds": 3.3,
+   "signals": [
+    "cause",
+    "lie",
+    "person",
+    "answer"
+   ],
+   "role": "",
+   "ideas": [
+    "lightstairs",
+    "lightpulse",
+    "lighthouse",
+    "lensflare",
+    "jewelcity",
+    "hillmist"
+   ],
+   "meaning": "who doesn't care doesn't lie awake because he might lose him",
+   "feeling": "warm",
+   "shows": "host tired in bedroom",
+   "device": "roofdrip",
+   "why": "who doesn't care doesn't lie awake because he might lose him",
+   "moves": "the camera goes along",
+   "sound": "amb_rain_soft"
+  },
+  {
+   "n": 193,
+   "act": 11,
+   "text": "That fear can be the beginning of a very honest conversation.",
+   "ref": null,
+   "seconds": 3.3,
+   "signals": [
+    "heart",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "burnedge",
+    "blossoms",
+    "icemelt",
+    "frostover",
+    "thunder",
+    "stormfront"
+   ],
+   "meaning": "that fear can be the beginning of an honest conversation",
+   "feeling": "hope",
+   "shows": "the picture stays and the words land",
+   "device": "seedsprout",
+   "why": "that fear can be the beginning of an honest conversation: a seed",
+   "moves": "the camera goes closer",
+   "sound": "sparkle"
+  },
+  {
+   "n": 194,
+   "act": 11,
+   "text": "But don't stay in the fear. It's a door. It isn't a house.",
+   "ref": null,
+   "seconds": 3.1,
+   "signals": [
+    "contrast",
+    "heart",
+    "person"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "heartbeat",
+    "mirrorworld",
+    "icemelt",
+    "frostover",
+    "xray",
+    "thunder"
+   ],
+   "meaning": "don't stay in the fear",
+   "feeling": "serious",
+   "shows": "in map, compass",
+   "device": "compass",
+   "why": "don't stay in the fear, it's a door and not a house: the needle shows on",
+   "moves": "the camera goes along",
+   "sound": "tick, ding"
+  },
+  {
+   "n": 195,
+   "act": 11,
+   "text": "And please, don't start counting now. How often do I pray? How much do I give?",
+   "ref": null,
+   "seconds": 4.0,
+   "signals": [
+    "question",
+    "prayer",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "incense",
+    "candlerow",
+    "skylanterns",
+    "well",
+    "ladder",
+    "nebula"
+   ],
+   "meaning": "don't start counting now",
+   "feeling": "tense",
+   "shows": "in bedroom",
+   "device": "meter",
+   "why": "don't start counting now, how often, how much: the bar goes up",
+   "moves": "the camera shows more and more",
+   "sound": "tick, tick"
+  },
+  {
+   "n": 196,
+   "act": 11,
+   "text": "Then you're only packing the suitcase again.",
+   "ref": null,
+   "seconds": 1.7,
+   "signals": [
+    "time",
+    "again",
+    "you",
+    "person"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "searchbeam",
+    "outline",
+    "neonword",
+    "moonroom",
+    "longshadow",
+    "lightrain"
+   ],
+   "meaning": "then you're only packing the suitcase again",
+   "feeling": "sad",
+   "shows": "in desert road",
+   "device": "burden",
+   "why": "then you're only packing the suitcase again: it gets heavier",
+   "moves": "the camera rises",
+   "sound": "thud, thud, thud"
+  },
+  {
+   "n": 197,
+   "act": 11,
+   "text": "Listen to what he promises, in his own words.",
+   "ref": null,
+   "seconds": 2.0,
+   "signals": [
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "nebula",
+    "mountainrise",
+    "mountainpass",
+    "moltenpour",
+    "mistwalk",
+    "mirrorlake"
+   ],
+   "meaning": "listen to what he promises in his own words",
+   "feeling": "warm",
+   "shows": "host tired in hills judea",
+   "device": "manna",
+   "why": "listen to what he promises in his own words: like bread from heaven",
+   "moves": "the camera goes closer",
+   "sound": "choir_swell"
+  },
+  {
+   "n": 198,
+   "act": 11,
+   "text": "\"He who comes to me I will in no way throw out.\"",
+   "ref": "John 6:37",
+   "seconds": 2.4,
+   "signals": [
+    "quote",
+    "person",
+    "quote"
+   ],
+   "role": "",
+   "ideas": [
+    "woodcarve",
+    "stonecarve",
+    "starword",
+    "sandwriting",
+    "lightwrite",
+    "fogmirror"
+   ],
+   "meaning": "the promise itself",
+   "feeling": "hope",
+   "shows": "the page John 6:37, the words light up with the voice",
+   "device": "verse",
+   "why": "the promise itself: in no way throw out",
+   "moves": "the camera goes closer",
+   "sound": "page_turn, choir_swell@:no"
+  },
+  {
+   "n": 199,
+   "act": 11,
+   "text": "In no way. Not, if he's good enough. Not, if he's never fallen.",
+   "ref": null,
+   "seconds": 3.9,
+   "signals": [
+    "contrast",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "circles",
+    "popupbook",
+    "polaroid",
+    "pixelsort",
+    "papercut",
+    "paintmelt"
+   ],
+   "meaning": "in no way",
+   "feeling": "hope",
+   "shows": "in last door open",
+   "device": "shield",
+   "why": "in no way, not if he's good enough, not if he's never fallen",
+   "moves": "the camera shows more and more",
+   "sound": "sword_ring, sword_ring"
+  },
+  {
+   "n": 200,
+   "act": 11,
+   "text": "He who comes.",
+   "ref": null,
+   "seconds": 0.6,
+   "signals": [
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "mountainpass",
+    "moltenpour",
+    "mistwalk",
+    "mirrorlake",
+    "mirage",
+    "milkhoney"
+   ],
+   "meaning": "he who comes",
+   "feeling": "warm",
+   "shows": "viewer walk",
+   "device": "partedsea",
+   "why": "he who comes: the way is open",
+   "moves": "the camera goes along",
+   "sound": "amb_sea"
+  },
+  {
+   "n": 201,
+   "act": 11,
+   "text": "The people at the door came with their works. He never says that about somebody who came to him.",
+   "ref": null,
+   "seconds": 4.8,
+   "signals": [
+    "journey",
+    "proof",
+    "many",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "oceanwaves",
+    "mirrorlake",
+    "milkhoney",
+    "icewalk",
+    "icecrack",
+    "hurricane"
+   ],
+   "meaning": "they came with their works",
+   "feeling": "serious",
+   "shows": "in night count",
+   "device": "rails",
+   "why": "they came with their works, he never says that about somebody who came to him: two lines, two ends",
+   "moves": "the camera goes closer",
+   "sound": "stamp, choir_swell"
+  },
+  {
+   "n": 202,
+   "act": 12,
+   "text": "And there's something even deeper.",
+   "ref": null,
+   "seconds": 1.6,
+   "signals": [],
+   "role": "",
+   "ideas": [
+    "mistwalk",
+    "mirage",
+    "milkhoney",
+    "meteors",
+    "matchstrike",
+    "marblebody"
+   ],
+   "meaning": "something even deeper",
+   "feeling": "wonder",
+   "shows": "the picture stays and the words land",
+   "device": "seabed",
+   "why": "something even deeper: down to the ground of the sea",
+   "moves": "the camera goes along",
+   "sound": "amb_deep"
+  },
+  {
+   "n": 203,
+   "act": 12,
+   "text": "We always ask, do I know him well enough?",
+   "ref": null,
+   "seconds": 2.3,
+   "signals": [
+    "question",
+    "again",
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "poll",
+    "pulse",
+    "polaroid",
+    "pixelsort",
+    "papercut",
+    "paintmelt"
+   ],
+   "meaning": "we always ask",
+   "feeling": "curious",
+   "shows": "viewer doubt in bedroom",
+   "device": "projector",
+   "why": "we always ask, do I know him well enough: the old film",
+   "moves": "the camera shows more and more",
+   "sound": "amb_film"
+  },
+  {
+   "n": 204,
+   "act": 12,
+   "text": "But Paul writes to some very shaky Christians, and he corrects himself in the middle of the sentence.",
+   "ref": null,
+   "seconds": 4.4,
+   "signals": [
+    "contrast",
+    "person"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "polaroid",
+    "pixelsort",
+    "papercut",
+    "paintmelt",
+    "pagefold",
+    "oldfilm"
+   ],
+   "meaning": "Paul writes to shaky Christians and corrects himself in the middle of the sentence",
+   "feeling": "curious",
+   "shows": "paul write in library",
+   "device": "burnedge",
+   "why": "Paul writes to shaky Christians and corrects himself in the middle of the sentence",
+   "moves": "the camera rises",
+   "sound": "amb_pencil, why_break"
+  },
+  {
+   "n": 205,
+   "act": 12,
+   "text": "\"You have come to know God, or rather to be known by God.\"",
+   "ref": "Galatians 4:9",
+   "seconds": 3.6,
+   "signals": [
+    "quote",
+    "you",
+    "choice",
+    "person",
+    "quote"
+   ],
+   "role": "",
+   "ideas": [
+    "stage",
+    "fork",
+    "btn",
+    "forge",
+    "hexes",
+    "starword"
+   ],
+   "meaning": "the correction in the middle",
+   "feeling": "wonder",
+   "shows": "the page Galatians 4:9, the words light up with the voice",
+   "device": "verse",
+   "why": "the correction in the middle: or rather to be known",
+   "moves": "the camera goes closer",
+   "sound": "page_turn, why_chord@:rather"
+  },
+  {
+   "n": 206,
+   "act": 12,
+   "text": "Or rather. I love those two words.",
+   "ref": null,
+   "seconds": 2.3,
+   "signals": [
+    "number",
+    "choice",
+    "heart",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "icemelt",
+    "hexes",
+    "frostover",
+    "thunder",
+    "stormfront",
+    "planetrise"
+   ],
+   "meaning": "or rather",
+   "feeling": "warm",
+   "shows": "in garden the words \"OR RATHER\"",
+   "device": "glassword",
+   "why": "or rather, I love those two words: clear like crystal",
+   "moves": "the camera goes closer",
+   "sound": "sparkle"
+  },
+  {
+   "n": 207,
+   "act": 12,
+   "text": "As if he says, no, wait. The other way around.",
+   "ref": null,
+   "seconds": 2.5,
+   "signals": [
+    "run",
+    "proof",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "milkhoney",
+    "meteors",
+    "matchstrike",
+    "marblebody",
+    "lighthouse",
+    "lensflare"
+   ],
+   "meaning": "wait",
+   "feeling": "wonder",
+   "shows": "viewer in bedroom",
+   "device": "liquidmorph",
+   "why": "wait, it is the other way around: one picture flows into the other",
+   "moves": "the camera shows more and more",
+   "sound": "whoosh_soft"
+  },
+  {
+   "n": 208,
+   "act": 12,
+   "text": "It doesn't start with your grip on him. It starts with his eyes on you.",
+   "ref": null,
+   "seconds": 3.7,
+   "signals": [
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "papercut",
+    "paintmelt",
+    "pagefold",
+    "oldfilm",
+    "oilpaint",
+    "newsprint"
+   ],
+   "meaning": "not your grip on him but his eyes on you",
+   "feeling": "awe",
+   "shows": "viewer in hills judea",
+   "device": "godrays",
+   "why": "not your grip on him but his eyes on you: light falls on you",
+   "moves": "the camera goes along",
+   "sound": "choir_swell"
+  },
+  {
+   "n": 209,
+   "act": 12,
+   "text": "A small child doesn't know much about her father. She can't spell his name.",
+   "ref": null,
+   "seconds": 3.3,
+   "signals": [
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "matchstrike",
+    "marblebody",
+    "lighthouse",
+    "lensflare",
+    "lavafall",
+    "joyburst"
+   ],
+   "meaning": "a small child doesn't know much about her father",
+   "feeling": "warm",
+   "shows": "the picture stays and the words land",
+   "device": "papercut",
+   "why": "a small child doesn't know much about her father, she can't spell his name",
+   "moves": "the camera goes closer",
+   "sound": "sparkle"
+  },
+  {
+   "n": 210,
+   "act": 12,
+   "text": "She doesn't know his age, or his job, or what he paid for the house.",
+   "ref": null,
+   "seconds": 2.7,
+   "signals": [
+    "choice",
+    "forgive",
+    "person",
+    "command"
+   ],
+   "role": "",
+   "ideas": [
+    "cloudbreak",
+    "candleglow",
+    "waterfall",
+    "poollight",
+    "bookopen",
+    "ledger"
+   ],
+   "meaning": "his age",
+   "feeling": "funny",
+   "shows": "in living day",
+   "device": "pointers",
+   "why": "his age, his job, what he paid for the house: she doesn't know",
+   "moves": "the camera goes along",
+   "sound": "pop, pop, pop"
+  },
+  {
+   "n": 211,
+   "act": 12,
+   "text": "But when she falls down in the park, she knows which way to run.",
+   "ref": null,
+   "seconds": 2.7,
+   "signals": [
+    "contrast",
+    "run"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "pagefold",
+    "oldfilm",
+    "oilpaint",
+    "newsprint",
+    "mosaic",
+    "mirrorcrack"
+   ],
+   "meaning": "when she falls down in the park she knows which way to run",
+   "feeling": "joy",
+   "shows": "child run in garden",
+   "device": "blossoms",
+   "why": "when she falls down in the park she knows which way to run",
+   "moves": "the camera shows more and more",
+   "sound": "thud, sparkle"
+  },
+  {
+   "n": 212,
+   "act": 12,
+   "text": "That's it. That's the whole secret of a Christian life.",
+   "ref": null,
+   "seconds": 2.7,
+   "signals": [
+    "hidden",
+    "many",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "fogbank",
+    "firewheel",
+    "smolder",
+    "smokereveal",
+    "sheetlight",
+    "roofdrip"
+   ],
+   "meaning": "that's the whole secret of a Christian life",
+   "feeling": "awe",
+   "shows": "father wrist in living day",
+   "device": "morningroom",
+   "why": "that's the whole secret of a Christian life: morning light",
+   "moves": "the camera rises",
+   "sound": "choir_swell"
+  },
+  {
+   "n": 213,
+   "act": 12,
+   "text": "Do you know which way to run?",
+   "ref": null,
+   "seconds": 1.0,
+   "signals": [
+    "question",
+    "you",
+    "run",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "oilpaint",
+    "newsprint",
+    "mosaic",
+    "mirrorcrack",
+    "mirror",
+    "liquidmorph"
+   ],
+   "meaning": "do you know which way to run",
+   "feeling": "curious",
+   "shows": "the picture stays and the words land",
+   "device": "contourmap",
+   "why": "do you know which way to run: a map",
+   "moves": "the camera goes closer",
+   "sound": "why_note2"
+  },
+  {
+   "n": 214,
+   "act": 12,
+   "text": "\"I am the good shepherd. I know my own, and I'm known by my own.\"",
+   "ref": "John 10:14",
+   "seconds": 3.5,
+   "signals": [
+    "quote",
+    "quote"
+   ],
+   "role": "",
+   "ideas": [
+    "starword",
+    "sandwriting",
+    "lightwrite",
+    "fogmirror",
+    "verse",
+    "letter"
+   ],
+   "meaning": "his own sentence",
+   "feeling": "warm",
+   "shows": "the page John 10:14, the words light up with the voice",
+   "device": "verse",
+   "why": "his own sentence: I know my own",
+   "moves": "the camera goes closer",
+   "sound": "page_turn, choir_swell@:know"
+  },
+  {
+   "n": 215,
+   "act": 12,
+   "text": "He doesn't say, I use my own. He doesn't say, I count my own.",
+   "ref": null,
+   "seconds": 3.9,
+   "signals": [
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "lighthouse",
+    "lensflare",
+    "lavafall",
+    "joyburst",
+    "jewelcity",
+    "inkwater"
+   ],
+   "meaning": "not use my own",
+   "feeling": "serious",
+   "shows": "in sermon hill",
+   "device": "medal",
+   "why": "not use my own, not count my own: no medals",
+   "moves": "the camera shows more and more",
+   "sound": "pop, stamp"
+  },
+  {
+   "n": 216,
+   "act": 12,
+   "text": "I know them.",
+   "ref": null,
+   "seconds": 0.9,
+   "signals": [],
+   "role": "",
+   "ideas": [
+    "lavafall",
+    "joyburst",
+    "jewelcity",
+    "inkwater",
+    "icewalk",
+    "icecrack"
+   ],
+   "meaning": "I know them",
+   "feeling": "awe",
+   "shows": "the picture stays and the words land",
+   "device": "goldenfield",
+   "why": "I know them: he stands in the middle of them",
+   "moves": "the camera goes along",
+   "sound": "choir_swell"
+  },
+  {
+   "n": 217,
+   "act": 13,
+   "text": "Now somebody is asking, can he know me today, and stop knowing me tomorrow?",
+   "ref": null,
+   "seconds": 4.2,
+   "signals": [
+    "question",
+    "list",
+    "time",
+    "person"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "rip",
+    "neonword",
+    "moonroom",
+    "longshadow",
+    "goldenhour",
+    "worlds"
+   ],
+   "meaning": "can he know me today and stop tomorrow",
+   "feeling": "tense",
+   "shows": "viewer doubt in bedroom",
+   "device": "shadowpass",
+   "why": "can he know me today and stop tomorrow: a shadow goes over the room",
+   "moves": "the camera goes closer",
+   "sound": "why_shadow"
+  },
+  {
+   "n": 218,
+   "act": 13,
+   "text": "I'll be honest. Christians have argued about that for centuries.",
+   "ref": null,
+   "seconds": 2.9,
+   "signals": [
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "jewelcity",
+    "inkwater",
+    "icewalk",
+    "icecrack",
+    "hurricane",
+    "holyfire"
+   ],
+   "meaning": "honest",
+   "feeling": "calm",
+   "shows": "in church old",
+   "device": "arches",
+   "why": "honest: Christians have argued about that for centuries, two doors",
+   "moves": "the camera goes along",
+   "sound": "stone_roll, stone_roll"
+  },
+  {
+   "n": 219,
+   "act": 13,
+   "text": "Some say, whoever really belongs to him can never be lost.",
+   "ref": null,
+   "seconds": 3.2,
+   "signals": [
+    "hidden",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "smolder",
+    "smokereveal",
+    "sheetlight",
+    "roofdrip",
+    "fogbank",
+    "well"
+   ],
+   "meaning": "who really belongs to him can never be lost",
+   "feeling": "hope",
+   "shows": "the picture stays and the words land",
+   "device": "netcast",
+   "why": "who really belongs to him can never be lost: a net that holds them all",
+   "moves": "the camera shows more and more",
+   "sound": "amb_sea"
+  },
+  {
+   "n": 220,
+   "act": 13,
+   "text": "Others say, the Bible warns us so seriously, because somebody can walk away.",
+   "ref": null,
+   "seconds": 4.2,
+   "signals": [
+    "cause",
+    "you",
+    "run",
+    "journey",
+    "proof",
+    "person",
+    "answer"
+   ],
+   "role": "",
+   "ideas": [
+    "starflight",
+    "dollyzoom",
+    "bethstar",
+    "icewalk",
+    "icecrack",
+    "hurricane"
+   ],
+   "meaning": "others say the Bible warns us because somebody can walk away",
+   "feeling": "tense",
+   "shows": "son far in hills judea",
+   "device": "dustdevil",
+   "why": "others say the Bible warns us because somebody can walk away: alone in the dust",
+   "moves": "the camera rises",
+   "sound": "wind_gust"
+  },
+  {
+   "n": 221,
+   "act": 13,
+   "text": "Good people, with the same Bible, on both sides.",
+   "ref": null,
+   "seconds": 2.5,
+   "signals": [
+    "proof",
+    "many",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "bookstacks",
+    "tidalwave",
+    "stampede",
+    "spread",
+    "locusts",
+    "slices"
+   ],
+   "meaning": "good people with the same Bible on both sides",
+   "feeling": "calm",
+   "shows": "augustine in church old the words \"ONE BIBLE\"",
+   "device": "bookopen",
+   "why": "good people with the same Bible on both sides: one open book",
+   "moves": "the camera goes closer",
+   "sound": "page_turn"
+  },
+  {
+   "n": 222,
+   "act": 13,
+   "text": "But look at what they agree on.",
+   "ref": null,
+   "seconds": 1.1,
+   "signals": [
+    "contrast"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "mosaic",
+    "mirrorcrack",
+    "liquidmorph",
+    "kaleido",
+    "hexreveal",
+    "goldleaf"
+   ],
+   "meaning": "look at what they agree on",
+   "feeling": "curious",
+   "shows": "three men in beach",
+   "device": "mirrorlake",
+   "why": "look at what they agree on: the same picture above and below",
+   "moves": "the camera shows more and more",
+   "sound": "why_note1"
+  },
+  {
+   "n": 223,
+   "act": 13,
+   "text": "Nobody says that he throws out a child who comes back.",
+   "ref": null,
+   "seconds": 2.2,
+   "signals": [
+    "hidden",
+    "proof",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "sheetlight",
+    "roofdrip",
+    "redacted",
+    "fogbank",
+    "well",
+    "lamp"
+   ],
+   "meaning": "nobody says that he throws out a child who comes back",
+   "feeling": "warm",
+   "shows": "son home in hills judea",
+   "device": "joyburst",
+   "why": "nobody says that he throws out a child who comes back",
+   "moves": "the camera goes along",
+   "sound": "choir_swell"
+  },
+  {
+   "n": 224,
+   "act": 13,
+   "text": "Nobody says that one bad night cancels his love.",
+   "ref": null,
+   "seconds": 2.9,
+   "signals": [
+    "time",
+    "number",
+    "heart",
+    "hidden",
+    "proof",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "planetrise",
+    "drought",
+    "stainedlight",
+    "smolder",
+    "moonroom",
+    "longshadow"
+   ],
+   "meaning": "nobody says that one bad night cancels his love",
+   "feeling": "hope",
+   "shows": "viewer sad in bedroom",
+   "device": "cloudbreak",
+   "why": "nobody says that one bad night cancels his love: light breaks through",
+   "moves": "the camera goes closer",
+   "sound": "choir_swell"
+  },
+  {
+   "n": 225,
+   "act": 13,
+   "text": "And nobody says that you're held by the strength of your own hand.",
+   "ref": null,
+   "seconds": 2.8,
+   "signals": [
+    "you",
+    "hidden",
+    "proof"
+   ],
+   "role": "",
+   "ideas": [
+    "doublexposure",
+    "glassword",
+    "glassbreak",
+    "redacted",
+    "fogbank",
+    "tileflip"
+   ],
+   "meaning": "nobody says you're held by the strength of your own hand",
+   "feeling": "serious",
+   "shows": "viewer hands in hills judea",
+   "device": "flood",
+   "why": "nobody says you're held by the strength of your own hand: the water is stronger",
+   "moves": "the camera goes along",
+   "sound": "amb_deep"
+  },
+  {
+   "n": 226,
+   "act": 13,
+   "text": "\"They will never perish, and no one will snatch them out of my hand.\"",
+   "ref": "John 10:28",
+   "seconds": 3.3,
+   "signals": [
+    "quote",
+    "number",
+    "person",
+    "quote"
+   ],
+   "role": "",
+   "ideas": [
+    "lightwrite",
+    "fogmirror",
+    "bubblepic",
+    "verse",
+    "letter",
+    "seal"
+   ],
+   "meaning": "the promise about his hand",
+   "feeling": "awe",
+   "shows": "the page John 10:28, the words light up with the voice",
+   "device": "verse",
+   "why": "the promise about his hand: no one will snatch them",
+   "moves": "the camera goes closer",
+   "sound": "page_turn, choir_swell@:no"
+  },
+  {
+   "n": 227,
+   "act": 13,
+   "text": "When a father crosses a street with a small child, who's holding whom?",
+   "ref": null,
+   "seconds": 3.1,
+   "signals": [
+    "question",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "icewalk",
+    "icecrack",
+    "hurricane",
+    "holyfire",
+    "hillmist",
+    "halospin"
+   ],
+   "meaning": "a father crosses a street with a small child",
+   "feeling": "warm",
+   "shows": "father wrist in street",
+   "device": "windlines",
+   "why": "a father crosses a street with a small child, who's holding whom",
+   "moves": "the camera shows more and more",
+   "sound": "thud, why_note2"
+  },
+  {
+   "n": 228,
+   "act": 13,
+   "text": "The child thinks that she's holding his finger.",
+   "ref": null,
+   "seconds": 1.7,
+   "signals": [],
+   "role": "",
+   "ideas": [
+    "hurricane",
+    "holyfire",
+    "hillmist",
+    "halospin",
+    "hailstorm",
+    "groundsplit"
+   ],
+   "meaning": "the child thinks that she's holding his finger",
+   "feeling": "funny",
+   "shows": "the picture stays and the words land",
+   "device": "brushpaint",
+   "why": "the child thinks that she's holding his finger: a child's picture",
+   "moves": "the camera rises",
+   "sound": "amb_pencil, boing"
+  },
+  {
+   "n": 229,
+   "act": 13,
+   "text": "But his hand is around her wrist.",
+   "ref": null,
+   "seconds": 1.6,
+   "signals": [
+    "contrast"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "liquidmorph",
+    "kaleido",
+    "hexreveal",
+    "goldleaf",
+    "glitch",
+    "flutedglass"
+   ],
+   "meaning": "but his hand is around her wrist",
+   "feeling": "awe",
+   "shows": "in street, figure",
+   "device": "figure",
+   "why": "but his hand is around her wrist: we go close to the hands",
+   "moves": "the camera walks from point to point",
+   "sound": "choir_swell, why_chord"
+  },
+  {
+   "n": 230,
+   "act": 14,
+   "text": "And now I have to show you the man that I promised you.",
+   "ref": null,
+   "seconds": 2.7,
+   "signals": [
+    "you",
+    "prophecy"
+   ],
+   "role": "",
+   "ideas": [
+    "stitch",
+    "arrowshot",
+    "constel",
+    "mirror",
+    "hexreveal",
+    "goldleaf"
+   ],
+   "meaning": "now the man that I promised you",
+   "feeling": "serious",
+   "shows": "in palace dark",
+   "device": "candle",
+   "why": "now the man that I promised you: a small flame",
+   "moves": "the camera goes closer",
+   "sound": "amb_fire_soft"
+  },
+  {
+   "n": 231,
+   "act": 14,
+   "text": "It's Friday. There are three crosses on a hill.",
+   "ref": null,
+   "seconds": 2.8,
+   "signals": [
+    "number",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "hillmist",
+    "halospin",
+    "hailstorm",
+    "groundsplit",
+    "gravesealed",
+    "grassgrow"
+   ],
+   "meaning": "Friday",
+   "feeling": "sad",
+   "shows": "thief cross, jesus cross, thief cross in golgotha",
+   "device": "bloodmoon",
+   "why": "Friday, three crosses on a hill",
+   "moves": "the camera shows more and more",
+   "sound": "wind_gust"
+  },
+  {
+   "n": 232,
+   "act": 14,
+   "text": "On one of them hangs a thief. By his own words, he deserves it.",
+   "ref": null,
+   "seconds": 3.5,
+   "signals": [
+    "number",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "hailstorm",
+    "groundsplit",
+    "gravesealed",
+    "grassgrow",
+    "grapes",
+    "goldshine"
+   ],
+   "meaning": "a thief",
+   "feeling": "sad",
+   "shows": "the picture stays and the words land",
+   "device": "smolder",
+   "why": "a thief, and by his own words he deserves it: it still burns in him",
+   "moves": "the camera goes along",
+   "sound": "amb_fire_soft, boom_low"
+  },
+  {
+   "n": 233,
+   "act": 14,
+   "text": "Let's look at his suitcase.",
+   "ref": null,
+   "seconds": 0.7,
+   "signals": [
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "gravesealed",
+    "grassgrow",
+    "grapes",
+    "goldshine",
+    "goldmelt",
+    "goldenfield"
+   ],
+   "meaning": "let's look at his suitcase",
+   "feeling": "curious",
+   "shows": "in golgotha",
+   "device": "figure",
+   "why": "let's look at his suitcase: it is empty",
+   "moves": "the camera walks from point to point",
+   "sound": "thud, why_note3"
+  },
+  {
+   "n": 234,
+   "act": 14,
+   "text": "Baptized? We don't know of it. Church? Never. Good works? No time left.",
+   "ref": null,
+   "seconds": 6.0,
+   "signals": [
+    "you",
+    "journey",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "fountain",
+    "foamshore",
+    "firesword",
+    "firering",
+    "dustroad",
+    "dropcrown"
+   ],
+   "meaning": "baptized",
+   "feeling": "sad",
+   "shows": "in golgotha",
+   "device": "boxes",
+   "why": "baptized, church, good works: nothing is ticked",
+   "moves": "the camera goes closer",
+   "sound": "stamp, stamp, stamp"
+  },
+  {
+   "n": 235,
+   "act": 14,
+   "text": "He can't even fold his hands to pray. They're nailed to the wood.",
+   "ref": null,
+   "seconds": 2.9,
+   "signals": [
+    "prayer",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "skylanterns",
+    "incense",
+    "candlerow",
+    "well",
+    "ladder",
+    "grapes"
+   ],
+   "meaning": "he can't even fold his hands",
+   "feeling": "sad",
+   "shows": "the words \"NAILED\"",
+   "device": "woodcarve",
+   "why": "he can't even fold his hands, they're nailed to the wood",
+   "moves": "the camera goes along",
+   "sound": "hammer_clang"
+  },
+  {
+   "n": 236,
+   "act": 14,
+   "text": "He has maybe a few hours. And not one thing to show.",
+   "ref": null,
+   "seconds": 3.3,
+   "signals": [
+    "contrast",
+    "number",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "hexreveal",
+    "goldleaf",
+    "glitch",
+    "flutedglass",
+    "filmstrip",
+    "filmburn"
+   ],
+   "meaning": "maybe a few hours and not one thing to show",
+   "feeling": "tense",
+   "shows": "in golgotha",
+   "device": "sundial",
+   "why": "maybe a few hours and not one thing to show: the shadow runs",
+   "moves": "the camera shows more and more",
+   "sound": "tick, tick"
+  },
+  {
+   "n": 237,
+   "act": 14,
+   "text": "So he does the only thing that he can still do. He turns his head.",
+   "ref": null,
+   "seconds": 4.1,
+   "signals": [
+    "cause",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "grapes",
+    "goldshine",
+    "goldmelt",
+    "goldenfield",
+    "glory",
+    "galaxy"
+   ],
+   "meaning": "the only thing he can still do",
+   "feeling": "wonder",
+   "shows": "thief cross, jesus cross in golgotha",
+   "device": "eclipse",
+   "why": "the only thing he can still do, he turns his head: in the dark",
+   "moves": "the camera rises",
+   "sound": "why_note2"
+  },
+  {
+   "n": 238,
+   "act": 14,
+   "text": "He doesn't say, Lord, Lord, look at what I did.",
+   "ref": null,
+   "seconds": 2.5,
+   "signals": [
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "goldmelt",
+    "goldenfield",
+    "glory",
+    "galaxy",
+    "frostover",
+    "flamewipe"
+   ],
+   "meaning": "he doesn't say Lord",
+   "feeling": "serious",
+   "shows": "in golgotha the words \"LOOK WHAT I DID\"",
+   "device": "ashword",
+   "why": "he doesn't say Lord, Lord, look at what I did: the words blow away",
+   "moves": "the camera goes closer",
+   "sound": "wind_gust"
+  },
+  {
+   "n": 239,
+   "act": 14,
+   "text": "He says something so short that you can say it with your last breath.",
+   "ref": null,
+   "seconds": 3.0,
+   "signals": [
+    "cause",
+    "you",
+    "proof",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "mirror",
+    "glitch",
+    "footprints",
+    "flutedglass",
+    "filmstrip",
+    "filmburn"
+   ],
+   "meaning": "so short that you can say it with your last breath",
+   "feeling": "sad",
+   "shows": "thief cross in golgotha",
+   "device": "coldbreath",
+   "why": "so short that you can say it with your last breath: breath in the cold",
+   "moves": "the camera shows more and more",
+   "sound": "heartbeat"
+  },
+  {
+   "n": 240,
+   "act": 14,
+   "text": "\"Lord, remember me when you come into your Kingdom.\"",
+   "ref": "Luke 23:42",
+   "seconds": 2.4,
+   "signals": [
+    "quote",
+    "you",
+    "person",
+    "quote"
+   ],
+   "role": "",
+   "ideas": [
+    "forge",
+    "bubblepic",
+    "verse",
+    "scrollopen",
+    "letter",
+    "seal"
+   ],
+   "meaning": "his whole prayer in two words",
+   "feeling": "awe",
+   "shows": "the page Luke 23:42, the words light up with the voice",
+   "device": "verse",
+   "why": "his whole prayer in two words: remember me",
+   "moves": "the camera goes closer",
+   "sound": "page_turn, choir_swell@:remember"
+  },
+  {
+   "n": 241,
+   "act": 14,
+   "text": "Remember me.",
+   "ref": null,
+   "seconds": 0.6,
+   "signals": [
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "glory",
+    "galaxy",
+    "frostover",
+    "flamewipe",
+    "fishschool",
+    "firstlight"
+   ],
+   "meaning": "remember me",
+   "feeling": "sad",
+   "shows": "the words \"REMEMBER ME\"",
+   "device": "sandwriting",
+   "why": "remember me: written in the sand",
+   "moves": "the camera goes along",
+   "sound": "amb_sea"
+  },
+  {
+   "n": 242,
+   "act": 14,
+   "text": "It isn't a report. It's a man who knows who he is, and who knows who's hanging next to him.",
+   "ref": null,
+   "seconds": 4.5,
+   "signals": [
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "frostover",
+    "flamewipe",
+    "fishschool",
+    "firstlight",
+    "firewings",
+    "firetext"
+   ],
+   "meaning": "not a report",
+   "feeling": "awe",
+   "shows": "thief cross in golgotha",
+   "device": "crosslight",
+   "why": "not a report, a man who knows who's hanging next to him: the cross shines",
+   "moves": "the camera goes closer",
+   "sound": "choir_swell"
+  },
+  {
+   "n": 243,
+   "act": 14,
+   "text": "And Jesus doesn't say, I never knew you. He doesn't say, let me check the list.",
+   "ref": null,
+   "seconds": 3.8,
+   "signals": [
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "footprints",
+    "flutedglass",
+    "filmstrip",
+    "filmburn",
+    "eyereflect",
+    "embroidery"
+   ],
+   "meaning": "he doesn't say I never knew you",
+   "feeling": "hope",
+   "shows": "in golgotha",
+   "device": "gavel",
+   "why": "he doesn't say I never knew you, no check of the list: the judge puts it away",
+   "moves": "the camera goes along",
+   "sound": "hammer_clang"
+  },
+  {
+   "n": 244,
+   "act": 14,
+   "text": "\"Assuredly I tell you, today you will be with me in Paradise.\"",
+   "ref": "Luke 23:43",
+   "seconds": 3.2,
+   "signals": [
+    "quote",
+    "time",
+    "you",
+    "person",
+    "quote"
+   ],
+   "role": "",
+   "ideas": [
+    "starword",
+    "moonroom",
+    "longshadow",
+    "lightwrite",
+    "lightrain",
+    "goldenhour"
+   ],
+   "meaning": "the answer is in the middle",
+   "feeling": "joy",
+   "shows": "the page Luke 23:43, the words light up with the voice",
+   "device": "verse",
+   "why": "the answer is in the middle: today with me",
+   "moves": "the camera goes closer",
+   "sound": "page_turn, choir_swell@:today"
+  },
+  {
+   "n": 245,
+   "act": 14,
+   "text": "With me.",
+   "ref": null,
+   "seconds": 0.6,
+   "signals": [
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "fishschool",
+    "firstlight",
+    "firewings",
+    "firetext",
+    "firesword",
+    "firering"
+   ],
+   "meaning": "with me",
+   "feeling": "awe",
+   "shows": "jesus cross in golgotha the words \"WITH ME\"",
+   "device": "supernova",
+   "why": "with me: the word breaks open in light",
+   "moves": "the camera shows more and more",
+   "sound": "choir_swell, why_chord"
+  },
+  {
+   "n": 246,
+   "act": 14,
+   "text": "That's the word that was missing, at that door. With.",
+   "ref": null,
+   "seconds": 2.9,
+   "signals": [
+    "word",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "rain",
+    "firewings",
+    "firetext",
+    "firesword",
+    "firering",
+    "firelake"
+   ],
+   "meaning": "that's the word that was missing at that door",
+   "feeling": "wonder",
+   "shows": "in temple the words \"WITH\"",
+   "device": "wineturn",
+   "why": "that's the word that was missing at that door, with: it fills up",
+   "moves": "the camera rises",
+   "sound": "choir_swell"
+  },
+  {
+   "n": 247,
+   "act": 14,
+   "text": "They did everything for him. They never were with him.",
+   "ref": null,
+   "seconds": 2.9,
+   "signals": [
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "firetext",
+    "firesword",
+    "firering",
+    "firelake",
+    "firehail",
+    "fireeyes"
+   ],
+   "meaning": "they did everything for him and never were with him",
+   "feeling": "sad",
+   "shows": "in night count",
+   "device": "domino",
+   "why": "they did everything for him and never were with him: it all falls",
+   "moves": "the camera goes closer",
+   "sound": "thud, thud"
+  },
+  {
+   "n": 248,
+   "act": 14,
+   "text": "And a thief was with him for one afternoon. And it was enough.",
+   "ref": null,
+   "seconds": 2.9,
+   "signals": [
+    "number"
+   ],
+   "role": "",
+   "ideas": [
+    "firering",
+    "firelake",
+    "firehail",
+    "fireeyes",
+    "firebody",
+    "fireball"
+   ],
+   "meaning": "a thief was with him for one afternoon",
+   "feeling": "joy",
+   "shows": "the picture stays and the words land",
+   "device": "jewelcity",
+   "why": "a thief was with him for one afternoon, and it was enough: a new city shines",
+   "moves": "the camera shows more and more",
+   "sound": "choir_swell"
+  },
+  {
+   "n": 249,
+   "act": 15,
+   "text": "So let's open your suitcase now.",
+   "ref": null,
+   "seconds": 1.5,
+   "signals": [
+    "cause",
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "filmstrip",
+    "filmburn",
+    "eyereflect",
+    "embroidery",
+    "deepfall",
+    "deepcamera"
+   ],
+   "meaning": "let's open your suitcase now",
+   "feeling": "warm",
+   "shows": "in lineup, figure",
+   "device": "figure",
+   "why": "let's open your suitcase now: it lies in front of us",
+   "moves": "the camera walks from point to point",
+   "sound": "thud, door_creak"
+  },
+  {
+   "n": 250,
+   "act": 15,
+   "text": "Do you remember what you put inside?",
+   "ref": null,
+   "seconds": 1.1,
+   "signals": [
+    "question",
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "eyereflect",
+    "embroidery",
+    "deepfall",
+    "deepcamera",
+    "cubeturn",
+    "crashzoom"
+   ],
+   "meaning": "do you remember what you put inside",
+   "feeling": "curious",
+   "shows": "suitcase closed in lineup",
+   "device": "filmstrip",
+   "why": "do you remember what you put inside: picture after picture",
+   "moves": "the camera goes along",
+   "sound": "click"
+  },
+  {
+   "n": 251,
+   "act": 15,
+   "text": "Maybe it was your church. Keep going there. But leave it out of the suitcase.",
+   "ref": null,
+   "seconds": 3.5,
+   "signals": [
+    "contrast",
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "deepfall",
+    "deepcamera",
+    "cubeturn",
+    "crashzoom",
+    "contourmap",
+    "comicpop"
+   ],
+   "meaning": "your church",
+   "feeling": "warm",
+   "shows": "people in church old",
+   "device": "candlerow",
+   "why": "your church, keep going there, but leave it out of the suitcase",
+   "moves": "the camera goes closer",
+   "sound": "choir_swell"
+  },
+  {
+   "n": 252,
+   "act": 15,
+   "text": "Maybe it was your good heart. The bad things that you never did.",
+   "ref": null,
+   "seconds": 3.0,
+   "signals": [
+    "you",
+    "heart",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "thunder",
+    "stormfront",
+    "lavaflow",
+    "emberheart",
+    "burnedge",
+    "blossoms"
+   ],
+   "meaning": "your good heart",
+   "feeling": "serious",
+   "shows": "in lineup, heart",
+   "device": "heart",
+   "why": "your good heart, the bad things you never did: the little doors open",
+   "moves": "the camera goes along",
+   "sound": "heartbeat"
+  },
+  {
+   "n": 253,
+   "act": 15,
+   "text": "Take it out. Put it on the floor. All of it.",
+   "ref": null,
+   "seconds": 2.3,
+   "signals": [
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "firehail",
+    "fireeyes",
+    "firebody",
+    "fireball",
+    "featherfall",
+    "emberfall"
+   ],
+   "meaning": "take it out",
+   "feeling": "calm",
+   "shows": "in lineup, pile",
+   "device": "pile",
+   "why": "take it out, put it on the floor, all of it: pictures on the ground",
+   "moves": "the camera shows more and more",
+   "sound": "paper_snap, paper_snap, paper_snap"
+  },
+  {
+   "n": 254,
+   "act": 15,
+   "text": "How does the handle feel now?",
+   "ref": null,
+   "seconds": 1.2,
+   "signals": [
+    "question",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "firebody",
+    "fireball",
+    "featherfall",
+    "emberfall",
+    "eclipse",
+    "earthquake"
+   ],
+   "meaning": "how does the handle feel now",
+   "feeling": "joy",
+   "shows": "viewer in lineup",
+   "device": "featherfall",
+   "why": "how does the handle feel now: light like a feather",
+   "moves": "the camera rises",
+   "sound": "sparkle"
+  },
+  {
+   "n": 255,
+   "act": 15,
+   "text": "You don't have to throw your good works away. He's going to love them.",
+   "ref": null,
+   "seconds": 3.2,
+   "signals": [
+    "you",
+    "run",
+    "heart",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "lavaflow",
+    "emberheart",
+    "burnedge",
+    "blossoms",
+    "heartbeat",
+    "heart"
+   ],
+   "meaning": "you don't have to throw your good works away",
+   "feeling": "warm",
+   "shows": "jesus hug in garden",
+   "device": "milkhoney",
+   "why": "you don't have to throw your good works away, he's going to love them",
+   "moves": "the camera goes closer",
+   "sound": "amb_leaves, choir_swell"
+  },
+  {
+   "n": 256,
+   "act": 15,
+   "text": "But they're not your ticket. They're a gift that you bring to someone who already knows your name.",
+   "ref": null,
+   "seconds": 4.2,
+   "signals": [
+    "contrast",
+    "you",
+    "person"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "cubeturn",
+    "crashzoom",
+    "contourmap",
+    "comicpop",
+    "clothwave",
+    "chalkboard"
+   ],
+   "meaning": "not your ticket but a gift to someone who already knows your name",
+   "feeling": "joy",
+   "shows": "in last door open",
+   "device": "gift",
+   "why": "not your ticket but a gift to someone who already knows your name",
+   "moves": "the camera shows more and more",
+   "sound": "stamp, paper_snap"
+  },
+  {
+   "n": 257,
+   "act": 15,
+   "text": "So what do you do tonight? Not a program. Not ten steps.",
+   "ref": null,
+   "seconds": 3.7,
+   "signals": [
+    "contrast",
+    "cause",
+    "time",
+    "number",
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "timetunnel",
+    "contourmap",
+    "comicpop",
+    "clothwave",
+    "chalkboard",
+    "cardflip"
+   ],
+   "meaning": "what do you do tonight",
+   "feeling": "calm",
+   "shows": "in bedroom",
+   "device": "progress",
+   "why": "what do you do tonight, not a program, not ten steps: an empty bar",
+   "moves": "the camera goes along",
+   "sound": "why_break"
+  },
+  {
+   "n": 258,
+   "act": 15,
+   "text": "Go into your room. Close the door. Put the phone away.",
+   "ref": null,
+   "seconds": 2.8,
+   "signals": [
+    "you",
+    "run",
+    "person",
+    "command"
+   ],
+   "role": "",
+   "ideas": [
+    "phone",
+    "comicpop",
+    "clothwave",
+    "chalkboard",
+    "cardflip",
+    "btn"
+   ],
+   "meaning": "go into your room",
+   "feeling": "calm",
+   "shows": "host tired in bedroom",
+   "device": "wetglass",
+   "why": "go into your room, close the door, put the phone away: rain outside",
+   "moves": "the camera goes closer",
+   "sound": "door_creak, click"
+  },
+  {
+   "n": 259,
+   "act": 15,
+   "text": "And say one true sentence to him. Not a beautiful one. A true one.",
+   "ref": null,
+   "seconds": 4.1,
+   "signals": [
+    "contrast",
+    "number",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "duel",
+    "columns",
+    "clothwave",
+    "chalkboard",
+    "cardflip",
+    "brushpaint"
+   ],
+   "meaning": "one true sentence",
+   "feeling": "calm",
+   "shows": "viewer in night count",
+   "device": "cometpass",
+   "why": "one true sentence, not a beautiful one: one small light goes up",
+   "moves": "the camera goes along",
+   "sound": "why_note1"
+  },
+  {
+   "n": 260,
+   "act": 15,
+   "text": "Lord, I'm tired. Lord, I'm angry with you. Lord, there's something that I've never told you.",
+   "ref": null,
+   "seconds": 5.7,
+   "signals": [
+    "you",
+    "heart",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "burnedge",
+    "blossoms",
+    "heartbeat",
+    "heart",
+    "mirrorworld",
+    "icemelt"
+   ],
+   "meaning": "Lord",
+   "feeling": "warm",
+   "shows": "jesus preach, host tired in courtyard",
+   "device": "campfire",
+   "why": "Lord, I'm tired, I'm angry, there's something I've never told you: at one fire with him",
+   "moves": "the camera shows more and more",
+   "sound": "amb_fire_soft"
+  },
+  {
+   "n": 261,
+   "act": 15,
+   "text": "And then open that room.",
+   "ref": null,
+   "seconds": 1.2,
+   "signals": [
+    "time"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "longshadow",
+    "goldenhour",
+    "worlds",
+    "sundial",
+    "rails",
+    "eclipse"
+   ],
+   "meaning": "and then open that room",
+   "feeling": "hope",
+   "shows": "in locked room",
+   "device": "veiltear",
+   "why": "and then open that room: the curtain tears from the top",
+   "moves": "the camera rises",
+   "sound": "paper_snap, choir_swell"
+  },
+  {
+   "n": 262,
+   "act": 15,
+   "text": "He won't be shocked. He's been standing in front of it for years.",
+   "ref": null,
+   "seconds": 2.7,
+   "signals": [
+    "time",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "worlds",
+    "sundial",
+    "rails",
+    "eclipse",
+    "dial",
+    "crosslight"
+   ],
+   "meaning": "he won't be shocked",
+   "feeling": "warm",
+   "shows": "the picture stays and the words land",
+   "device": "scroll",
+   "why": "he won't be shocked, he's been standing in front of it for years: year after year",
+   "moves": "the camera goes closer",
+   "sound": "page_turn, page_turn, page_turn"
+  },
+  {
+   "n": 263,
+   "act": 15,
+   "text": "And tomorrow, do it again. That's how you get to know someone. It isn't magic. It's evenings.",
+   "ref": null,
+   "seconds": 6.0,
+   "signals": [
+    "again",
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "clothwave",
+    "chalkboard",
+    "cardflip",
+    "btn",
+    "brushpaint",
+    "bookopen"
+   ],
+   "meaning": "tomorrow do it again",
+   "feeling": "warm",
+   "shows": "host tired, jesus preach in house night",
+   "device": "moonphases",
+   "why": "tomorrow do it again, that's how you get to know someone, it's evenings: moon after moon",
+   "moves": "the camera shows more and more",
+   "sound": "crickets_night, choir_swell"
+  },
+  {
+   "n": 264,
+   "act": 16,
+   "text": "It's night. There's a door. And a long line of people.",
+   "ref": null,
+   "seconds": 3.7,
+   "signals": [
+    "time",
+    "many",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "rails",
+    "eclipse",
+    "dial",
+    "crosslight",
+    "candle",
+    "bloodmoon"
+   ],
+   "meaning": "it's night",
+   "feeling": "calm",
+   "shows": "door line in last door",
+   "device": "fireflies",
+   "why": "it's night, there's a door and a long line of people: small lights",
+   "moves": "the camera goes along",
+   "sound": "crickets_night"
+  },
+  {
+   "n": 265,
+   "act": 16,
+   "text": "Some of them have very heavy bags.",
+   "ref": null,
+   "seconds": 1.7,
+   "signals": [
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "featherfall",
+    "emberfall",
+    "earthquake",
+    "dustroad",
+    "dustdevil",
+    "drybones"
+   ],
+   "meaning": "some of them have very heavy bags",
+   "feeling": "sad",
+   "shows": "in last door",
+   "device": "giants",
+   "why": "some of them have very heavy bags: big and bigger",
+   "moves": "the camera goes closer",
+   "sound": "thud"
+  },
+  {
+   "n": 266,
+   "act": 16,
+   "text": "And you're standing there with empty hands.",
+   "ref": null,
+   "seconds": 1.9,
+   "signals": [
+    "you"
+   ],
+   "role": "",
+   "ideas": [
+    "cardflip",
+    "btn",
+    "brushpaint",
+    "bookopen",
+    "bokehfade",
+    "blueprint"
+   ],
+   "meaning": "you're standing there with empty hands",
+   "feeling": "hope",
+   "shows": "viewer hands",
+   "device": "lightstairs",
+   "why": "you're standing there with empty hands: steps of light",
+   "moves": "the camera goes along",
+   "sound": "sparkle"
+  },
+  {
+   "n": 267,
+   "act": 16,
+   "text": "You knock.",
+   "ref": null,
+   "seconds": 0.2,
+   "signals": [
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "brushpaint",
+    "bookopen",
+    "bokehfade",
+    "blueprint",
+    "wellshaft",
+    "potterwheel"
+   ],
+   "meaning": "you knock",
+   "feeling": "tense",
+   "shows": "viewer knock in last door",
+   "device": "heartbeat",
+   "why": "you knock: your heart beats",
+   "moves": "the camera shows more and more",
+   "sound": "thud, heartbeat"
+  },
+  {
+   "n": 268,
+   "act": 16,
+   "text": "And this time you don't say, look at what I did.",
+   "ref": null,
+   "seconds": 2.2,
+   "signals": [
+    "you"
+   ],
+   "role": "END",
+   "ideas": [
+    "bokehfade",
+    "blueprint",
+    "wellshaft",
+    "potterwheel",
+    "potshatter",
+    "oillamp"
+   ],
+   "meaning": "this time you don't say look at what I did",
+   "feeling": "calm",
+   "shows": "suitcase full in last door",
+   "device": "dissolvedust",
+   "why": "this time you don't say look at what I did: the suitcase goes away like dust",
+   "moves": "the camera rises",
+   "sound": "wind_gust"
+  },
+  {
+   "n": 269,
+   "act": 16,
+   "text": "You say, it's me.",
+   "ref": null,
+   "seconds": 1.2,
+   "signals": [
+    "you",
+    "person"
+   ],
+   "role": "END",
+   "ideas": [
+    "wellshaft",
+    "potterwheel",
+    "potshatter",
+    "oillamp",
+    "lightrain",
+    "fireflies"
+   ],
+   "meaning": "you say it's me",
+   "feeling": "warm",
+   "shows": "in last door",
+   "device": "orbit",
+   "why": "you say it's me: two small words in the middle",
+   "moves": "the camera goes closer",
+   "sound": "pop, pop"
+  },
+  {
+   "n": 270,
+   "act": 16,
+   "text": "And the door opens. And you see his face. And he isn't surprised at all.",
+   "ref": null,
+   "seconds": 4.6,
+   "signals": [
+    "you"
+   ],
+   "role": "END",
+   "ideas": [
+    "potshatter",
+    "oillamp",
+    "lightrain",
+    "fireflies",
+    "doorlight",
+    "dissolvedust"
+   ],
+   "meaning": "the door opens",
+   "feeling": "awe",
+   "shows": "jesus hug in last door open",
+   "device": "glory",
+   "why": "the door opens, you see his face and he isn't surprised at all",
+   "moves": "the camera shows more and more",
+   "sound": "door_creak, choir_swell, why_chord"
+  },
+  {
+   "n": 271,
+   "act": 16,
+   "text": "\"My sheep hear my voice, and I know them, and they follow me.\"",
+   "ref": "John 10:27",
+   "seconds": 3.3,
+   "signals": [
+    "quote",
+    "list",
+    "person",
+    "quote"
+   ],
+   "role": "END",
+   "ideas": [
+    "verse",
+    "three",
+    "pile",
+    "chips",
+    "boxes",
+    "letter"
+   ],
+   "meaning": "the opposite of the scary sentence",
+   "feeling": "awe",
+   "shows": "the page John 10:27, the words light up with the voice",
+   "device": "verse",
+   "why": "the opposite of the scary sentence: I know them",
+   "moves": "the camera goes closer",
+   "sound": "page_turn, choir_swell@:know"
+  },
+  {
+   "n": 272,
+   "act": 16,
+   "text": "I know them.",
+   "ref": null,
+   "seconds": 0.7,
+   "signals": [],
+   "role": "END",
+   "ideas": [
+    "earthquake",
+    "dustroad",
+    "dustdevil",
+    "drybones",
+    "dropcrown",
+    "dewdrops"
+   ],
+   "meaning": "I know them",
+   "feeling": "warm",
+   "shows": "the picture stays and the words land",
+   "device": "window",
+   "why": "I know them: our window is full of light",
+   "moves": "the camera goes along",
+   "sound": "glass, why_note4"
+  },
+  {
+   "n": 273,
+   "act": 16,
+   "text": "So tell me. What did you put in your suitcase at the beginning? And is it still there?",
+   "ref": null,
+   "seconds": 4.5,
+   "signals": [
+    "question",
+    "cause",
+    "you",
+    "person"
+   ],
+   "role": "END",
+   "ideas": [
+    "lightrain",
+    "knock",
+    "heart",
+    "fireflies",
+    "doorlight",
+    "dissolvedust"
+   ],
+   "meaning": "what did you put in your suitcase and is it still there",
+   "feeling": "curious",
+   "shows": "in lineup, figure",
+   "device": "figure",
+   "why": "what did you put in your suitcase and is it still there: it is empty now",
+   "moves": "the camera walks from point to point",
+   "sound": "why_note2"
+  },
+  {
+   "n": 274,
+   "act": 16,
+   "text": "If you want, write only three words. Lord, remember me.",
+   "ref": null,
+   "seconds": 3.7,
+   "signals": [
+    "number",
+    "you",
+    "person"
+   ],
+   "role": "END",
+   "ideas": [
+    "fireflies",
+    "doorlight",
+    "dissolvedust",
+    "anointoil",
+    "lids",
+    "rackfocus"
+   ],
+   "meaning": "write only three words",
+   "feeling": "warm",
+   "shows": "the words \"LORD,\nREMEMBER ME\"",
+   "device": "starword",
+   "why": "write only three words: they stand in the sky",
+   "moves": "the camera goes closer",
+   "sound": "choir_swell"
+  },
+  {
+   "n": 275,
+   "act": 16,
+   "text": "And if that door scares you a little less than it did before, then we had a deal. Subscribe.",
+   "ref": null,
+   "seconds": 3.9,
+   "signals": [
+    "time",
+    "you",
+    "person"
+   ],
+   "role": "END",
+   "ideas": [
+    "dial",
+    "daynight",
+    "crosslight",
+    "candle",
+    "bloodmoon",
+    "blackhole"
+   ],
+   "meaning": "if that door scares you less",
+   "feeling": "joy",
+   "shows": "in last door open",
+   "device": "btn",
+   "why": "if that door scares you less, we had a deal: the button is pressed",
+   "moves": "the camera goes along",
+   "sound": "coin, ding"
+  },
+  {
+   "n": 276,
+   "act": 16,
+   "text": "Because there's one more question about that last day. And families fight about it at the graveside.",
+   "ref": null,
+   "seconds": 4.4,
+   "signals": [
+    "cause",
+    "time",
+    "number",
+    "person",
+    "answer"
+   ],
+   "role": "END",
+   "ideas": [
+    "crosslight",
+    "blackhole",
+    "ascension",
+    "bloodmoon",
+    "supernova",
+    "silhouette"
+   ],
+   "meaning": "one more question about that last day",
+   "feeling": "sad",
+   "shows": "mothers cry in field",
+   "device": "gravesealed",
+   "why": "one more question about that last day, families fight about it at the graveside",
+   "moves": "the camera shows more and more",
+   "sound": "wind_gust, why_note3"
+  },
+  {
+   "n": 277,
+   "act": 16,
+   "text": "If a body is burned to ashes, can God still raise it?",
+   "ref": null,
+   "seconds": 2.8,
+   "signals": [
+    "question",
+    "person"
+   ],
+   "role": "END",
+   "ideas": [
+    "dustdevil",
+    "drybones",
+    "dropcrown",
+    "dewdrops",
+    "desertbloom",
+    "cupfill"
+   ],
+   "meaning": "burned to ashes",
+   "feeling": "tense",
+   "shows": "viewer in field",
+   "device": "smokecolumn",
+   "why": "burned to ashes, can God still raise it: smoke goes up",
+   "moves": "the camera rises",
+   "sound": "wind_gust, riser"
+  },
+  {
+   "n": 278,
+   "act": 16,
+   "text": "That's next.",
+   "ref": null,
+   "seconds": 0.4,
+   "signals": [
+    "person"
+   ],
+   "role": "END",
+   "ideas": [
+    "dropcrown",
+    "dewdrops",
+    "desertbloom",
+    "cupfill",
+    "cometpass",
+    "coldbreath"
+   ],
+   "meaning": "that's next",
+   "feeling": "curious",
+   "shows": "in desert road",
+   "device": "stops",
+   "why": "that's next: you walk on to the next question",
+   "moves": "the camera goes closer",
+   "sound": "whoosh_soft, why_chord"
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+R['A(198,']='A(198, "goldenfield", "hope", "there are others, brothers and sisters who aren\'t there yet: they stand far out in the field", figs=[fig("people", 62, 44, 6)], X=[SG("NOT THERE YET", 960, 200, 100, ":yet", 0)], sfx=["amb_leaves"])'

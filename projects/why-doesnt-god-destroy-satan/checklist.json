@@ -1,0 +1,4918 @@
+{
+ "made": 1798287797,
+ "lines": [
+  {
+   "n": 0,
+   "text": "There's a red button on the table in front of you.",
+   "device": "figure",
+   "family": "text",
+   "light": "?",
+   "look": "hollow",
+   "trans": "cut",
+   "cam": "travel",
+   "sound": "boom_low",
+   "ideas": [
+    "tileflip",
+    "stormfront",
+    "wellshaft",
+    "deepfall"
+   ]
+  },
+  {
+   "n": 1,
+   "text": "Press it, and Satan is gone. Tonight. Forever.",
+   "device": "ashword",
+   "family": "fire",
+   "light": "dark",
+   "look": "inside",
+   "trans": "fade",
+   "cam": "push",
+   "sound": "why_shadow, wind_gust",
+   "ideas": [
+    "torchline",
+    "inferno",
+    "butterflies",
+    "manna"
+   ]
+  },
+  {
+   "n": 2,
+   "text": "No more lies in the dark. No more whisper in your head.",
+   "device": "aurora",
+   "family": "sky",
+   "light": "dark",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "choir_swell",
+   "ideas": [
+    "lightrain",
+    "rootspread",
+    "blackhole",
+    "fireflies"
+   ]
+  },
+  {
+   "n": 3,
+   "text": "Would you press it?",
+   "device": "heartbeat",
+   "family": "edit",
+   "light": "middle",
+   "look": "none",
+   "trans": "slide",
+   "cam": "pull",
+   "sound": "heartbeat",
+   "ideas": [
+    "wellshaft",
+    "deepfall",
+    "mirrorcrack",
+    "fuse"
+   ]
+  },
+  {
+   "n": 4,
+   "text": "Of course you would. So why doesn't God?",
+   "device": "pause",
+   "family": "old",
+   "light": "?",
+   "look": "sign",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "why_break",
+   "ideas": [
+    "wellshaft",
+    "deepfall",
+    "mirrorcrack",
+    "fuse"
+   ]
+  },
+  {
+   "n": 5,
+   "text": "He has all the power. He made the stars with a word.",
+   "device": "galaxy",
+   "family": "light",
+   "light": "dark",
+   "look": "giant",
+   "trans": "whip",
+   "cam": "push",
+   "sound": "choir_swell",
+   "ideas": [
+    "orbit",
+    "tidalwave",
+    "waterword",
+    "starword"
+   ]
+  },
+  {
+   "n": 6,
+   "text": "And still, the enemy walks around, and children cry, and good people get sick.",
+   "device": "drought",
+   "family": "earth",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "wind_gust",
+   "ideas": [
+    "bonfire",
+    "tidalwave",
+    "leaflight",
+    "calmsea"
+   ]
+  },
+  {
+   "n": 7,
+   "text": "Is God too weak? Or is he too slow?",
+   "device": "tug",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "iris",
+   "cam": "slide",
+   "sound": "door_creak, door_creak",
+   "ideas": [
+    "fuse",
+    "sunface",
+    "dial",
+    "cloudshape"
+   ]
+  },
+  {
+   "n": 8,
+   "text": "Or is there something about this button that nobody told you?",
+   "device": "wallshadow",
+   "family": "light",
+   "light": "dark",
+   "look": "whisper",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "why_shadow",
+   "ideas": [
+    "firelake",
+    "bigfish",
+    "rockspring",
+    "fogbank"
+   ]
+  },
+  {
+   "n": 9,
+   "text": "Tonight, we'll press it. Not once. Five times.",
+   "device": "dial",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "through",
+   "cam": "slide",
+   "sound": "tick, ding",
+   "ideas": [
+    "deepfall",
+    "wall",
+    "popupbook",
+    "mirrorcrack"
+   ]
+  },
+  {
+   "n": 10,
+   "text": "Five moments in history. And each time, you'll see what disappears together with him.",
+   "device": "roadmap",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "still",
+   "sound": "pop, pop, pop, pop, pop",
+   "ideas": [
+    "calmsea",
+    "drybones",
+    "speedramp",
+    "cloudrace"
+   ]
+  },
+  {
+   "n": 11,
+   "text": "And I warn you. The fifth one is personal.",
+   "device": "outline",
+   "family": "light",
+   "light": "dark",
+   "look": "rank",
+   "trans": "blur",
+   "cam": "pull",
+   "sound": "boom_low",
+   "ideas": [
+    "outline",
+    "swap",
+    "wellshaft",
+    "deepfall"
+   ]
+  },
+  {
+   "n": 12,
+   "text": "You'll also hear a sentence that a demon screamed at Jesus. Most people read right over it.",
+   "device": "strobe",
+   "family": "light",
+   "light": "dark",
+   "look": "none",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "thunder",
+   "ideas": [
+    "tidalwave",
+    "lavaflow",
+    "bonfire",
+    "shadowtheatre"
+   ]
+  },
+  {
+   "n": 13,
+   "text": "It proves that hell has a calendar.",
+   "device": "firetext",
+   "family": "fire",
+   "light": "middle",
+   "look": "inside",
+   "trans": "fade",
+   "cam": "push",
+   "sound": "flame_whoosh",
+   "ideas": [
+    "lavaflow",
+    "cloudshape",
+    "manna",
+    "skyfire"
+   ]
+  },
+  {
+   "n": 14,
+   "text": "But first, be honest. Would you press it right now? Yes or no?",
+   "device": "poll",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "pop, pop, pop",
+   "ideas": [
+    "bookopen",
+    "netcast",
+    "deepfall",
+    "bloodriver"
+   ]
+  },
+  {
+   "n": 15,
+   "text": "Write it in the comments, before you know what I know.",
+   "device": "=",
+   "family": "",
+   "light": "",
+   "look": "hand",
+   "trans": "cut",
+   "cam": "still",
+   "sound": "typing",
+   "ideas": [
+    "newsprint",
+    "mistwalk",
+    "lightrain",
+    "glassword"
+   ]
+  },
+  {
+   "n": 16,
+   "text": "And here's my deal with you.",
+   "device": "bonfire",
+   "family": "fire",
+   "light": "dark",
+   "look": "hollow",
+   "trans": "black",
+   "cam": "slide",
+   "sound": "flame_whoosh, coin",
+   "ideas": [
+    "footprints",
+    "featherfall",
+    "wellshaft",
+    "deepfall"
+   ]
+  },
+  {
+   "n": 17,
+   "text": "Keep your hand on the button. If you still want to press it at the end, you owe me nothing.",
+   "device": "scale",
+   "family": "kit",
+   "light": "?",
+   "look": "none",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "stone_roll, coin",
+   "ideas": [
+    "calmsea",
+    "claybody",
+    "ripples",
+    "wellshaft"
+   ]
+  },
+  {
+   "n": 18,
+   "text": "But if you take your hand away, you subscribe.",
+   "device": "btn",
+   "family": "old",
+   "light": "?",
+   "look": "sign",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "pop, ding",
+   "ideas": [
+    "wipefog",
+    "cloudshape",
+    "ascension",
+    "wipe"
+   ]
+  },
+  {
+   "n": 19,
+   "text": "Ready? Then come with me to the first morning of the world.",
+   "device": "step",
+   "family": "sig",
+   "light": "?",
+   "look": "none",
+   "trans": "iris",
+   "cam": "pull",
+   "sound": "whoosh_soft, sparkle",
+   "ideas": [
+    "waterline",
+    "dewdrops",
+    "torchline",
+    "fireflies"
+   ]
+  },
+  {
+   "n": 20,
+   "text": "It's early. The grass is still wet.",
+   "device": "dewdrops",
+   "family": "water",
+   "light": "middle",
+   "look": "none",
+   "trans": "fade",
+   "cam": "rise",
+   "sound": "sparkle",
+   "ideas": [
+    "calmsea",
+    "claybody",
+    "ripples",
+    "hillmist"
+   ]
+  },
+  {
+   "n": 21,
+   "text": "A man and a woman live without fear. Without shame. Without a single lie.",
+   "device": "leaflight",
+   "family": "light",
+   "light": "middle",
+   "look": "stack",
+   "trans": "whip",
+   "cam": "push",
+   "sound": "amb_leaves",
+   "ideas": [
+    "firetongues",
+    "inferno",
+    "stormsea",
+    "waterfall"
+   ]
+  },
+  {
+   "n": 22,
+   "text": "And then something moves between the leaves.",
+   "device": "leavesfall",
+   "family": "earth",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "amb_leaves, why_shadow",
+   "ideas": [
+    "waterline",
+    "bigfish",
+    "bloodriver",
+    "stormfront"
+   ]
+  },
+  {
+   "n": 23,
+   "text": "You see him before they do.",
+   "device": "eyereflect",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "iris",
+   "cam": "slide",
+   "sound": "why_note1",
+   "ideas": [
+    "lightrain",
+    "glassword",
+    "manna",
+    "skyfire"
+   ]
+  },
+  {
+   "n": 24,
+   "text": "So press it. Quick. Now!",
+   "device": "blast",
+   "family": "fire",
+   "light": "middle",
+   "look": "rank",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "click, hit",
+   "ideas": [
+    "cloudshape",
+    "manna",
+    "skyfire",
+    "skyroll"
+   ]
+  },
+  {
+   "n": 25,
+   "text": "The garden is quiet again. The serpent is gone. No fall. No thorns. No graves.",
+   "device": "blossoms",
+   "family": "earth",
+   "light": "bright",
+   "look": "slam",
+   "trans": "flash",
+   "cam": "slide",
+   "sound": "choir_swell",
+   "ideas": [
+    "cityfire",
+    "inferno",
+    "drybones",
+    "summit"
+   ]
+  },
+  {
+   "n": 26,
+   "text": "It's perfect. Isn't it?",
+   "device": "quietline",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "why_note2",
+   "ideas": [
+    "fuse",
+    "sunface",
+    "cloudshape",
+    "manna"
+   ]
+  },
+  {
+   "n": 27,
+   "text": "But look at the tree. It's still standing there.",
+   "device": "deepcamera",
+   "family": "edit",
+   "light": "bright",
+   "look": "hand",
+   "trans": "through",
+   "cam": "rise",
+   "sound": "whoosh_soft",
+   "ideas": [
+    "wellshaft",
+    "calmsea",
+    "witheredtree",
+    "claybody"
+   ]
+  },
+  {
+   "n": 28,
+   "text": "God put it there himself. It was a real choice, with a real no.",
+   "device": "fork",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "whip",
+   "ideas": [
+    "mirrorcrack",
+    "firewheel",
+    "page",
+    "roofdrip"
+   ]
+  },
+  {
+   "n": 29,
+   "text": "And Adam and Eve still have two hands, and two hearts, and a free will.",
+   "device": "blueprint",
+   "family": "edit",
+   "light": "dark",
+   "look": "type",
+   "trans": "blur",
+   "cam": "pull",
+   "sound": "amb_pencil, tick, tick, ding",
+   "ideas": [
+    "calmsea",
+    "claybody",
+    "ripples",
+    "cloudshape"
+   ]
+  },
+  {
+   "n": 30,
+   "text": "Satan didn't put the fruit into her mouth. He only asked a question.",
+   "device": "puppeteer",
+   "family": "old",
+   "light": "?",
+   "look": "sign",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "boing",
+   "ideas": [
+    "fuse",
+    "witheredtree",
+    "grapes",
+    "firewheel"
+   ]
+  },
+  {
+   "n": 31,
+   "text": "\"Has God really said?\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "tear",
+   "cam": "push",
+   "sound": "page_turn, why_shadow",
+   "ideas": [
+    "verse",
+    "firewheel",
+    "page",
+    "roofdrip"
+   ]
+  },
+  {
+   "n": 32,
+   "text": "So here's the first problem with the button.",
+   "device": "tangle",
+   "family": "kit",
+   "light": "?",
+   "look": "chapter",
+   "trans": "fade",
+   "cam": "push",
+   "sound": "riser",
+   "ideas": [
+    "bloodriver",
+    "surfacing",
+    "featherfall",
+    "mountainrise"
+   ]
+  },
+  {
+   "n": 33,
+   "text": "It can remove the one who tempts. It can't remove the one who chooses.",
+   "device": "duel",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "slide",
+   "cam": "slide",
+   "sound": "stamp, whip",
+   "ideas": [
+    "cloudshape",
+    "manna",
+    "skyfire",
+    "skyroll"
+   ]
+  },
+  {
+   "n": 34,
+   "text": "James says it without any mercy.",
+   "device": "oilpaint",
+   "family": "edit",
+   "light": "middle",
+   "look": "third",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "page_turn",
+   "ideas": [
+    "waterfall",
+    "inferno",
+    "witheredtree",
+    "locusts"
+   ]
+  },
+  {
+   "n": 35,
+   "text": "\"But each one is tempted when he is drawn away by his own lust and enticed.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "tear",
+   "cam": "push",
+   "sound": "page_turn",
+   "ideas": [
+    "verse",
+    "wipe",
+    "sinking",
+    "deepfall"
+   ]
+  },
+  {
+   "n": 36,
+   "text": "If God took away the liar, would every lie be gone?",
+   "device": "mirrorcrack",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "slide",
+   "cam": "rise",
+   "sound": "glass",
+   "ideas": [
+    "sinking",
+    "butterflies",
+    "wipe",
+    "fuse"
+   ]
+  },
+  {
+   "n": 37,
+   "text": "Think about the last lie you told. Did somebody force you?",
+   "device": "swap",
+   "family": "kit",
+   "light": "?",
+   "look": "hand",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "whip, whip, whip",
+   "ideas": [
+    "cloudshape",
+    "summit",
+    "brushpaint",
+    "footprints"
+   ]
+  },
+  {
+   "n": 38,
+   "text": "And there's one more thing you lose, if you press it here.",
+   "device": "domino",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "whip",
+   "cam": "pull",
+   "sound": "thud, thud",
+   "ideas": [
+    "lightrain",
+    "footprints",
+    "featherfall",
+    "wellshaft"
+   ]
+  },
+  {
+   "n": 39,
+   "text": "On that same dark day, God turned to the serpent and made a promise.",
+   "device": "sheetlight",
+   "family": "sky",
+   "light": "dark",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "thunder",
+   "ideas": [
+    "blackhole",
+    "fireflies",
+    "rootspread",
+    "torchline"
+   ]
+  },
+  {
+   "n": 40,
+   "text": "\"He will bruise your head, and you will bruise his heel.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "tear",
+   "cam": "push",
+   "sound": "page_turn, boom_low@:head",
+   "ideas": [
+    "verse",
+    "zoomthrough",
+    "wellshaft",
+    "deepfall"
+   ]
+  },
+  {
+   "n": 41,
+   "text": "It's the first light in the Bible after the fall. Someone is coming.",
+   "device": "matchstrike",
+   "family": "fire",
+   "light": "middle",
+   "look": "type",
+   "trans": "iris",
+   "cam": "push",
+   "sound": "flame_whoosh",
+   "ideas": [
+    "inferno",
+    "lighthouse",
+    "prism",
+    "cloudshape"
+   ]
+  },
+  {
+   "n": 42,
+   "text": "God could have ended the serpent with a word.",
+   "device": "glassword",
+   "family": "light",
+   "light": "bright",
+   "look": "inside",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "choir_swell",
+   "ideas": [
+    "orbit",
+    "waterword",
+    "woodcarve",
+    "rain"
+   ]
+  },
+  {
+   "n": 43,
+   "text": "Instead, he told him how he would lose.",
+   "device": "arrowshot",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "through",
+   "cam": "pull",
+   "sound": "whip",
+   "ideas": [
+    "deepfall",
+    "newsprint",
+    "comicpop",
+    "papercut"
+   ]
+  },
+  {
+   "n": 44,
+   "text": "Why would you warn an enemy that you could simply crush?",
+   "device": "chess",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "thud",
+   "ideas": [
+    "bouldercrush",
+    "wellshaft",
+    "deepfall",
+    "chess"
+   ]
+  },
+  {
+   "n": 45,
+   "text": "Keep that question. We're going to need it.",
+   "device": "pile",
+   "family": "kit",
+   "light": "?",
+   "look": "none",
+   "trans": "blur",
+   "cam": "push",
+   "sound": "paper_snap, tick",
+   "ideas": [
+    "zoomthrough",
+    "summit",
+    "fuse",
+    "wellshaft"
+   ]
+  },
+  {
+   "n": 46,
+   "text": "But wait. Before we press again, we need to know who we're dealing with.",
+   "device": "stormfront",
+   "family": "sky",
+   "light": "bright",
+   "look": "none",
+   "trans": "black",
+   "cam": "pull",
+   "sound": "thunder",
+   "ideas": [
+    "comicpop",
+    "zoomthrough",
+    "drybones",
+    "deepfall"
+   ]
+  },
+  {
+   "n": 47,
+   "text": "Many people imagine two kings. God on one side, Satan on the other. Equal, and always fighting.",
+   "device": "splitscreen",
+   "family": "edit",
+   "light": "middle",
+   "look": "banner",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "choir_swell, thunder",
+   "ideas": [
+    "firewheel",
+    "tidalwave",
+    "netcast",
+    "notes"
+   ]
+  },
+  {
+   "n": 48,
+   "text": "That's a good film. But it isn't the Bible.",
+   "device": "projector",
+   "family": "light",
+   "light": "dark",
+   "look": "pixel",
+   "trans": "fade",
+   "cam": "push",
+   "sound": "amb_film, why_break",
+   "ideas": [
+    "grapes",
+    "page",
+    "bloodriver",
+    "projector"
+   ]
+  },
+  {
+   "n": 49,
+   "text": "In the Bible, God has no opposite.",
+   "device": "sunface",
+   "family": "light",
+   "light": "bright",
+   "look": "giant",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "choir_swell",
+   "ideas": [
+    "page",
+    "cloudshape",
+    "manna",
+    "skyfire"
+   ]
+  },
+  {
+   "n": 50,
+   "text": "Satan is a creature. He had a first day. And he'll have a last one.",
+   "device": "sundial",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "slide",
+   "cam": "pull",
+   "sound": "tick, boom_low",
+   "ideas": [
+    "summit",
+    "torchline",
+    "inferno",
+    "bloodriver"
+   ]
+  },
+  {
+   "n": 51,
+   "text": "He can't be everywhere. He can't read the future. And he can't create a single flower.",
+   "device": "boxes",
+   "family": "kit",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "tick, tick, tick",
+   "ideas": [
+    "firetongues",
+    "cloudshape",
+    "manna",
+    "skyfire"
+   ]
+  },
+  {
+   "n": 52,
+   "text": "And here's the part that should shock you.",
+   "device": "zoomthrough",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "whip",
+   "cam": "push",
+   "sound": "whoosh_soft",
+   "ideas": [
+    "firelake",
+    "rainshafts",
+    "footprints",
+    "featherfall"
+   ]
+  },
+  {
+   "n": 53,
+   "text": "He has to ask.",
+   "device": "woodcarve",
+   "family": "earth",
+   "light": "middle",
+   "look": "inside",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "amb_pencil, boom_low",
+   "ideas": [
+    "cloudshape",
+    "manna",
+    "skyfire",
+    "skyroll"
+   ]
+  },
+  {
+   "n": 54,
+   "text": "One night, Jesus looked at Peter and said something terrible.",
+   "device": "moonroom",
+   "family": "light",
+   "light": "dark",
+   "look": "none",
+   "trans": "iris",
+   "cam": "slide",
+   "sound": "crickets_night, why_shadow",
+   "ideas": [
+    "moonwater",
+    "skyfire",
+    "torchline",
+    "inferno"
+   ]
+  },
+  {
+   "n": 55,
+   "text": "\"Simon, Simon, behold, Satan asked to have all of you, that he might sift you as wheat.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "page_turn, boom_low@:asked",
+   "ideas": [
+    "verse",
+    "firewheel",
+    "firesword",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 56,
+   "text": "Did you hear it? He asked.",
+   "device": "echo",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "why_note3",
+   "ideas": [
+    "lavaflow",
+    "wellshaft",
+    "deepfall",
+    "lightrain"
+   ]
+  },
+  {
+   "n": 57,
+   "text": "A lion on a chain is still a lion. He roars. He can hurt you, if you come close.",
+   "device": "firesword",
+   "family": "fire",
+   "light": "middle",
+   "look": "hollow",
+   "trans": "through",
+   "cam": "slide",
+   "sound": "thunder, flame_whoosh",
+   "ideas": [
+    "firesword",
+    "calmsea",
+    "claybody",
+    "ripples"
+   ]
+  },
+  {
+   "n": 58,
+   "text": "But somebody is holding the other end of the chain.",
+   "device": "godrays",
+   "family": "light",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "choir_swell",
+   "ideas": [
+    "cloudshape",
+    "wipe",
+    "giants",
+    "brushpaint"
+   ]
+  },
+  {
+   "n": 59,
+   "text": "And don't think that God can't lock him up. He has already done it with others.",
+   "device": "lock",
+   "family": "kit",
+   "light": "?",
+   "look": "type",
+   "trans": "blur",
+   "cam": "rise",
+   "sound": "tick, thud",
+   "ideas": [
+    "cloudshape",
+    "manna",
+    "skyfire",
+    "skyroll"
+   ]
+  },
+  {
+   "n": 60,
+   "text": "The little letter of Jude says that some angels who left their place are waiting right now, \"in everlasting bonds under darkness.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "tear",
+   "cam": "push",
+   "sound": "page_turn, thud@:bonds",
+   "ideas": [
+    "verse",
+    "bookopen",
+    "waterline",
+    "bigfish"
+   ]
+  },
+  {
+   "n": 61,
+   "text": "So there are chains. There's a prison. It's real, and it works.",
+   "device": "prisonbars",
+   "family": "light",
+   "light": "dark",
+   "look": "banner",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "thud, door_creak",
+   "ideas": [
+    "claybody",
+    "firewheel",
+    "earthquake",
+    "page"
+   ]
+  },
+  {
+   "n": 62,
+   "text": "Then why does this one still walk around outside?",
+   "device": "peek",
+   "family": "old",
+   "light": "?",
+   "look": "hand",
+   "trans": "fade",
+   "cam": "pull",
+   "sound": "why_shadow",
+   "ideas": [
+    "starwheel",
+    "moonwater",
+    "calmsea",
+    "ripples"
+   ]
+  },
+  {
+   "n": 63,
+   "text": "Does that make you feel better? Or worse?",
+   "device": "columns",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "pop, pop",
+   "ideas": [
+    "starwheel",
+    "wellshaft",
+    "deepfall",
+    "fuse"
+   ]
+  },
+  {
+   "n": 64,
+   "text": "Because if God is holding the chain, then why is it so long?",
+   "device": "deepcamera",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "whoosh_soft",
+   "ideas": [
+    "riverbend",
+    "ascension",
+    "blackhole",
+    "lighthouse"
+   ]
+  },
+  {
+   "n": 65,
+   "text": "For that, we have to visit a man in the land of Uz.",
+   "device": "dunewind",
+   "family": "earth",
+   "light": "bright",
+   "look": "third",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "amb_wind",
+   "ideas": [
+    "riverbend",
+    "milkhoney",
+    "wellshaft",
+    "deepfall"
+   ]
+  },
+  {
+   "n": 66,
+   "text": "His name is Job.",
+   "device": "sketchin",
+   "family": "edit",
+   "light": "bright",
+   "look": "tiles",
+   "trans": "black",
+   "cam": "pull",
+   "sound": "amb_pencil, ding",
+   "ideas": [
+    "starword",
+    "goldshine",
+    "cloudshape",
+    "manna"
+   ]
+  },
+  {
+   "n": 67,
+   "text": "He's rich. He's kind. He gets up early to pray for his children.",
+   "device": "goldenhour",
+   "family": "light",
+   "light": "bright",
+   "look": "none",
+   "trans": "whip",
+   "cam": "rise",
+   "sound": "sparkle",
+   "ideas": [
+    "skylanterns",
+    "candlerow",
+    "papercut",
+    "hillmist"
+   ]
+  },
+  {
+   "n": 68,
+   "text": "And far above him, in a place he can't see, somebody is talking about him.",
+   "device": "skyrift",
+   "family": "sky",
+   "light": "middle",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "choir_swell",
+   "ideas": [
+    "cloudshape",
+    "firelake",
+    "riverbend",
+    "surfacing"
+   ]
+  },
+  {
+   "n": 69,
+   "text": "Satan stands before God, and he says, nobody loves you for nothing.",
+   "device": "papercut",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "iris",
+   "cam": "pull",
+   "sound": "why_shadow",
+   "ideas": [
+    "firelake",
+    "flood",
+    "moonwater",
+    "ophanim"
+   ]
+  },
+  {
+   "n": 70,
+   "text": "\"Does Job fear God for nothing?\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "page_turn, why_break@:nothing",
+   "ideas": [
+    "verse",
+    "stormsea",
+    "starwheel",
+    "firewall"
+   ]
+  },
+  {
+   "n": 71,
+   "text": "Think about how dirty that question is.",
+   "device": "lavaflow",
+   "family": "fire",
+   "light": "middle",
+   "look": "inside",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "amb_fire",
+   "ideas": [
+    "fuse",
+    "cloudshape",
+    "manna",
+    "skyfire"
+   ]
+  },
+  {
+   "n": 72,
+   "text": "He's saying, they don't love you, God. They love your presents. Take the presents away, and they'll curse you.",
+   "device": "gift",
+   "family": "our",
+   "light": "?",
+   "look": "sign",
+   "trans": "through",
+   "cam": "push",
+   "sound": "paper_snap, whip",
+   "ideas": [
+    "pixelsort",
+    "cloudshape",
+    "ascension",
+    "sinking"
+   ]
+  },
+  {
+   "n": 73,
+   "text": "It isn't only an attack on Job. It's an attack on love itself.",
+   "device": "locusts",
+   "family": "earth",
+   "light": "middle",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "amb_swarm, thud",
+   "ideas": [
+    "planetrise",
+    "firewall",
+    "cloudshape",
+    "manna"
+   ]
+  },
+  {
+   "n": 74,
+   "text": "And God gives him permission, with a limit.",
+   "device": "meter",
+   "family": "kit",
+   "light": "?",
+   "look": "none",
+   "trans": "blur",
+   "cam": "pull",
+   "sound": "riser, stamp",
+   "ideas": [
+    "cloudshape",
+    "manna",
+    "skyfire",
+    "skyroll"
+   ]
+  },
+  {
+   "n": 75,
+   "text": "\"Behold, all that he has is in your power. Only on himself don't stretch out your hand.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "tear",
+   "cam": "push",
+   "sound": "page_turn, stamp@:Only",
+   "ideas": [
+    "verse",
+    "tidalwave",
+    "fireball",
+    "wellshaft"
+   ]
+  },
+  {
+   "n": 76,
+   "text": "In one day, the messengers come. One after the other.",
+   "device": "speedramp",
+   "family": "edit",
+   "light": "middle",
+   "look": "none",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "heartbeat, thud",
+   "ideas": [
+    "wipe",
+    "manna",
+    "skyfire",
+    "torchline"
+   ]
+  },
+  {
+   "n": 77,
+   "text": "The animals are gone. The servants are gone.",
+   "device": "dissolvedust",
+   "family": "earth",
+   "light": "middle",
+   "look": "slam",
+   "trans": "fade",
+   "cam": "push",
+   "sound": "wind_gust",
+   "ideas": [
+    "butterflies",
+    "cloudshape",
+    "manna",
+    "skyfire"
+   ]
+  },
+  {
+   "n": 78,
+   "text": "And then the last one comes, and he can hardly speak. Your children.",
+   "device": "bouldercrush",
+   "family": "earth",
+   "light": "middle",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "heartbeat, boom_low",
+   "ideas": [
+    "tileflip",
+    "firetongues",
+    "bouldercrush",
+    "drybones"
+   ]
+  },
+  {
+   "n": 79,
+   "text": "Now your finger is on the button, isn't it?",
+   "device": "crashzoom",
+   "family": "edit",
+   "light": "middle",
+   "look": "none",
+   "trans": "slide",
+   "cam": "slide",
+   "sound": "whip, heartbeat",
+   "ideas": [
+    "wellshaft",
+    "deepfall",
+    "fuse",
+    "lightrain"
+   ]
+  },
+  {
+   "n": 80,
+   "text": "I understand you. Mine is too.",
+   "device": "campfire",
+   "family": "fire",
+   "light": "dark",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "flame_whoosh",
+   "ideas": [
+    "wellshaft",
+    "deepfall",
+    "lightrain",
+    "newsprint"
+   ]
+  },
+  {
+   "n": 81,
+   "text": "So press it. Before the first messenger comes.",
+   "device": "boltstrike",
+   "family": "sky",
+   "light": "dark",
+   "look": "rank",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "click, thunder",
+   "ideas": [
+    "firetongues",
+    "drybones",
+    "goldshine",
+    "meteors"
+   ]
+  },
+  {
+   "n": 82,
+   "text": "The house is full. The children are laughing. Job never cries.",
+   "device": "brushpaint",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "flash",
+   "cam": "pull",
+   "sound": "amb_pencil, sparkle",
+   "ideas": [
+    "ophanim",
+    "cloudshape",
+    "manna",
+    "skyfire"
+   ]
+  },
+  {
+   "n": 83,
+   "text": "And Satan's question is never answered.",
+   "device": "redacted",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "whip",
+   "cam": "rise",
+   "sound": "why_shadow",
+   "ideas": [
+    "fuse",
+    "firewheel",
+    "firetongues",
+    "firelake"
+   ]
+  },
+  {
+   "n": 84,
+   "text": "For all time, it would hang there in the dark. Nobody loves God for nothing.",
+   "device": "blackhole",
+   "family": "light",
+   "light": "dark",
+   "look": "hand",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "amb_deep",
+   "ideas": [
+    "rockspring",
+    "blackhole",
+    "flood",
+    "moonwater"
+   ]
+  },
+  {
+   "n": 85,
+   "text": "But Job sat in the ashes, with nothing left in his hands, and he said this.",
+   "device": "ashfall",
+   "family": "fire",
+   "light": "dark",
+   "look": "none",
+   "trans": "fade",
+   "cam": "pull",
+   "sound": "wind_gust",
+   "ideas": [
+    "bookopen",
+    "tidalwave",
+    "waterline",
+    "bigfish"
+   ]
+  },
+  {
+   "n": 86,
+   "text": "\"Yahweh gave, and Yahweh has taken away. Blessed be Yahweh's name.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "tear",
+   "cam": "push",
+   "sound": "page_turn, choir_swell@:Blessed",
+   "ideas": [
+    "verse",
+    "starword",
+    "ascension",
+    "sinking"
+   ]
+  },
+  {
+   "n": 87,
+   "text": "And in that moment, the question was dead.",
+   "device": "mirrorcrack",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "iris",
+   "cam": "slide",
+   "sound": "glass",
+   "ideas": [
+    "calmsea",
+    "drybones",
+    "fuse",
+    "marblebody"
+   ]
+  },
+  {
+   "n": 88,
+   "text": "It was answered by a man who didn't even know that he'd been asked.",
+   "device": "seedsprout",
+   "family": "earth",
+   "light": "bright",
+   "look": "giant",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "choir_swell",
+   "ideas": [
+    "skyfire",
+    "mistwalk",
+    "cloudshape",
+    "manna"
+   ]
+  },
+  {
+   "n": 89,
+   "text": "Now I have to be careful here.",
+   "device": "hillmist",
+   "family": "sky",
+   "light": "bright",
+   "look": "none",
+   "trans": "black",
+   "cam": "slide",
+   "sound": "wind_gust",
+   "ideas": [
+    "featherfall",
+    "footprints",
+    "cloudshape",
+    "manna"
+   ]
+  },
+  {
+   "n": 90,
+   "text": "Maybe you've stood at a small grave. Maybe you're standing there right now.",
+   "device": "gravesealed",
+   "family": "earth",
+   "light": "dark",
+   "look": "none",
+   "trans": "fade",
+   "cam": "pull",
+   "sound": "amb_rain_soft",
+   "ideas": [
+    "tidalwave",
+    "netcast",
+    "fireflies",
+    "ripples"
+   ]
+  },
+  {
+   "n": 91,
+   "text": "Then please hear this. I'm not going to tell you that it was good.",
+   "device": "candleglow",
+   "family": "fire",
+   "light": "dark",
+   "look": "whisper",
+   "trans": "through",
+   "cam": "rise",
+   "sound": "amb_fire_soft",
+   "ideas": [
+    "mirrorworld",
+    "grapes",
+    "summit",
+    "deepfall"
+   ]
+  },
+  {
+   "n": 92,
+   "text": "The Bible never says that Job's pain was good. God even says that Satan moved him against Job without cause.",
+   "device": "truth",
+   "family": "sig",
+   "light": "?",
+   "look": "hand",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "stamp",
+   "ideas": [
+    "inferno",
+    "skyfire",
+    "witheredtree",
+    "grapes"
+   ]
+  },
+  {
+   "n": 93,
+   "text": "And Job asked why. Again and again. For more than thirty chapters.",
+   "device": "leavesfall",
+   "family": "earth",
+   "light": "bright",
+   "look": "inside",
+   "trans": "blur",
+   "cam": "pull",
+   "sound": "page_turn, page_turn, page_turn",
+   "ideas": [
+    "lightrain",
+    "drybones",
+    "serpentcoil",
+    "comicpop"
+   ]
+  },
+  {
+   "n": 94,
+   "text": "Do you know what answer he got?",
+   "device": "well",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "why_note1",
+   "ideas": [
+    "mistwalk",
+    "lightrain",
+    "wellshaft",
+    "ascension"
+   ]
+  },
+  {
+   "n": 95,
+   "text": "None.",
+   "device": "frostover",
+   "family": "water",
+   "light": "middle",
+   "look": "inside",
+   "trans": "fade",
+   "cam": "push",
+   "sound": "wind_gust",
+   "ideas": [
+    "cloudshape",
+    "manna",
+    "skyfire",
+    "skyroll"
+   ]
+  },
+  {
+   "n": 96,
+   "text": "God never told him about the conversation in heaven. Not one word.",
+   "device": "veil",
+   "family": "our",
+   "light": "?",
+   "look": "sign",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "curtain_whoosh",
+   "ideas": [
+    "orbit",
+    "manna",
+    "meteors",
+    "waterword"
+   ]
+  },
+  {
+   "n": 97,
+   "text": "But God came. In a storm. Himself.",
+   "device": "whirlwind",
+   "family": "sky",
+   "light": "middle",
+   "look": "slam",
+   "trans": "slide",
+   "cam": "pull",
+   "sound": "amb_storm, thunder",
+   "ideas": [
+    "calmsea",
+    "tidalwave",
+    "firewall",
+    "stormsea"
+   ]
+  },
+  {
+   "n": 98,
+   "text": "And at the end, Job says the strangest thing.",
+   "device": "mistwalk",
+   "family": "sky",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "why_note1",
+   "ideas": [
+    "firepillar",
+    "cloudshape",
+    "manna",
+    "skyfire"
+   ]
+  },
+  {
+   "n": 99,
+   "text": "\"I had heard of you by the hearing of the ear, but now my eye sees you.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "tear",
+   "cam": "push",
+   "sound": "page_turn, choir_swell@:now",
+   "ideas": [
+    "verse",
+    "tidalwave",
+    "deepfall",
+    "newsprint"
+   ]
+  },
+  {
+   "n": 100,
+   "text": "He didn't get a reason. He got God.",
+   "device": "strikeout",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "whip",
+   "cam": "push",
+   "sound": "stamp, choir_swell",
+   "ideas": [
+    "firewheel",
+    "roofdrip",
+    "tileflip",
+    "cloudshape"
+   ]
+  },
+  {
+   "n": 101,
+   "text": "Is that enough? On some nights it doesn't feel like enough.",
+   "device": "sinking",
+   "family": "water",
+   "light": "dark",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "amb_deep",
+   "ideas": [
+    "cloudshape",
+    "manna",
+    "bigfish",
+    "bloodriver"
+   ]
+  },
+  {
+   "n": 102,
+   "text": "But notice what kind of book this is.",
+   "device": "bookopen",
+   "family": "edit",
+   "light": "middle",
+   "look": "inside",
+   "trans": "iris",
+   "cam": "slide",
+   "sound": "page_turn",
+   "ideas": [
+    "comicpop",
+    "bookopen",
+    "deepfall",
+    "popupbook"
+   ]
+  },
+  {
+   "n": 103,
+   "text": "A book that lets a broken man scream at heaven for thirty chapters isn't afraid of your question either.",
+   "device": "tidalwave",
+   "family": "water",
+   "light": "middle",
+   "look": "hollow",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "amb_sea, thunder",
+   "ideas": [
+    "comicpop",
+    "manna",
+    "pagefold",
+    "meteors"
+   ]
+  },
+  {
+   "n": 104,
+   "text": "So ask it. God can take it.",
+   "device": "ladder",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "through",
+   "cam": "slide",
+   "sound": "thud, choir_swell",
+   "ideas": [
+    "cloudshape",
+    "ascension",
+    "manna",
+    "skyfire"
+   ]
+  },
+  {
+   "n": 105,
+   "text": "And now, that scream I promised you.",
+   "device": "vhs",
+   "family": "edit",
+   "light": "bright",
+   "look": "third",
+   "trans": "black",
+   "cam": "pull",
+   "sound": "click, why_shadow",
+   "ideas": [
+    "wellshaft",
+    "deepfall",
+    "rainbow",
+    "lightrain"
+   ]
+  },
+  {
+   "n": 106,
+   "text": "Jesus gets out of a boat on the other side of the lake.",
+   "device": "hillmist",
+   "family": "sky",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "amb_sea",
+   "ideas": [
+    "firelake",
+    "netcast",
+    "stormsea",
+    "moonwater"
+   ]
+  },
+  {
+   "n": 107,
+   "text": "Two men come out of the tombs. They're so wild that nobody can pass that road.",
+   "device": "fogbank",
+   "family": "sky",
+   "light": "bright",
+   "look": "none",
+   "trans": "blur",
+   "cam": "push",
+   "sound": "thud, crowd_shout",
+   "ideas": [
+    "rockspring",
+    "flood",
+    "moonwater",
+    "firelake"
+   ]
+  },
+  {
+   "n": 108,
+   "text": "And something inside them sees him, and starts to scream.",
+   "device": "shadow",
+   "family": "sig",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "why_shadow, thunder",
+   "ideas": [
+    "firewheel",
+    "bigfish",
+    "bloodriver",
+    "page"
+   ]
+  },
+  {
+   "n": 109,
+   "text": "\"Have you come here to torment us before the time?\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "tear",
+   "cam": "push",
+   "sound": "thunder, boom_low@:before",
+   "ideas": [
+    "verse",
+    "fuse",
+    "moonphases",
+    "footprints"
+   ]
+  },
+  {
+   "n": 110,
+   "text": "Read that again. Slowly.",
+   "device": "magnify",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "fade",
+   "cam": "slide",
+   "sound": "page_turn, why_note2",
+   "ideas": [
+    "drybones",
+    "comicpop",
+    "pulse",
+    "cloudshape"
+   ]
+  },
+  {
+   "n": 111,
+   "text": "Before the time.",
+   "device": "firstlight",
+   "family": "light",
+   "light": "bright",
+   "look": "inside",
+   "trans": "flash",
+   "cam": "push",
+   "sound": "why_chord",
+   "ideas": [
+    "moonphases",
+    "rails",
+    "cloudrace",
+    "fuse"
+   ]
+  },
+  {
+   "n": 112,
+   "text": "What time?",
+   "device": "sundial",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "tick",
+   "ideas": [
+    "fuse",
+    "cloudrace",
+    "moonphases",
+    "rails"
+   ]
+  },
+  {
+   "n": 113,
+   "text": "They don't say, you can't touch us. They don't say, we'll fight you.",
+   "device": "pills",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "slide",
+   "cam": "pull",
+   "sound": "pop, pop",
+   "ideas": [
+    "wellshaft",
+    "deepfall",
+    "lightrain",
+    "newsprint"
+   ]
+  },
+  {
+   "n": 114,
+   "text": "They say, not yet. Please, not yet.",
+   "device": "coldbreath",
+   "family": "sky",
+   "light": "dark",
+   "look": "hand",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "heartbeat",
+   "ideas": [
+    "deepfall",
+    "newsprint",
+    "comicpop",
+    "shadowtheatre"
+   ]
+  },
+  {
+   "n": 115,
+   "text": "They know who he is. They know how it ends.",
+   "device": "blueprint",
+   "family": "edit",
+   "light": "dark",
+   "look": "type",
+   "trans": "whip",
+   "cam": "push",
+   "sound": "amb_pencil, tick",
+   "ideas": [
+    "chiasm",
+    "burnpaper",
+    "cloudshape",
+    "manna"
+   ]
+  },
+  {
+   "n": 116,
+   "text": "And they know that there's a date.",
+   "device": "figure",
+   "family": "text",
+   "light": "?",
+   "look": "hollow",
+   "trans": "cut",
+   "cam": "travel",
+   "sound": "thud, boom_low",
+   "ideas": [
+    "cloudshape",
+    "manna",
+    "skyfire",
+    "skyroll"
+   ]
+  },
+  {
+   "n": 117,
+   "text": "So hell has a calendar. And there's one day on it that they're all afraid of.",
+   "device": "moonphases",
+   "family": "light",
+   "light": "dark",
+   "look": "none",
+   "trans": "iris",
+   "cam": "pull",
+   "sound": "tick, tick, boom_low",
+   "ideas": [
+    "moonphases",
+    "manna",
+    "skyfire",
+    "torchline"
+   ]
+  },
+  {
+   "n": 118,
+   "text": "Now that changes our question, doesn't it?",
+   "device": "cubeturn",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "stone_roll",
+   "ideas": [
+    "fuse",
+    "starwheel",
+    "wellshaft",
+    "deepfall"
+   ]
+  },
+  {
+   "n": 119,
+   "text": "It was never, will God destroy Satan?",
+   "device": "crackword",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "through",
+   "cam": "push",
+   "sound": "glass",
+   "ideas": [
+    "fuse",
+    "firewheel",
+    "firetongues",
+    "firelake"
+   ]
+  },
+  {
+   "n": 120,
+   "text": "Even the demons know that he will.",
+   "device": "strobe",
+   "family": "light",
+   "light": "dark",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "thunder",
+   "ideas": [
+    "skyfire",
+    "cloudshape",
+    "manna",
+    "skyroll"
+   ]
+  },
+  {
+   "n": 121,
+   "text": "The question is, what is God doing with the time in between?",
+   "device": "ruler",
+   "family": "kit",
+   "light": "?",
+   "look": "none",
+   "trans": "blur",
+   "cam": "pull",
+   "sound": "tick, ding",
+   "ideas": [
+    "fuse",
+    "waterline",
+    "cloudrace",
+    "rails"
+   ]
+  },
+  {
+   "n": 122,
+   "text": "And to see that, you have to stand at the worst place in history. With your hand on the button.",
+   "device": "torchline",
+   "family": "fire",
+   "light": "dark",
+   "look": "whisper",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "amb_fire_soft, boom_low",
+   "ideas": [
+    "firelake",
+    "cloudrace",
+    "marblebody",
+    "stops"
+   ]
+  },
+  {
+   "n": 123,
+   "text": "It's Friday. It's noon, and the sky turns black.",
+   "device": "eclipse",
+   "family": "light",
+   "light": "dark",
+   "look": "third",
+   "trans": "black",
+   "cam": "push",
+   "sound": "thunder",
+   "ideas": [
+    "pagefold",
+    "cloudshape",
+    "manna",
+    "skyfire"
+   ]
+  },
+  {
+   "n": 124,
+   "text": "A man hangs on a cross who never hurt anybody.",
+   "device": "silhouette",
+   "family": "light",
+   "light": "bright",
+   "look": "none",
+   "trans": "fade",
+   "cam": "pull",
+   "sound": "why_note3",
+   "ideas": [
+    "earthquake",
+    "cloudshape",
+    "manna",
+    "skyfire"
+   ]
+  },
+  {
+   "n": 125,
+   "text": "And you know who worked for this night.",
+   "device": "torchlight",
+   "family": "fire",
+   "light": "dark",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "flame_whoosh, why_shadow",
+   "ideas": [
+    "inferno",
+    "moonwater",
+    "starwheel",
+    "firepillar"
+   ]
+  },
+  {
+   "n": 126,
+   "text": "He went into Judas. He stood behind the lies, behind the money, behind the crowd.",
+   "device": "cards",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "paper_snap, coin, crowd_shout",
+   "ideas": [
+    "rootspread",
+    "stampede",
+    "seabed",
+    "waterline"
+   ]
+  },
+  {
+   "n": 127,
+   "text": "If there was ever a moment to press it, it's now.",
+   "device": "stormfront",
+   "family": "sky",
+   "light": "bright",
+   "look": "hand",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "riser",
+   "ideas": [
+    "firetongues",
+    "calmsea",
+    "orbit",
+    "cloudshape"
+   ]
+  },
+  {
+   "n": 128,
+   "text": "The angels are ready. Heaven is holding its breath.",
+   "device": "armies",
+   "family": "kit",
+   "light": "?",
+   "look": "none",
+   "trans": "whip",
+   "cam": "pull",
+   "sound": "choir_swell, sword_ring",
+   "ideas": [
+    "manna",
+    "meteors",
+    "dustbreath",
+    "surfacing"
+   ]
+  },
+  {
+   "n": 129,
+   "text": "Press it, and the nails fall out of the wood. The crowd goes home. Jesus walks down that hill, alive.",
+   "device": "glory",
+   "family": "light",
+   "light": "bright",
+   "look": "rank",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "click, hit",
+   "ideas": [
+    "moonwater",
+    "stampede",
+    "firetongues",
+    "cityfire"
+   ]
+  },
+  {
+   "n": 130,
+   "text": "And you are lost.",
+   "device": "sinking",
+   "family": "water",
+   "light": "dark",
+   "look": "giant",
+   "trans": "black",
+   "cam": "push",
+   "sound": "boom_low",
+   "ideas": [
+    "lighthouse",
+    "wellshaft",
+    "deepfall",
+    "lightrain"
+   ]
+  },
+  {
+   "n": 131,
+   "text": "Because this is the secret that Satan didn't understand.",
+   "device": "keyhole",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "why_note2",
+   "ideas": [
+    "firewheel",
+    "firetongues",
+    "firelake",
+    "cityfire"
+   ]
+  },
+  {
+   "n": 132,
+   "text": "He thought he was killing God's plan. He was carrying it.",
+   "device": "tileflip",
+   "family": "edit",
+   "light": "bright",
+   "look": "banner",
+   "trans": "iris",
+   "cam": "slide",
+   "sound": "thud, stone_roll",
+   "ideas": [
+    "fuse",
+    "cloudshape",
+    "manna",
+    "skyfire"
+   ]
+  },
+  {
+   "n": 133,
+   "text": "Paul writes about the rulers of this world, and many Christians see the dark powers behind his words.",
+   "device": "sketchin",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "amb_pencil",
+   "ideas": [
+    "fireflies",
+    "waterline",
+    "prism",
+    "wall"
+   ]
+  },
+  {
+   "n": 134,
+   "text": "\"For had they known it, they wouldn't have crucified the Lord of glory.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "page_turn, choir_swell@:glory",
+   "ideas": [
+    "verse",
+    "skyfire",
+    "crown",
+    "starword"
+   ]
+  },
+  {
+   "n": 135,
+   "text": "Do you remember the promise in the garden? You'll bruise his heel. He'll bruise your head.",
+   "device": "stitch",
+   "family": "sig",
+   "light": "?",
+   "look": "none",
+   "trans": "through",
+   "cam": "slide",
+   "sound": "paper_snap, thud",
+   "ideas": [
+    "skylanterns",
+    "wellshaft",
+    "deepfall",
+    "rainbow"
+   ]
+  },
+  {
+   "n": 136,
+   "text": "There's the heel. A nail goes through it.",
+   "device": "bloodink",
+   "family": "water",
+   "light": "bright",
+   "look": "hand",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "hammer_clang",
+   "ideas": [
+    "riverbend",
+    "firewall",
+    "moonwater",
+    "stops"
+   ]
+  },
+  {
+   "n": 137,
+   "text": "And there's the head. Listen to it break.",
+   "device": "earthquake",
+   "family": "earth",
+   "light": "bright",
+   "look": "none",
+   "trans": "blur",
+   "cam": "rise",
+   "sound": "amb_quake, glass",
+   "ideas": [
+    "newsprint",
+    "cloudshape",
+    "manna",
+    "skyfire"
+   ]
+  },
+  {
+   "n": 138,
+   "text": "\"That through death he might bring to nothing him who had the power of death, that is, the devil.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "tear",
+   "cam": "push",
+   "sound": "page_turn, boom_low@:through",
+   "ideas": [
+    "verse",
+    "firewall",
+    "ravens",
+    "waterline"
+   ]
+  },
+  {
+   "n": 139,
+   "text": "Through death. Not through a button. Through his own death.",
+   "device": "burnpaper",
+   "family": "fire",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "flame_whoosh",
+   "ideas": [
+    "firewall",
+    "waterline",
+    "riverbend",
+    "cloudshape"
+   ]
+  },
+  {
+   "n": 140,
+   "text": "God didn't want to win only by being stronger. Everybody knows that he's stronger.",
+   "device": "mountainrise",
+   "family": "earth",
+   "light": "bright",
+   "look": "stack",
+   "trans": "fade",
+   "cam": "pull",
+   "sound": "amb_quake",
+   "ideas": [
+    "cloudshape",
+    "manna",
+    "skyfire",
+    "skyroll"
+   ]
+  },
+  {
+   "n": 141,
+   "text": "He wanted to win in a way that would bring you home.",
+   "device": "footprints",
+   "family": "earth",
+   "light": "bright",
+   "look": "hollow",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "whoosh_soft",
+   "ideas": [
+    "wellshaft",
+    "deepfall",
+    "lightrain",
+    "newsprint"
+   ]
+  },
+  {
+   "n": 142,
+   "text": "A bomb would have destroyed the prison. And everybody inside.",
+   "device": "cityfire",
+   "family": "fire",
+   "light": "middle",
+   "look": "sign",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "boom_low, amb_fire",
+   "ideas": [
+    "firewheel",
+    "roofdrip",
+    "page",
+    "cloudshape"
+   ]
+  },
+  {
+   "n": 143,
+   "text": "So he didn't throw a bomb.",
+   "device": "cage",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "door_creak",
+   "ideas": [
+    "cloudshape",
+    "manna",
+    "skyfire",
+    "skyroll"
+   ]
+  },
+  {
+   "n": 144,
+   "text": "He went inside. And he opened the doors from there.",
+   "device": "rollstone+blossoms",
+   "family": "earth",
+   "light": "bright",
+   "look": "none",
+   "trans": "whip",
+   "cam": "pull",
+   "sound": "stone_roll, choir_swell, choir_swell",
+   "ideas": [
+    "firewheel",
+    "roofdrip",
+    "waterline",
+    "bigfish"
+   ]
+  },
+  {
+   "n": 145,
+   "text": "But hold on. If Satan lost at the cross, why does it still look like he's winning?",
+   "device": "pagefold",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "black",
+   "cam": "push",
+   "sound": "page_turn",
+   "ideas": [
+    "wellshaft",
+    "calmsea",
+    "lighthouse",
+    "claybody"
+   ]
+  },
+  {
+   "n": 146,
+   "text": "Good question. Think about a snake.",
+   "device": "serpentcoil",
+   "family": "earth",
+   "light": "dark",
+   "look": "type",
+   "trans": "iris",
+   "cam": "pull",
+   "sound": "why_shadow",
+   "ideas": [
+    "fuse",
+    "grapes",
+    "bloodriver",
+    "firewheel"
+   ]
+  },
+  {
+   "n": 147,
+   "text": "When you cut off its head, the body still moves. It twists. It hits everything around it.",
+   "device": "comicpop",
+   "family": "edit",
+   "light": "middle",
+   "look": "slam",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "sword_ring, boing, thud",
+   "ideas": [
+    "ripples",
+    "calmsea",
+    "claybody",
+    "orbit"
+   ]
+  },
+  {
+   "n": 148,
+   "text": "It can even bite. But it's already dead.",
+   "device": "witheredtree",
+   "family": "earth",
+   "light": "middle",
+   "look": "giant",
+   "trans": "through",
+   "cam": "push",
+   "sound": "wind_gust, boom_low",
+   "ideas": [
+    "skyfire",
+    "drybones",
+    "marblebody",
+    "deepfall"
+   ]
+  },
+  {
+   "n": 149,
+   "text": "The Bible describes the devil exactly like that. Not calm. Not in control.",
+   "device": "firehail",
+   "family": "sky",
+   "light": "middle",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "amb_fire, thunder",
+   "ideas": [
+    "contourmap",
+    "page",
+    "firewheel",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 150,
+   "text": "\"The devil has gone down to you, having great wrath, knowing that he has but a short time.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "page_turn, tick@:short",
+   "ideas": [
+    "verse",
+    "timer",
+    "firetongues",
+    "wellshaft"
+   ]
+  },
+  {
+   "n": 151,
+   "text": "He isn't angry because he's winning. He's angry because he can read a clock.",
+   "device": "timer",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "blur",
+   "cam": "pull",
+   "sound": "tick, tick, tick",
+   "ideas": [
+    "ascension",
+    "lighthouse",
+    "firewall",
+    "skylanterns"
+   ]
+  },
+  {
+   "n": 152,
+   "text": "So the noise that you hear isn't the sound of a king.",
+   "device": "marblebody",
+   "family": "earth",
+   "light": "middle",
+   "look": "pixel",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "crowd_shout, why_break",
+   "ideas": [
+    "firewheel",
+    "clothwave",
+    "goldshine",
+    "lightrain"
+   ]
+  },
+  {
+   "n": 153,
+   "text": "It's the sound of someone who's running out of time.",
+   "device": "emberfall",
+   "family": "fire",
+   "light": "dark",
+   "look": "none",
+   "trans": "fade",
+   "cam": "push",
+   "sound": "amb_fire_soft",
+   "ideas": [
+    "cloudrace",
+    "fuse",
+    "rails",
+    "cloudshape"
+   ]
+  },
+  {
+   "n": 154,
+   "text": "And what can he really do to you?",
+   "device": "quietline",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "why_note1",
+   "ideas": [
+    "firewheel",
+    "wellshaft",
+    "deepfall",
+    "roofdrip"
+   ]
+  },
+  {
+   "n": 155,
+   "text": "He can lie. He can accuse. He can make you afraid.",
+   "device": "reasons",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "slide",
+   "cam": "slide",
+   "sound": "thud, thud, thud",
+   "ideas": [
+    "wellshaft",
+    "deepfall",
+    "firewall",
+    "lightrain"
+   ]
+  },
+  {
+   "n": 156,
+   "text": "He can remind you, at two in the morning, of the thing you did ten years ago.",
+   "device": "roofdrip",
+   "family": "sky",
+   "light": "middle",
+   "look": "neon",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "tick, amb_rain_soft",
+   "ideas": [
+    "starwheel",
+    "firepillar",
+    "lightrain",
+    "manna"
+   ]
+  },
+  {
+   "n": 157,
+   "text": "But he can't own you. He can't drag you out of God's hand.",
+   "device": "shield",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "whip",
+   "cam": "slide",
+   "sound": "sword_ring, choir_swell",
+   "ideas": [
+    "deepfall",
+    "newsprint",
+    "shadowtheatre",
+    "goldleaf"
+   ]
+  },
+  {
+   "n": 158,
+   "text": "And there's a word against him that even a child can use.",
+   "device": "butterflies",
+   "family": "earth",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "sparkle",
+   "ideas": [
+    "orbit",
+    "skyfire",
+    "waterword",
+    "rain"
+   ]
+  },
+  {
+   "n": 159,
+   "text": "\"Resist the devil, and he will flee from you.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "tear",
+   "cam": "push",
+   "sound": "page_turn, whip@:flee",
+   "ideas": [
+    "verse",
+    "firewheel",
+    "firetongues",
+    "firelake"
+   ]
+  },
+  {
+   "n": 160,
+   "text": "Not, he'll think about it. He'll flee.",
+   "device": "dissolvedust",
+   "family": "earth",
+   "light": "middle",
+   "look": "none",
+   "trans": "iris",
+   "cam": "rise",
+   "sound": "wind_gust",
+   "ideas": [
+    "deepfall",
+    "newsprint",
+    "shadowtheatre",
+    "goldleaf"
+   ]
+  },
+  {
+   "n": 161,
+   "text": "Paul tells us what those attacks look like. Burning arrows.",
+   "device": "meteors",
+   "family": "fire",
+   "light": "middle",
+   "look": "hand",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "flame_whoosh, whip",
+   "ideas": [
+    "wellshaft",
+    "lighthouse",
+    "skylanterns",
+    "deepfall"
+   ]
+  },
+  {
+   "n": 162,
+   "text": "A burning arrow doesn't have to kill you. It only has to start a small fire.",
+   "device": "fuse",
+   "family": "fire",
+   "light": "dark",
+   "look": "none",
+   "trans": "through",
+   "cam": "pull",
+   "sound": "amb_fire_soft, flame_whoosh",
+   "ideas": [
+    "firewheel",
+    "firelake",
+    "inferno",
+    "firewall"
+   ]
+  },
+  {
+   "n": 163,
+   "text": "One thought. God doesn't want you anymore. One more. You'll never change.",
+   "device": "wordcloud",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "why_shadow, why_shadow",
+   "ideas": [
+    "lightrain",
+    "starwheel",
+    "wellshaft",
+    "deepfall"
+   ]
+  },
+  {
+   "n": 164,
+   "text": "And in your house, it slowly begins to burn.",
+   "device": "cityfire",
+   "family": "fire",
+   "light": "middle",
+   "look": "none",
+   "trans": "blur",
+   "cam": "push",
+   "sound": "amb_fire",
+   "ideas": [
+    "skyfire",
+    "wellshaft",
+    "deepfall",
+    "lightrain"
+   ]
+  },
+  {
+   "n": 165,
+   "text": "But Paul says that there's a shield, and it can \"quench all the fiery darts of the evil one.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "page_turn, sword_ring@:quench",
+   "ideas": [
+    "verse",
+    "waterword",
+    "rootspread",
+    "firewheel"
+   ]
+  },
+  {
+   "n": 166,
+   "text": "Not some of them. All of them.",
+   "device": "calmsea",
+   "family": "water",
+   "light": "middle",
+   "look": "giant",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "thud, choir_swell",
+   "ideas": [
+    "cloudshape",
+    "bigfish",
+    "bloodriver",
+    "deepfall"
+   ]
+  },
+  {
+   "n": 167,
+   "text": "So the enemy is real. But he isn't free, he isn't equal, and he isn't winning.",
+   "device": "plumb",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "fade",
+   "cam": "pull",
+   "sound": "thud, stamp",
+   "ideas": [
+    "firewheel",
+    "deepfall",
+    "oldfilm",
+    "page"
+   ]
+  },
+  {
+   "n": 168,
+   "text": "So why let him live even one more day?",
+   "device": "candle",
+   "family": "sig",
+   "light": "?",
+   "look": "hand",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "amb_fire_soft",
+   "ideas": [
+    "skyfire",
+    "lightrain",
+    "manna",
+    "inferno"
+   ]
+  },
+  {
+   "n": 169,
+   "text": "Now it gets close. Because the next time we press, it isn't in the Bible.",
+   "device": "speedramp",
+   "family": "edit",
+   "light": "middle",
+   "look": "none",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "riser, whip",
+   "ideas": [
+    "deepfall",
+    "page",
+    "cloudrace",
+    "stops"
+   ]
+  },
+  {
+   "n": 170,
+   "text": "Pick a year. Any year.",
+   "device": "stage",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "black",
+   "cam": "pull",
+   "sound": "click, click, click",
+   "ideas": [
+    "starwheel",
+    "newsprint",
+    "manna",
+    "skyfire"
+   ]
+  },
+  {
+   "n": 171,
+   "text": "Let's say God had listened to the first Christians.",
+   "device": "oldfilm",
+   "family": "edit",
+   "light": "middle",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "amb_film",
+   "ideas": [
+    "bloodriver",
+    "surfacing",
+    "chiasm",
+    "cloudshape"
+   ]
+  },
+  {
+   "n": 172,
+   "text": "They were hunted. They were beaten. They prayed, how long, Lord?",
+   "device": "hailstorm",
+   "family": "sky",
+   "light": "middle",
+   "look": "hollow",
+   "trans": "whip",
+   "cam": "push",
+   "sound": "thud, thud",
+   "ideas": [
+    "skyfire",
+    "riverbend",
+    "ripples",
+    "pixelsort"
+   ]
+  },
+  {
+   "n": 173,
+   "text": "So he presses it. The year is thirty-four. It's over. The final day is here.",
+   "device": "skyroll",
+   "family": "sky",
+   "light": "middle",
+   "look": "rank",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "click, hit",
+   "ideas": [
+    "starwheel",
+    "featherfall",
+    "newsprint",
+    "manna"
+   ]
+  },
+  {
+   "n": 174,
+   "text": "And on a road to Damascus, there's an angry young man with letters in his bag.",
+   "device": "dustroad",
+   "family": "earth",
+   "light": "bright",
+   "look": "third",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "thud, thud",
+   "ideas": [
+    "firewall",
+    "waterline",
+    "bigfish",
+    "netcast"
+   ]
+  },
+  {
+   "n": 175,
+   "text": "He hates Christians. He held the coats while they killed Stephen.",
+   "device": "shadowtheatre",
+   "family": "edit",
+   "light": "middle",
+   "look": "none",
+   "trans": "iris",
+   "cam": "rise",
+   "sound": "thud, rock_strike",
+   "ideas": [
+    "floodgates",
+    "ascension",
+    "cloudshape",
+    "manna"
+   ]
+  },
+  {
+   "n": 176,
+   "text": "His name is Saul. And on that day, he's an enemy of God.",
+   "device": "file",
+   "family": "kit",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "paper_snap, stamp",
+   "ideas": [
+    "starword",
+    "goldshine",
+    "manna",
+    "skyfire"
+   ]
+  },
+  {
+   "n": 177,
+   "text": "A little later, he'll meet Jesus on that road, and we'll know him as Paul. But now, there is no later.",
+   "device": "flap",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "through",
+   "cam": "pull",
+   "sound": "tick, hit",
+   "ideas": [
+    "moonwater",
+    "wellshaft",
+    "deepfall",
+    "multiply"
+   ]
+  },
+  {
+   "n": 178,
+   "text": "More than half of the letters in your New Testament are gone. Just like that.",
+   "device": "pixelsort",
+   "family": "edit",
+   "light": "middle",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "amb_scan, paper_snap",
+   "ideas": [
+    "lightrain",
+    "waterline",
+    "wellshaft",
+    "claybody"
+   ]
+  },
+  {
+   "n": 179,
+   "text": "Now press it in the year three hundred and eighty-five.",
+   "device": "rip",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "paper_snap, paper_snap, paper_snap, click",
+   "ideas": [
+    "starwheel",
+    "newsprint",
+    "manna",
+    "skyfire"
+   ]
+  },
+  {
+   "n": 180,
+   "text": "There's a brilliant teacher in Milan who can't stop sinning, and he knows it.",
+   "device": "oilpaint",
+   "family": "edit",
+   "light": "middle",
+   "look": "rank",
+   "trans": "blur",
+   "cam": "push",
+   "sound": "page_turn",
+   "ideas": [
+    "flood",
+    "stampede",
+    "cloudshape",
+    "manna"
+   ]
+  },
+  {
+   "n": 181,
+   "text": "His mother has prayed for him for many years. She cries so much that people talk about it.",
+   "device": "roofdrip",
+   "family": "sky",
+   "light": "middle",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "why_note3",
+   "ideas": [
+    "starwheel",
+    "prism",
+    "notes",
+    "multiply"
+   ]
+  },
+  {
+   "n": 182,
+   "text": "One more year, and he'll open the Bible in a garden, and he'll weep. His name is Augustine.",
+   "device": "leaflight",
+   "family": "light",
+   "light": "middle",
+   "look": "sign",
+   "trans": "fade",
+   "cam": "pull",
+   "sound": "page_turn, choir_swell",
+   "ideas": [
+    "starwheel",
+    "lightrain",
+    "starword",
+    "floodgates"
+   ]
+  },
+  {
+   "n": 183,
+   "text": "But you pressed the button. So his mother's last prayer is never answered.",
+   "device": "gravesealed",
+   "family": "earth",
+   "light": "dark",
+   "look": "none",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "click, stone_roll",
+   "ideas": [
+    "skylanterns",
+    "summit",
+    "deepfall",
+    "candlerow"
+   ]
+  },
+  {
+   "n": 184,
+   "text": "Now press it in seventeen forty-seven.",
+   "device": "moonwater",
+   "family": "water",
+   "light": "dark",
+   "look": "giant",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "amb_sea, click",
+   "ideas": [
+    "cloudshape",
+    "manna",
+    "skyfire",
+    "firewheel"
+   ]
+  },
+  {
+   "n": 185,
+   "text": "There's a young sailor in the slave trade. His name is John Newton. He's cruel, and he laughs at God.",
+   "device": "newsprint",
+   "family": "edit",
+   "light": "middle",
+   "look": "sign",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "paper_snap, crowd_shout",
+   "ideas": [
+    "netcast",
+    "wellshaft",
+    "wineturn",
+    "starword"
+   ]
+  },
+  {
+   "n": 186,
+   "text": "One year later, in a terrible storm, he'll cry out for mercy.",
+   "device": "stormsea",
+   "family": "water",
+   "light": "middle",
+   "look": "hand",
+   "trans": "whip",
+   "cam": "slide",
+   "sound": "amb_storm, thunder",
+   "ideas": [
+    "starwheel",
+    "manna",
+    "skyfire",
+    "inferno"
+   ]
+  },
+  {
+   "n": 187,
+   "text": "And one day, that man will write a song about an amazing grace. Half the world can sing it.",
+   "device": "notes",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "magic, choir_swell",
+   "ideas": [
+    "waterline",
+    "waterfall",
+    "firetongues",
+    "notes"
+   ]
+  },
+  {
+   "n": 188,
+   "text": "Do you see it now? Every time you choose a night, somebody is standing one day before their morning.",
+   "device": "three",
+   "family": "kit",
+   "light": "?",
+   "look": "none",
+   "trans": "iris",
+   "cam": "slide",
+   "sound": "pop, pop, pop",
+   "ideas": [
+    "inferno",
+    "starwheel",
+    "cloudshape",
+    "firepillar"
+   ]
+  },
+  {
+   "n": 189,
+   "text": "But maybe you're angry now. Because waiting costs something.",
+   "device": "inferno",
+   "family": "fire",
+   "light": "bright",
+   "look": "none",
+   "trans": "black",
+   "cam": "pull",
+   "sound": "amb_fire",
+   "ideas": [
+    "bigfish",
+    "deepfall",
+    "bloodriver",
+    "lightrain"
+   ]
+  },
+  {
+   "n": 190,
+   "text": "And you're right. Somebody always pays for that time.",
+   "device": "ledger",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "tick, tick, tick",
+   "ideas": [
+    "cloudshape",
+    "netcast",
+    "cloudrace",
+    "wellshaft"
+   ]
+  },
+  {
+   "n": 191,
+   "text": "The Bible knows it. There's a scene in heaven that almost nobody talks about.",
+   "device": "cloudshape",
+   "family": "sky",
+   "light": "bright",
+   "look": "none",
+   "trans": "through",
+   "cam": "push",
+   "sound": "choir_swell",
+   "ideas": [
+    "manna",
+    "firelake",
+    "rockspring",
+    "page"
+   ]
+  },
+  {
+   "n": 192,
+   "text": "John sees the people who were killed because they believed.",
+   "device": "goldleaf",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "why_note3",
+   "ideas": [
+    "netcast",
+    "wellshaft",
+    "tidalwave",
+    "poollight"
+   ]
+  },
+  {
+   "n": 193,
+   "text": "And they're not quiet. They're in heaven, and they're still asking your question.",
+   "device": "skyrift",
+   "family": "sky",
+   "light": "middle",
+   "look": "none",
+   "trans": "blur",
+   "cam": "slide",
+   "sound": "whoosh_soft, choir_swell",
+   "ideas": [
+    "manna",
+    "claybody",
+    "deepfall",
+    "ripples"
+   ]
+  },
+  {
+   "n": 194,
+   "text": "\"How long, Master, the holy and true, until you judge and avenge our blood?\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "fade",
+   "cam": "push",
+   "sound": "page_turn, boom_low@:long",
+   "ideas": [
+    "verse",
+    "riverbend",
+    "ripples",
+    "wellshaft"
+   ]
+  },
+  {
+   "n": 195,
+   "text": "How long. Even there. Even with him.",
+   "device": "starwheel",
+   "family": "sky",
+   "light": "dark",
+   "look": "whisper",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "why_note2",
+   "ideas": [
+    "skyfire",
+    "riverbend",
+    "ripples",
+    "manna"
+   ]
+  },
+  {
+   "n": 196,
+   "text": "And does God get angry with them? No.",
+   "device": "aurora",
+   "family": "sky",
+   "light": "dark",
+   "look": "pixel",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "choir_swell",
+   "ideas": [
+    "firewall",
+    "manna",
+    "skyfire",
+    "firewheel"
+   ]
+  },
+  {
+   "n": 197,
+   "text": "He gives each of them a white robe. And he says, rest a little longer.",
+   "device": "clothwave",
+   "family": "edit",
+   "light": "bright",
+   "look": "hand",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "amb_flag",
+   "ideas": [
+    "multiply",
+    "firewheel",
+    "firetongues",
+    "firelake"
+   ]
+  },
+  {
+   "n": 198,
+   "text": "Because there are others. Brothers and sisters who aren't there yet.",
+   "device": "goldenfield",
+   "family": "earth",
+   "light": "bright",
+   "look": "sign",
+   "trans": "slide",
+   "cam": "rise",
+   "sound": "amb_leaves",
+   "ideas": [
+    "ascension",
+    "lighthouse",
+    "deepfall",
+    "skylanterns"
+   ]
+  },
+  {
+   "n": 199,
+   "text": "So God doesn't tell them that their pain was small.",
+   "device": "candlerow",
+   "family": "fire",
+   "light": "middle",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "flame_whoosh, choir_swell",
+   "ideas": [
+    "ripples",
+    "fireflies",
+    "manna",
+    "skyfire"
+   ]
+  },
+  {
+   "n": 200,
+   "text": "He dresses them. He lets them ask. And he shows them who's still on the way.",
+   "device": "spread",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "whip",
+   "cam": "pull",
+   "sound": "sparkle, pop, whoosh_soft",
+   "ideas": [
+    "claybody",
+    "ripples",
+    "firepillar",
+    "manna"
+   ]
+  },
+  {
+   "n": 201,
+   "text": "And that's not my idea. Peter wrote it down, for people who were tired of waiting.",
+   "device": "oldfilm",
+   "family": "edit",
+   "light": "middle",
+   "look": "third",
+   "trans": "black",
+   "cam": "slide",
+   "sound": "amb_film",
+   "ideas": [
+    "skyfire",
+    "firetongues",
+    "wellshaft",
+    "puddlerain"
+   ]
+  },
+  {
+   "n": 202,
+   "text": "\"The Lord is not slow concerning his promise, as some count slowness; but is patient with us.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "page_turn, choir_swell@:patient",
+   "ideas": [
+    "verse",
+    "rainbow",
+    "skyfire",
+    "bigfish"
+   ]
+  },
+  {
+   "n": 203,
+   "text": "Patient with whom? With Satan? No.",
+   "device": "gavel",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "hammer_clang",
+   "ideas": [
+    "firewheel",
+    "firetongues",
+    "firelake",
+    "firewall"
+   ]
+  },
+  {
+   "n": 204,
+   "text": "With us.",
+   "device": "lightrain",
+   "family": "light",
+   "light": "middle",
+   "look": "giant",
+   "trans": "iris",
+   "cam": "slide",
+   "sound": "choir_swell",
+   "ideas": [
+    "wellshaft",
+    "deepfall",
+    "lightrain",
+    "contourmap"
+   ]
+  },
+  {
+   "n": 205,
+   "text": "He's not waiting because the enemy is too strong.",
+   "device": "giants",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "thud, choir_swell",
+   "ideas": [
+    "ascension",
+    "lighthouse",
+    "deepfall",
+    "skylanterns"
+   ]
+  },
+  {
+   "n": 206,
+   "text": "He's waiting because someone isn't home yet.",
+   "device": "fireflies",
+   "family": "light",
+   "light": "dark",
+   "look": "hollow",
+   "trans": "through",
+   "cam": "rise",
+   "sound": "crickets_night",
+   "ideas": [
+    "ascension",
+    "lighthouse",
+    "deepfall",
+    "skylanterns"
+   ]
+  },
+  {
+   "n": 207,
+   "text": "Think of a mother who leaves the light on in the hall.",
+   "device": "windowbeam",
+   "family": "light",
+   "light": "dark",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "click",
+   "ideas": [
+    "lighthouse",
+    "prism",
+    "stops",
+    "manna"
+   ]
+  },
+  {
+   "n": 208,
+   "text": "It's late. Everyone else is asleep. The food is cold.",
+   "device": "wetglass",
+   "family": "sky",
+   "light": "middle",
+   "look": "type",
+   "trans": "blur",
+   "cam": "pull",
+   "sound": "amb_rain_soft",
+   "ideas": [
+    "orbit",
+    "stampede",
+    "manna",
+    "skyfire"
+   ]
+  },
+  {
+   "n": 209,
+   "text": "Somebody says, lock the door, he isn't coming.",
+   "device": "bubblepic",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "pop",
+   "ideas": [
+    "bubblepic",
+    "cloudshape",
+    "manna",
+    "skyfire"
+   ]
+  },
+  {
+   "n": 210,
+   "text": "And she says, not yet.",
+   "device": "lighthouse",
+   "family": "light",
+   "light": "dark",
+   "look": "giant",
+   "trans": "fade",
+   "cam": "push",
+   "sound": "choir_swell",
+   "ideas": [
+    "deepfall",
+    "contourmap",
+    "manna",
+    "skyfire"
+   ]
+  },
+  {
+   "n": 211,
+   "text": "Is she weak? Is she slow?",
+   "device": "circles",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "pop, pop",
+   "ideas": [
+    "manna",
+    "skyfire",
+    "firewheel",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 212,
+   "text": "Or does she love somebody that you don't know about?",
+   "device": "bokehfade",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "slide",
+   "cam": "pull",
+   "sound": "heartbeat",
+   "ideas": [
+    "wellshaft",
+    "deepfall",
+    "planetrise",
+    "firewall"
+   ]
+  },
+  {
+   "n": 213,
+   "text": "But don't misunderstand it. That light won't burn forever.",
+   "device": "candle",
+   "family": "sig",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "amb_fire_soft, wind_gust",
+   "ideas": [
+    "skyfire",
+    "prism",
+    "deepfall",
+    "hexreveal"
+   ]
+  },
+  {
+   "n": 214,
+   "text": "The door will be closed one day. And then, there's no more button to talk about.",
+   "device": "depth",
+   "family": "sig",
+   "light": "?",
+   "look": "none",
+   "trans": "whip",
+   "cam": "push",
+   "sound": "thud",
+   "ideas": [
+    "manna",
+    "skyfire",
+    "ascension",
+    "flood"
+   ]
+  },
+  {
+   "n": 215,
+   "text": "So let's look at that day. Because God really is going to press it.",
+   "device": "skyfire",
+   "family": "sky",
+   "light": "middle",
+   "look": "slam",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "amb_fire, boom_low",
+   "ideas": [
+    "wellshaft",
+    "summit",
+    "ascension",
+    "nightvision"
+   ]
+  },
+  {
+   "n": 216,
+   "text": "Turn to the end of the Bible. It's almost the last page.",
+   "device": "page",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "black",
+   "cam": "slide",
+   "sound": "page_turn, sparkle",
+   "ideas": [
+    "page",
+    "summit",
+    "goldbody",
+    "upsidedown"
+   ]
+  },
+  {
+   "n": 217,
+   "text": "John sees an angel coming down, with a key in his hand and a great chain.",
+   "device": "featherfall",
+   "family": "sky",
+   "light": "middle",
+   "look": "none",
+   "trans": "iris",
+   "cam": "push",
+   "sound": "amb_wings, sword_ring",
+   "ideas": [
+    "wellshaft",
+    "firetongues",
+    "bigfish",
+    "netcast"
+   ]
+  },
+  {
+   "n": 218,
+   "text": "And he takes the dragon, the old serpent, and he locks him up. For a thousand years.",
+   "device": "wellshaft",
+   "family": "water",
+   "light": "dark",
+   "look": "rank",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "thud, stone_roll",
+   "ideas": [
+    "manna",
+    "firewheel",
+    "firetongues",
+    "firelake"
+   ]
+  },
+  {
+   "n": 219,
+   "text": "Christians read those thousand years in different ways. Some take them as real years. Some read them as a picture.",
+   "device": "strips",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "whip",
+   "cam": "pull",
+   "sound": "whip, whip",
+   "ideas": [
+    "ascension",
+    "skylanterns",
+    "bigfish",
+    "deepfall"
+   ]
+  },
+  {
+   "n": 220,
+   "text": "But everybody has to stop at what happens next.",
+   "device": "comicpop",
+   "family": "edit",
+   "light": "middle",
+   "look": "slam",
+   "trans": "through",
+   "cam": "rise",
+   "sound": "why_break",
+   "ideas": [
+    "deepfall",
+    "contourmap",
+    "flood",
+    "stampede"
+   ]
+  },
+  {
+   "n": 221,
+   "text": "The world has peace. No tempter. No whisper. No lies from hell.",
+   "device": "rainbow",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "choir_swell",
+   "ideas": [
+    "rootspread",
+    "waterline",
+    "riverbend",
+    "puddlerain"
+   ]
+  },
+  {
+   "n": 222,
+   "text": "It's exactly the world you wanted, when you put your hand on the button.",
+   "device": "whitebirds",
+   "family": "earth",
+   "light": "bright",
+   "look": "none",
+   "trans": "blur",
+   "cam": "pull",
+   "sound": "amb_wings",
+   "ideas": [
+    "contourmap",
+    "waterline",
+    "puddlerain",
+    "wipe"
+   ]
+  },
+  {
+   "n": 223,
+   "text": "And then the prison is opened for a moment.",
+   "device": "floodgates",
+   "family": "water",
+   "light": "bright",
+   "look": "hollow",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "door_creak, amb_sea",
+   "ideas": [
+    "manna",
+    "ascension",
+    "flood",
+    "skylanterns"
+   ]
+  },
+  {
+   "n": 224,
+   "text": "\"He will come out to deceive the nations which are in the four corners of the earth.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "tear",
+   "cam": "push",
+   "sound": "page_turn, why_shadow@:deceive",
+   "ideas": [
+    "verse",
+    "orbit",
+    "multiply",
+    "starword"
+   ]
+  },
+  {
+   "n": 225,
+   "text": "And they follow him. As many as the sand of the sea.",
+   "device": "stampede",
+   "family": "earth",
+   "light": "bright",
+   "look": "slam",
+   "trans": "fade",
+   "cam": "push",
+   "sound": "amb_quake, crowd_shout",
+   "ideas": [
+    "prism",
+    "wall",
+    "manna",
+    "firewheel"
+   ]
+  },
+  {
+   "n": 226,
+   "text": "Wait. What? After all that peace?",
+   "device": "upsidedown",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "swoosh_up",
+   "ideas": [
+    "riverbend",
+    "manna",
+    "ascension",
+    "flood"
+   ]
+  },
+  {
+   "n": 227,
+   "text": "Yes. And this may be the most uncomfortable line in the whole book.",
+   "device": "mirrorlake",
+   "family": "water",
+   "light": "bright",
+   "look": "none",
+   "trans": "slide",
+   "cam": "pull",
+   "sound": "why_note3",
+   "ideas": [
+    "orbit",
+    "board",
+    "manna",
+    "firewheel"
+   ]
+  },
+  {
+   "n": 228,
+   "text": "You can lock up the devil, and the human heart will still open the door for him.",
+   "device": "xray",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "thud, whoosh_soft",
+   "ideas": [
+    "firewall",
+    "claybody",
+    "ripples",
+    "firewheel"
+   ]
+  },
+  {
+   "n": 229,
+   "text": "So he was never our only problem.",
+   "device": "peel",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "whip",
+   "cam": "push",
+   "sound": "paper_snap",
+   "ideas": [
+    "deepfall",
+    "contourmap",
+    "manna",
+    "firewheel"
+   ]
+  },
+  {
+   "n": 230,
+   "text": "If God only destroyed Satan, he'd have removed the match.",
+   "device": "emberfall",
+   "family": "fire",
+   "light": "dark",
+   "look": "hand",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "flame_whoosh",
+   "ideas": [
+    "firewheel",
+    "firetongues",
+    "firelake",
+    "firewall"
+   ]
+  },
+  {
+   "n": 231,
+   "text": "But the dry wood would still be in here.",
+   "device": "drought",
+   "family": "earth",
+   "light": "bright",
+   "look": "stack",
+   "trans": "iris",
+   "cam": "slide",
+   "sound": "wind_gust",
+   "ideas": [
+    "claybody",
+    "ripples",
+    "deepfall",
+    "contourmap"
+   ]
+  },
+  {
+   "n": 232,
+   "text": "That's why God didn't only plan a prison.",
+   "device": "board",
+   "family": "kit",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "thud",
+   "ideas": [
+    "ascension",
+    "skylanterns",
+    "prism",
+    "starword"
+   ]
+  },
+  {
+   "n": 233,
+   "text": "He planned a new heart.",
+   "device": "heart",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "through",
+   "cam": "slide",
+   "sound": "heartbeat, choir_swell",
+   "ideas": [
+    "icemelt",
+    "claybody",
+    "grapes",
+    "drybones"
+   ]
+  },
+  {
+   "n": 234,
+   "text": "And now it comes. The moment that every demon is afraid of.",
+   "device": "hurricane",
+   "family": "sky",
+   "light": "middle",
+   "look": "none",
+   "trans": "black",
+   "cam": "pull",
+   "sound": "amb_storm, thunder",
+   "ideas": [
+    "firetongues",
+    "drybones",
+    "firewall",
+    "firewheel"
+   ]
+  },
+  {
+   "n": 235,
+   "text": "No long battle. No close finish. It takes one sentence.",
+   "device": "starword",
+   "family": "light",
+   "light": "dark",
+   "look": "inside",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "why_note2",
+   "ideas": [
+    "riverbend",
+    "claybody",
+    "ripples",
+    "manna"
+   ]
+  },
+  {
+   "n": 236,
+   "text": "\"The devil who deceived them was thrown into the lake of fire and sulfur.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "tear",
+   "cam": "push",
+   "sound": "page_turn, boom_low@:thrown",
+   "ideas": [
+    "verse",
+    "firelake",
+    "firewheel",
+    "firewall"
+   ]
+  },
+  {
+   "n": 237,
+   "text": "That's it. That's the whole fight.",
+   "device": "firelake",
+   "family": "fire",
+   "light": "middle",
+   "look": "hollow",
+   "trans": "blur",
+   "cam": "push",
+   "sound": "amb_fire, hit",
+   "ideas": [
+    "orbit",
+    "manna",
+    "firewheel",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 238,
+   "text": "All that noise, through all those centuries. And one verse is enough.",
+   "device": "stampede",
+   "family": "earth",
+   "light": "bright",
+   "look": "sign",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "amb_quake, stamp",
+   "ideas": [
+    "manna",
+    "riverbend",
+    "firewall",
+    "skylanterns"
+   ]
+  },
+  {
+   "n": 239,
+   "text": "Do you know what that tells you?",
+   "device": "progress",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "fade",
+   "cam": "slide",
+   "sound": "riser",
+   "ideas": [
+    "deepfall",
+    "contourmap",
+    "manna",
+    "firewheel"
+   ]
+  },
+  {
+   "n": 240,
+   "text": "It was never difficult.",
+   "device": "waterword",
+   "family": "water",
+   "light": "middle",
+   "look": "inside",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "choir_swell",
+   "ideas": [
+    "manna",
+    "firewheel",
+    "firetongues",
+    "waterline"
+   ]
+  },
+  {
+   "n": 241,
+   "text": "He could have done it in the garden. He could have done it at Job's door. He could have done it on that Friday.",
+   "device": "worlds",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "slide",
+   "cam": "slide",
+   "sound": "whoosh_soft, whoosh_soft, whoosh_soft",
+   "ideas": [
+    "manna",
+    "firewheel",
+    "firetongues",
+    "waterline"
+   ]
+  },
+  {
+   "n": 242,
+   "text": "God didn't wait because it was hard. He waited because it was expensive.",
+   "device": "goldshine",
+   "family": "light",
+   "light": "dark",
+   "look": "inside",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "coin",
+   "ideas": [
+    "summit",
+    "ascension",
+    "skylanterns",
+    "prism"
+   ]
+  },
+  {
+   "n": 243,
+   "text": "And look at what stands on the very next page.",
+   "device": "pagefold",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "whip",
+   "cam": "rise",
+   "sound": "page_turn",
+   "ideas": [
+    "deepfall",
+    "stops",
+    "manna",
+    "firewheel"
+   ]
+  },
+  {
+   "n": 244,
+   "text": "\"He will wipe away every tear from their eyes. Death will be no more.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "fade",
+   "cam": "push",
+   "sound": "page_turn, choir_swell@:tear",
+   "ideas": [
+    "verse",
+    "waterline",
+    "ophanim",
+    "wipe"
+   ]
+  },
+  {
+   "n": 245,
+   "text": "Every tear. Job's. The mother's in Milan. Yours.",
+   "device": "constel",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "sparkle, sparkle, choir_swell",
+   "ideas": [
+    "manna",
+    "firewheel",
+    "firetongues",
+    "waterline"
+   ]
+  },
+  {
+   "n": 246,
+   "text": "He doesn't say, they'll forget them. He says that he'll wipe them away. With his own hand.",
+   "device": "waterfall",
+   "family": "water",
+   "light": "bright",
+   "look": "none",
+   "trans": "iris",
+   "cam": "pull",
+   "sound": "amb_sea, choir_swell",
+   "ideas": [
+    "wipefog",
+    "wipe",
+    "manna",
+    "firewheel"
+   ]
+  },
+  {
+   "n": 247,
+   "text": "You can only do that with someone who's close to you.",
+   "device": "goldenfield",
+   "family": "earth",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "amb_leaves",
+   "ideas": [
+    "deepfall",
+    "contourmap",
+    "manna",
+    "firewheel"
+   ]
+  },
+  {
+   "n": 248,
+   "text": "So one press is left. I told you that it's personal.",
+   "device": "rec",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "black",
+   "cam": "push",
+   "sound": "click, boom_low",
+   "ideas": [
+    "waterline",
+    "bigfish",
+    "netcast",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 249,
+   "text": "Put your hand on the button again.",
+   "device": "heartbeat",
+   "family": "edit",
+   "light": "middle",
+   "look": "none",
+   "trans": "through",
+   "cam": "slide",
+   "sound": "heartbeat",
+   "ideas": [
+    "drybones",
+    "deepfall",
+    "pulse",
+    "contourmap"
+   ]
+  },
+  {
+   "n": 250,
+   "text": "And now, think of a date. Not in the Bible. In your own life.",
+   "device": "timeline",
+   "family": "kit",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "whoosh_soft, ding",
+   "ideas": [
+    "waterline",
+    "deepfall",
+    "dustbreath",
+    "filmstrip"
+   ]
+  },
+  {
+   "n": 251,
+   "text": "The worst year you ever had. The time when you were far away from God.",
+   "device": "mistwalk",
+   "family": "sky",
+   "light": "bright",
+   "look": "none",
+   "trans": "blur",
+   "cam": "rise",
+   "sound": "amb_wind",
+   "ideas": [
+    "firetongues",
+    "orbit",
+    "starflight",
+    "rails"
+   ]
+  },
+  {
+   "n": 252,
+   "text": "When you laughed about him. Or when you simply didn't care.",
+   "device": "neonword",
+   "family": "light",
+   "light": "middle",
+   "look": "inside",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "crowd_shout",
+   "ideas": [
+    "deepfall",
+    "contourmap",
+    "manna",
+    "firewheel"
+   ]
+  },
+  {
+   "n": 253,
+   "text": "Maybe it's twenty years ago. Maybe it's last night.",
+   "device": "cloudrace",
+   "family": "sky",
+   "light": "bright",
+   "look": "banner",
+   "trans": "fade",
+   "cam": "pull",
+   "sound": "amb_wind",
+   "ideas": [
+    "summit",
+    "firepillar",
+    "manna",
+    "ascension"
+   ]
+  },
+  {
+   "n": 254,
+   "text": "Somewhere on that day, somebody was praying, Lord, please, end it now. Destroy the evil. All of it.",
+   "device": "altarfire",
+   "family": "fire",
+   "light": "middle",
+   "look": "hand",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "flame_whoosh, boom_low",
+   "ideas": [
+    "rootspread",
+    "flood",
+    "manna",
+    "firewheel"
+   ]
+  },
+  {
+   "n": 255,
+   "text": "And God looked at the button.",
+   "device": "figure",
+   "family": "text",
+   "light": "?",
+   "look": "none",
+   "trans": "slide",
+   "cam": "travel",
+   "sound": "heartbeat, riser",
+   "ideas": [
+    "manna",
+    "firewheel",
+    "firetongues",
+    "waterline"
+   ]
+  },
+  {
+   "n": 256,
+   "text": "And he looked at you.",
+   "device": "godrays",
+   "family": "light",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "choir_swell",
+   "ideas": [
+    "deepfall",
+    "contourmap",
+    "manna",
+    "firewheel"
+   ]
+  },
+  {
+   "n": 257,
+   "text": "And he took his hand away.",
+   "device": "glory",
+   "family": "light",
+   "light": "bright",
+   "look": "hollow",
+   "trans": "flash",
+   "cam": "slide",
+   "sound": "choir_swell, why_chord",
+   "ideas": [
+    "wipe",
+    "wipefog",
+    "manna",
+    "firewheel"
+   ]
+  },
+  {
+   "n": 258,
+   "text": "That's why you're here. That's why you can watch this at all.",
+   "device": "tv",
+   "family": "kit",
+   "light": "?",
+   "look": "none",
+   "trans": "whip",
+   "cam": "pull",
+   "sound": "click, sparkle",
+   "ideas": [
+    "deepfall",
+    "contourmap",
+    "manna",
+    "firewheel"
+   ]
+  },
+  {
+   "n": 259,
+   "text": "You have lived your whole life inside of God's patience.",
+   "device": "starfall",
+   "family": "light",
+   "light": "dark",
+   "look": "giant",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "choir_swell",
+   "ideas": [
+    "filmstrip",
+    "firewheel",
+    "waterline",
+    "dustbreath"
+   ]
+  },
+  {
+   "n": 260,
+   "text": "We ask, why doesn't God destroy Satan?",
+   "device": "orbit",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "iris",
+   "cam": "push",
+   "sound": "pop, pop, pop",
+   "ideas": [
+    "firewheel",
+    "firetongues",
+    "deepfall",
+    "firewall"
+   ]
+  },
+  {
+   "n": 261,
+   "text": "And heaven answers with another question.",
+   "device": "skylanterns",
+   "family": "light",
+   "light": "dark",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "choir_swell",
+   "ideas": [
+    "manna",
+    "firewheel",
+    "firetongues",
+    "waterline"
+   ]
+  },
+  {
+   "n": 262,
+   "text": "Who should he have lost, if he had done it yesterday?",
+   "device": "wall",
+   "family": "kit",
+   "light": "?",
+   "look": "hollow",
+   "trans": "through",
+   "cam": "slide",
+   "sound": "boom_low",
+   "ideas": [
+    "manna",
+    "firewheel",
+    "firetongues",
+    "waterline"
+   ]
+  },
+  {
+   "n": 263,
+   "text": "And it doesn't end with you.",
+   "device": "wetglass",
+   "family": "sky",
+   "light": "middle",
+   "look": "none",
+   "trans": "black",
+   "cam": "push",
+   "sound": "amb_rain_soft",
+   "ideas": [
+    "deepfall",
+    "contourmap",
+    "manna",
+    "firewheel"
+   ]
+  },
+  {
+   "n": 264,
+   "text": "There's a name in your head right now. Isn't there?",
+   "device": "starword",
+   "family": "light",
+   "light": "dark",
+   "look": "inside",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "sparkle",
+   "ideas": [
+    "netcast",
+    "deepfall",
+    "anointoil",
+    "contourmap"
+   ]
+  },
+  {
+   "n": 265,
+   "text": "A brother who doesn't talk to you anymore. A daughter who stopped believing. A friend who drinks too much.",
+   "device": "filmstrip",
+   "family": "edit",
+   "light": "middle",
+   "look": "none",
+   "trans": "blur",
+   "cam": "pull",
+   "sound": "click, click, click",
+   "ideas": [
+    "multiply",
+    "deepfall",
+    "contourmap",
+    "manna"
+   ]
+  },
+  {
+   "n": 266,
+   "text": "If God pressed it tonight, where would they be standing?",
+   "device": "waterline",
+   "family": "water",
+   "light": "middle",
+   "look": "slam",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "amb_deep, heartbeat",
+   "ideas": [
+    "rockspring",
+    "contourmap",
+    "sea",
+    "manna"
+   ]
+  },
+  {
+   "n": 267,
+   "text": "So the next time you pray, Lord, come quickly, that's a good prayer. The Bible ends with it.",
+   "device": "summit",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "fade",
+   "cam": "push",
+   "sound": "pop, pop, ding",
+   "ideas": [
+    "deepfall",
+    "grapes",
+    "candlerow",
+    "bloodriver"
+   ]
+  },
+  {
+   "n": 268,
+   "text": "But then use the time that he's giving.",
+   "device": "seed",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "sparkle",
+   "ideas": [
+    "rails",
+    "manna",
+    "ascension",
+    "deepfall"
+   ]
+  },
+  {
+   "n": 269,
+   "text": "Call them. Write to them. Leave the light on.",
+   "device": "phone",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "slide",
+   "cam": "slide",
+   "sound": "pop, pop, pop",
+   "ideas": [
+    "prism",
+    "stops",
+    "manna",
+    "firewheel"
+   ]
+  },
+  {
+   "n": 270,
+   "text": "Every morning when the sun comes up over this broken world, it means one thing.",
+   "device": "planetrise",
+   "family": "light",
+   "light": "dark",
+   "look": "type",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "choir_swell",
+   "ideas": [
+    "firetongues",
+    "drybones",
+    "firepillar",
+    "puddlerain"
+   ]
+  },
+  {
+   "n": 271,
+   "text": "Somebody can still come home.",
+   "device": "goldenhour",
+   "family": "light",
+   "light": "bright",
+   "look": "giant",
+   "trans": "whip",
+   "cam": "slide",
+   "sound": "choir_swell, why_chord",
+   "ideas": [
+    "claybody",
+    "ripples",
+    "manna",
+    "firewheel"
+   ]
+  },
+  {
+   "n": 272,
+   "text": "So let's go back to the table. The button is still red.",
+   "device": "zoomthrough",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "black",
+   "cam": "pull",
+   "sound": "whoosh_soft, boom_low",
+   "ideas": [
+    "claybody",
+    "ripples",
+    "loop",
+    "manna"
+   ]
+  },
+  {
+   "n": 273,
+   "text": "Why doesn't God just destroy Satan?",
+   "device": "window",
+   "family": "sig",
+   "light": "?",
+   "look": "hand",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "glass, why_note4",
+   "ideas": [
+    "firewheel",
+    "firetongues",
+    "firewall",
+    "rootspread"
+   ]
+  },
+  {
+   "n": 274,
+   "text": "Not because he can't. One sentence will be enough.",
+   "device": "mountainrise",
+   "family": "earth",
+   "light": "bright",
+   "look": "pixel",
+   "trans": "iris",
+   "cam": "push",
+   "sound": "amb_quake",
+   "ideas": [
+    "manna",
+    "ascension",
+    "deepfall",
+    "prism"
+   ]
+  },
+  {
+   "n": 275,
+   "text": "Not because he doesn't care. He went to the cross himself.",
+   "device": "footprints",
+   "family": "earth",
+   "light": "bright",
+   "look": "hand",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "thud, choir_swell",
+   "ideas": [
+    "bigfish",
+    "netcast",
+    "riverbend",
+    "rockspring"
+   ]
+  },
+  {
+   "n": 276,
+   "text": "And I won't tell you that we know everything. Job never got the whole answer. And maybe we won't, on this side.",
+   "device": "puzzle",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "through",
+   "cam": "slide",
+   "sound": "paper_snap, paper_snap, why_note2",
+   "ideas": [
+    "netcast",
+    "ascension",
+    "deepfall",
+    "prism"
+   ]
+  },
+  {
+   "n": 277,
+   "text": "But we know the date is fixed. We know the enemy is on a chain. And we know who the time is for.",
+   "device": "evidence",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "stamp, stamp, stamp",
+   "ideas": [
+    "deepfall",
+    "popupbook",
+    "contourmap",
+    "rails"
+   ]
+  },
+  {
+   "n": 278,
+   "text": "\"And the God of peace will quickly crush Satan under your feet.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "page_turn, boom_low@:crush",
+   "ideas": [
+    "verse",
+    "rootspread",
+    "riverbend",
+    "firewheel"
+   ]
+  },
+  {
+   "n": 279,
+   "text": "Under your feet. After everything that he did to you.",
+   "device": "tidalwave",
+   "family": "water",
+   "light": "middle",
+   "look": "sign",
+   "trans": "blur",
+   "cam": "slide",
+   "sound": "amb_sea, thud",
+   "ideas": [
+    "rootspread",
+    "manna",
+    "ascension",
+    "deepfall"
+   ]
+  },
+  {
+   "n": 280,
+   "text": "So look down. Where's your hand now?",
+   "device": "lids",
+   "family": "kit",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "heartbeat",
+   "ideas": [
+    "contourmap",
+    "firetongues",
+    "rockspring",
+    "puddlerain"
+   ]
+  },
+  {
+   "n": 281,
+   "text": "If it's still on the button, I understand. Tell me why, in the comments. I'll read it with respect.",
+   "device": "poll",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "fade",
+   "cam": "rise",
+   "sound": "pop, pop, pop",
+   "ideas": [
+    "claybody",
+    "ripples",
+    "manna",
+    "firewheel"
+   ]
+  },
+  {
+   "n": 282,
+   "text": "But if you took it away, for somebody you love, then write their first name, or just write, not yet.",
+   "device": "glassword",
+   "family": "light",
+   "light": "bright",
+   "look": "inside",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "sparkle, why_chord",
+   "ideas": [
+    "wipe",
+    "deepfall",
+    "bloodriver",
+    "surfacing"
+   ]
+  },
+  {
+   "n": 283,
+   "text": "And then we had a deal. Subscribe.",
+   "device": "btn",
+   "family": "old",
+   "light": "?",
+   "look": "sign",
+   "trans": "slide",
+   "cam": "pull",
+   "sound": "coin, ding",
+   "ideas": [
+    "manna",
+    "ascension",
+    "deepfall",
+    "flood"
+   ]
+  },
+  {
+   "n": 284,
+   "text": "Because there's one sentence of Jesus that scares me more than Satan ever did.",
+   "device": "earthquake",
+   "family": "earth",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "amb_quake, thunder",
+   "ideas": [
+    "firetongues",
+    "firewheel",
+    "ascension",
+    "lightrain"
+   ]
+  },
+  {
+   "n": 285,
+   "text": "He says it on the last day. Not to his enemies. To people who called him Lord.",
+   "device": "groundsplit",
+   "family": "earth",
+   "light": "middle",
+   "look": "none",
+   "trans": "whip",
+   "cam": "push",
+   "sound": "stone_roll, boom_low",
+   "ideas": [
+    "goldbody",
+    "manna",
+    "ascension",
+    "deepfall"
+   ]
+  },
+  {
+   "n": 286,
+   "text": "\"I never knew you.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "fade",
+   "cam": "push",
+   "sound": "boom_low@:never",
+   "ideas": [
+    "verse",
+    "deepfall",
+    "contourmap",
+    "manna"
+   ]
+  },
+  {
+   "n": 287,
+   "text": "Who are they? And how can you be sure that it isn't you?",
+   "device": "outline",
+   "family": "light",
+   "light": "dark",
+   "look": "hollow",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "riser, heartbeat",
+   "ideas": [
+    "deepfall",
+    "contourmap",
+    "manna",
+    "firewheel"
+   ]
+  },
+  {
+   "n": 288,
+   "text": "That's next.",
+   "device": "stops",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "iris",
+   "cam": "pull",
+   "sound": "whoosh_soft, why_chord",
+   "ideas": [
+    "deepfall",
+    "stops",
+    "manna",
+    "firewheel"
+   ]
+  }
+ ]
+}
