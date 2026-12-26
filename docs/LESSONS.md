@@ -131,3 +131,5 @@
 - `make_voice.py` needs the folder `voice/`: it makes it itself now. It writes the act down BEFORE it orders, so nothing was paid twice.
 - `disc` puts 24 people on the disc, never exactly twelve. For "the twelve" use four times `three-men`. `goldmelt` and `supernova` cut text above y 240. Words from `X` do not move with the camera, pictures do.
 - `subtitles/make_srt.py` breaks long Spanish lines by itself and measures the disclaimer page by itself. `scripts/seo_pack.py` writes the upload texts from `seo.json` with the right chapter times.
+
+- 2026-12-26 · Topic search numbers from the list must be measured again before a film: "why do christians wear a cross" was listed with 20,000 searches, now vidIQ says under 750. Such a film lives from the thumbnail and suggestions, not from search.
