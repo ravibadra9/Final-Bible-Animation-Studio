@@ -3,7 +3,7 @@ usage: disclaimer.py projects/<slug> [--in out/film.mp4]   text: projects/<slug>
 1 voice (Jonathon, ordered once, voice/disclaimer.wav)  2 page as long as the fast voice  3 joined: picture copied, sound encoded once from the wav files.
 Result: out/film_1080p.mp4, the film before stays as out/_without_page.mp4. Prints the length of the page: chapters and subtitles move by that."""
 import json, subprocess, sys, wave; from pathlib import Path
-R = Path(__file__).resolve().parents[1]; P = Path(sys.argv[1]).resolve(); sys.path.insert(0, str(R / "app")); SPEED = 4.0; B = P / "build"; SR = 48000
+R = Path(__file__).resolve().parents[1]; P = Path(sys.argv[1]).resolve(); sys.path.insert(0, str(R / "app")); SPEED = 3.0; B = P / "build"; SR = 48000  # owner: 3x (4x was too fast)
 F = P / (sys.argv[sys.argv.index("--in") + 1] if "--in" in sys.argv else "out/film_1080p.mp4"); run = lambda *c: subprocess.run([str(x) for x in c], check=True, capture_output=True, text=True, encoding="utf8").stdout
 L = [l.strip() for l in (P / "disclaimer.txt").read_text(encoding="utf8").splitlines() if l.strip()]; title = next((l[1:].strip() for l in L if l[0] == "#"), "DISCLAIMER"); L = [l for l in L if l[0] != "#"]; say = title.capitalize() + ". " + " ".join(L)
 V, J = P / "voice/disclaimer.wav", P / "voice/disclaimer.json"
