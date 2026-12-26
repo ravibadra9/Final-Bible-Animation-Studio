@@ -134,3 +134,9 @@
 
 - 2026-12-26 · Topic search numbers from the list must be measured again before a film: "why do christians wear a cross" was listed with 20,000 searches, now vidIQ says under 750. Such a film lives from the thumbnail and suggestions, not from search.
 - Camera zoom 1.12 in place of 1.06 and slides of 58 in place of 26 (film 9) lifted the movement from 3.8 to 4.1 only. The reference is 5.35 to 6.13: the figures themselves must move more, not only the camera.
+- (2026-12-26) People in cinema shots were one frozen picture, only the camera moved. Now they breathe, sway and come a little closer than the place behind them (`fw` in `engine/src/flat/CineGL.ts`, every film gets it). 40 seconds of film 9: median step 3.24 before, 3.74 after.
+- `words_test.py` prints every missing picture and place: its list must be EMPTY before the sheets. A filtered list hid one missing background and broke the picture sheet of 116 shots.
+- LOOK at an old place before it is used: `dining` and `living-room` are decorated for Christmas, `old-village` is a snowy European village, `bethlehem` has the star, `family-hide` are Pilgrims with hats, `priest-walk` is a temple priest.
+- Second shot inside a sentence (`B`): the word must be the first of its kind in the sentence ("Then they wrapped ... They laid": `:They` cuts at the first "they"). Long sentences (over 6.5 s) get one.
+- `chapter` text needs y 290 or more, or the title above the number is cut. `typewriter` words need v=26 in short shots. Text in `columns`, `strips`, `rails`, `context`, `constel`: `cam="still"`.
+- `scripts/new_sheet.py` (in the film folder) shows all new pictures of a film on one page.

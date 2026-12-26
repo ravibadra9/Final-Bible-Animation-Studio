@@ -1,0 +1,3 @@
+R["A(4,"]='A(4, "smokereveal", "shock", "not a villain but Jesus: the smoke goes away", "palace-dark", "", b=sc("tyre-coast", fig("jesus-teach", 50, 66, 3)), go=":villain", sfx=["paper_snap@:villain", "why_break@:Jesus"])'
+R["A(139,"]='A(139, "earthquake", "shame", "the men who wanted to send her away have to listen: the ground shakes under them", "tyre-coast", "men-annoyed 50 62 3", go=":listen", sh=[":listen"], sfx=["heartbeat@:listen"])'
+R["A(175,"]='A(175, "blizzard", "tense", "a voice in us says send her away: ice cold", "church-old", "men-annoyed 50 58 4", X=[TYP("send her away", 640, 170, 110, ":send", c="w", v=16)], sfx=["wind_gust", "why_shadow@:voice"])'

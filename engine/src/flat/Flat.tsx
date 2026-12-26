@@ -38,7 +38,7 @@ const Fig: React.FC<{ l: Layer; t: number; cam: any }> = ({ l, t, cam }) => {
   op = at(l, t, "op", op); const s = random(l.img + l.x) * 6, h = at(l, t, "h", l.h), x = at(l, t, "x", l.x), y = at(l, t, "y", l.y);
   let r = at(l, t, "rot", 0), sy = 1, sx = 1;
   const id = l.idle || "breathe";
-  if (id === "breathe") { sy = 1 + 0.02 * Math.sin(t * 2.6 + s); r += 1.1 * Math.sin(t * 1.5 + s); dy += 3 * Math.sin(t * 2.6 + s); }
+  if (id === "breathe") { sy = 1 + 0.026 * Math.sin(t * 2.6 + s); r += 1.9 * Math.sin(t * 1.7 + s); dx += 7 * Math.sin(t * 1.2 + s); dy += 5 * Math.sin(t * 2.6 + s); }
   if (id === "menace") { sy = 1 + 0.028 * Math.sin(t * 2 + s); r += 2 * Math.sin(t * 1.2 + s); dx += 15 * Math.sin(t * 1.5); }
   if (id === "float") dy += 12 * Math.sin(t * 1.6 + s);
   if (id === "puppet") { r += 5 * Math.sin(t * 3 + s); dy += 14 * Math.abs(Math.sin(t * 3 + s)); }

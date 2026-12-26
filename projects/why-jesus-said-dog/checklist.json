@@ -1,0 +1,3541 @@
+{
+ "made": 1798299223,
+ "lines": [
+  {
+   "n": 0,
+   "text": "Imagine that your daughter is dying. And there's one man on earth who can help her.",
+   "device": "rainfall+lensflare",
+   "family": "sky",
+   "light": "middle",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "amb_rain, heartbeat, choir_swell",
+   "ideas": [
+    "rockspring",
+    "wellshaft",
+    "anointoil",
+    "deepfall"
+   ]
+  },
+  {
+   "n": 1,
+   "text": "You run to him. You fall on your knees. You beg.",
+   "device": "windlines",
+   "family": "sky",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "amb_wind, thud",
+   "ideas": [
+    "pixelsort",
+    "firehail",
+    "inferno",
+    "avalanche"
+   ]
+  },
+  {
+   "n": 2,
+   "text": "And he calls you a dog.",
+   "device": "wordburn",
+   "family": "fire",
+   "light": "dark",
+   "look": "inside",
+   "trans": "black",
+   "cam": "rise",
+   "sound": "boom_low",
+   "ideas": [
+    "wellshaft",
+    "anointoil",
+    "deepfall",
+    "firewheel"
+   ]
+  },
+  {
+   "n": 3,
+   "text": "Did you know that this is in the Bible?",
+   "device": "scrollopen",
+   "family": "edit",
+   "light": "bright",
+   "look": "slam",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "page_turn",
+   "ideas": [
+    "wellshaft",
+    "anointoil",
+    "deepfall",
+    "firewheel"
+   ]
+  },
+  {
+   "n": 4,
+   "text": "And the man who said it isn't a villain. It's Jesus.",
+   "device": "smokereveal",
+   "family": "fire",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "paper_snap, why_break",
+   "ideas": [
+    "firewheel",
+    "firetongues",
+    "riverbend",
+    "rockspring"
+   ]
+  },
+  {
+   "n": 5,
+   "text": "Some people read that page once, and they never open the book again.",
+   "device": "brushpaint",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "whip",
+   "cam": "slide",
+   "sound": "page_turn, thud",
+   "ideas": [
+    "popupbook",
+    "drybones",
+    "pulse",
+    "firewings"
+   ]
+  },
+  {
+   "n": 6,
+   "text": "Others read it quickly, and hope that nobody asks.",
+   "device": "whippan",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "whip",
+   "ideas": [
+    "rockspring",
+    "fireball",
+    "firelake",
+    "poollight"
+   ]
+  },
+  {
+   "n": 7,
+   "text": "We won't do that tonight. We'll stay on that page.",
+   "device": "lock",
+   "family": "kit",
+   "light": "?",
+   "look": "sign",
+   "trans": "iris",
+   "cam": "slide",
+   "sound": "thud",
+   "ideas": [
+    "ascension",
+    "worlds",
+    "manna",
+    "wellshaft"
+   ]
+  },
+  {
+   "n": 8,
+   "text": "Was he cruel? Was he tired? Or did he see something that we don't see?",
+   "device": "columns",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "pop, pop, pop",
+   "ideas": [
+    "waterpour",
+    "bloodriver",
+    "smokecolumn",
+    "wellshaft"
+   ]
+  },
+  {
+   "n": 9,
+   "text": "You'll hear the word that he really used. It isn't the word that you think.",
+   "device": "redacted",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "through",
+   "cam": "rise",
+   "sound": "paper_snap, why_shadow",
+   "ideas": [
+    "orbit",
+    "rain",
+    "firewheel",
+    "lavaflow"
+   ]
+  },
+  {
+   "n": 10,
+   "text": "You'll see who the rude ones were in that story. It may not be who you think.",
+   "device": "shadowtheatre",
+   "family": "edit",
+   "light": "middle",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "why_note2",
+   "ideas": [
+    "shadowtheatre",
+    "chiasm",
+    "deepfall",
+    "zoomthrough"
+   ]
+  },
+  {
+   "n": 11,
+   "text": "And you'll see what he did only a short time later. Almost nobody connects the two.",
+   "device": "cometpass",
+   "family": "sky",
+   "light": "dark",
+   "look": "none",
+   "trans": "blur",
+   "cam": "pull",
+   "sound": "why_note3",
+   "ideas": [
+    "ophanim",
+    "rockspring",
+    "flood",
+    "popupbook"
+   ]
+  },
+  {
+   "n": 12,
+   "text": "But first, I want you to sit down somewhere. Not at the table. Under it.",
+   "device": "zoomthrough",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "whoosh_soft",
+   "ideas": [
+    "upsidedown",
+    "wellshaft",
+    "firetongues",
+    "dollyzoom"
+   ]
+  },
+  {
+   "n": 13,
+   "text": "It's dark down there. You see feet. You smell the bread. And nobody looks at you.",
+   "device": "candleglow",
+   "family": "fire",
+   "light": "dark",
+   "look": "none",
+   "trans": "fade",
+   "cam": "push",
+   "sound": "amb_fire_soft",
+   "ideas": [
+    "wellshaft",
+    "rockspring",
+    "waterpour",
+    "flood"
+   ]
+  },
+  {
+   "n": 14,
+   "text": "Have you ever sat there? In your family? At school? Maybe in a church?",
+   "device": "roadmap",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "still",
+   "sound": "pop, pop, pop",
+   "ideas": [
+    "firetongues",
+    "polaroid",
+    "boltfield",
+    "wavecrash"
+   ]
+  },
+  {
+   "n": 15,
+   "text": "Write one word in the comments. Under, or at the table.",
+   "device": "poll",
+   "family": "old",
+   "light": "?",
+   "look": "hand",
+   "trans": "slide",
+   "cam": "slide",
+   "sound": "typing, pop",
+   "ideas": [
+    "orbit",
+    "waterline",
+    "rain",
+    "lavaflow"
+   ]
+  },
+  {
+   "n": 16,
+   "text": "And here's my deal with you.",
+   "device": "matchstrike",
+   "family": "fire",
+   "light": "middle",
+   "look": "giant",
+   "trans": "black",
+   "cam": "pull",
+   "sound": "flame_whoosh, coin",
+   "ideas": [
+    "dustdevil",
+    "rainshafts",
+    "wellshaft",
+    "anointoil"
+   ]
+  },
+  {
+   "n": 17,
+   "text": "If that word still sounds the same to you at the end, you owe me nothing.",
+   "device": "scale",
+   "family": "kit",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "stone_roll, coin",
+   "ideas": [
+    "orbit",
+    "ripples",
+    "lavafall",
+    "claybody"
+   ]
+  },
+  {
+   "n": 18,
+   "text": "But if it sounds different, you subscribe. Ready? Then let's go to her house.",
+   "device": "btn",
+   "family": "old",
+   "light": "?",
+   "look": "sign",
+   "trans": "whip",
+   "cam": "push",
+   "sound": "pop, ding",
+   "ideas": [
+    "deepfall",
+    "ascension",
+    "wavecrash",
+    "watercolour"
+   ]
+  },
+  {
+   "n": 19,
+   "text": "We don't know the mother's name. The Bible doesn't tell us.",
+   "device": "polaroid",
+   "family": "edit",
+   "light": "middle",
+   "look": "whisper",
+   "trans": "black",
+   "cam": "pull",
+   "sound": "click",
+   "ideas": [
+    "wellshaft",
+    "anointoil",
+    "deepfall",
+    "firewheel"
+   ]
+  },
+  {
+   "n": 20,
+   "text": "We only know that she has a little daughter. And that something terrible has the girl in its hands.",
+   "device": "shadowpass",
+   "family": "light",
+   "light": "middle",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "why_shadow",
+   "ideas": [
+    "waterpour",
+    "smokecolumn",
+    "fireball",
+    "multiply"
+   ]
+  },
+  {
+   "n": 21,
+   "text": "Think of the nights in that house. The screams. The scratches on her small arms.",
+   "device": "thunder",
+   "family": "sky",
+   "light": "dark",
+   "look": "none",
+   "trans": "iris",
+   "cam": "push",
+   "sound": "thunder, crickets_night",
+   "ideas": [
+    "ripples",
+    "dewdrops",
+    "dustdevil",
+    "towercloud"
+   ]
+  },
+  {
+   "n": 22,
+   "text": "The neighbors have stopped coming. What should they say?",
+   "device": "splitscreen",
+   "family": "edit",
+   "light": "middle",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "door_creak, wind_gust",
+   "ideas": [
+    "firelake",
+    "cloudshape",
+    "firewheel",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 23,
+   "text": "And every mother knows this prayer. Take me. Not her. Please, take me.",
+   "device": "candlerow",
+   "family": "fire",
+   "light": "middle",
+   "look": "type",
+   "trans": "through",
+   "cam": "pull",
+   "sound": "amb_fire_soft",
+   "ideas": [
+    "ascension",
+    "cloudshape",
+    "deepfall",
+    "firewheel"
+   ]
+  },
+  {
+   "n": 24,
+   "text": "Have you ever stood at a bed like that? Then you already know this woman.",
+   "device": "wetglass",
+   "family": "sky",
+   "light": "middle",
+   "look": "none",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "amb_rain_soft, heartbeat",
+   "ideas": [
+    "firetongues",
+    "blackhole",
+    "ascension",
+    "jewelcity"
+   ]
+  },
+  {
+   "n": 25,
+   "text": "And then somebody at the market says a name. There's a man from Galilee. He heals people.",
+   "device": "comicpop",
+   "family": "edit",
+   "light": "middle",
+   "look": "slam",
+   "trans": "blur",
+   "cam": "push",
+   "sound": "crowd_shout, sparkle",
+   "ideas": [
+    "poollight",
+    "ascension",
+    "furnace",
+    "cloudshape"
+   ]
+  },
+  {
+   "n": 26,
+   "text": "And she hears that he's here. In her country. Right now.",
+   "device": "sonarping",
+   "family": "edit",
+   "light": "dark",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "amb_scan, ding",
+   "ideas": [
+    "netcast",
+    "dustdevil",
+    "rainshafts",
+    "rackfocus"
+   ]
+  },
+  {
+   "n": 27,
+   "text": "She doesn't think about it for one second. She runs.",
+   "device": "steps",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "fade",
+   "cam": "slide",
+   "sound": "thud, thud",
+   "ideas": [
+    "flamewipe",
+    "chiasm",
+    "firewheel",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 28,
+   "text": "But there's a problem. In fact, there are three.",
+   "device": "domino",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "black",
+   "cam": "push",
+   "sound": "thud",
+   "ideas": [
+    "deepfall",
+    "firewheel",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 29,
+   "text": "She's a woman. And in that world, a woman doesn't shout at a teacher in the street.",
+   "device": "pointers",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "pop, pop",
+   "ideas": [
+    "puddlerain",
+    "waterline",
+    "wipe",
+    "firewheel"
+   ]
+  },
+  {
+   "n": 30,
+   "text": "She's a foreigner. We're in the land of Tyre and Sidon. That's in Lebanon today.",
+   "device": "figure",
+   "family": "text",
+   "light": "?",
+   "look": "third",
+   "trans": "slide",
+   "cam": "travel",
+   "sound": "whoosh_soft",
+   "ideas": [
+    "riverbend",
+    "milkhoney",
+    "ascension",
+    "neonword"
+   ]
+  },
+  {
+   "n": 31,
+   "text": "And the third one is the worst. Matthew calls her a Canaanite.",
+   "device": "brandmark",
+   "family": "fire",
+   "light": "middle",
+   "look": "inside",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "flame_whoosh",
+   "ideas": [
+    "cupfill",
+    "blackhole",
+    "mountainpass",
+    "chiasm"
+   ]
+  },
+  {
+   "n": 32,
+   "text": "That was a very old word. Almost nobody used it anymore. So why does he?",
+   "device": "rewind",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "whip",
+   "cam": "rise",
+   "sound": "whip, why_note2",
+   "ideas": [
+    "rockspring",
+    "orbit",
+    "fireball",
+    "firelake"
+   ]
+  },
+  {
+   "n": 33,
+   "text": "Because every Jewish reader felt it in his stomach. The Canaanites. The old enemy. The people with the idols.",
+   "device": "bloodmoon+incense",
+   "family": "light",
+   "light": "dark",
+   "look": "hollow",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "boom_low, amb_fire_soft",
+   "ideas": [
+    "poollight",
+    "ascension",
+    "ophanim",
+    "firewheel"
+   ]
+  },
+  {
+   "n": 34,
+   "text": "It's as if somebody writes, and then, out of the crowd, came the enemy's daughter.",
+   "device": "chalkboard",
+   "family": "edit",
+   "light": "dark",
+   "look": "inside",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "amb_pencil, why_shadow",
+   "ideas": [
+    "riverbend",
+    "rockspring",
+    "ascension",
+    "teardrop"
+   ]
+  },
+  {
+   "n": 35,
+   "text": "Mark calls her a Greek. That sounds more polite. But it means the same. She isn't one of us.",
+   "device": "peel",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "through",
+   "cam": "push",
+   "sound": "paper_snap",
+   "ideas": [
+    "deepfall",
+    "witheredtree",
+    "serpentcoil",
+    "watercolour"
+   ]
+  },
+  {
+   "n": 36,
+   "text": "And now listen to what this enemy shouts.",
+   "device": "hangclouds",
+   "family": "sky",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "riser",
+   "ideas": [
+    "firewheel",
+    "firetongues",
+    "riverbend",
+    "rockspring"
+   ]
+  },
+  {
+   "n": 37,
+   "text": "\"Have mercy on me, Lord, you son of David!\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "tear",
+   "cam": "push",
+   "sound": "page_turn, choir_swell@:David",
+   "ideas": [
+    "verse",
+    "anointoil",
+    "skyfire",
+    "wellshaft"
+   ]
+  },
+  {
+   "n": 38,
+   "text": "Son of David. That's the name of the promised king of Israel.",
+   "device": "bethstar",
+   "family": "light",
+   "light": "dark",
+   "look": "none",
+   "trans": "blur",
+   "cam": "pull",
+   "sound": "choir_swell",
+   "ideas": [
+    "firewheel",
+    "towercloud",
+    "dewdrops",
+    "anointoil"
+   ]
+  },
+  {
+   "n": 39,
+   "text": "Wait. How does she know that?",
+   "device": "freezeframe",
+   "family": "edit",
+   "light": "bright",
+   "look": "inside",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "click",
+   "ideas": [
+    "firewheel",
+    "firetongues",
+    "riverbend",
+    "rockspring"
+   ]
+  },
+  {
+   "n": 40,
+   "text": "The teachers in Jerusalem have the books, and they argue about him. And a foreign mother with dirty feet says it out loud.",
+   "device": "strips",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "fade",
+   "cam": "still",
+   "sound": "whip, whip, whip",
+   "ideas": [
+    "waterpour",
+    "bookstacks",
+    "firewheel",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 41,
+   "text": "She doesn't belong to the people. But she knows the king.",
+   "device": "stainedlight",
+   "family": "light",
+   "light": "middle",
+   "look": "hand",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "choir_swell",
+   "ideas": [
+    "firewheel",
+    "towercloud",
+    "orbit",
+    "poollight"
+   ]
+  },
+  {
+   "n": 42,
+   "text": "And what does Jesus do?",
+   "device": "pulse",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "black",
+   "cam": "pull",
+   "sound": "heartbeat",
+   "ideas": [
+    "firewheel",
+    "firetongues",
+    "riverbend",
+    "rockspring"
+   ]
+  },
+  {
+   "n": 43,
+   "text": "Nothing.",
+   "device": "blackhole",
+   "family": "light",
+   "light": "dark",
+   "look": "hollow",
+   "trans": "slide",
+   "cam": "slide",
+   "sound": "amb_deep",
+   "ideas": [
+    "lavafall",
+    "dustdevil",
+    "firewheel",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 44,
+   "text": "\"But he answered her not a word.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "fade",
+   "cam": "push",
+   "sound": "page_turn",
+   "ideas": [
+    "verse",
+    "orbit",
+    "rain",
+    "woodcarve"
+   ]
+  },
+  {
+   "n": 45,
+   "text": "Not a word. He keeps walking. And she's screaming behind him.",
+   "device": "coldbreath",
+   "family": "sky",
+   "light": "dark",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "wind_gust, crowd_shout",
+   "ideas": [
+    "orbit",
+    "rain",
+    "dollyzoom",
+    "waterword"
+   ]
+  },
+  {
+   "n": 46,
+   "text": "I think that this is harder than the word that comes later.",
+   "device": "drought",
+   "family": "earth",
+   "light": "bright",
+   "look": "none",
+   "trans": "whip",
+   "cam": "slide",
+   "sound": "stone_roll",
+   "ideas": [
+    "firetongues",
+    "drybones",
+    "cloudburst",
+    "orbit"
+   ]
+  },
+  {
+   "n": 47,
+   "text": "You can fight against a no. But how do you fight against silence?",
+   "device": "mirage",
+   "family": "earth",
+   "light": "bright",
+   "look": "type",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "wind_gust",
+   "ideas": [
+    "deepfall",
+    "watercolour",
+    "popupbook",
+    "pixelsort"
+   ]
+  },
+  {
+   "n": 48,
+   "text": "Maybe you know that silence. You prayed for your child. For your marriage. For the result from the doctor.",
+   "device": "rings",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "iris",
+   "cam": "rise",
+   "sound": "tick, tick, ding",
+   "ideas": [
+    "wellshaft",
+    "anointoil",
+    "deepfall",
+    "firewheel"
+   ]
+  },
+  {
+   "n": 49,
+   "text": "And heaven was so quiet that you could hear the clock on the wall.",
+   "device": "moonphases",
+   "family": "light",
+   "light": "dark",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "tick, tick, tick",
+   "ideas": [
+    "manna",
+    "lavaflow",
+    "cloudburst",
+    "boltfield"
+   ]
+  },
+  {
+   "n": 50,
+   "text": "And then a voice comes up in you. He doesn't care. Go home.",
+   "device": "smokereveal",
+   "family": "fire",
+   "light": "bright",
+   "look": "whisper",
+   "trans": "through",
+   "cam": "pull",
+   "sound": "why_shadow",
+   "ideas": [
+    "joyburst",
+    "firetongues",
+    "drybones",
+    "cloudburst"
+   ]
+  },
+  {
+   "n": 51,
+   "text": "But look closely. Matthew writes that he didn't answer. He doesn't write that he didn't listen.",
+   "device": "rackfocus",
+   "family": "edit",
+   "light": "middle",
+   "look": "stack",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "whip",
+   "ideas": [
+    "lightwrite",
+    "wellshaft",
+    "cupfill",
+    "saltpillar"
+   ]
+  },
+  {
+   "n": 52,
+   "text": "Silence isn't the same as no. Not yet.",
+   "device": "plumb",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "blur",
+   "cam": "push",
+   "sound": "thud, stamp",
+   "ideas": [
+    "deepfall",
+    "firewheel",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 53,
+   "text": "And in that silence, somebody else starts to talk.",
+   "device": "boltfield",
+   "family": "sky",
+   "light": "dark",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "thunder",
+   "ideas": [
+    "furnace",
+    "cloudshape",
+    "firewheel",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 54,
+   "text": "His disciples come to him. And they beg, too. But listen to what they beg for.",
+   "device": "curtain",
+   "family": "kit",
+   "light": "?",
+   "look": "none",
+   "trans": "black",
+   "cam": "pull",
+   "sound": "curtain_whoosh",
+   "ideas": [
+    "deepfall",
+    "firewheel",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 55,
+   "text": "\"Send her away; for she cries after us.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "tear",
+   "cam": "push",
+   "sound": "page_turn, boom_low@:away",
+   "ideas": [
+    "verse",
+    "paintmelt",
+    "wipe",
+    "ascension"
+   ]
+  },
+  {
+   "n": 56,
+   "text": "They don't say, help her. They don't even say, what's wrong with her girl?",
+   "device": "chips",
+   "family": "kit",
+   "light": "?",
+   "look": "none",
+   "trans": "fade",
+   "cam": "rise",
+   "sound": "pop, pop",
+   "ideas": [
+    "rockspring",
+    "icewalk",
+    "skyfire",
+    "firewheel"
+   ]
+  },
+  {
+   "n": 57,
+   "text": "They say, she's loud. She's embarrassing. Make it stop.",
+   "device": "orbit",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "pop, pop, pop",
+   "ideas": [
+    "flood",
+    "firewheel",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 58,
+   "text": "And now you can see the whole picture. A mother on the ground. And around her, a circle of good, religious men who are annoyed.",
+   "device": "longshadow+figure",
+   "family": "light",
+   "light": "bright",
+   "look": "none",
+   "trans": "slide",
+   "cam": "pull",
+   "sound": "why_note3, boom_low",
+   "ideas": [
+    "filmstrip",
+    "deepfall",
+    "paintmelt",
+    "icewalk"
+   ]
+  },
+  {
+   "n": 59,
+   "text": "Has that ever happened to you? You came with your pain, and somebody looked at the clock?",
+   "device": "sundial",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "whip",
+   "cam": "slide",
+   "sound": "tick, tick",
+   "ideas": [
+    "paintmelt",
+    "firetongues",
+    "furnace",
+    "smokecolumn"
+   ]
+  },
+  {
+   "n": 60,
+   "text": "So who's the rude one in this story?",
+   "device": "mirror",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "glass",
+   "ideas": [
+    "chiasm",
+    "firewheel",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 61,
+   "text": "Keep that question. We'll need it.",
+   "device": "file",
+   "family": "kit",
+   "light": "?",
+   "look": "none",
+   "trans": "iris",
+   "cam": "slide",
+   "sound": "paper_snap, stamp",
+   "ideas": [
+    "wellshaft",
+    "anointoil",
+    "deepfall",
+    "firewheel"
+   ]
+  },
+  {
+   "n": 62,
+   "text": "Because Jesus doesn't send her away. That's easy to miss. They asked him to, and he didn't do it.",
+   "device": "wipefog",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "whoosh_soft, choir_swell",
+   "ideas": [
+    "wipe",
+    "ascension",
+    "starflight",
+    "smokecolumn"
+   ]
+  },
+  {
+   "n": 63,
+   "text": "He says a sentence instead.",
+   "device": "lightpulse",
+   "family": "light",
+   "light": "bright",
+   "look": "none",
+   "trans": "through",
+   "cam": "rise",
+   "sound": "why_note1",
+   "ideas": [
+    "deepfall",
+    "firewheel",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 64,
+   "text": "\"I wasn't sent to anyone but the lost sheep of the house of Israel.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "page_turn",
+   "ideas": [
+    "verse",
+    "dewdrops",
+    "deepfall",
+    "firewheel"
+   ]
+  },
+  {
+   "n": 65,
+   "text": "Is that a no? It sounds like one. But he doesn't say, go.",
+   "device": "tileflip",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "stone_roll",
+   "ideas": [
+    "deepfall",
+    "firewheel",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 66,
+   "text": "He's telling them the plan. First Israel, and then, through Israel, the whole world.",
+   "device": "rails",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "blur",
+   "cam": "still",
+   "sound": "whoosh_soft, choir_swell",
+   "ideas": [
+    "riverbend",
+    "teardrop",
+    "puddlerain",
+    "waterline"
+   ]
+  },
+  {
+   "n": 67,
+   "text": "God had promised it long ago. A light to the nations. But every light has to be lit somewhere first.",
+   "device": "holyfire",
+   "family": "fire",
+   "light": "middle",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "flame_whoosh, choir_swell",
+   "ideas": [
+    "riverbend",
+    "pixelsort",
+    "ripples",
+    "filmburn"
+   ]
+  },
+  {
+   "n": 68,
+   "text": "And the disciples nod. Of course. First us. That's how it should be.",
+   "device": "heads",
+   "family": "kit",
+   "light": "?",
+   "look": "sign",
+   "trans": "fade",
+   "cam": "slide",
+   "sound": "crowd_shout",
+   "ideas": [
+    "firelake",
+    "bloodriver",
+    "wellshaft",
+    "anointoil"
+   ]
+  },
+  {
+   "n": 69,
+   "text": "But the woman doesn't go home. She comes closer.",
+   "device": "dollyzoom",
+   "family": "edit",
+   "light": "dark",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "thud, riser",
+   "ideas": [
+    "joyburst",
+    "firetongues",
+    "drybones",
+    "cloudburst"
+   ]
+  },
+  {
+   "n": 70,
+   "text": "She falls down right in front of him. Now he can't take another step without stepping over her.",
+   "device": "earthquake",
+   "family": "earth",
+   "light": "bright",
+   "look": "none",
+   "trans": "black",
+   "cam": "slide",
+   "sound": "thud",
+   "ideas": [
+    "firetongues",
+    "ascension",
+    "puddlerain",
+    "netcast"
+   ]
+  },
+  {
+   "n": 71,
+   "text": "And she doesn't use a title anymore. No theology. No big words.",
+   "device": "wallcrumble",
+   "family": "earth",
+   "light": "bright",
+   "look": "inside",
+   "trans": "slide",
+   "cam": "pull",
+   "sound": "stone_roll",
+   "ideas": [
+    "rain",
+    "firewheel",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 72,
+   "text": "\"Lord, help me.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "fade",
+   "cam": "push",
+   "sound": "page_turn, choir_swell@:help",
+   "ideas": [
+    "verse",
+    "rockspring",
+    "skyfire",
+    "firewheel"
+   ]
+  },
+  {
+   "n": 73,
+   "text": "Three words. That's the shortest prayer in the whole story. And it's the best one.",
+   "device": "medal",
+   "family": "kit",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "pop, ding",
+   "ideas": [
+    "chiasm",
+    "multiply",
+    "rain",
+    "firewheel"
+   ]
+  },
+  {
+   "n": 74,
+   "text": "Did you notice what she says? Not, help my daughter. Help me.",
+   "device": "projector",
+   "family": "light",
+   "light": "dark",
+   "look": "none",
+   "trans": "whip",
+   "cam": "push",
+   "sound": "amb_film, why_note2",
+   "ideas": [
+    "rockspring",
+    "deepfall",
+    "watercolour",
+    "popupbook"
+   ]
+  },
+  {
+   "n": 75,
+   "text": "When your child is sick, there's no difference anymore.",
+   "device": "vinegrow",
+   "family": "earth",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "heartbeat",
+   "ideas": [
+    "wavecrash",
+    "wellshaft",
+    "anointoil",
+    "deepfall"
+   ]
+  },
+  {
+   "n": 76,
+   "text": "If you don't know how to pray tonight, take that one. It's free. It has worked before.",
+   "device": "campfire",
+   "family": "fire",
+   "light": "dark",
+   "look": "hand",
+   "trans": "iris",
+   "cam": "slide",
+   "sound": "amb_fire_soft, choir_swell",
+   "ideas": [
+    "ascension",
+    "saltpillar",
+    "cloudshape",
+    "manna"
+   ]
+  },
+  {
+   "n": 77,
+   "text": "And now everybody waits. Now he has to say something kind. Doesn't he?",
+   "device": "progress",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "tick, why_break",
+   "ideas": [
+    "waterpour",
+    "bloodriver",
+    "smokecolumn",
+    "firewheel"
+   ]
+  },
+  {
+   "n": 78,
+   "text": "And then it comes.",
+   "device": "cloudburst",
+   "family": "sky",
+   "light": "middle",
+   "look": "none",
+   "trans": "black",
+   "cam": "slide",
+   "sound": "thunder",
+   "ideas": [
+    "firetongues",
+    "drybones",
+    "cloudburst",
+    "ascension"
+   ]
+  },
+  {
+   "n": 79,
+   "text": "\"It is not appropriate to take the children's bread and throw it to the dogs.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "tear",
+   "cam": "push",
+   "sound": "page_turn, boom_low@:dogs",
+   "ideas": [
+    "verse",
+    "ascension",
+    "seabed",
+    "manna"
+   ]
+  },
+  {
+   "n": 80,
+   "text": "Stop. Don't explain it away too fast. Feel it first.",
+   "device": "pause",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "through",
+   "cam": "pull",
+   "sound": "click, heartbeat",
+   "ideas": [
+    "ophanim",
+    "wipe",
+    "flood",
+    "bloodriver"
+   ]
+  },
+  {
+   "n": 81,
+   "text": "She's kneeling in the dust. And he's talking about dogs.",
+   "device": "rainshafts",
+   "family": "sky",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "wind_gust",
+   "ideas": [
+    "dustbreath",
+    "firewheel",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 82,
+   "text": "Some teachers say, it wasn't so bad. Others say, it was a real insult. So let's look at the word itself.",
+   "device": "magnify",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "blur",
+   "cam": "push",
+   "sound": "amb_scan, why_note2",
+   "ideas": [
+    "wellshaft",
+    "waterpour",
+    "saltpillar",
+    "rain"
+   ]
+  },
+  {
+   "n": 83,
+   "text": "In the Bible, a dog is usually no pet. It's a dirty animal in the street. It eats what's dead.",
+   "device": "thermal+figure",
+   "family": "edit",
+   "light": "dark",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "amb_wind, why_shadow, boom_low",
+   "ideas": [
+    "drybones",
+    "puddlerain",
+    "firewheel",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 84,
+   "text": "When people wanted to hurt a foreigner, that was the word. Dog.",
+   "device": "blast",
+   "family": "fire",
+   "light": "middle",
+   "look": "inside",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "boom_low",
+   "ideas": [
+    "poollight",
+    "rain",
+    "waterword",
+    "firewheel"
+   ]
+  },
+  {
+   "n": 85,
+   "text": "And the Greek language has a word for that street dog. Kyon.",
+   "device": "geode",
+   "family": "sig",
+   "light": "?",
+   "look": "none",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "stone_roll, glass",
+   "ideas": [
+    "puddlerain",
+    "rain",
+    "waterword",
+    "firewheel"
+   ]
+  },
+  {
+   "n": 86,
+   "text": "But that isn't the word that stands here.",
+   "device": "crackword",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "glass",
+   "ideas": [
+    "popupbook",
+    "rain",
+    "furnace",
+    "dustdevil"
+   ]
+  },
+  {
+   "n": 87,
+   "text": "Here, it's kynarion. It's the small form. A little dog. A dog in the house.",
+   "device": "neonword+watercolour",
+   "family": "light",
+   "light": "middle",
+   "look": "inside",
+   "trans": "whip",
+   "cam": "pull",
+   "sound": "pop, sparkle",
+   "ideas": [
+    "dustdevil",
+    "towercloud",
+    "ripples",
+    "dewdrops"
+   ]
+  },
+  {
+   "n": 88,
+   "text": "And in the whole New Testament, it's used only in this one story.",
+   "device": "bookstacks",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "iris",
+   "cam": "push",
+   "sound": "thud, thud, thud",
+   "ideas": [
+    "chiasm",
+    "drybones",
+    "multiply",
+    "pitview"
+   ]
+  },
+  {
+   "n": 89,
+   "text": "So he isn't talking about the wild dogs outside the city. He's painting a picture of a family dinner.",
+   "device": "filmburn",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "amb_film, flame_whoosh",
+   "ideas": [
+    "deepfall",
+    "flamewipe",
+    "paintmelt",
+    "firewheel"
+   ]
+  },
+  {
+   "n": 90,
+   "text": "There's a table. There are children. There's a father who breaks the bread. And under the table, there's a little dog.",
+   "device": "figure",
+   "family": "text",
+   "light": "?",
+   "look": "none",
+   "trans": "through",
+   "cam": "travel",
+   "sound": "sparkle, pop",
+   "ideas": [
+    "waterline",
+    "multiply",
+    "manna",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 91,
+   "text": "Does that make it nice? No. I want to be honest with you. A little dog is still a dog.",
+   "device": "strikeout",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "stamp",
+   "ideas": [
+    "ripples",
+    "claybody",
+    "multiply",
+    "towercloud"
+   ]
+  },
+  {
+   "n": 92,
+   "text": "And nobody wants to hear that word when her child is dying.",
+   "device": "roofdrip",
+   "family": "sky",
+   "light": "middle",
+   "look": "none",
+   "trans": "blur",
+   "cam": "push",
+   "sound": "amb_rain_soft, heartbeat",
+   "ideas": [
+    "rockspring",
+    "fireball",
+    "firelake",
+    "ophanim"
+   ]
+  },
+  {
+   "n": 93,
+   "text": "But something has changed. A street dog is outside. And this little dog is in the house.",
+   "device": "cubeturn",
+   "family": "edit",
+   "light": "bright",
+   "look": "banner",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "stone_roll, choir_swell",
+   "ideas": [
+    "bloodriver",
+    "towercloud",
+    "puddlerain",
+    "waterpour"
+   ]
+  },
+  {
+   "n": 94,
+   "text": "So why does he say it at all? Christians have thought about that for two thousand years. And they don't all agree.",
+   "device": "compass",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "black",
+   "cam": "pull",
+   "sound": "tick, ding",
+   "ideas": [
+    "ascension",
+    "worlds",
+    "manna",
+    "ophanim"
+   ]
+  },
+  {
+   "n": 95,
+   "text": "Some say, he's testing her. Not to break her. To let everybody see what's in her.",
+   "device": "furnace",
+   "family": "fire",
+   "light": "bright",
+   "look": "rank",
+   "trans": "fade",
+   "cam": "rise",
+   "sound": "amb_fire_soft, hammer_clang",
+   "ideas": [
+    "waterpour",
+    "furnace",
+    "bloodriver",
+    "cloudshape"
+   ]
+  },
+  {
+   "n": 96,
+   "text": "Like a teacher who already knows that the student has the answer, and still asks the question in front of the class.",
+   "device": "popupbook",
+   "family": "edit",
+   "light": "middle",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "paper_snap, why_note2",
+   "ideas": [
+    "ripples",
+    "claybody",
+    "ascension",
+    "ophanim"
+   ]
+  },
+  {
+   "n": 97,
+   "text": "Others say, it's about the order. The children eat first. In Mark, he says the word first. And if there's a first, then there's a second.",
+   "device": "ruler+goldenhour",
+   "family": "kit",
+   "light": "?",
+   "look": "none",
+   "trans": "slide",
+   "cam": "pull",
+   "sound": "tick, ding, sparkle",
+   "ideas": [
+    "rain",
+    "ascension",
+    "bloodriver",
+    "waterword"
+   ]
+  },
+  {
+   "n": 98,
+   "text": "And others say, look at the disciples. He says out loud what they're thinking.",
+   "device": "eyereflect",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "whip",
+   "cam": "push",
+   "sound": "why_shadow",
+   "ideas": [
+    "wellshaft",
+    "saltpillar",
+    "firewheel",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 99,
+   "text": "Dogs. That's what many people called the foreigners at home.",
+   "device": "wordcloud",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "pop, pop, pop",
+   "ideas": [
+    "poollight",
+    "joyburst",
+    "prism",
+    "firewheel"
+   ]
+  },
+  {
+   "n": 100,
+   "text": "And now they hear it from his mouth. In front of a real mother. With a real face.",
+   "device": "deepfall",
+   "family": "edit",
+   "light": "middle",
+   "look": "none",
+   "trans": "iris",
+   "cam": "pull",
+   "sound": "boom_low, heartbeat",
+   "ideas": [
+    "firewheel",
+    "lavaflow",
+    "icemelt",
+    "flutedglass"
+   ]
+  },
+  {
+   "n": 101,
+   "text": "Have you ever heard your own ugly thought spoken by somebody else? Suddenly, it sounds different.",
+   "device": "mirrorlake",
+   "family": "water",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "amb_sea, why_break",
+   "ideas": [
+    "wavecrash",
+    "firetongues",
+    "avalanche",
+    "drybones"
+   ]
+  },
+  {
+   "n": 102,
+   "text": "And some readers say, it stays hard, and we shouldn't make it soft.",
+   "device": "woodcarve",
+   "family": "earth",
+   "light": "middle",
+   "look": "inside",
+   "trans": "through",
+   "cam": "push",
+   "sound": "hammer_clang",
+   "ideas": [
+    "firelake",
+    "waterpour",
+    "lavaflow",
+    "bloodriver"
+   ]
+  },
+  {
+   "n": 103,
+   "text": "I can't look into his face for you. Matthew doesn't tell us if he smiled.",
+   "device": "fogmirror",
+   "family": "water",
+   "light": "bright",
+   "look": "inside",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "whoosh_soft",
+   "ideas": [
+    "wellshaft",
+    "flutedglass",
+    "cupfill",
+    "saltpillar"
+   ]
+  },
+  {
+   "n": 104,
+   "text": "But I can show you two things that he knew. And they change a lot.",
+   "device": "chiasm",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "blur",
+   "cam": "slide",
+   "sound": "pop, ding",
+   "ideas": [
+    "glitch",
+    "pixelsort",
+    "contourmap",
+    "flutedglass"
+   ]
+  },
+  {
+   "n": 105,
+   "text": "In his own family tree, there's a Canaanite woman. Her name is Rahab. Matthew wrote her into the first page of his book.",
+   "device": "rootspread+grassgrow",
+   "family": "earth",
+   "light": "middle",
+   "look": "type",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "amb_stone, why_note3, page_turn",
+   "ideas": [
+    "cupfill",
+    "bloodriver",
+    "witheredtree",
+    "mountainpass"
+   ]
+  },
+  {
+   "n": 106,
+   "text": "\"Salmon became the father of Boaz by Rahab.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "page_turn, choir_swell@:Rahab",
+   "ideas": [
+    "verse",
+    "drybones",
+    "pitview",
+    "claybody"
+   ]
+  },
+  {
+   "n": 107,
+   "text": "So this woman's people were already in his blood.",
+   "device": "bloodriver",
+   "family": "water",
+   "light": "middle",
+   "look": "giant",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "heartbeat",
+   "ideas": [
+    "poollight",
+    "firewheel",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 108,
+   "text": "And there's a second thing. Long before that day, a prophet came to this same coast.",
+   "device": "filmstrip",
+   "family": "edit",
+   "light": "middle",
+   "look": "none",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "amb_film",
+   "ideas": [
+    "riverbend",
+    "ripples",
+    "mountainpass",
+    "rockspring"
+   ]
+  },
+  {
+   "n": 109,
+   "text": "He was Elijah. And he knocked at the door of a poor widow who had a sick child. A foreigner. From Sidon.",
+   "device": "knock",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "thud, thud, thud",
+   "ideas": [
+    "towercloud",
+    "firewheel",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 110,
+   "text": "And God gave her bread that didn't run out, and he gave her back her son.",
+   "device": "milkhoney",
+   "family": "water",
+   "light": "bright",
+   "look": "none",
+   "trans": "whip",
+   "cam": "pull",
+   "sound": "choir_swell",
+   "ideas": [
+    "floodgates",
+    "manna",
+    "saltpillar",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 111,
+   "text": "Jesus told that story once, in his own village. And do you know what they did?",
+   "device": "woodcut",
+   "family": "edit",
+   "light": "bright",
+   "look": "type",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "page_turn",
+   "ideas": [
+    "avalanche",
+    "wellshaft",
+    "anointoil",
+    "firewheel"
+   ]
+  },
+  {
+   "n": 112,
+   "text": "They wanted to throw him off a cliff. Because he said that God loves foreigners.",
+   "device": "groundsplit",
+   "family": "earth",
+   "light": "middle",
+   "look": "none",
+   "trans": "iris",
+   "cam": "push",
+   "sound": "crowd_shout, stone_roll",
+   "ideas": [
+    "ascension",
+    "seabed",
+    "ophanim",
+    "firewheel"
+   ]
+  },
+  {
+   "n": 113,
+   "text": "So does that sound like a man who hates them?",
+   "device": "gavel",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "hammer_clang",
+   "ideas": [
+    "firewheel",
+    "firetongues",
+    "riverbend",
+    "rockspring"
+   ]
+  },
+  {
+   "n": 114,
+   "text": "And now, look at her. What would you do?",
+   "device": "keyhole",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "black",
+   "cam": "pull",
+   "sound": "why_note1",
+   "ideas": [
+    "wellshaft",
+    "saltpillar",
+    "anointoil",
+    "firewheel"
+   ]
+  },
+  {
+   "n": 115,
+   "text": "I know what I'd do. I'd stand up. I'd say, keep your bread. And I'd go home, and I'd cry.",
+   "device": "glitch+leavesfall",
+   "family": "edit",
+   "light": "middle",
+   "look": "none",
+   "trans": "through",
+   "cam": "rise",
+   "sound": "why_break, wind_gust",
+   "ideas": [
+    "manna",
+    "lavafall",
+    "wellshaft",
+    "anointoil"
+   ]
+  },
+  {
+   "n": 116,
+   "text": "She has every reason to be angry. But she has something that's stronger than her pride. She has a daughter.",
+   "device": "heart",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "blur",
+   "cam": "pull",
+   "sound": "heartbeat, choir_swell",
+   "ideas": [
+    "giants",
+    "waterpour",
+    "firewheel",
+    "smokecolumn"
+   ]
+  },
+  {
+   "n": 117,
+   "text": "And so she takes that hard word into her hand, and she turns it around. Slowly. Like a key.",
+   "device": "paintmelt",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "coin, why_note4",
+   "ideas": [
+    "fireball",
+    "waterpour",
+    "rain",
+    "lavaflow"
+   ]
+  },
+  {
+   "n": 118,
+   "text": "\"Yes, Lord, but even the dogs eat the crumbs which fall from their masters' table.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "page_turn, choir_swell@:crumbs",
+   "ideas": [
+    "verse",
+    "skyfire",
+    "pixelsort",
+    "oilpaint"
+   ]
+  },
+  {
+   "n": 119,
+   "text": "Did you hear that? Read it again. It's brilliant.",
+   "device": "joyburst",
+   "family": "fire",
+   "light": "middle",
+   "look": "slam",
+   "trans": "fade",
+   "cam": "push",
+   "sound": "choir_swell",
+   "ideas": [
+    "drybones",
+    "lavaflow",
+    "icemelt",
+    "wellshaft"
+   ]
+  },
+  {
+   "n": 120,
+   "text": "She doesn't say, I'm not a dog. She doesn't say, how dare you.",
+   "device": "pills",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "pop, pop",
+   "ideas": [
+    "pixelsort",
+    "contourmap",
+    "flutedglass",
+    "wellshaft"
+   ]
+  },
+  {
+   "n": 121,
+   "text": "She says, yes. All right. Then I'm under your table.",
+   "device": "lightwrite",
+   "family": "light",
+   "light": "dark",
+   "look": "inside",
+   "trans": "slide",
+   "cam": "pull",
+   "sound": "choir_swell",
+   "ideas": [
+    "waterline",
+    "netcast",
+    "ascension",
+    "lavaflow"
+   ]
+  },
+  {
+   "n": 122,
+   "text": "And if I'm under your table, then I'm in your house. And then something falls down for me, too.",
+   "device": "manna",
+   "family": "sky",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "sparkle, choir_swell",
+   "ideas": [
+    "wellshaft",
+    "firetongues",
+    "pixelsort",
+    "puddlerain"
+   ]
+  },
+  {
+   "n": 123,
+   "text": "She heard an insult. And she found a door in it.",
+   "device": "veiltear",
+   "family": "edit",
+   "light": "middle",
+   "look": "hand",
+   "trans": "whip",
+   "cam": "push",
+   "sound": "paper_snap, door_creak",
+   "ideas": [
+    "firewheel",
+    "firetongues",
+    "riverbend",
+    "rockspring"
+   ]
+  },
+  {
+   "n": 124,
+   "text": "And do you see what she believes about him?",
+   "device": "halospin",
+   "family": "light",
+   "light": "middle",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "choir_swell",
+   "ideas": [
+    "wellshaft",
+    "anointoil",
+    "firewheel",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 125,
+   "text": "She doesn't ask for a chair. She doesn't ask for a loaf. She asks for a crumb.",
+   "device": "giants",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "iris",
+   "cam": "slide",
+   "sound": "thud, thud, pop",
+   "ideas": [
+    "firewheel",
+    "firetongues",
+    "riverbend",
+    "rockspring"
+   ]
+  },
+  {
+   "n": 126,
+   "text": "Because she thinks, if it's from him, then a crumb is enough.",
+   "device": "supernova",
+   "family": "light",
+   "light": "middle",
+   "look": "whisper",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "choir_swell",
+   "ideas": [
+    "ascension",
+    "ophanim",
+    "prism",
+    "firewheel"
+   ]
+  },
+  {
+   "n": 127,
+   "text": "The disciples have seen thousands of loaves. Twelve baskets full of leftovers. And they're still not sure who he is.",
+   "device": "disc",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "through",
+   "cam": "slide",
+   "sound": "pop, why_note3",
+   "ideas": [
+    "riverbend",
+    "ripples",
+    "ophanim",
+    "claybody"
+   ]
+  },
+  {
+   "n": 128,
+   "text": "And she needs only a crumb.",
+   "device": "prism",
+   "family": "light",
+   "light": "dark",
+   "look": "sign",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "sparkle",
+   "ideas": [
+    "firewheel",
+    "firetongues",
+    "riverbend",
+    "rockspring"
+   ]
+  },
+  {
+   "n": 129,
+   "text": "And now something happens that you don't see often. Somebody wins an argument against Jesus.",
+   "device": "duel",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "slide",
+   "cam": "rise",
+   "sound": "pop, ding",
+   "ideas": [
+    "smokecolumn",
+    "contourmap",
+    "waterpour",
+    "cloudshape"
+   ]
+  },
+  {
+   "n": 130,
+   "text": "And I think that he had waited for it the whole time.",
+   "device": "icemelt",
+   "family": "water",
+   "light": "bright",
+   "look": "none",
+   "trans": "blur",
+   "cam": "push",
+   "sound": "amb_ice, sparkle",
+   "ideas": [
+    "firewheel",
+    "firetongues",
+    "riverbend",
+    "rockspring"
+   ]
+  },
+  {
+   "n": 131,
+   "text": "\"Woman, great is your faith!\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "flash",
+   "cam": "push",
+   "sound": "page_turn, choir_swell@:great",
+   "ideas": [
+    "verse",
+    "icewalk",
+    "wellshaft",
+    "anointoil"
+   ]
+  },
+  {
+   "n": 132,
+   "text": "Great. Do you know how rarely he says that?",
+   "device": "firstlight",
+   "family": "light",
+   "light": "bright",
+   "look": "inside",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "choir_swell",
+   "ideas": [
+    "wellshaft",
+    "anointoil",
+    "firewheel",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 133,
+   "text": "One chapter earlier, Peter sinks in the water. Peter, the first of the disciples. And what does he hear?",
+   "device": "sinking+calmsea",
+   "family": "water",
+   "light": "dark",
+   "look": "none",
+   "trans": "fade",
+   "cam": "slide",
+   "sound": "amb_storm, amb_deep, amb_storm",
+   "ideas": [
+    "rockspring",
+    "ripples",
+    "lavaflow",
+    "wineturn"
+   ]
+  },
+  {
+   "n": 134,
+   "text": "\"You of little faith, why did you doubt?\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "page_turn, why_note3@:little",
+   "ideas": [
+    "verse",
+    "icewalk",
+    "multiply",
+    "towercloud"
+   ]
+  },
+  {
+   "n": 135,
+   "text": "Peter gets little. The woman under the table gets great.",
+   "device": "evidence",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "stamp, stamp",
+   "ideas": [
+    "waterline",
+    "multiply",
+    "lavaflow",
+    "towercloud"
+   ]
+  },
+  {
+   "n": 136,
+   "text": "In the whole Gospel of Matthew, only two people hear that their faith is great.",
+   "device": "blueprint",
+   "family": "edit",
+   "light": "dark",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "amb_pencil, tick",
+   "ideas": [
+    "poollight",
+    "icewalk",
+    "cupfill",
+    "gravesealed"
+   ]
+  },
+  {
+   "n": 137,
+   "text": "One is a Roman officer. And the other one is this mother.",
+   "device": "cards",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "whip",
+   "cam": "rise",
+   "sound": "paper_snap, paper_snap",
+   "ideas": [
+    "wipe",
+    "firewheel",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 138,
+   "text": "Both of them are foreigners. Both of them stood outside. And both of them came for somebody else.",
+   "device": "stairs",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "pop, pop, pop",
+   "ideas": [
+    "riverbend",
+    "rockspring",
+    "teardrop",
+    "cloudshape"
+   ]
+  },
+  {
+   "n": 139,
+   "text": "The men who wanted to send her away are standing right next to her. And they have to listen.",
+   "device": "earthquake",
+   "family": "earth",
+   "light": "bright",
+   "look": "none",
+   "trans": "iris",
+   "cam": "pull",
+   "sound": "heartbeat",
+   "ideas": [
+    "netcast",
+    "wipe",
+    "smokecolumn",
+    "firewheel"
+   ]
+  },
+  {
+   "n": 140,
+   "text": "So who was the lesson for?",
+   "device": "echo",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "why_note4",
+   "ideas": [
+    "firewheel",
+    "firetongues",
+    "riverbend",
+    "rockspring"
+   ]
+  },
+  {
+   "n": 141,
+   "text": "And then he gives her everything.",
+   "device": "godrays",
+   "family": "light",
+   "light": "bright",
+   "look": "none",
+   "trans": "black",
+   "cam": "push",
+   "sound": "choir_swell",
+   "ideas": [
+    "ascension",
+    "wavecrash",
+    "avalanche",
+    "ophanim"
+   ]
+  },
+  {
+   "n": 142,
+   "text": "\"Be it done to you even as you desire.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "page_turn, choir_swell@:desire",
+   "ideas": [
+    "verse",
+    "skyfire",
+    "wellshaft",
+    "anointoil"
+   ]
+  },
+  {
+   "n": 143,
+   "text": "Not a crumb. Everything that she wanted.",
+   "device": "multiply",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "through",
+   "cam": "still",
+   "sound": "sparkle",
+   "ideas": [
+    "wavecrash",
+    "avalanche",
+    "firewheel",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 144,
+   "text": "He doesn't even go with her. He doesn't touch the girl. He only says it.",
+   "device": "starflight",
+   "family": "light",
+   "light": "dark",
+   "look": "whisper",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "riser",
+   "ideas": [
+    "skyfire",
+    "firewheel",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 145,
+   "text": "And now she has to walk home. Without any proof. Only with a sentence in her ear.",
+   "device": "dustdevil",
+   "family": "sky",
+   "light": "bright",
+   "look": "none",
+   "trans": "blur",
+   "cam": "pull",
+   "sound": "wind_gust, heartbeat",
+   "ideas": [
+    "riverbend",
+    "rockspring",
+    "inferno",
+    "witheredtree"
+   ]
+  },
+  {
+   "n": 146,
+   "text": "How long was that road? What did she think at every corner?",
+   "device": "loop",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "thud, heartbeat",
+   "ideas": [
+    "riverbend",
+    "ripples",
+    "mountainpass",
+    "rockspring"
+   ]
+  },
+  {
+   "n": 147,
+   "text": "And then she opens the door. And it's quiet.",
+   "device": "eclipse",
+   "family": "light",
+   "light": "dark",
+   "look": "none",
+   "trans": "fade",
+   "cam": "push",
+   "sound": "door_creak",
+   "ideas": [
+    "ascension",
+    "firewall",
+    "ophanim",
+    "firewheel"
+   ]
+  },
+  {
+   "n": 148,
+   "text": "But it's another kind of quiet.",
+   "device": "dewdrops",
+   "family": "water",
+   "light": "middle",
+   "look": "type",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "sparkle",
+   "ideas": [
+    "firewheel",
+    "firetongues",
+    "riverbend",
+    "rockspring"
+   ]
+  },
+  {
+   "n": 149,
+   "text": "The girl is lying on the bed. She's calm. And she looks at her mother.",
+   "device": "morningroom",
+   "family": "light",
+   "light": "middle",
+   "look": "none",
+   "trans": "slide",
+   "cam": "slide",
+   "sound": "choir_swell",
+   "ideas": [
+    "saltpillar",
+    "firewheel",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 150,
+   "text": "No more screams. Only the bread on the table. And a mother who can't stop crying.",
+   "device": "whitebirds",
+   "family": "earth",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "amb_wings, choir_swell",
+   "ideas": [
+    "flood",
+    "riverbend",
+    "rockspring",
+    "serpentcoil"
+   ]
+  },
+  {
+   "n": 151,
+   "text": "And now I have to stop here for a moment. Because I know who's watching.",
+   "device": "moonclouds",
+   "family": "sky",
+   "light": "dark",
+   "look": "none",
+   "trans": "black",
+   "cam": "slide",
+   "sound": "why_note1",
+   "ideas": [
+    "ascension",
+    "flood",
+    "dropcrown",
+    "ophanim"
+   ]
+  },
+  {
+   "n": 152,
+   "text": "Some of you prayed the same prayer. And the bed stayed quiet in the other way.",
+   "device": "snowfall",
+   "family": "sky",
+   "light": "middle",
+   "look": "none",
+   "trans": "whip",
+   "cam": "pull",
+   "sound": "wind_gust, why_note3",
+   "ideas": [
+    "waterpour",
+    "wipe",
+    "cloudshape",
+    "smokecolumn"
+   ]
+  },
+  {
+   "n": 153,
+   "text": "And maybe somebody told you, you didn't have enough faith.",
+   "device": "bouldercrush",
+   "family": "earth",
+   "light": "middle",
+   "look": "none",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "boom_low",
+   "ideas": [
+    "icewalk",
+    "wellshaft",
+    "anointoil",
+    "firewheel"
+   ]
+  },
+  {
+   "n": 154,
+   "text": "Please don't take this story as a stone. It was never written to hit you.",
+   "device": "quietline",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "iris",
+   "cam": "push",
+   "sound": "why_note1",
+   "ideas": [
+    "ascension",
+    "cloudshape",
+    "note",
+    "wellshaft"
+   ]
+  },
+  {
+   "n": 155,
+   "text": "She didn't get her daughter back because she was better than you. She got her back because he's kind.",
+   "device": "sunshower",
+   "family": "sky",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "amb_leaves, choir_swell",
+   "ideas": [
+    "floodgates",
+    "saltpillar",
+    "ascension",
+    "jewelcity"
+   ]
+  },
+  {
+   "n": 156,
+   "text": "And I don't know why he said yes to her, and why it was so quiet at your bed. I really don't know.",
+   "device": "seabed",
+   "family": "water",
+   "light": "middle",
+   "look": "whisper",
+   "trans": "through",
+   "cam": "slide",
+   "sound": "amb_deep",
+   "ideas": [
+    "firewheel",
+    "wellshaft",
+    "anointoil",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 157,
+   "text": "But I know this. He let her cry. He let her argue. And he never told her to be quiet.",
+   "device": "windowbeam",
+   "family": "light",
+   "light": "dark",
+   "look": "stack",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "pop, pop, choir_swell",
+   "ideas": [
+    "firewheel",
+    "firetongues",
+    "riverbend",
+    "rockspring"
+   ]
+  },
+  {
+   "n": 158,
+   "text": "The Bible says that God is \"near to those who have a broken heart.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "fade",
+   "cam": "push",
+   "sound": "page_turn, choir_swell@:near",
+   "ideas": [
+    "verse",
+    "lavaflow",
+    "emberheart",
+    "firewheel"
+   ]
+  },
+  {
+   "n": 159,
+   "text": "Near. Not angry. Not far away. Near.",
+   "device": "figure",
+   "family": "text",
+   "light": "?",
+   "look": "hand",
+   "trans": "blur",
+   "cam": "travel",
+   "sound": "why_note3",
+   "ideas": [
+    "wipe",
+    "smokecolumn",
+    "firewheel",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 160,
+   "text": "So if you're still angry with him, then do what she did. Don't go away with it. Go to him with it.",
+   "device": "partedsea",
+   "family": "water",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "amb_sea, choir_swell",
+   "ideas": [
+    "ripples",
+    "claybody",
+    "wipe",
+    "ascension"
+   ]
+  },
+  {
+   "n": 161,
+   "text": "There's a kind of faith that nobody tells you about in Sunday school. It's stubborn.",
+   "device": "ledger",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "black",
+   "cam": "pull",
+   "sound": "paper_snap, stamp",
+   "ideas": [
+    "rockspring",
+    "fireball",
+    "firelake",
+    "icewalk"
+   ]
+  },
+  {
+   "n": 162,
+   "text": "Remember Jacob. He fights with God a whole night long. His hip is out of joint. And he still holds on.",
+   "device": "smolder",
+   "family": "fire",
+   "light": "middle",
+   "look": "none",
+   "trans": "fade",
+   "cam": "rise",
+   "sound": "amb_fire_soft, thud, thud",
+   "ideas": [
+    "ripples",
+    "torchline",
+    "riverbend",
+    "inferno"
+   ]
+  },
+  {
+   "n": 163,
+   "text": "\"I won't let you go, unless you bless me.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "page_turn, choir_swell@:bless",
+   "ideas": [
+    "verse",
+    "wellshaft",
+    "anointoil",
+    "firewheel"
+   ]
+  },
+  {
+   "n": 164,
+   "text": "And God doesn't punish him for that. He gives him a new name.",
+   "device": "outline",
+   "family": "light",
+   "light": "dark",
+   "look": "slam",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "choir_swell",
+   "ideas": [
+    "drybones",
+    "pitview",
+    "claybody",
+    "saltpillar"
+   ]
+  },
+  {
+   "n": 165,
+   "text": "We often think that faith means to be polite. To say the right words, and not to disturb anybody.",
+   "device": "mask",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "whip",
+   "ideas": [
+    "netcast",
+    "icewalk",
+    "rain",
+    "pixelsort"
+   ]
+  },
+  {
+   "n": 166,
+   "text": "But this woman disturbs everybody. And she's the one with great faith.",
+   "device": "wavecrash",
+   "family": "water",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "amb_sea, choir_swell",
+   "ideas": [
+    "icewalk",
+    "firewheel",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 167,
+   "text": "So what would you ask for, if you weren't ashamed?",
+   "device": "bubblepic",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "whip",
+   "cam": "push",
+   "sound": "why_note2",
+   "ideas": [
+    "wellshaft",
+    "anointoil",
+    "firewheel",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 168,
+   "text": "What did you stop praying for, because it was quiet for so long?",
+   "device": "inkwater",
+   "family": "water",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "amb_deep",
+   "ideas": [
+    "riverbend",
+    "pixelsort",
+    "ripples",
+    "ascension"
+   ]
+  },
+  {
+   "n": 169,
+   "text": "Maybe tonight is the night to come back. And to say, yes, Lord. But.",
+   "device": "skyrift",
+   "family": "sky",
+   "light": "middle",
+   "look": "none",
+   "trans": "iris",
+   "cam": "pull",
+   "sound": "thunder, choir_swell",
+   "ideas": [
+    "skyfire",
+    "torchline",
+    "inferno",
+    "floodgates"
+   ]
+  },
+  {
+   "n": 170,
+   "text": "That little word is allowed. But. She used it, and heaven opened.",
+   "device": "firewall",
+   "family": "fire",
+   "light": "bright",
+   "look": "giant",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "flame_whoosh, choir_swell",
+   "ideas": [
+    "rain",
+    "towercloud",
+    "waterword",
+    "firewheel"
+   ]
+  },
+  {
+   "n": 171,
+   "text": "And there's another side. And this one hurts me, too.",
+   "device": "wallshadow",
+   "family": "light",
+   "light": "dark",
+   "look": "none",
+   "trans": "black",
+   "cam": "push",
+   "sound": "why_note1",
+   "ideas": [
+    "netcast",
+    "firewheel",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 172,
+   "text": "Because sometimes we're not the woman. Sometimes we're the disciples.",
+   "device": "upsidedown",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "through",
+   "cam": "pull",
+   "sound": "swoosh_up",
+   "ideas": [
+    "ascension",
+    "pixelsort",
+    "contourmap",
+    "flutedglass"
+   ]
+  },
+  {
+   "n": 173,
+   "text": "Who's the person that you find too loud? Too strange? Too dirty?",
+   "device": "shelf",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "thud, thud, thud",
+   "ideas": [
+    "wellshaft",
+    "anointoil",
+    "firewheel",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 174,
+   "text": "Somebody walks into church who doesn't know when to stand up. And people move their bags.",
+   "device": "tiltshift",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "blur",
+   "cam": "push",
+   "sound": "thud, whoosh_soft",
+   "ideas": [
+    "lavafall",
+    "poollight",
+    "saltpillar",
+    "cloudshape"
+   ]
+  },
+  {
+   "n": 175,
+   "text": "There's a voice in us that says, send her away.",
+   "device": "blizzard",
+   "family": "sky",
+   "light": "bright",
+   "look": "type",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "wind_gust, why_shadow",
+   "ideas": [
+    "wipe",
+    "smokecolumn",
+    "wellshaft",
+    "anointoil"
+   ]
+  },
+  {
+   "n": 176,
+   "text": "And Jesus looks at us, and he lets us hear our own word. Until we see her face.",
+   "device": "crashzoom",
+   "family": "edit",
+   "light": "middle",
+   "look": "none",
+   "trans": "fade",
+   "cam": "pull",
+   "sound": "whip, heartbeat",
+   "ideas": [
+    "flutedglass",
+    "saltpillar",
+    "rain",
+    "lavaflow"
+   ]
+  },
+  {
+   "n": 177,
+   "text": "The story doesn't ask only, how big is your faith? It asks, how big is your table?",
+   "device": "hexes",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "pop, ding",
+   "ideas": [
+    "icewalk",
+    "wellshaft",
+    "anointoil",
+    "firewheel"
+   ]
+  },
+  {
+   "n": 178,
+   "text": "Who's still sitting under it, because of you?",
+   "device": "wellshaft",
+   "family": "water",
+   "light": "dark",
+   "look": "hand",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "why_note3",
+   "ideas": [
+    "ripples",
+    "waterline",
+    "claybody",
+    "ascension"
+   ]
+  },
+  {
+   "n": 179,
+   "text": "And now, what I promised you. What he did only a short time later.",
+   "device": "lids",
+   "family": "kit",
+   "light": "?",
+   "look": "none",
+   "trans": "black",
+   "cam": "pull",
+   "sound": "why_note2",
+   "ideas": [
+    "ascension",
+    "note",
+    "anointoil",
+    "ophanim"
+   ]
+  },
+  {
+   "n": 180,
+   "text": "Most people close the book after the girl is well. But read on. It's only a few lines.",
+   "device": "pagefold",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "page_turn, page_turn",
+   "ideas": [
+    "poollight",
+    "ascension",
+    "torchline",
+    "ophanim"
+   ]
+  },
+  {
+   "n": 181,
+   "text": "Jesus leaves that coast. But he doesn't go home. Mark says that he goes through the region of the ten cities.",
+   "device": "foamshore",
+   "family": "water",
+   "light": "bright",
+   "look": "third",
+   "trans": "whip",
+   "cam": "push",
+   "sound": "amb_sea",
+   "ideas": [
+    "riverbend",
+    "flutedglass",
+    "flamewipe",
+    "witheredtree"
+   ]
+  },
+  {
+   "n": 182,
+   "text": "And who lives there? Mostly foreigners. The people under the table.",
+   "device": "context",
+   "family": "sig",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "paper_snap, paper_snap, paper_snap",
+   "ideas": [
+    "waterline",
+    "poollight",
+    "lavaflow",
+    "firewheel"
+   ]
+  },
+  {
+   "n": 183,
+   "text": "They bring him the lame, the blind, and the sick. And he heals them all. Not one by one, after a long argument. All of them.",
+   "device": "fountain+sunriser",
+   "family": "water",
+   "light": "bright",
+   "look": "sign",
+   "trans": "iris",
+   "cam": "pull",
+   "sound": "choir_swell, crowd_shout, choir_swell",
+   "ideas": [
+    "riverbend",
+    "pixelsort",
+    "ripples",
+    "ascension"
+   ]
+  },
+  {
+   "n": 184,
+   "text": "And it says that \"they glorified the God of Israel.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "page_turn, choir_swell@:Israel",
+   "ideas": [
+    "verse",
+    "firewheel",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 185,
+   "text": "The God of Israel. You only write it like that, if they had another god before.",
+   "device": "glassbreak",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "through",
+   "cam": "push",
+   "sound": "glass",
+   "ideas": [
+    "ascension",
+    "anointoil",
+    "ophanim",
+    "firewheel"
+   ]
+  },
+  {
+   "n": 186,
+   "text": "Three days they stay with him. Four thousand men, and women, and children. And they're hungry.",
+   "device": "daynight",
+   "family": "light",
+   "light": "middle",
+   "look": "hand",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "tick, tick",
+   "ideas": [
+    "flood",
+    "ascension",
+    "worlds",
+    "ophanim"
+   ]
+  },
+  {
+   "n": 187,
+   "text": "And what does he do? He takes bread.",
+   "device": "glory",
+   "family": "light",
+   "light": "bright",
+   "look": "none",
+   "trans": "blur",
+   "cam": "slide",
+   "sound": "choir_swell",
+   "ideas": [
+    "riverbend",
+    "rockspring",
+    "cloudshape",
+    "ripples"
+   ]
+  },
+  {
+   "n": 188,
+   "text": "\"They all ate, and were filled.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "page_turn, choir_swell@:filled",
+   "ideas": [
+    "verse",
+    "firewheel",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 189,
+   "text": "Filled. Not with crumbs. With whole loaves. And seven baskets were left over.",
+   "device": "goldenfield",
+   "family": "earth",
+   "light": "bright",
+   "look": "rank",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "choir_swell",
+   "ideas": [
+    "riverbend",
+    "rockspring",
+    "ripples",
+    "waterline"
+   ]
+  },
+  {
+   "n": 190,
+   "text": "Do you see it? She asked for one crumb. And soon after, he opened the whole bakery for her people.",
+   "device": "figure+doorlight",
+   "family": "text",
+   "light": "?",
+   "look": "none",
+   "trans": "fade",
+   "cam": "travel",
+   "sound": "pop, door_creak, choir_swell",
+   "ideas": [
+    "poollight",
+    "ascension",
+    "torchline",
+    "anointoil"
+   ]
+  },
+  {
+   "n": 191,
+   "text": "The children had eaten. Twelve baskets, on the other side of the lake. And now the others were invited.",
+   "device": "circles",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "slide",
+   "cam": "pull",
+   "sound": "pop, ding",
+   "ideas": [
+    "firelake",
+    "netcast",
+    "wipe",
+    "firewheel"
+   ]
+  },
+  {
+   "n": 192,
+   "text": "I can't prove that he did it because of her. But I can't read it anymore without thinking of her.",
+   "device": "embroidery",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "sparkle",
+   "ideas": [
+    "ascension",
+    "inferno",
+    "witheredtree",
+    "ophanim"
+   ]
+  },
+  {
+   "n": 193,
+   "text": "She thought that she was asking for the leftovers. And she was the first guest.",
+   "device": "flap",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "whip",
+   "cam": "push",
+   "sound": "tick, choir_swell",
+   "ideas": [
+    "firewheel",
+    "firetongues",
+    "riverbend",
+    "rockspring"
+   ]
+  },
+  {
+   "n": 194,
+   "text": "So let's go back to where you sat down at the beginning. It's dark. You see feet. You smell the bread.",
+   "device": "lamp",
+   "family": "sig",
+   "light": "?",
+   "look": "none",
+   "trans": "black",
+   "cam": "pull",
+   "sound": "flame_whoosh, why_note1",
+   "ideas": [
+    "rockspring",
+    "waterpour",
+    "poollight",
+    "floodgates"
+   ]
+  },
+  {
+   "n": 195,
+   "text": "And now somebody lifts the tablecloth. And there's a face.",
+   "device": "peek",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "curtain_whoosh, choir_swell",
+   "ideas": [
+    "cloudshape",
+    "flutedglass",
+    "firewheel",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 196,
+   "text": "And he doesn't throw you a crumb. He pulls out a chair.",
+   "device": "jewelcity",
+   "family": "light",
+   "light": "bright",
+   "look": "none",
+   "trans": "iris",
+   "cam": "push",
+   "sound": "choir_swell",
+   "ideas": [
+    "anointoil",
+    "firewheel",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 197,
+   "text": "Paul writes it to people who had been foreigners their whole life.",
+   "device": "burnedge",
+   "family": "fire",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "amb_pencil",
+   "ideas": [
+    "waterline",
+    "poollight",
+    "dustbreath",
+    "witheredtree"
+   ]
+  },
+  {
+   "n": 198,
+   "text": "\"You who once were far off are made near in the blood of Christ.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "page_turn, choir_swell@:near",
+   "ideas": [
+    "verse",
+    "avalanche",
+    "anointoil",
+    "firewheel"
+   ]
+  },
+  {
+   "n": 199,
+   "text": "Do you understand what that cost? The one who broke the bread was broken himself. So that nobody has to stay under the table.",
+   "device": "crosslight+lightstairs",
+   "family": "light",
+   "light": "middle",
+   "look": "none",
+   "trans": "through",
+   "cam": "pull",
+   "sound": "choir_swell, choir_swell",
+   "ideas": [
+    "mirrorcrack",
+    "rockspring",
+    "waterline",
+    "breadbreak"
+   ]
+  },
+  {
+   "n": 200,
+   "text": "Why did Jesus call a desperate mother a dog?",
+   "device": "stitch",
+   "family": "sig",
+   "light": "?",
+   "look": "none",
+   "trans": "blur",
+   "cam": "push",
+   "sound": "paper_snap",
+   "ideas": [
+    "firewheel",
+    "firetongues",
+    "riverbend",
+    "rockspring"
+   ]
+  },
+  {
+   "n": 201,
+   "text": "He used the word that everybody was thinking. And then he let her tear it to pieces. In front of all of them.",
+   "device": "rip",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "paper_snap, paper_snap, choir_swell",
+   "ideas": [
+    "rain",
+    "ascension",
+    "dropcrown",
+    "waterword"
+   ]
+  },
+  {
+   "n": 202,
+   "text": "And since that day, it doesn't belong to them anymore. It belongs to her.",
+   "device": "truth",
+   "family": "sig",
+   "light": "?",
+   "look": "none",
+   "trans": "fade",
+   "cam": "pull",
+   "sound": "stamp",
+   "ideas": [
+    "web",
+    "ascension",
+    "ophanim",
+    "firewheel"
+   ]
+  },
+  {
+   "n": 203,
+   "text": "Is every question gone? No. It's still a hard page. But now you know how it ends.",
+   "device": "puzzle",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "paper_snap, paper_snap, why_note4",
+   "ideas": [
+    "ripples",
+    "claybody",
+    "lavaflow",
+    "pixelsort"
+   ]
+  },
+  {
+   "n": 204,
+   "text": "So, how does the word sound to you now? If it sounds different, we had a deal. Subscribe.",
+   "device": "btn",
+   "family": "old",
+   "light": "?",
+   "look": "sign",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "coin, ding",
+   "ideas": [
+    "rain",
+    "waterword",
+    "anointoil",
+    "firewheel"
+   ]
+  },
+  {
+   "n": 205,
+   "text": "And if you have only three words tonight, write them. Lord, help me. Maybe somebody here will pray for you.",
+   "device": "window",
+   "family": "sig",
+   "light": "?",
+   "look": "hand",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "glass, why_note4",
+   "ideas": [
+    "rockspring",
+    "skyfire",
+    "footprints",
+    "ascension"
+   ]
+  },
+  {
+   "n": 206,
+   "text": "And that bread? One Friday, it was broken for the last time. And they laid it in a tomb.",
+   "device": "breadbreak",
+   "family": "earth",
+   "light": "middle",
+   "look": "type",
+   "trans": "whip",
+   "cam": "pull",
+   "sound": "why_note3, stone_roll",
+   "ideas": [
+    "riverbend",
+    "rockspring",
+    "ripples",
+    "waterline"
+   ]
+  },
+  {
+   "n": 207,
+   "text": "Three days. And where was he, all that time? That's next.",
+   "device": "stormfront+searchbeam",
+   "family": "sky",
+   "light": "bright",
+   "look": "hollow",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "stone_roll, why_chord, why_note4",
+   "ideas": [
+    "rockspring",
+    "flood",
+    "poollight",
+    "ascension"
+   ]
+  }
+ ]
+}

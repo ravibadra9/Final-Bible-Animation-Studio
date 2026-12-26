@@ -1,0 +1,35 @@
+"""New pictures of this film: name -> what is in it. ch- people, pr- things, bg- places. Style text is added by make_images.py"""
+O="ONLY ONE FIGURE: "
+M="a desperate ancient mother with long messy hair under a loose headscarf and a simple long dress "
+P={
+"ch-mom-kneel-01":O+M+"kneels on the ground with folded raised hands and begs with tears, side view facing right, whole body. ",
+"ch-mom-run-01":O+M+"runs forward with one arm stretched out, crying out loud, side view facing right, whole body. ",
+"ch-mom-smile-01":O+M+"kneels on the ground, one open hand raised, looks up with a brave clever little smile, side view facing right, whole body. ",
+"ch-mom-bed-01":"ONLY TWO FIGURES: "+M+"sits at a simple low bed and holds the hand of a sick little girl who lies under a blanket with closed eyes, side view. ",
+"ch-mom-hug-01":"ONLY TWO FIGURES: "+M+"hugs her happy healthy little daughter tightly, both cry and smile, whole bodies, front view. ",
+"ch-girl-wake-01":O+"a happy healthy little ancient girl sits up in a simple low bed under a blanket and stretches out both arms, side view. ",
+"ch-men-annoyed-01":"ONLY THREE FIGURES: three ancient men with beards and robes stand together, annoyed faces, one covers his ears, one points away with a stretched arm, one crosses his arms, front view, whole bodies. ",
+"ch-jesus-back-01":O+"Jesus with long hair and a beard in a plain long robe walks away and is silent, seen from behind, whole body. ",
+"ch-jesus-look-01":O+"Jesus with long hair and a beard in a plain long robe bends down a little and looks at somebody with a warm gentle smile, one hand stretched out down to the right, whole body, side view facing right. ",
+"ch-jesus-bread-01":O+"Jesus with long hair and a beard in a plain long robe breaks a round loaf of brown bread with both hands, whole body, front view. ",
+"ch-dog-little-01":"ONLY ONE ANIMAL, no person: one cute small house dog sits and looks up hopefully, side view facing right. ",
+"ch-dog-street-01":"ONLY ONE ANIMAL, no person: one thin dirty growling street dog with messy fur, side view facing right, whole body. ",
+"ch-family-table-01":"ONLY FOUR FIGURES AND ONE DOG: an ancient father breaks bread at a wooden table with three children, a small dog sits under the table and looks up, front view. ",
+"ch-officer-01":O+"a Roman officer with a helmet with a crest and a cape stands humble with one hand on his heart, whole body, front view. ",
+"ch-peter-sink-01":O+"a bearded ancient fisherman sinks in water up to his chest and stretches one arm up in panic, front view. ",
+"ch-rahab-01":O+"a young ancient woman with a headscarf stands and holds a long bright red cord in both hands, whole body, front view. ",
+"ch-widow-elijah-01":"ONLY THREE FIGURES: an old prophet with a long beard and a rough cloak gives a living little boy back to his poor widow mother, she opens her arms, side view, whole bodies. ",
+"ch-jacob-wrestle-01":"ONLY TWO FIGURES: an ancient bearded man wrestles and holds on tightly to a taller shining man in a plain robe, side view, whole bodies. ",
+"ch-crowd-eat-01":"ONLY EIGHT FIGURES: happy ancient people of different ages sit together on the ground and eat big loaves of bread, front view. ",
+"ch-viewer-sit-01":O+"a young person in a plain hoodie with the hood up sits on the floor with the arms around the knees and looks up, side view facing right, whole body. ",
+"ch-viewer-chair-01":O+"a young person in a plain hoodie sits happily on a wooden chair and smiles, side view facing right, whole body. ",
+"ch-lame-jump-01":O+"a healed ancient man jumps for joy with both arms in the air and drops his crutches, front view, whole body. ",
+"pr-bread-01":"One round brown loaf of bread with a cut pattern on top, seen from the front. ",
+"pr-crumbs-01":"Five small brown bread crumbs lying next to each other. ",
+"pr-baskets-seven-01":"Seven woven baskets full of bread loaves standing in a group, front view. ",
+"bg-under-table-01":"The view from the floor under a big wooden table: thick table legs left and right, the dark underside of the table at the top, warm light from behind, empty wooden floor. ",
+"bg-tyre-coast-01":"An ancient harbour town on a sunny coast with blue sea, white and sand coloured houses, a dusty road in front. ",
+"bg-tyre-house-01":"A simple dark ancient room with clay walls, one small window with moonlight, a clay lamp on a shelf, empty floor in front. ",
+"bg-ten-cities-01":"A wide green hill above a lake with white Greek columns and temples far away, bright afternoon light, empty meadow in front. ",
+}
+WIDE=("pr-","bg-","ch-dog","ch-family","ch-crowd")

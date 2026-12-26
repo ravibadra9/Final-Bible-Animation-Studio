@@ -53,7 +53,7 @@ function pass(p: WebGLProgram, target: number, T: WebGLTexture[], u: Record<stri
   for (const k in u) { const l = gl.getUniformLocation(p, k), v = u[k]; if (!l) continue; typeof v === "number" ? gl.uniform1f(l, v) : v.length === 2 ? gl.uniform2f(l, v[0], v[1]) : gl.uniform3f(l, v[0], v[1], v[2]); } gl.drawArrays(gl.TRIANGLES, 0, 3);
 }
 function draw(key: string, d: any, t: number, c: HTMLCanvasElement) {
-  const S = sets.get(key)!, p = prog(d.k, `${LIB}\n${CINE[d.k][0]}\nvoid main(){vec2 u=uv;u=(u-.5)*(1.-.035*min(t,4.)/4.)+.5+.0025*vec2(sin(t*1.3)+.5*sin(t*2.9),cos(t*1.1));o=vec4(dev(u,(u-.5)*vec2(${(W / HH).toFixed(4)},1.)),1.);}`);
+  const S = sets.get(key)!, p = prog(d.k, `${LIB}\n${CINE[d.k][0].replace(/texture\(F,/g, 'fg(')}\nvoid main(){vec2 u=uv;u=(u-.5)*(.985-.075*min(t,7.)/7.)+.5+.006*vec2(sin(t*1.1)+.4*sin(t*2.3),.7*cos(t*.9));o=vec4(dev(u,(u-.5)*vec2(${(W / HH).toFixed(4)},1.)),1.);}`);
   pass(p, 0, S.tex, { t, G: d.go ?? 1, L: [d.lx ?? 0.5, d.ly ?? 0.7], C: hex(d.c) }); pass(prog("_b", BRIGHT), 1, [fbo[0].t], {}); for (let i = 0; i < 2; i++) { pass(prog("_g", BLUR), 2, [fbo[1].t], { L: [(1 + i * 1.6) / 480, 0] }); pass(prog("_g", BLUR), 1, [fbo[2].t], { L: [0, (1 + i * 1.6) / 270] }); }
   pass(prog("_f", FINAL), -1, [fbo[0].t, fbo[1].t], { t }); c.getContext("2d")!.drawImage(cv, 0, 0);
 }

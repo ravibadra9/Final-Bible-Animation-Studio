@@ -1,0 +1,36 @@
+"""New pictures of this film: name -> what is in it. ch- people, pr- things, bg- places. Style text is added by make_images.py"""
+O="ONLY ONE FIGURE: "
+J="Jesus with long hair and a beard in a plain long robe "
+P={
+"ch-viewer-lantern-01":O+"a young person in a plain hoodie with the hood up holds up a glowing yellow lantern and looks around carefully, side view facing right, whole body. ",
+"ch-viewer-map-01":O+"a young person in a plain hoodie with a magnifying glass looks at a big sheet of notes on the floor, kneeling, side view facing right, whole body. ",
+"ch-jesus-tomb-01":O+"a person wrapped completely in white linen cloths lies flat on a stone shelf, side view, peaceful. ",
+"ch-soldiers-tomb-01":"ONLY TWO FIGURES: two Roman soldiers with helmets and spears stand guard side by side, serious faces, front view, whole bodies. ",
+"ch-joseph-body-01":"ONLY THREE FIGURES: two ancient men and one ancient woman carry a body wrapped completely in white linen, side view facing right, whole bodies. ",
+"ch-women-spices-01":"ONLY THREE FIGURES: three ancient women with headscarves walk together and carry small jars, sad faces, side view facing right, whole bodies. ",
+"ch-women-amazed-01":"ONLY THREE FIGURES: three ancient women with headscarves stand amazed with open mouths and raised hands, jars on the ground, front view, whole bodies. ",
+"ch-disciples-sad-01":"ONLY FIVE FIGURES: five ancient men with beards sit close together on the floor with bowed heads, deeply sad, front view, whole bodies. ",
+"ch-esther-fast-01":O+"a young ancient queen with a small crown and long hair kneels and prays with folded hands, side view facing right, whole body. ",
+"ch-abraham-isaac-01":"ONLY TWO FIGURES: an old ancient father with a long beard and his teenage son, who carries a bundle of wood, walk together up a hill, side view facing right, whole bodies. ",
+"ch-jonah-beach-01":O+"a wet ancient man with a beard kneels on the sand with both arms raised to the sky, thankful, front view, whole body. ",
+"ch-jesus-thief-walk-01":"ONLY TWO FIGURES: "+J+"walks with his arm around the shoulders of a bearded man in a simple loincloth and cloak, both smile, side view facing right, whole bodies. ",
+"ch-jesus-down-01":O+J+"walks down invisible stairs with one hand forward, calm brave face, soft glow, side view facing right, whole body. ",
+"ch-abraham-arms-01":"ONLY TWO FIGURES: an old ancient man with a long white beard sits and holds a poor thin man with bandages in his arms, both peaceful, front view, whole bodies. ",
+"ch-noah-01":O+"an old ancient man with a long beard hammers a big wooden plank, side view facing right, whole body. ",
+"ch-spirits-chains-01":"ONLY FOUR FIGURES: four sad ghostly people in plain long robes stand in a row, heavy iron chains on their wrists, heads bowed, front view, whole bodies. ",
+"ch-jesus-adam-01":"ONLY THREE FIGURES: "+J+"stands in the middle and pulls up an old man on his left and an old woman on his right by their wrists out of open stone boxes, front view, whole bodies. ",
+"ch-luther-01":O+"a medieval monk with a round cap and a plain long robe scratches his head and looks puzzled at an open book in his hand, whole body, three-quarters view. ",
+"ch-mary-turn-01":O+"an ancient woman with a headscarf turns around quickly with tears and a beginning smile, surprised, whole body, three-quarters view facing right. ",
+"pr-broken-gates-01":"Two big broken wooden gate wings lying crossed on the ground, with broken locks, nails and keys around them, front view. ",
+"pr-keys-two-01":"Two big old golden keys on one iron ring. ",
+"pr-lantern-01":"One old metal lantern with a glowing yellow light inside and a handle, front view. ",
+"pr-seal-stone-01":"One big round grey stone disc with a rope across it and a red wax seal in the middle, front view. ",
+"pr-stone-box-01":"One open ancient stone coffin box, empty, with white linen cloths lying inside, side view. ",
+"bg-tomb-night-01":"A garden at night with a rock wall and a round stone door that is shut in front of a cave tomb, olive trees, full moon, dark blue light. ",
+"bg-tomb-inside-01":"The inside of a dark ancient rock tomb with an empty stone shelf cut into the wall, a thin ray of light from the entrance on the right. ",
+"bg-tomb-open-01":"A garden at sunrise with a rock wall and an open cave tomb, the big round stone rolled to the side, golden light shines out, flowers. ",
+"bg-paradise-01":"A beautiful bright garden with a low stone wall, a river, fruit trees and golden light, open gate in the wall. ",
+"bg-sheol-01":"A huge dark underground valley with a deep black gap in the middle, stairs going down on the left, dim blue light, soft fog. ",
+"bg-iron-prison-01":"A dark underground prison hall with a big iron gate with thick bars, chains on the walls, cold green light. ",
+}
+WIDE=("pr-","bg-","ch-jesus-tomb")

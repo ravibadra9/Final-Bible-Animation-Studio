@@ -15,7 +15,8 @@ float fbm(vec2 x){float s=0.,a=.5;for(int i=0;i<5;i++){s+=a*n(x);x=mat2(1.6,1.2,
 float ev(float a,float b){return S(G+a,G+b,t);}
 vec3 bA(vec2 u){return texture(A,u).rgb;}
 vec3 bB(vec2 u){return texture(B,u).rgb;}
-vec4 fg(vec2 u){u.x+=.0035*sin(t*1.7+u.x*9.)*u.y;return texture(F,u);}
+vec2 fw(vec2 u){float y=max(u.y,0.);u=(u-vec2(.5,0.))*(1.-.05*min(t,6.)/6.)+vec2(.5,0.);u.x+=(.017*sin(t*1.9+u.x*5.)+.006*sin(t*3.7+u.x*11.))*y;u.y/=1.+.022*sin(t*2.6+u.x*6.);u.y-=.007*(.5+.5*sin(t*3.1+u.x*7.))*min(y*4.,1.);return u;}
+vec4 fg(vec2 u){return texture(F,fw(u));}
 vec3 bl(vec2 u,float r){vec3 s=vec3(0.);for(int i=0;i<44;i++){float a=float(i)*2.39996+6.283*h(u*1931.),q=sqrt((float(i)+.5)/44.);s+=bA(u+vec2(cos(a),sin(a)*1.78)*q*r);}return s/44.;}
 vec4 fb(vec2 u,float r){vec4 s=vec4(0.);for(int i=0;i<44;i++){float a=float(i)*2.39996+6.283*h(u*1931.),q=sqrt((float(i)+.5)/44.);s+=fg(u+vec2(cos(a),sin(a)*1.78)*q*r);}return s/44.;}
 float gray(vec3 c){return dot(c,vec3(.3,.59,.11));}

@@ -1,0 +1,3218 @@
+{
+ "made": 1798299628,
+ "lines": [
+  {
+   "n": 0,
+   "text": "It's Friday night. You're standing in front of a tomb, with a lantern in your hand.",
+   "device": "ravens",
+   "family": "sky",
+   "light": "middle",
+   "look": "third",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "crickets_night, flame_whoosh",
+   "ideas": [
+    "nightvision",
+    "torchline",
+    "inferno",
+    "glowsea"
+   ]
+  },
+  {
+   "n": 1,
+   "text": "The stone is shut. There's a seal on it. Nobody goes in, and nobody comes out.",
+   "device": "rollstone+figure",
+   "family": "earth",
+   "light": "bright",
+   "look": "none",
+   "trans": "fade",
+   "cam": "slide",
+   "sound": "stone_roll, stamp, stamp",
+   "ideas": [
+    "firetongues",
+    "rockspring",
+    "drybones",
+    "fireball"
+   ]
+  },
+  {
+   "n": 2,
+   "text": "And inside, there's a body. You saw it yourself. It's cold.",
+   "device": "torchlight",
+   "family": "fire",
+   "light": "dark",
+   "look": "none",
+   "trans": "slide",
+   "cam": "pull",
+   "sound": "amb_stone, heartbeat",
+   "ideas": [
+    "firewheel",
+    "anointoil",
+    "firetongues",
+    "bigfish"
+   ]
+  },
+  {
+   "n": 3,
+   "text": "But where is he?",
+   "device": "strobe",
+   "family": "light",
+   "light": "dark",
+   "look": "giant",
+   "trans": "black",
+   "cam": "rise",
+   "sound": "boom_low",
+   "ideas": [
+    "rockspring",
+    "contourmap",
+    "poollight",
+    "glowsea"
+   ]
+  },
+  {
+   "n": 4,
+   "text": "On Sunday, he'll be alive again. Everybody knows that part.",
+   "device": "sunriser",
+   "family": "light",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "choir_swell",
+   "ideas": [
+    "drybones",
+    "firewheel",
+    "firetongues",
+    "bigfish"
+   ]
+  },
+  {
+   "n": 5,
+   "text": "But what about the time in between? Where was Jesus on Saturday?",
+   "device": "timer",
+   "family": "old",
+   "light": "?",
+   "look": "sign",
+   "trans": "whip",
+   "cam": "pull",
+   "sound": "tick, tick, tick",
+   "ideas": [
+    "rockspring",
+    "contourmap",
+    "waterline",
+    "poollight"
+   ]
+  },
+  {
+   "n": 6,
+   "text": "Most sermons jump over it. Friday, the cross. Sunday, the joy. And in the middle, there's a hole.",
+   "device": "stops+pitview",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "whoosh_soft, why_note3, boom_low",
+   "ideas": [
+    "firewheel",
+    "firetongues",
+    "bigfish",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 7,
+   "text": "But the Bible drops a few sentences into that hole. And they're some of the strangest sentences in the whole book.",
+   "device": "letter",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "page_turn, why_shadow",
+   "ideas": [
+    "bigfish",
+    "waterpour",
+    "bookopen",
+    "cloudshape"
+   ]
+  },
+  {
+   "n": 8,
+   "text": "Today, in Paradise. Three days, in the heart of the earth. Spirits, in prison.",
+   "device": "slices",
+   "family": "kit",
+   "light": "?",
+   "look": "giant",
+   "trans": "through",
+   "cam": "pull",
+   "sound": "choir_swell, amb_stone, door_creak",
+   "ideas": [
+    "lavaflow",
+    "flood",
+    "ascension",
+    "emberheart"
+   ]
+  },
+  {
+   "n": 9,
+   "text": "How can one man be in three places?",
+   "device": "kaleido",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "why_note2",
+   "ideas": [
+    "firewheel",
+    "firetongues",
+    "bigfish",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 10,
+   "text": "And why three days at all? Why not one hour? He could have stood up on Friday evening.",
+   "device": "hourglass+goldshine",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "blur",
+   "cam": "push",
+   "sound": "tick, tick, choir_swell",
+   "ideas": [
+    "flood",
+    "ascension",
+    "nightvision",
+    "nebula"
+   ]
+  },
+  {
+   "n": 11,
+   "text": "Tonight, you're the detective. We'll open five doors. Behind each one is an answer that real Christians have given.",
+   "device": "nightvision+wall",
+   "family": "edit",
+   "light": "middle",
+   "look": "type",
+   "trans": "fade",
+   "cam": "slide",
+   "sound": "amb_scan, why_note1, whoosh_soft",
+   "ideas": [
+    "ascension",
+    "firewings",
+    "floodgates",
+    "nightvision"
+   ]
+  },
+  {
+   "n": 12,
+   "text": "And I'll tell you honestly where we know, and where we only guess.",
+   "device": "evidence",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "slide",
+   "cam": "slide",
+   "sound": "stamp, stamp",
+   "ideas": [
+    "rockspring",
+    "contourmap",
+    "poollight",
+    "glowsea"
+   ]
+  },
+  {
+   "n": 13,
+   "text": "And at the end, I'll show you one thing that they all agree on. And if you've ever lost somebody, you'll need it.",
+   "device": "seal+leavesfall",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "stamp, why_note3",
+   "ideas": [
+    "firetongues",
+    "firepillar",
+    "cloudshape",
+    "firebody"
+   ]
+  },
+  {
+   "n": 14,
+   "text": "Before we start, take a guess. Where was he? Write it in the comments. One word is enough.",
+   "device": "poll",
+   "family": "old",
+   "light": "?",
+   "look": "hand",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "pop, typing",
+   "ideas": [
+    "ascension",
+    "rockspring",
+    "glowsea",
+    "contourmap"
+   ]
+  },
+  {
+   "n": 15,
+   "text": "And here's my deal with you.",
+   "device": "oillamp",
+   "family": "fire",
+   "light": "dark",
+   "look": "giant",
+   "trans": "black",
+   "cam": "pull",
+   "sound": "flame_whoosh, coin",
+   "ideas": [
+    "anointoil",
+    "firewheel",
+    "firetongues",
+    "bigfish"
+   ]
+  },
+  {
+   "n": 16,
+   "text": "If Saturday is still an empty day for you at the end, you owe me nothing.",
+   "device": "scale",
+   "family": "kit",
+   "light": "?",
+   "look": "none",
+   "trans": "iris",
+   "cam": "slide",
+   "sound": "stone_roll, coin",
+   "ideas": [
+    "ripples",
+    "lavafall",
+    "claybody",
+    "ascension"
+   ]
+  },
+  {
+   "n": 17,
+   "text": "But if it isn't, you subscribe. Ready? Then hold your lantern up.",
+   "device": "btn",
+   "family": "old",
+   "light": "?",
+   "look": "sign",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "pop, ding",
+   "ideas": [
+    "fireball",
+    "ascension",
+    "lightrain",
+    "pixelsort"
+   ]
+  },
+  {
+   "n": 18,
+   "text": "First, a detective checks the facts. Was he really dead?",
+   "device": "reasons",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "black",
+   "cam": "still",
+   "sound": "thud",
+   "ideas": [
+    "drybones",
+    "firewheel",
+    "surfacing",
+    "hexreveal"
+   ]
+  },
+  {
+   "n": 19,
+   "text": "The soldiers knew their job. They came to break his legs, and they didn't need to.",
+   "device": "stormfront",
+   "family": "sky",
+   "light": "bright",
+   "look": "none",
+   "trans": "through",
+   "cam": "slide",
+   "sound": "thunder",
+   "ideas": [
+    "fishschool",
+    "bigfish",
+    "riverbend",
+    "rockspring"
+   ]
+  },
+  {
+   "n": 20,
+   "text": "One of them took his spear, to be sure.",
+   "device": "boltstrike",
+   "family": "sky",
+   "light": "dark",
+   "look": "type",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "thunder",
+   "ideas": [
+    "firewheel",
+    "firetongues",
+    "bigfish",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 21,
+   "text": "And a rich man, Joseph, asked for the body. And even the governor asked first, is he already dead? And he sent for an officer to check it.",
+   "device": "stage+rec",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "blur",
+   "cam": "rise",
+   "sound": "click, click, click, stamp",
+   "ideas": [
+    "drybones",
+    "surfacing",
+    "firewheel",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 22,
+   "text": "Then they wrapped him in linen. They laid him in a cave. And they rolled the stone.",
+   "device": "clothwave+mistwalk",
+   "family": "edit",
+   "light": "bright",
+   "look": "giant",
+   "trans": "fade",
+   "cam": "pull",
+   "sound": "whoosh_soft, stone_roll, thud",
+   "ideas": [
+    "gravesealed",
+    "ascension",
+    "nebula",
+    "ophanim"
+   ]
+  },
+  {
+   "n": 23,
+   "text": "And the women watched where he was laid. Remember that. They'll come back.",
+   "device": "goldenhour",
+   "family": "light",
+   "light": "bright",
+   "look": "hand",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "why_note2",
+   "ideas": [
+    "rockspring",
+    "firesword",
+    "poollight",
+    "floodgates"
+   ]
+  },
+  {
+   "n": 24,
+   "text": "And Luke wrote down his last sentence.",
+   "device": "sketchin",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "amb_pencil",
+   "ideas": [
+    "firetongues",
+    "puddlerain",
+    "volcano",
+    "whirlpool"
+   ]
+  },
+  {
+   "n": 25,
+   "text": "\"Father, into your hands I commit my spirit!\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "fade",
+   "cam": "push",
+   "sound": "page_turn, choir_swell@:hands",
+   "ideas": [
+    "verse",
+    "fireball",
+    "waterpour",
+    "anointoil"
+   ]
+  },
+  {
+   "n": 26,
+   "text": "Do you see it? There are two things. A body, that goes into the tomb. And a spirit, that goes into the Father's hands.",
+   "device": "splitscreen",
+   "family": "edit",
+   "light": "middle",
+   "look": "stack",
+   "trans": "whip",
+   "cam": "pull",
+   "sound": "stone_roll, choir_swell",
+   "ideas": [
+    "fireball",
+    "waterpour",
+    "anointoil",
+    "firewheel"
+   ]
+  },
+  {
+   "n": 27,
+   "text": "So our question isn't, where was the body? We know that. It was on a cold stone shelf.",
+   "device": "strikeout",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "stamp",
+   "ideas": [
+    "rockspring",
+    "contourmap",
+    "poollight",
+    "glowsea"
+   ]
+  },
+  {
+   "n": 28,
+   "text": "The question is, where was he?",
+   "device": "well",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "iris",
+   "cam": "push",
+   "sound": "why_note4",
+   "ideas": [
+    "rockspring",
+    "poollight",
+    "fuse",
+    "glowsea"
+   ]
+  },
+  {
+   "n": 29,
+   "text": "But wait. Let's count first. Because something is wrong with the number.",
+   "device": "maze",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "black",
+   "cam": "pull",
+   "sound": "why_note1, why_break",
+   "ideas": [
+    "bigfish",
+    "waterpour",
+    "icewalk",
+    "ascension"
+   ]
+  },
+  {
+   "n": 30,
+   "text": "He dies on Friday afternoon. He's alive on Sunday, very early.",
+   "device": "timeline",
+   "family": "kit",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "whoosh_soft, ding",
+   "ideas": [
+    "firewheel",
+    "firetongues",
+    "bigfish",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 31,
+   "text": "That's not three days. That's about a day and a half. Did the Bible make a mistake?",
+   "device": "crackword",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "through",
+   "cam": "push",
+   "sound": "glass, why_break",
+   "ideas": [
+    "flood",
+    "waterline",
+    "ascension",
+    "stainedglass"
+   ]
+  },
+  {
+   "n": 32,
+   "text": "And it gets harder. Jesus himself had said this.",
+   "device": "bookopen",
+   "family": "edit",
+   "light": "middle",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "page_turn",
+   "ideas": [
+    "firewheel",
+    "firetongues",
+    "bigfish",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 33,
+   "text": "\"So will the Son of Man be three days and three nights in the heart of the earth.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "page_turn, boom_low@:nights",
+   "ideas": [
+    "verse",
+    "lavaflow",
+    "flood",
+    "ascension"
+   ]
+  },
+  {
+   "n": 34,
+   "text": "Three nights. But between Friday and Sunday, there are only two.",
+   "device": "planetrise",
+   "family": "light",
+   "light": "dark",
+   "look": "rank",
+   "trans": "blur",
+   "cam": "pull",
+   "sound": "crickets_night, ding",
+   "ideas": [
+    "waterline",
+    "firewheel",
+    "firetongues",
+    "bigfish"
+   ]
+  },
+  {
+   "n": 35,
+   "text": "So what now?",
+   "device": "pause",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "click",
+   "ideas": [
+    "firewheel",
+    "firetongues",
+    "bigfish",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 36,
+   "text": "Some Christians say, then he didn't die on a Friday. Maybe it was a Wednesday, or a Thursday. There are good people who believe that.",
+   "device": "flap",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "fade",
+   "cam": "push",
+   "sound": "tick, tick",
+   "ideas": [
+    "bigfish",
+    "tidalwave",
+    "cloudshape",
+    "fireeyes"
+   ]
+  },
+  {
+   "n": 37,
+   "text": "But most of them look at how the people counted in those days. A piece of a day was a day.",
+   "device": "sundial",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "tick, ding",
+   "ideas": [
+    "flood",
+    "lighthouse",
+    "poollight",
+    "saltpillar"
+   ]
+  },
+  {
+   "n": 38,
+   "text": "A piece of Friday. The whole Saturday. A piece of Sunday. One, two, three.",
+   "device": "stairs",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "slide",
+   "cam": "slide",
+   "sound": "pop, pop, ding",
+   "ideas": [
+    "firewheel",
+    "firetongues",
+    "bigfish",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 39,
+   "text": "Is that just a trick? No. There's a proof in the Old Testament. It's in the story of Queen Esther.",
+   "device": "magnify",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "amb_scan, ding",
+   "ideas": [
+    "firewheel",
+    "firetongues",
+    "ascension",
+    "fireball"
+   ]
+  },
+  {
+   "n": 40,
+   "text": "She asks her people to fast for her. \"Neither eat nor drink three days, night or day.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "tear",
+   "cam": "push",
+   "sound": "page_turn",
+   "ideas": [
+    "verse",
+    "torchline",
+    "flood",
+    "inferno"
+   ]
+  },
+  {
+   "n": 41,
+   "text": "Three days, night and day. And then she'll go to the king.",
+   "device": "goldshine",
+   "family": "light",
+   "light": "dark",
+   "look": "none",
+   "trans": "whip",
+   "cam": "slide",
+   "sound": "heartbeat",
+   "ideas": [
+    "firewheel",
+    "torchline",
+    "inferno",
+    "ascension"
+   ]
+  },
+  {
+   "n": 42,
+   "text": "And when does she go? After three days?",
+   "device": "hexreveal",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "why_note2",
+   "ideas": [
+    "flood",
+    "ascension",
+    "starwheel",
+    "sunface"
+   ]
+  },
+  {
+   "n": 43,
+   "text": "\"On the third day.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "page_turn, ding@:On",
+   "ideas": [
+    "verse",
+    "ascension",
+    "nebula",
+    "ophanim"
+   ]
+  },
+  {
+   "n": 44,
+   "text": "On it. Not after it. For them, that was the same thing.",
+   "device": "venn",
+   "family": "kit",
+   "light": "?",
+   "look": "none",
+   "trans": "iris",
+   "cam": "rise",
+   "sound": "pop, ding",
+   "ideas": [
+    "ascension",
+    "firepillar",
+    "worlds",
+    "scroll"
+   ]
+  },
+  {
+   "n": 45,
+   "text": "So the number is fine. We only have a different watch.",
+   "device": "moonwater",
+   "family": "water",
+   "light": "dark",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "amb_sea, ding",
+   "ideas": [
+    "ascension",
+    "fireeyes",
+    "anointoil",
+    "firewheel"
+   ]
+  },
+  {
+   "n": 46,
+   "text": "So why did he wait? Why not get up on Friday evening, before the blood was dry?",
+   "device": "bloodink",
+   "family": "water",
+   "light": "bright",
+   "look": "hollow",
+   "trans": "black",
+   "cam": "pull",
+   "sound": "why_note1",
+   "ideas": [
+    "redsky",
+    "ascension",
+    "bloodink",
+    "sunface"
+   ]
+  },
+  {
+   "n": 47,
+   "text": "Think about what people would've said. He only fainted. He was never dead.",
+   "device": "whirlwind",
+   "family": "sky",
+   "light": "middle",
+   "look": "none",
+   "trans": "through",
+   "cam": "slide",
+   "sound": "crowd_shout",
+   "ideas": [
+    "drybones",
+    "notes",
+    "firewheel",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 48,
+   "text": "So he stayed. Long enough that nobody could say that.",
+   "device": "chain",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "stone_roll",
+   "ideas": [
+    "riverbend",
+    "rockspring",
+    "ripples",
+    "fireball"
+   ]
+  },
+  {
+   "n": 49,
+   "text": "And not too long. There's an old promise about God's holy one. His body won't fall to dust.",
+   "device": "marblebody",
+   "family": "earth",
+   "light": "middle",
+   "look": "none",
+   "trans": "blur",
+   "cam": "slide",
+   "sound": "amb_stone, choir_swell",
+   "ideas": [
+    "pixelsort",
+    "riverbend",
+    "ripples",
+    "oilpaint"
+   ]
+  },
+  {
+   "n": 50,
+   "text": "\"Neither will you allow your holy one to see corruption.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "page_turn, choir_swell@:holy",
+   "ideas": [
+    "verse",
+    "oilpaint",
+    "anointoil",
+    "firewheel"
+   ]
+  },
+  {
+   "n": 51,
+   "text": "Do you remember Lazarus? He was in the tomb for four days. And his sister said, Lord, there's already a stench.",
+   "device": "fogbank",
+   "family": "sky",
+   "light": "bright",
+   "look": "rank",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "wind_gust",
+   "ideas": [
+    "flood",
+    "skyfire",
+    "ascension",
+    "anointoil"
+   ]
+  },
+  {
+   "n": 52,
+   "text": "Jesus rises before that. He's dead long enough to be really dead. And not one hour too long.",
+   "device": "meter",
+   "family": "kit",
+   "light": "?",
+   "look": "none",
+   "trans": "fade",
+   "cam": "rise",
+   "sound": "tick, ding",
+   "ideas": [
+    "riverbend",
+    "drybones",
+    "flood",
+    "pixelsort"
+   ]
+  },
+  {
+   "n": 53,
+   "text": "And there's something else about the third day. If you know the Bible, you start to hear it everywhere.",
+   "device": "echo",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "why_note4",
+   "ideas": [
+    "bigfish",
+    "waterpour",
+    "ascension",
+    "lavaflow"
+   ]
+  },
+  {
+   "n": 54,
+   "text": "On the third day, Abraham sees the mountain where he has to give up his son. And he gets him back alive.",
+   "device": "summit",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "slide",
+   "cam": "pull",
+   "sound": "thud, thud, choir_swell",
+   "ideas": [
+    "contourmap",
+    "rockspring",
+    "tidalwave",
+    "glowsea"
+   ]
+  },
+  {
+   "n": 55,
+   "text": "For three days, Jonah is in the dark of the fish. And on the third, he sees the sun.",
+   "device": "bigfish+sunshower",
+   "family": "water",
+   "light": "dark",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "amb_deep, choir_swell",
+   "ideas": [
+    "bigfish",
+    "flood",
+    "netcast",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 56,
+   "text": "And the prophet Hosea sings about it.",
+   "device": "notes",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "magic",
+   "ideas": [
+    "firewheel",
+    "firetongues",
+    "riverbend",
+    "rockspring"
+   ]
+  },
+  {
+   "n": 57,
+   "text": "\"On the third day he will raise us up, and we will live before him.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "tear",
+   "cam": "push",
+   "sound": "page_turn, choir_swell@:raise",
+   "ideas": [
+    "verse",
+    "ascension",
+    "anointoil",
+    "nebula"
+   ]
+  },
+  {
+   "n": 58,
+   "text": "In the Bible, the third day is the day when God turns it around.",
+   "device": "starwheel",
+   "family": "sky",
+   "light": "dark",
+   "look": "none",
+   "trans": "iris",
+   "cam": "pull",
+   "sound": "choir_swell",
+   "ideas": [
+    "ascension",
+    "starwheel",
+    "worlds",
+    "firering"
+   ]
+  },
+  {
+   "n": 59,
+   "text": "So the disciples should have known. But they didn't. On that Saturday, nobody was singing.",
+   "device": "quietline",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "why_note3",
+   "ideas": [
+    "firelake",
+    "rockspring",
+    "fireball",
+    "ophanim"
+   ]
+  },
+  {
+   "n": 60,
+   "text": "Have you ever thought about that day? What did they do?",
+   "device": "oldfilm",
+   "family": "edit",
+   "light": "middle",
+   "look": "none",
+   "trans": "black",
+   "cam": "push",
+   "sound": "amb_film",
+   "ideas": [
+    "firetongues",
+    "ascension",
+    "avalanche",
+    "sunface"
+   ]
+  },
+  {
+   "n": 61,
+   "text": "It was the Sabbath. Nobody was allowed to work. Nobody could go to the tomb.",
+   "device": "prisonbars",
+   "family": "light",
+   "light": "dark",
+   "look": "sign",
+   "trans": "through",
+   "cam": "pull",
+   "sound": "door_creak",
+   "ideas": [
+    "rockspring",
+    "fireball",
+    "firelake",
+    "ophanim"
+   ]
+  },
+  {
+   "n": 62,
+   "text": "So they sat there. Behind closed doors.",
+   "device": "windowbeam",
+   "family": "light",
+   "light": "dark",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "wind_gust",
+   "ideas": [
+    "firesword",
+    "firewheel",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 63,
+   "text": "Peter heard a rooster in his head, again and again.",
+   "device": "burden",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "blur",
+   "cam": "push",
+   "sound": "rooster, thud, thud",
+   "ideas": [
+    "drybones",
+    "coalbed",
+    "anointoil",
+    "skyfire"
+   ]
+  },
+  {
+   "n": 64,
+   "text": "Mary had her spices ready, and nobody to give them to.",
+   "device": "incense",
+   "family": "fire",
+   "light": "middle",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "why_note3",
+   "ideas": [
+    "rockspring",
+    "fireball",
+    "firelake",
+    "ophanim"
+   ]
+  },
+  {
+   "n": 65,
+   "text": "And two of his friends will say the saddest sentence in the Easter story.",
+   "device": "dustroad",
+   "family": "earth",
+   "light": "bright",
+   "look": "none",
+   "trans": "fade",
+   "cam": "pull",
+   "sound": "thud, why_note3",
+   "ideas": [
+    "lighthouse",
+    "firewheel",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 66,
+   "text": "\"We were hoping that it was he.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "tear",
+   "cam": "push",
+   "sound": "page_turn, why_note3@:hoping",
+   "ideas": [
+    "verse",
+    "anointoil",
+    "firewheel",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 67,
+   "text": "We were hoping. Not, we hope. It's over.",
+   "device": "ashword",
+   "family": "fire",
+   "light": "dark",
+   "look": "inside",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "wind_gust",
+   "ideas": [
+    "poollight",
+    "pixelsort",
+    "contourmap",
+    "flutedglass"
+   ]
+  },
+  {
+   "n": 68,
+   "text": "And the sky was silent. God didn't explain anything on that day.",
+   "device": "cloudrace",
+   "family": "sky",
+   "light": "bright",
+   "look": "whisper",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "wind_gust",
+   "ideas": [
+    "ophanim",
+    "ascension",
+    "nebula",
+    "firewheel"
+   ]
+  },
+  {
+   "n": 69,
+   "text": "Maybe you know that day. The funeral is over. The flowers are dying. And the phone has stopped ringing.",
+   "device": "leavesfall+phone",
+   "family": "earth",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "wind_gust, why_note3",
+   "ideas": [
+    "ascension",
+    "anointoil",
+    "nebula",
+    "ophanim"
+   ]
+  },
+  {
+   "n": 70,
+   "text": "Your Friday was years ago. And Sunday hasn't come yet.",
+   "device": "frostover",
+   "family": "water",
+   "light": "middle",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "amb_ice",
+   "ideas": [
+    "ascension",
+    "treegrow",
+    "worlds",
+    "pixelsort"
+   ]
+  },
+  {
+   "n": 71,
+   "text": "Most of our life is a Saturday.",
+   "device": "stonecarve",
+   "family": "earth",
+   "light": "middle",
+   "look": "inside",
+   "trans": "iris",
+   "cam": "slide",
+   "sound": "rock_strike",
+   "ideas": [
+    "waterline",
+    "dustbreath",
+    "witheredtree",
+    "anointoil"
+   ]
+  },
+  {
+   "n": 72,
+   "text": "And that's why this question matters. If I know where he was on that Saturday, then maybe I know where he is on mine.",
+   "device": "leaflight",
+   "family": "light",
+   "light": "middle",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "choir_swell",
+   "ideas": [
+    "rockspring",
+    "ascension",
+    "glowsea",
+    "poollight"
+   ]
+  },
+  {
+   "n": 73,
+   "text": "So let's open the doors.",
+   "device": "arches",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "through",
+   "cam": "rise",
+   "sound": "stone_roll",
+   "ideas": [
+    "firewings",
+    "floodgates",
+    "firewheel",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 74,
+   "text": "The first door is made of light. And Jesus opened it himself.",
+   "device": "doorlight",
+   "family": "light",
+   "light": "dark",
+   "look": "chapter",
+   "trans": "black",
+   "cam": "push",
+   "sound": "door_creak, choir_swell",
+   "ideas": [
+    "surfacing",
+    "firebody",
+    "glowsea",
+    "lighthouse"
+   ]
+  },
+  {
+   "n": 75,
+   "text": "Next to him, a thief is hanging. And he says, remember me. And Jesus says to him one sentence.",
+   "device": "silhouette",
+   "family": "light",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "wind_gust",
+   "ideas": [
+    "firewheel",
+    "firetongues",
+    "riverbend",
+    "rockspring"
+   ]
+  },
+  {
+   "n": 76,
+   "text": "\"Today you will be with me in Paradise.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "page_turn, choir_swell@:Today",
+   "ideas": [
+    "verse",
+    "anointoil",
+    "firewheel",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 77,
+   "text": "Today. Not on Sunday. Not at the end of the world. Today.",
+   "device": "pills",
+   "family": "old",
+   "light": "?",
+   "look": "giant",
+   "trans": "blur",
+   "cam": "slide",
+   "sound": "pop, pop, choir_swell",
+   "ideas": [
+    "wipe",
+    "puddlerain",
+    "waterline",
+    "ascension"
+   ]
+  },
+  {
+   "n": 78,
+   "text": "So on that Friday evening, a criminal and a king walked into a garden. Because that's what the word means. Paradise is a garden with a wall around it.",
+   "device": "blossoms+geode",
+   "family": "earth",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "choir_swell, amb_leaves, stone_roll, glass",
+   "ideas": [
+    "firering",
+    "firewheel",
+    "ascension",
+    "towercloud"
+   ]
+  },
+  {
+   "n": 79,
+   "text": "So many Christians say, that's the answer. His body was in the tomb. And his spirit was with the Father.",
+   "device": "hexes",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "pop, pop",
+   "ideas": [
+    "ascension",
+    "nebula",
+    "ophanim",
+    "firewheel"
+   ]
+  },
+  {
+   "n": 80,
+   "text": "It fits with his last words. Into your hands.",
+   "device": "puzzle",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "slide",
+   "cam": "rise",
+   "sound": "paper_snap, paper_snap, ding",
+   "ideas": [
+    "fireball",
+    "waterpour",
+    "cardflip",
+    "rain"
+   ]
+  },
+  {
+   "n": 81,
+   "text": "Is the case closed, then? Not quite.",
+   "device": "gavel",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "hammer_clang, why_break",
+   "ideas": [
+    "firesword",
+    "ascension",
+    "nebula",
+    "ophanim"
+   ]
+  },
+  {
+   "n": 82,
+   "text": "Because on Sunday morning, he says something strange to Mary.",
+   "device": "hillmist",
+   "family": "sky",
+   "light": "bright",
+   "look": "none",
+   "trans": "whip",
+   "cam": "pull",
+   "sound": "why_note2",
+   "ideas": [
+    "ascension",
+    "waterpour",
+    "nebula",
+    "ophanim"
+   ]
+  },
+  {
+   "n": 83,
+   "text": "\"I haven't yet ascended to my Father.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "page_turn, why_note3@:yet",
+   "ideas": [
+    "verse",
+    "firewheel",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 84,
+   "text": "Not yet? But where was he then? So was Paradise not the same place as heaven?",
+   "device": "icecrack",
+   "family": "water",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "glass, why_note4",
+   "ideas": [
+    "poollight",
+    "nebula",
+    "rockspring",
+    "swap"
+   ]
+  },
+  {
+   "n": 85,
+   "text": "You see, the first door opens a second one.",
+   "device": "timetunnel",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "iris",
+   "cam": "push",
+   "sound": "door_creak",
+   "ideas": [
+    "surfacing",
+    "anointoil",
+    "firewheel",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 86,
+   "text": "The second door goes down. There's no light on the stairs.",
+   "device": "deepcamera",
+   "family": "edit",
+   "light": "bright",
+   "look": "chapter",
+   "trans": "black",
+   "cam": "slide",
+   "sound": "amb_stone, thud",
+   "ideas": [
+    "firetongues",
+    "puddlerain",
+    "volcano",
+    "whirlpool"
+   ]
+  },
+  {
+   "n": 87,
+   "text": "In the Old Testament, all the dead go to one place. It's called Sheol. In Greek, Hades.",
+   "device": "glowsea",
+   "family": "water",
+   "light": "dark",
+   "look": "stack",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "amb_deep",
+   "ideas": [
+    "drybones",
+    "firelake",
+    "poollight",
+    "firewheel"
+   ]
+  },
+  {
+   "n": 88,
+   "text": "That isn't the same as hell. Listen to that, because many people mix it up. It's the place of the dead. The good ones, and the bad ones.",
+   "device": "columns+underwater",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "through",
+   "cam": "rise",
+   "sound": "stamp, pop, amb_deep",
+   "ideas": [
+    "poollight",
+    "drybones",
+    "swap",
+    "firelake"
+   ]
+  },
+  {
+   "n": 89,
+   "text": "Jesus once told a story about it. A poor man dies, and a rich man dies. And both of them are there.",
+   "device": "papercut",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "blur",
+   "cam": "pull",
+   "sound": "paper_snap, paper_snap",
+   "ideas": [
+    "mosaic",
+    "avalanche",
+    "firewheel",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 90,
+   "text": "But there's a deep valley between them. On one side, there's fire and thirst. And on the other side, there's rest. In the arms of Abraham.",
+   "device": "duel+figure",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "slide",
+   "cam": "slide",
+   "sound": "flame_whoosh, choir_swell, choir_swell",
+   "ideas": [
+    "firewheel",
+    "cardflip",
+    "coalbed",
+    "volcano"
+   ]
+  },
+  {
+   "n": 91,
+   "text": "And many Jews had a name for that good side. Some of them called it Paradise.",
+   "device": "context",
+   "family": "sig",
+   "light": "?",
+   "look": "none",
+   "trans": "fade",
+   "cam": "still",
+   "sound": "paper_snap, paper_snap",
+   "ideas": [
+    "netcast",
+    "waterpour",
+    "grapes",
+    "mirrorworld"
+   ]
+  },
+  {
+   "n": 92,
+   "text": "So some Christians say, that's where he went. To the good side of the place of the dead. And the thief was with him.",
+   "device": "starfall",
+   "family": "light",
+   "light": "dark",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "choir_swell",
+   "ideas": [
+    "poollight",
+    "rockspring",
+    "netcast",
+    "waterpour"
+   ]
+  },
+  {
+   "n": 93,
+   "text": "And Peter says something that fits. It's his first sermon, only fifty days later.",
+   "device": "bonfire",
+   "family": "fire",
+   "light": "dark",
+   "look": "hand",
+   "trans": "slide",
+   "cam": "slide",
+   "sound": "amb_fire_soft, crowd_shout",
+   "ideas": [
+    "flood",
+    "skyfire",
+    "waterpour",
+    "ascension"
+   ]
+  },
+  {
+   "n": 94,
+   "text": "\"His soul wasn't left in Hades.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "tear",
+   "cam": "push",
+   "sound": "page_turn, boom_low@:Hades",
+   "ideas": [
+    "verse",
+    "riverbend",
+    "rockspring",
+    "ripples"
+   ]
+  },
+  {
+   "n": 95,
+   "text": "Not left there. You can only say that about somebody who was there.",
+   "device": "cubeturn",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "stone_roll, why_note3",
+   "ideas": [
+    "anointoil",
+    "riverbend",
+    "rockspring",
+    "teardrop"
+   ]
+  },
+  {
+   "n": 96,
+   "text": "So he really went where all the dead go. He didn't only look at death from the outside. He went in.",
+   "device": "firebody",
+   "family": "fire",
+   "light": "dark",
+   "look": "none",
+   "trans": "whip",
+   "cam": "rise",
+   "sound": "choir_swell, thud",
+   "ideas": [
+    "rockspring",
+    "waterline",
+    "poollight",
+    "drybones"
+   ]
+  },
+  {
+   "n": 97,
+   "text": "He knows how it is in there.",
+   "device": "lightpulse",
+   "family": "light",
+   "light": "bright",
+   "look": "slam",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "heartbeat",
+   "ideas": [
+    "firewheel",
+    "firetongues",
+    "riverbend",
+    "rockspring"
+   ]
+  },
+  {
+   "n": 98,
+   "text": "And now the third door. It's made of iron. And it's the hardest one of all.",
+   "device": "searchbeam",
+   "family": "light",
+   "light": "dark",
+   "look": "chapter",
+   "trans": "black",
+   "cam": "pull",
+   "sound": "door_creak",
+   "ideas": [
+    "firewheel",
+    "firetongues",
+    "riverbend",
+    "rockspring"
+   ]
+  },
+  {
+   "n": 99,
+   "text": "Peter writes that Jesus was put to death in the body, but made alive in the spirit. And then he says this.",
+   "device": "tablet",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "iris",
+   "cam": "slide",
+   "sound": "rock_strike, rock_strike",
+   "ideas": [
+    "skyfire",
+    "waterline",
+    "firewheel",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 100,
+   "text": "\"In which he also went and preached to the spirits in prison.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "tear",
+   "cam": "push",
+   "sound": "page_turn, door_creak@:prison",
+   "ideas": [
+    "verse",
+    "riverbend",
+    "rockspring",
+    "ripples"
+   ]
+  },
+  {
+   "n": 101,
+   "text": "What? Which spirits? Which prison? And what did he preach?",
+   "device": "fireeyes",
+   "family": "fire",
+   "light": "dark",
+   "look": "stack",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "why_shadow, door_creak",
+   "ideas": [
+    "firewheel",
+    "firetongues",
+    "riverbend",
+    "rockspring"
+   ]
+  },
+  {
+   "n": 102,
+   "text": "Martin Luther read it, and he admitted that he didn't really know what Peter meant. So if you're confused now, you're in good company.",
+   "device": "bubblepic",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "through",
+   "cam": "slide",
+   "sound": "boing",
+   "ideas": [
+    "grapes",
+    "firewheel",
+    "skyfire",
+    "thorncreep"
+   ]
+  },
+  {
+   "n": 103,
+   "text": "Peter gives us one clue. He says that they were disobedient in the days of Noah.",
+   "device": "tidalwave",
+   "family": "water",
+   "light": "middle",
+   "look": "third",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "thunder, amb_storm",
+   "ideas": [
+    "flood",
+    "skyfire",
+    "ascension",
+    "anointoil"
+   ]
+  },
+  {
+   "n": 104,
+   "text": "And with that clue, Christians have found three answers. Let's look at all of them.",
+   "device": "dial",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "blur",
+   "cam": "rise",
+   "sound": "tick, ding",
+   "ideas": [
+    "saltpillar",
+    "firewheel",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 105,
+   "text": "The first one. They're the people who laughed when Noah built his ship. And after his death, Jesus went to them, and spoke to them.",
+   "device": "hologram+aurora",
+   "family": "edit",
+   "light": "dark",
+   "look": "rank",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "hammer_clang, crowd_shout, choir_swell",
+   "ideas": [
+    "flood",
+    "waterline",
+    "poollight",
+    "surfacing"
+   ]
+  },
+  {
+   "n": 106,
+   "text": "The second one. They're not people at all. They're fallen angels, and they've been in chains since those days.",
+   "device": "meteors",
+   "family": "fire",
+   "light": "middle",
+   "look": "chapter",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "thunder, coin",
+   "ideas": [
+    "flood",
+    "lighthouse",
+    "poollight",
+    "ascension"
+   ]
+  },
+  {
+   "n": 107,
+   "text": "Then he didn't bring them an invitation. He brought them the news. You've lost. I've won.",
+   "device": "firesword",
+   "family": "fire",
+   "light": "middle",
+   "look": "stack",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "sword_ring, boom_low",
+   "ideas": [
+    "lighthouse",
+    "ascension",
+    "anointoil",
+    "nebula"
+   ]
+  },
+  {
+   "n": 108,
+   "text": "And the third one comes from Augustine. He says, it didn't happen on that Saturday at all.",
+   "device": "mosaic",
+   "family": "edit",
+   "light": "bright",
+   "look": "rank",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "amb_stone, why_note3",
+   "ideas": [
+    "drybones",
+    "avalanche",
+    "contourmap",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 109,
+   "text": "It happened long before. The spirit of Christ spoke through Noah, while he was building. And the people who didn't listen are in prison today.",
+   "device": "hailstorm+prisonbars",
+   "family": "sky",
+   "light": "middle",
+   "look": "none",
+   "trans": "whip",
+   "cam": "pull",
+   "sound": "amb_rain, hammer_clang, door_creak",
+   "ideas": [
+    "riverbend",
+    "ascension",
+    "mountainpass",
+    "flood"
+   ]
+  },
+  {
+   "n": 110,
+   "text": "So which one is right? I'd love to tell you. But the best teachers don't agree. And whoever says that it's easy hasn't read it slowly.",
+   "device": "compass+figure",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "iris",
+   "cam": "push",
+   "sound": "tick, why_break, boing",
+   "ideas": [
+    "netcast",
+    "pixelsort",
+    "contourmap",
+    "flutedglass"
+   ]
+  },
+  {
+   "n": 111,
+   "text": "But notice what all three have in common. Somebody was in chains. And it was Jesus who had the last word.",
+   "device": "forge+figure",
+   "family": "fire",
+   "light": "dark",
+   "look": "hollow",
+   "trans": "through",
+   "cam": "pull",
+   "sound": "hammer_clang, choir_swell, choir_swell",
+   "ideas": [
+    "rain",
+    "cardflip",
+    "cloudshape",
+    "waterword"
+   ]
+  },
+  {
+   "n": 112,
+   "text": "And the fourth door isn't a door anymore. It's lying on the ground.",
+   "device": "earthquake",
+   "family": "earth",
+   "light": "bright",
+   "look": "chapter",
+   "trans": "black",
+   "cam": "slide",
+   "sound": "boom_low",
+   "ideas": [
+    "icewalk",
+    "firewheel",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 113,
+   "text": "Go into an old church in the East, on Easter night. There's a picture that you won't find in most Western churches.",
+   "device": "goldleaf",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "blur",
+   "cam": "push",
+   "sound": "choir_swell",
+   "ideas": [
+    "stainedglass",
+    "lighthouse",
+    "torchline",
+    "inferno"
+   ]
+  },
+  {
+   "n": 114,
+   "text": "There are two broken gates, under his feet. And around them, locks and keys and nails are flying through the dark.",
+   "device": "sparkshower",
+   "family": "fire",
+   "light": "dark",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "glass, coin, coin",
+   "ideas": [
+    "riverbend",
+    "waterline",
+    "waterpour",
+    "rockspring"
+   ]
+  },
+  {
+   "n": 115,
+   "text": "And he's holding an old man by the wrist, and an old woman. And he's pulling them out of their graves.",
+   "device": "surfacing",
+   "family": "water",
+   "light": "bright",
+   "look": "none",
+   "trans": "fade",
+   "cam": "pull",
+   "sound": "stone_roll, choir_swell",
+   "ideas": [
+    "puppeteer",
+    "firewheel",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 116,
+   "text": "Do you know who they are? They're Adam and Eve.",
+   "device": "peel",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "paper_snap",
+   "ideas": [
+    "anointoil",
+    "firewheel",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 117,
+   "text": "Look at how he holds them. Not by the hand. By the wrist. Because the dead can't hold on. He holds them.",
+   "device": "figure",
+   "family": "text",
+   "light": "?",
+   "look": "none",
+   "trans": "slide",
+   "cam": "travel",
+   "sound": "choir_swell, heartbeat",
+   "ideas": [
+    "fireball",
+    "drybones",
+    "waterpour",
+    "saltpillar"
+   ]
+  },
+  {
+   "n": 118,
+   "text": "For these Christians, Saturday isn't an empty day at all. It's the day when he went down, and broke the door from the inside.",
+   "device": "wall2",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "stone_roll",
+   "ideas": [
+    "firewheel",
+    "firetongues",
+    "whirlpool",
+    "puddlerain"
+   ]
+  },
+  {
+   "n": 119,
+   "text": "There's a very old sermon for that Saturday. And there he comes to Adam in the dark, and he says, get up, you who are sleeping. I didn't make you to be held a prisoner here.",
+   "device": "stainedglass+cage",
+   "family": "edit",
+   "light": "middle",
+   "look": "stack",
+   "trans": "whip",
+   "cam": "pull",
+   "sound": "choir_swell, door_creak",
+   "ideas": [
+    "floodgates",
+    "firetongues",
+    "drybones",
+    "anointoil"
+   ]
+  },
+  {
+   "n": 120,
+   "text": "Do you know this line? Many churches still say it every Sunday. He descended to the dead.",
+   "device": "crowd",
+   "family": "kit",
+   "light": "?",
+   "look": "none",
+   "trans": "iris",
+   "cam": "push",
+   "sound": "choir_swell",
+   "ideas": [
+    "drybones",
+    "ripples",
+    "claybody",
+    "lighthouse"
+   ]
+  },
+  {
+   "n": 121,
+   "text": "That line wasn't in the oldest version of the creed. It came in later. So not every church says it, and not every Christian believes it like that.",
+   "device": "newsprint+figure",
+   "family": "edit",
+   "light": "middle",
+   "look": "type",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "paper_snap, why_note2",
+   "ideas": [
+    "lighthouse",
+    "riverbend",
+    "rockspring",
+    "ascension"
+   ]
+  },
+  {
+   "n": 122,
+   "text": "But ask yourself, where did that picture come from? From one sentence that Jesus says about himself.",
+   "device": "keyhole",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "why_note2",
+   "ideas": [
+    "rockspring",
+    "mirrorcrack",
+    "contourmap",
+    "poollight"
+   ]
+  },
+  {
+   "n": 123,
+   "text": "\"I was dead, and behold, I am alive forever and ever.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "page_turn, choir_swell@:alive",
+   "ideas": [
+    "verse",
+    "firetongues",
+    "drybones",
+    "avalanche"
+   ]
+  },
+  {
+   "n": 124,
+   "text": "And then he says, \"I have the keys of Death and of Hades.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "tear",
+   "cam": "push",
+   "sound": "coin@:keys, choir_swell@:keys",
+   "ideas": [
+    "verse",
+    "waterline",
+    "firewheel",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 125,
+   "text": "You don't get those keys at the front door.",
+   "device": "figure",
+   "family": "text",
+   "light": "?",
+   "look": "sign",
+   "trans": "blur",
+   "cam": "travel",
+   "sound": "coin",
+   "ideas": [
+    "lighthouse",
+    "anointoil",
+    "firewheel",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 126,
+   "text": "And the last door is very quiet. Behind it, there's no fight and no sermon.",
+   "device": "moonphases",
+   "family": "light",
+   "light": "dark",
+   "look": "chapter",
+   "trans": "black",
+   "cam": "pull",
+   "sound": "crickets_night",
+   "ideas": [
+    "firewheel",
+    "firetongues",
+    "riverbend",
+    "rockspring"
+   ]
+  },
+  {
+   "n": 127,
+   "text": "Some Christians say, he slept. He was really dead, and he waited in the Father's hand, until the Father called him.",
+   "device": "featherfall+cloudbreak",
+   "family": "sky",
+   "light": "middle",
+   "look": "none",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "whoosh_soft, choir_swell, choir_swell",
+   "ideas": [
+    "waterpour",
+    "drybones",
+    "fireball",
+    "firewheel"
+   ]
+  },
+  {
+   "n": 128,
+   "text": "And there's something beautiful in that. Look at the day.",
+   "device": "fireflies",
+   "family": "light",
+   "light": "dark",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "sparkle",
+   "ideas": [
+    "waterpour",
+    "saltpillar",
+    "ascension",
+    "smokecolumn"
+   ]
+  },
+  {
+   "n": 129,
+   "text": "In the beginning, God made the world in six days. And on the sixth day, he made the man. And on the seventh day, he rested.",
+   "device": "roadmap",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "slide",
+   "cam": "still",
+   "sound": "pop, pop, choir_swell",
+   "ideas": [
+    "flood",
+    "puddlerain",
+    "waterline",
+    "wipe"
+   ]
+  },
+  {
+   "n": 130,
+   "text": "And now it's Friday again. The sixth day. And Jesus says on the cross, \"It is finished.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "fade",
+   "cam": "push",
+   "sound": "page_turn, choir_swell@:finished",
+   "ideas": [
+    "verse",
+    "drybones",
+    "claybody",
+    "ascension"
+   ]
+  },
+  {
+   "n": 131,
+   "text": "And then comes the Sabbath. And he rests.",
+   "device": "candlerow",
+   "family": "fire",
+   "light": "middle",
+   "look": "hand",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "amb_fire_soft",
+   "ideas": [
+    "firetongues",
+    "drybones",
+    "ascension",
+    "avalanche"
+   ]
+  },
+  {
+   "n": 132,
+   "text": "He lies in a garden. In the dark. Like a seed.",
+   "device": "seed",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "whip",
+   "cam": "push",
+   "sound": "why_note1",
+   "ideas": [
+    "riverbend",
+    "rockspring",
+    "ascension",
+    "thorncreep"
+   ]
+  },
+  {
+   "n": 133,
+   "text": "And on the first day of the new week, very early, the light comes.",
+   "device": "firstlight",
+   "family": "light",
+   "light": "bright",
+   "look": "inside",
+   "trans": "flash",
+   "cam": "slide",
+   "sound": "choir_swell, why_chord",
+   "ideas": [
+    "drybones",
+    "firetongues",
+    "lighthouse",
+    "avalanche"
+   ]
+  },
+  {
+   "n": 134,
+   "text": "It's like the first page of the Bible, written a second time.",
+   "device": "pagefold",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "page_turn, page_turn",
+   "ideas": [
+    "page",
+    "note",
+    "firewheel",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 135,
+   "text": "So those are the five doors. But I have to close one more. Because it's the wrong one.",
+   "device": "lock",
+   "family": "kit",
+   "light": "?",
+   "look": "sign",
+   "trans": "black",
+   "cam": "rise",
+   "sound": "thud",
+   "ideas": [
+    "lighthouse",
+    "icewalk",
+    "ascension",
+    "serpentcoil"
+   ]
+  },
+  {
+   "n": 136,
+   "text": "Some people say that Jesus was tortured in hell for three days, by the devil. That he had to finish paying down there.",
+   "device": "wildfire",
+   "family": "fire",
+   "light": "bright",
+   "look": "hand",
+   "trans": "iris",
+   "cam": "push",
+   "sound": "amb_fire_soft, why_shadow",
+   "ideas": [
+    "firetongues",
+    "volcano",
+    "lavaflow",
+    "flood"
+   ]
+  },
+  {
+   "n": 137,
+   "text": "Maybe you've heard that in a sermon. But the Bible never says it.",
+   "device": "page",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "page_turn, stamp",
+   "ideas": [
+    "pixelsort",
+    "contourmap",
+    "flutedglass",
+    "anointoil"
+   ]
+  },
+  {
+   "n": 138,
+   "text": "On the cross, he doesn't say, to be continued. He says, it is finished.",
+   "device": "ledger",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "through",
+   "cam": "slide",
+   "sound": "paper_snap, stamp",
+   "ideas": [
+    "claybody",
+    "firewheel",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 139,
+   "text": "And he doesn't say, Satan, into your hands. He says, Father.",
+   "device": "tug",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "door_creak, choir_swell",
+   "ideas": [
+    "fireball",
+    "waterpour",
+    "firewheel",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 140,
+   "text": "The darkest hour wasn't on Saturday. It was on Friday. There, he cried, \"My God, my God, why have you forsaken me?\"",
+   "device": "eclipse+hurricane",
+   "family": "light",
+   "light": "dark",
+   "look": "type",
+   "trans": "blur",
+   "cam": "slide",
+   "sound": "thunder, thunder, why_note3",
+   "ideas": [
+    "verse",
+    "ascension",
+    "sunface",
+    "anointoil"
+   ]
+  },
+  {
+   "n": 141,
+   "text": "He went through that on the cross. So that nobody who holds on to him has to go through it down there.",
+   "device": "firepillar",
+   "family": "fire",
+   "light": "middle",
+   "look": "none",
+   "trans": "fade",
+   "cam": "rise",
+   "sound": "flame_whoosh, choir_swell",
+   "ideas": [
+    "riverbend",
+    "rockspring",
+    "firetongues",
+    "flood"
+   ]
+  },
+  {
+   "n": 142,
+   "text": "So don't be afraid of that Saturday. Whatever he did there, he didn't do it as a prisoner.",
+   "device": "lighthouse",
+   "family": "light",
+   "light": "dark",
+   "look": "slam",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "amb_sea, choir_swell",
+   "ideas": [
+    "firewheel",
+    "firetongues",
+    "riverbend",
+    "rockspring"
+   ]
+  },
+  {
+   "n": 143,
+   "text": "So, detective, let's put everything on the table.",
+   "device": "desk",
+   "family": "kit",
+   "light": "?",
+   "look": "none",
+   "trans": "black",
+   "cam": "pull",
+   "sound": "paper_snap, paper_snap",
+   "ideas": [
+    "avalanche",
+    "firewheel",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 144,
+   "text": "What do we know for sure? His body was in the tomb. His spirit was in the Father's hands. And the thief was with him on the same day.",
+   "device": "boxes",
+   "family": "kit",
+   "light": "?",
+   "look": "none",
+   "trans": "slide",
+   "cam": "slide",
+   "sound": "ding, ding, ding",
+   "ideas": [
+    "fireball",
+    "waterpour",
+    "ascension",
+    "worlds"
+   ]
+  },
+  {
+   "n": 145,
+   "text": "What's very probable? That he really went where the dead are, and that death couldn't keep him.",
+   "device": "lightstairs",
+   "family": "light",
+   "light": "bright",
+   "look": "hand",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "choir_swell",
+   "ideas": [
+    "rockspring",
+    "waterline",
+    "poollight",
+    "drybones"
+   ]
+  },
+  {
+   "n": 146,
+   "text": "And what do we only guess? What exactly he did there, and who the spirits were.",
+   "device": "wetglass",
+   "family": "sky",
+   "light": "middle",
+   "look": "sign",
+   "trans": "whip",
+   "cam": "slide",
+   "sound": "amb_rain_soft, why_note3",
+   "ideas": [
+    "contourmap",
+    "anointoil",
+    "firewheel",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 147,
+   "text": "And can one man be in Paradise, and among the dead, and in the Father's hands? If Paradise was the resting place of the dead in those days, then it's one and the same place. Then the first door and the second door open into the same room.",
+   "device": "circles+bokehfade",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "pop, ding, choir_swell",
+   "ideas": [
+    "drybones",
+    "swap",
+    "flood",
+    "fireball"
+   ]
+  },
+  {
+   "n": 148,
+   "text": "I think that's a good answer. But hold it with an open hand.",
+   "device": "butterflies",
+   "family": "earth",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "sparkle",
+   "ideas": [
+    "fireball",
+    "firewings",
+    "waterpour",
+    "floodgates"
+   ]
+  },
+  {
+   "n": 149,
+   "text": "And now I'm asking you. Did the disciples know any of that on Saturday?",
+   "device": "mirrorworld",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "through",
+   "cam": "pull",
+   "sound": "why_note2",
+   "ideas": [
+    "anointoil",
+    "firewheel",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 150,
+   "text": "No. Nothing. They only knew that he was gone.",
+   "device": "nebula",
+   "family": "light",
+   "light": "middle",
+   "look": "giant",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "amb_deep, boom_low",
+   "ideas": [
+    "lavafall",
+    "firewheel",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 151,
+   "text": "And while they were crying, the biggest thing in the history of the world was already on its way. They just couldn't see it.",
+   "device": "volcano+figure",
+   "family": "fire",
+   "light": "middle",
+   "look": "whisper",
+   "trans": "blur",
+   "cam": "push",
+   "sound": "amb_quake, why_note4, why_note4",
+   "ideas": [
+    "ascension",
+    "worlds",
+    "puddlerain",
+    "waterline"
+   ]
+  },
+  {
+   "n": 152,
+   "text": "And do you know who thought about the third day? Not his friends. His enemies.",
+   "device": "shadow",
+   "family": "sig",
+   "light": "?",
+   "look": "none",
+   "trans": "black",
+   "cam": "slide",
+   "sound": "why_shadow",
+   "ideas": [
+    "ascension",
+    "pixelsort",
+    "contourmap",
+    "flutedglass"
+   ]
+  },
+  {
+   "n": 153,
+   "text": "They go to Pilate, on that Saturday. And they say, sir, we remember that he said something about three days.",
+   "device": "burnedge",
+   "family": "fire",
+   "light": "bright",
+   "look": "none",
+   "trans": "fade",
+   "cam": "pull",
+   "sound": "crowd_shout",
+   "ideas": [
+    "flood",
+    "waterpour",
+    "ascension",
+    "smokecolumn"
+   ]
+  },
+  {
+   "n": 154,
+   "text": "So they get their guard. They put a seal on the stone. The whole power of Rome, against one dead man.",
+   "device": "armies",
+   "family": "kit",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "thud, stamp, boing",
+   "ideas": [
+    "drybones",
+    "fireball",
+    "firewheel",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 155,
+   "text": "\"Go, make it as secure as you can.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "page_turn, stamp@:secure",
+   "ideas": [
+    "verse",
+    "anointoil",
+    "firewheel",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 156,
+   "text": "As secure as you can. Isn't that funny? As if you could lock up the sunrise.",
+   "device": "sunface",
+   "family": "light",
+   "light": "bright",
+   "look": "hand",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "boing, choir_swell",
+   "ideas": [
+    "anointoil",
+    "firewheel",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 157,
+   "text": "They wanted to keep him in. And all that they did was to give us witnesses.",
+   "device": "puppeteer",
+   "family": "old",
+   "light": "?",
+   "look": "sign",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "boing, ding",
+   "ideas": [
+    "anointoil",
+    "firewheel",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 158,
+   "text": "And then it's early. It's still a little dark. And the women come with their spices.",
+   "device": "skylanterns",
+   "family": "light",
+   "light": "dark",
+   "look": "third",
+   "trans": "black",
+   "cam": "slide",
+   "sound": "thud",
+   "ideas": [
+    "ripples",
+    "ascension",
+    "claybody",
+    "ophanim"
+   ]
+  },
+  {
+   "n": 159,
+   "text": "They have only one worry. Who will roll away the stone for us?",
+   "device": "bouldercrush",
+   "family": "earth",
+   "light": "middle",
+   "look": "none",
+   "trans": "whip",
+   "cam": "push",
+   "sound": "stone_roll",
+   "ideas": [
+    "skyroll",
+    "wipe",
+    "gravesealed",
+    "smokecolumn"
+   ]
+  },
+  {
+   "n": 160,
+   "text": "And they look up. And the stone is already gone.",
+   "device": "speedramp",
+   "family": "edit",
+   "light": "middle",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "why_break, choir_swell",
+   "ideas": [
+    "saltpillar",
+    "firewheel",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 161,
+   "text": "Nobody saw it happen. No Gospel describes it. No one stood there with a lantern. Not even you.",
+   "device": "sandwriting+figure",
+   "family": "earth",
+   "light": "bright",
+   "look": "inside",
+   "trans": "iris",
+   "cam": "pull",
+   "sound": "wind_gust, why_note3",
+   "ideas": [
+    "contourmap",
+    "rockspring",
+    "fireball",
+    "firelake"
+   ]
+  },
+  {
+   "n": 162,
+   "text": "God did the greatest thing of all in the dark. And he didn't invite anybody.",
+   "device": "skyroll",
+   "family": "sky",
+   "light": "middle",
+   "look": "none",
+   "trans": "through",
+   "cam": "pull",
+   "sound": "choir_swell",
+   "ideas": [
+    "riverbend",
+    "rockspring",
+    "ascension",
+    "ripples"
+   ]
+  },
+  {
+   "n": 163,
+   "text": "\"Why do you seek the living among the dead?\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "page_turn, choir_swell@:living",
+   "ideas": [
+    "verse",
+    "drybones",
+    "waterword",
+    "anointoil"
+   ]
+  },
+  {
+   "n": 164,
+   "text": "\"He isn't here, but is risen.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "flash",
+   "cam": "push",
+   "sound": "choir_swell@:risen, why_chord@:risen",
+   "ideas": [
+    "verse",
+    "firewheel",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 165,
+   "text": "You were looking for him the whole night. Behind five doors. And now he's standing behind you.",
+   "device": "cardflip",
+   "family": "edit",
+   "light": "dark",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "paper_snap, choir_swell",
+   "ideas": [
+    "torchline",
+    "inferno",
+    "ascension",
+    "anointoil"
+   ]
+  },
+  {
+   "n": 166,
+   "text": "And he says your name.",
+   "device": "glory",
+   "family": "light",
+   "light": "bright",
+   "look": "none",
+   "trans": "blur",
+   "cam": "rise",
+   "sound": "choir_swell",
+   "ideas": [
+    "anointoil",
+    "firewheel",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 167,
+   "text": "And now the one thing that I promised you. The thing that they all agree on, behind every door.",
+   "device": "scrollopen",
+   "family": "edit",
+   "light": "bright",
+   "look": "stack",
+   "trans": "black",
+   "cam": "push",
+   "sound": "page_turn",
+   "ideas": [
+    "anointoil",
+    "firewheel",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 168,
+   "text": "Whether he was in Paradise, or among the dead, or at the iron gate, or asleep in the garden.",
+   "device": "swap",
+   "family": "kit",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "whip, whip, whip, whip",
+   "ideas": [
+    "drybones",
+    "firewheel",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 169,
+   "text": "There's no place left where he hasn't been.",
+   "device": "galaxy",
+   "family": "light",
+   "light": "dark",
+   "look": "slam",
+   "trans": "fade",
+   "cam": "slide",
+   "sound": "choir_swell, why_chord",
+   "ideas": [
+    "poollight",
+    "rockspring",
+    "firelake",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 170,
+   "text": "There's a very old song in the Bible, and it had said it long before.",
+   "device": "waterfall",
+   "family": "water",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "amb_sea, magic",
+   "ideas": [
+    "riverbend",
+    "ripples",
+    "ascension",
+    "mountainpass"
+   ]
+  },
+  {
+   "n": 171,
+   "text": "\"If I make my bed in Sheol, behold, you are there!\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "page_turn, choir_swell@:there",
+   "ideas": [
+    "verse",
+    "anointoil",
+    "firewheel",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 172,
+   "text": "Do you understand what that means for you?",
+   "device": "eyereflect",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "why_note1",
+   "ideas": [
+    "anointoil",
+    "firewheel",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 173,
+   "text": "If you're standing at a grave, then it isn't a place that he doesn't know. He lay in one.",
+   "device": "lightrain",
+   "family": "light",
+   "light": "middle",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "choir_swell",
+   "ideas": [
+    "poollight",
+    "ascension",
+    "firelake",
+    "anointoil"
+   ]
+  },
+  {
+   "n": 174,
+   "text": "If somebody you love died in the dark, and you couldn't be there, then he was there. He knows the way.",
+   "device": "candleglow",
+   "family": "fire",
+   "light": "dark",
+   "look": "none",
+   "trans": "whip",
+   "cam": "rise",
+   "sound": "heartbeat, choir_swell",
+   "ideas": [
+    "ascension",
+    "cloudshape",
+    "anointoil",
+    "ophanim"
+   ]
+  },
+  {
+   "n": 175,
+   "text": "And if one day it's your turn, you won't have to go through a door that he hasn't opened first. From the inside.",
+   "device": "veiltear",
+   "family": "edit",
+   "light": "middle",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "paper_snap, choir_swell",
+   "ideas": [
+    "firewheel",
+    "riverbend",
+    "flutedglass",
+    "ascension"
+   ]
+  },
+  {
+   "n": 176,
+   "text": "Death was a room without a light. And now somebody's sitting in it. And he knows your name.",
+   "device": "lamp",
+   "family": "sig",
+   "light": "?",
+   "look": "none",
+   "trans": "iris",
+   "cam": "pull",
+   "sound": "flame_whoosh, choir_swell",
+   "ideas": [
+    "sheetlight",
+    "cloudshape",
+    "inferno",
+    "waterline"
+   ]
+  },
+  {
+   "n": 177,
+   "text": "So let's go back to the tomb. Your lantern is almost empty. But look at the sky.",
+   "device": "redsky",
+   "family": "sky",
+   "light": "middle",
+   "look": "none",
+   "trans": "black",
+   "cam": "slide",
+   "sound": "wind_gust, choir_swell",
+   "ideas": [
+    "saltpillar",
+    "floodgates",
+    "pixelsort",
+    "contourmap"
+   ]
+  },
+  {
+   "n": 178,
+   "text": "Why was Jesus dead for three days?",
+   "device": "tv",
+   "family": "kit",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "click, why_note1",
+   "ideas": [
+    "drybones",
+    "flood",
+    "ascension",
+    "ophanim"
+   ]
+  },
+  {
+   "n": 179,
+   "text": "Long enough, so that nobody can say that he wasn't. Long enough, so that everybody who has to wait knows that he waited, too.",
+   "device": "loop",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "through",
+   "cam": "slide",
+   "sound": "stamp, choir_swell",
+   "ideas": [
+    "riverbend",
+    "rockspring",
+    "ripples",
+    "fireball"
+   ]
+  },
+  {
+   "n": 180,
+   "text": "And where was he? In the Father's hands. And among the dead. And never, not for one minute, lost.",
+   "device": "constel",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "still",
+   "sound": "choir_swell",
+   "ideas": [
+    "rockspring",
+    "drybones",
+    "contourmap",
+    "fireball"
+   ]
+  },
+  {
+   "n": 181,
+   "text": "And maybe you're still in your Saturday. It's quiet. And nobody explains it to you.",
+   "device": "roofdrip",
+   "family": "sky",
+   "light": "middle",
+   "look": "none",
+   "trans": "blur",
+   "cam": "pull",
+   "sound": "amb_rain_soft",
+   "ideas": [
+    "ophanim",
+    "rockspring",
+    "ripples",
+    "fireball"
+   ]
+  },
+  {
+   "n": 182,
+   "text": "Then don't write \"the end\" under it. You're standing in the middle of the story.",
+   "device": "redacted",
+   "family": "our",
+   "light": "?",
+   "look": "sign",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "paper_snap, stamp",
+   "ideas": [
+    "waterline",
+    "ascension",
+    "chiasm",
+    "lavaflow"
+   ]
+  },
+  {
+   "n": 183,
+   "text": "He was working on Saturday, too. Nobody saw it. That's how he does it.",
+   "device": "treegrow",
+   "family": "earth",
+   "light": "bright",
+   "look": "hand",
+   "trans": "fade",
+   "cam": "push",
+   "sound": "amb_leaves, choir_swell",
+   "ideas": [
+    "rockspring",
+    "fireball",
+    "firelake",
+    "ophanim"
+   ]
+  },
+  {
+   "n": 184,
+   "text": "So, is that day still empty for you? If it isn't, we had a deal. Subscribe.",
+   "device": "btn",
+   "family": "old",
+   "light": "?",
+   "look": "sign",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "coin, ding",
+   "ideas": [
+    "ripples",
+    "claybody",
+    "ascension",
+    "anointoil"
+   ]
+  },
+  {
+   "n": 185,
+   "text": "And tell me, which door would you open? One, two, three, four, or five? And be kind to the one who chooses another door.",
+   "device": "wordcloud",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "slide",
+   "cam": "slide",
+   "sound": "pop, pop, pop, pop, pop",
+   "ideas": [
+    "firewings",
+    "floodgates",
+    "anointoil",
+    "firewheel"
+   ]
+  },
+  {
+   "n": 186,
+   "text": "And if you're waiting for your Sunday, then write only that word. Sunday. We'll wait with you.",
+   "device": "window",
+   "family": "sig",
+   "light": "?",
+   "look": "giant",
+   "trans": "cut",
+   "cam": "still",
+   "sound": "glass, why_note4",
+   "ideas": [
+    "rain",
+    "ascension",
+    "waterword",
+    "anointoil"
+   ]
+  },
+  {
+   "n": 187,
+   "text": "And the women? Why did he show himself first to them, when many people didn't trust the word of a woman?",
+   "device": "truth",
+   "family": "sig",
+   "light": "?",
+   "look": "none",
+   "trans": "whip",
+   "cam": "push",
+   "sound": "stamp, why_note2",
+   "ideas": [
+    "poollight",
+    "rain",
+    "waterword",
+    "firewheel"
+   ]
+  },
+  {
+   "n": 188,
+   "text": "Isn't that the strangest choice of all?",
+   "device": "goldenfield",
+   "family": "earth",
+   "light": "bright",
+   "look": "hollow",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "why_chord",
+   "ideas": [
+    "firewheel",
+    "firetongues",
+    "riverbend",
+    "rockspring"
+   ]
+  }
+ ]
+}
