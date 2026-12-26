@@ -124,3 +124,5 @@
 - When a background job fails, tell the owner at once. This time it was seen 12 hours later, only because the owner asked.
 - Speed with the charger in and free memory: up to 38 frames per second. Finished film 6: movement 4.72 (reference 5.35 to 6.13, a little too still), brightness 113 (122 to 147), -14.4 LUFS, no black or frozen parts. Next film: more travelling cameras and more bright places.
 - Owner wants the disclaimer as a BLACK PAGE in front of the film, read by Jonathon at 3x speed (about 8 seconds; 4x was too fast for the owner): `scripts/disclaimer.py projects/<slug>`, text in `disclaimer.txt`. The film is not drawn again. Then move the chapters and subtitles by the length of the page. (The strip at the bottom, `filmlib.NOTE`, was the first try; it still works.)
+
+- 2026-12-26 · Topic search numbers from the list must be measured again before a film: "why do christians wear a cross" was listed with 20,000 searches, now vidIQ says under 750. Such a film lives from the thumbnail and suggestions, not from search.

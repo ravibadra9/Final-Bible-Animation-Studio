@@ -48,6 +48,7 @@
 - **10 more thumbnails in the reference channel's look** for film 5: `projects/_template/thumbnails/epic_html.py` (newest wish, waits for the verdict).
 - **Thumbnails: 10 shocking ones in 10 art styles** (owner's newest wish): `projects/_template/thumbnails/shock.py`. Title of film 5 is now "The Bible NEVER Says December 25. An Angel Said THIS Instead".
 - New tools: `scripts/patch_film.py` (draws only some shots again and puts them into the finished film), `sheets.py` in the template (3 moments of every shot).
+- **UPLOAD PACK of film 6 (owner's wish, 2026-12-26):** `projects/why-christians-wear-a-cross/upload/`: title "Why Do Christians Wear a Cross? Jesus NEVER Said to Wear It" (vidIQ 95), 6 new thumbnails with Jesus and the cross locket (`thumbnails/gpt2.py`), new tags. The video itself is on the laptop.
 - **FILM 6 (2026-12-26): "Why Do Christians Wear a Cross If the Bible Never Tells Them To?"**, `projects/why-christians-wear-a-cross`, 19:29, 347 shots, 271 different devices, 53 new pictures (0 credits), 20,386 voice credits. Thumbnails: `thumbnails/1_idol.jpg` (main), `2_notbible.jpg`, `4_rome.jpg`. Texts: `seo/`. The film promises the next one: why did Jesus cry "My God, why have you forsaken me?". All 4K pictures of the release are now on this PC too: `export/cast_4k`. With a black disclaimer page in front (19:37 in all). RENDERED 2026-12-26 and packed in `Videos\Bible Finished Videos\Why Do Christians Wear a Cross` on the laptop. Waits for the owner's verdict.
 - **Next:** the verdict of film 5 and of the Short, then the wise men Short.
 
