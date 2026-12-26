@@ -201,7 +201,12 @@ const Dev1: React.FC<{ d: any; t: number }> = ({ d, t }) => {
   if (d.k === "line") return <Svg o={end}><path d={d.d} pathLength={1} strokeDasharray={`${p} 2`} stroke="#14100c" strokeWidth={(d.w || 10) + 12} fill="none" strokeLinecap="round" /><path d={d.d} pathLength={1} strokeDasharray={`${p} 2`} stroke={d.c || "#ffd23e"} strokeWidth={d.w || 10} fill="none" strokeLinecap="round" /></Svg>;
   return null;
 };
-export type Video = { fps: number; scenes: Scene[]; audio?: string; logo?: string; format?: string };
+/** small disclaimer strip at the bottom of the picture (owner, 2026-12-26). film.json: video.note = { lines, from, to } in seconds of the film */
+const Note: React.FC<{ n: { lines: string[]; from: number; to: number } }> = ({ n }) => {
+  const t = useCurrentFrame() / useVideoConfig().fps, o = Math.min(1, Math.max(0, (t - n.from) / 0.4), Math.max(0, (n.to - t) / 0.4)); if (t < n.from || t > n.to) return null;
+  return <div style={{ position: "absolute", left: 0, right: 0, bottom: 0, padding: "14px 60px 18px", background: "rgba(8,8,14,.78)", color: "#fff", opacity: o, textAlign: "center", fontFamily: "Montserrat", fontWeight: 600, fontSize: VP.h > VP.w ? 26 : 29, lineHeight: 1.36 }}>{n.lines.map((l, i) => <div key={i}>{l}</div>)}</div>;
+};
+export type Video = { fps: number; scenes: Scene[]; audio?: string; logo?: string; format?: string; note?: { lines: string[]; from: number; to: number } };
 const One: React.FC<{ s: Scene; t: number }> = ({ s, t }) => {
   const c = s.cam || {}, e = c.e === "lin" ? Easing.linear : io, g = (a: number[] | undefined, d: number) => (a ? mix(t, 0, s.d, a[0], a[1] ?? a[0], e) : d);
   const sd = (s.d * 97) % 6.28, z0 = c.z ? [1 + (c.z[0] - 1) * 1.25 + 0.03, 1 + ((c.z[1] ?? c.z[0]) - 1) * 1.45 + 0.03] : [1.03, 1.12], z = g(z0, 1.05), cam = { x: g(c.x, 0) * 1.5 + 15 * Math.sin(t * 0.9 + sd), y: g(c.y, 0) + 9 * Math.sin(t * 1.25 + sd * 2) }, bb = s.bgBright ? mix(t, s.bgBright[2] ?? 0, (s.bgBright[2] ?? 0) + 0.5, s.bgBright[0], s.bgBright[1]) : 1;
@@ -246,6 +251,7 @@ export const Flat: React.FC<{ video: Video }> = ({ video }) => {
       {tr === "shatter" && i > 0 && t < 0.75 && SHARDS.map((q, k) => <AbsoluteFill key={k} style={{ clipPath: q.clip, transform: `translate(${q.dx * 26 * t * t * 2}px,${q.dy * 22 * t * t * 2 + 900 * t * t}px) rotate(${q.r * t * 1.6}deg) scale(${1 - 0.25 * t})`, transformOrigin: `${46 + q.dx}% ${44 + q.dy}%`, opacity: mix(t, 0.45, 0.75, 1, 0), filter: `brightness(${1 + 0.5 * Math.max(0, 1 - t * 6)}) drop-shadow(0 0 3px #fff)` }}><One s={video.scenes[i - 1]} t={video.scenes[i - 1].d} /></AbsoluteFill>)}
       {tr === "flash" && <AbsoluteFill style={{ background: "#fff", opacity: mix(t, 0, 0.3, 0.95, 0) }} />}
       {tr === "black" && <AbsoluteFill style={{ background: "#000", opacity: mix(t, 0, 0.4, 1, 0) }} />}
+      {video.note && <Note n={video.note} />}
       {video.logo && <Img src={staticFile(video.logo)} style={VP.h > VP.w ? { position: "absolute", left: 44, top: 150, width: 250, opacity: 0.7 } : { position: "absolute", right: 30, top: 26, width: 270, opacity: 0.65 }} />}
       {video.audio && <Audio src={staticFile(video.audio)} />}
     </AbsoluteFill>

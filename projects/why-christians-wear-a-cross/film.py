@@ -41,6 +41,7 @@ def WH(t, s=70, at=0, y=930, **k): return dict(k="whisper", text=t, at=at, s=s, 
 def SG(t, x, y, s, at=0, leg=900): return dict(k="sign", text=t, x=x, y=y, s=s, at=at, leg=max(1, leg))
 def tk(t, x, y, z, d=.8): return dict(t=t, x=x, y=y, z=z, d=d)
 exec(compile((Path(__file__).parent / "shots.py").read_text(encoding="utf8"), "shots.py", "exec"))
+filmlib.NOTE = {"lines": ["For Bible study and education. Artistic illustrations. Pictures and voice were made with AI tools.", "This video is not against any church. Please check every verse in your own Bible."], "from": .4, "to": 8.4}  # disclaimer (owner, 2026-12-26)
 last = None  # never the same special transition twice in a row
 for s in filmlib.SH:
     if s["trans"] == "cut": continue

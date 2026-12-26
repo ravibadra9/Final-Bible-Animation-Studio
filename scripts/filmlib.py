@@ -36,6 +36,7 @@ def D(k, at=0, **q): return dict(k=k, at=at, **q)
 def art(n): key = N.get(n); (key or MISS.add(n)); return f"art/{key}.png" if key else "logo.png"
 def fig(n, x, h, b=0, flip=False): return dict(img=art(n), x=x, h=h, b=b, flip=flip)
 bgf = lambda n: f"art/bg-{n}-01.jpg"
+NOTE = None   # disclaimer strip: filmlib.NOTE = dict(lines=[...], from_=...) is written as {lines, from, to}
 SH = []; AC = 0
 CAMS = [dict(z=[1.02, 1.17]), dict(z=[1.18, 1.03]), dict(z=[1.11, 1.11], x=[70, -70], e="lin"), dict(z=[1.03, 1.17], y=[28, -34]), dict(z=[1.11, 1.11], x=[-70, 70], e="lin")]
 def S(at, bg=None, L=(), X=(), fx=(), dev=(), cam=None, tr="cut", sfx=(), **k):
@@ -110,5 +111,5 @@ def main():
             n, _, a = f.partition("@"); sfx.append([n, round(T(a) if a else t0, 3)])
         if i and not any("@" not in f for f in fxs): sfx.append([{"slide": "page_turn", "flash": "hit", "fade": "whoosh_soft", "black": "wind_gust"}.get(s["trans"], ["whoosh_soft", "whip", "curtain_whoosh", "swoosh_up", "paper_snap"][i % 5]), round(t0, 3), 1])
     sc = [dict(x, d=x["d"]) for x in out]
-    (H / "build/film.json").write_text(json.dumps(dict(video=dict(**({"format": "9:16"} if SHORT else {}), fps=30, scenes=sc, logo="logo.png", audio="film_mix.wav"))), encoding="utf8"); (H / "build/film_sfx.json").write_text(json.dumps(dict(sfx=sfx, starts=st)))
+    (H / "build/film.json").write_text(json.dumps(dict(video=dict(**({"format": "9:16"} if SHORT else {}), fps=30, scenes=sc, logo="logo.png", audio="film_mix.wav", **({"note": NOTE} if NOTE else {})))), encoding="utf8"); (H / "build/film_sfx.json").write_text(json.dumps(dict(sfx=sfx, starts=st)))
     d = [x["d"] for x in out]; print(len(out), "shots", round(sum(d) / 60, 2), "min, middle", sorted(d)[len(d) // 2], "longest", [(SH[i]["at"], round(x, 1)) for i, x in enumerate(d) if x > 7.5]); print("late starts", LATE); print("sounds", len(sfx), "missing art", sorted(MISS))
