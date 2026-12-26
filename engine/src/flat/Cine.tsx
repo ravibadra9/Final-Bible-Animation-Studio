@@ -60,6 +60,7 @@ function draw(key: string, d: any, t: number, c: HTMLCanvasElement) {
 export const CineDev: React.FC<{ d: any; t: number }> = ({ d, t }) => {
   if (!gl) { W = VP.w; HH = VP.h; }
   const ref = useRef<HTMLCanvasElement>(null), u = Math.max(0, t - (d.at || 0)), key = JSON.stringify(d);
-  useLayoutEffect(() => { const c = ref.current!; if (gl && sets.has(key)) { draw(key, d, u, c); return; } const h = delayRender("cine " + d.k, { timeoutInMilliseconds: 120000 }); let live = true; prepare(key, d).then(() => { if (live) draw(key, d, u, c); continueRender(h); }).catch((e) => { continueRender(h); console.error(e); throw e; }); return () => { live = false; }; }, [key, u]);
+  useLayoutEffect(() => { const c = ref.current; if (!c) return; // not on the screen now (before "at" or after "end"): nothing to draw
+    if (gl && sets.has(key)) { draw(key, d, u, c); return; } const h = delayRender("cine " + d.k, { timeoutInMilliseconds: 120000 }); let live = true; prepare(key, d).then(() => { if (live) draw(key, d, u, c); continueRender(h); }).catch((e) => { continueRender(h); console.error(e); throw e; }); return () => { live = false; }; }, [key, u]);
   const e = d.end !== undefined ? Math.max(0, Math.min(1, (d.end - t) / 0.25)) : 1; return t < (d.at || 0) || e <= 0 ? null : <canvas ref={ref} width={W} height={HH} style={{ position: "absolute", inset: 0, width: W, height: HH, opacity: e }} />;
 };

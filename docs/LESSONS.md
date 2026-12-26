@@ -120,3 +120,6 @@
 - `edit_checklist.py --check` opened the script 140,000 times (105 s). Now it reads it once (2 s).
 - The cross-check took "follow me" in a Bible quote for a subscribe call. Words inside quotation marks are not counted any more.
 - The task list on the owner's screen must move with the work. A list that stands still looks like a frozen program.
+- A long render stopped twice. (1) At night the whole program was closed: `render_gpu.py` now keeps every finished piece of 5,000 frames and goes on there. (2) `Cine.tsx` drew on a device that was not on the screen ("reading 'getContext'"): fixed. Always look at the REAL error text; "the card was full" was only a guess of the tool.
+- When a background job fails, tell the owner at once. This time it was seen 12 hours later, only because the owner asked.
+- Speed with the charger in and free memory: up to 38 frames per second. Finished film 6: movement 4.72 (reference 5.35 to 6.13, a little too still), brightness 113 (122 to 147), -14.4 LUFS, no black or frozen parts. Next film: more travelling cameras and more bright places.
