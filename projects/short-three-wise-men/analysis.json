@@ -1,0 +1,397 @@
+{
+ "film": {
+  "one_line": "The Christmas picture with three wise men at the manger breaks, and we count again with Matthew.",
+  "master_picture": "The nativity picture that everybody knows: it breaks in the first second and stands there again at the end.",
+  "secret": "Three comes from the gifts, not from the men, and they came to a house with a child who could perhaps walk already.",
+  "feeling_curve": "shock, curious, funny, proof, wonder, fear, warm, awe, curious again",
+  "colours": "warm Christmas gold, desert sand, one dark red moment for Herod, night blue with stars",
+  "speed": "fast proof, one quiet moment when they kneel"
+ },
+ "lines": [
+  {
+   "n": 0,
+   "act": 1,
+   "text": "Three wise men at the manger? Matthew never says three. And he never says manger.",
+   "ref": null,
+   "seconds": 4.8,
+   "signals": [
+    "number",
+    "proof",
+    "person"
+   ],
+   "role": "HOOK",
+   "ideas": [
+    "wordcloud",
+    "rec",
+    "pointers",
+    "bookstacks",
+    "figure",
+    "timer"
+   ],
+   "meaning": "The best known Christmas picture is not in Matthew's text",
+   "feeling": "shock",
+   "shows": "wise men at the manger like on a postcard, then it breaks like glass, a scribe who never wrote it",
+   "device": "glassbreak+rackfocus",
+   "why": "the picture in our head breaks like glass: Matthew never says it",
+   "moves": "glass breaks on 'Matthew'",
+   "sound": "glass"
+  },
+  {
+   "n": 1,
+   "act": 1,
+   "text": "He only writes, \"wise men from the east came to Jerusalem.\"",
+   "ref": "Matthew 2:1",
+   "seconds": 2.8,
+   "signals": [
+    "quote",
+    "journey",
+    "person",
+    "quote"
+   ],
+   "role": "HOOK",
+   "ideas": [
+    "underwater",
+    "sinking",
+    "sandwriting",
+    "riverbend",
+    "partedsea",
+    "oceanwaves"
+   ],
+   "meaning": "This is all that he gives us about who they were",
+   "feeling": "serious",
+   "shows": "Bible page, the words light up",
+   "device": "verse",
+   "why": "his exact words are the proof, so we read them",
+   "moves": "words light up with the voice",
+   "sound": "page turn"
+  },
+  {
+   "n": 2,
+   "act": 1,
+   "text": "No number. No names. No crowns.",
+   "ref": null,
+   "seconds": 2.6,
+   "signals": [
+    "person"
+   ],
+   "role": "HOOK",
+   "ideas": [
+    "pointers",
+    "figure",
+    "bubblepic",
+    "wordcloud",
+    "zoomthrough",
+    "wordburn"
+   ],
+   "meaning": "Everything we think we know about them is missing",
+   "feeling": "shock",
+   "shows": "a caravan in the desert wind, three hard words, a crown falls into water",
+   "device": "dunewind+dropcrown",
+   "why": "the wind blows the number and the names away in the sand, and the crowns fall and sink",
+   "moves": "each word hits",
+   "sound": "three hits"
+  },
+  {
+   "n": 3,
+   "act": 1,
+   "text": "So where do we get the three?",
+   "ref": null,
+   "seconds": 1.1,
+   "signals": [
+    "question",
+    "cause",
+    "number",
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "rackfocus",
+    "hologram",
+    "freezeframe",
+    "poll",
+    "doublexposure",
+    "wellshaft"
+   ],
+   "meaning": "The three must come from somewhere else",
+   "feeling": "curious",
+   "shows": "a detective searches with a scanner",
+   "device": "sonarping",
+   "why": "where is it: we search for the three like with a radar",
+   "moves": "the beam turns",
+   "sound": "scanner"
+  },
+  {
+   "n": 4,
+   "act": 1,
+   "text": "From the presents. Gold. Frankincense. Myrrh.",
+   "ref": null,
+   "seconds": 3.2,
+   "signals": [
+    "list",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "wordcloud",
+    "strips",
+    "shelf",
+    "reasons",
+    "pills",
+    "hexes"
+   ],
+   "meaning": "Matthew counts gifts, not men",
+   "feeling": "curious",
+   "shows": "gold, frankincense and myrrh one under the other",
+   "device": "strips",
+   "why": "three presents, three rows: gold, frankincense, myrrh",
+   "moves": "one row on each word",
+   "sound": "coin, fire, glass"
+  },
+  {
+   "n": 5,
+   "act": 1,
+   "text": "But three presents don't mean three men. Maybe two. Maybe twelve.",
+   "ref": null,
+   "seconds": 4.2,
+   "signals": [
+    "contrast",
+    "number",
+    "person"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "zoomthrough",
+    "woodcut",
+    "wipefog",
+    "whippan",
+    "watercolour",
+    "vhs"
+   ],
+   "meaning": "Nobody knows how many there were",
+   "feeling": "funny",
+   "shows": "a question card: two, three or twelve",
+   "device": "poll",
+   "why": "how many men: two, three or twelve, you may choose",
+   "moves": "camera runs down to the big group",
+   "sound": "ticks, crowd"
+  },
+  {
+   "n": 6,
+   "act": 1,
+   "text": "And now look at the stable.",
+   "ref": null,
+   "seconds": 0.9,
+   "signals": [],
+   "role": "",
+   "ideas": [
+    "wordburn",
+    "woodcarve",
+    "witheredtree",
+    "wipefog",
+    "wineturn",
+    "windowbeam"
+   ],
+   "meaning": "The second part of the picture is wrong as well",
+   "feeling": "curious",
+   "shows": "the stable like in an old film",
+   "device": "oldfilm",
+   "why": "the stable is an old picture that we've seen too often",
+   "moves": "film scratches",
+   "sound": "projector"
+  },
+  {
+   "n": 7,
+   "act": 1,
+   "text": "\"They came into the house and saw the young child.\"",
+   "ref": "Matthew 2:11",
+   "seconds": 2.4,
+   "signals": [
+    "quote",
+    "journey",
+    "person",
+    "quote"
+   ],
+   "role": "",
+   "ideas": [
+    "sandwriting",
+    "riverbend",
+    "partedsea",
+    "oceanwaves",
+    "fogmirror",
+    "bubblepic"
+   ],
+   "meaning": "Matthew writes house and young child",
+   "feeling": "wonder",
+   "shows": "Bible page, 'house' is marked",
+   "device": "verse",
+   "why": "one small word changes the place: house",
+   "moves": "words light up with the voice",
+   "sound": "page turn"
+  },
+  {
+   "n": 8,
+   "act": 1,
+   "text": "A house. And a child, not a newborn.",
+   "ref": null,
+   "seconds": 2.3,
+   "signals": [
+    "contrast"
+   ],
+   "role": "",
+   "ideas": [
+    "wipefog",
+    "whippan",
+    "watercolour",
+    "vhs",
+    "veiltear",
+    "timetunnel"
+   ],
+   "meaning": "The place and the age are different",
+   "feeling": "warm",
+   "shows": "the manger scene burns away and a room with mother and child appears",
+   "device": "filmburn",
+   "why": "the old scene burns away, under it is the house with the child",
+   "moves": "burns through on 'child'",
+   "sound": "flame, choir"
+  },
+  {
+   "n": 9,
+   "act": 1,
+   "text": "Because Herod asked when the star appeared, and then he hunted boys up to two years old.",
+   "ref": null,
+   "seconds": 3.7,
+   "signals": [
+    "cause",
+    "time",
+    "number",
+    "person",
+    "answer"
+   ],
+   "role": "",
+   "ideas": [
+    "windowbeam",
+    "sunriser",
+    "neonword",
+    "moonroom",
+    "longshadow",
+    "goldenhour"
+   ],
+   "meaning": "Herod's order shows how much time had passed",
+   "feeling": "fear",
+   "shows": "Herod smiles under a dark front, then he rages under a red sky",
+   "device": "stormfront+skyfire",
+   "why": "a storm comes up behind Herod's question: he asked for the time, then he hunted the boys",
+   "moves": "sky turns red on 'hunted'",
+   "sound": "thunder, hit"
+  },
+  {
+   "n": 10,
+   "act": 1,
+   "text": "But at the end, there was no palace. Only a small house, and a young mother.",
+   "ref": null,
+   "seconds": 2.5,
+   "signals": [
+    "contrast",
+    "list",
+    "person"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "watercolour",
+    "vhs",
+    "veiltear",
+    "timetunnel",
+    "tiltshift",
+    "tileflip"
+   ],
+   "meaning": "They expected a palace and found a poor home",
+   "feeling": "warm",
+   "shows": "a long pass in the mountains, then a small house with fireflies",
+   "device": "mountainpass+fireflies",
+   "why": "at the end of the long road there's no palace, only small lights at a small house",
+   "moves": "we walk through the pass",
+   "sound": "wind, crickets"
+  },
+  {
+   "n": 11,
+   "act": 1,
+   "text": "And they fell down and worshiped him anyway.",
+   "ref": null,
+   "seconds": 4.1,
+   "signals": [],
+   "role": "",
+   "ideas": [
+    "witheredtree",
+    "wineturn",
+    "windlines",
+    "wildfire",
+    "whitebirds",
+    "whirlwind"
+   ],
+   "meaning": "They worshiped him although he looked like nothing",
+   "feeling": "awe",
+   "shows": "the strangers kneel, incense smoke rises",
+   "device": "incense",
+   "why": "holy smoke of their own gift rises while they fall down and worship",
+   "moves": "smoke rises",
+   "sound": "choir",
+   "say": "[softly]"
+  },
+  {
+   "n": 12,
+   "act": 1,
+   "text": "If your nativity scene just got bigger, subscribe.",
+   "ref": null,
+   "seconds": 1.8,
+   "signals": [
+    "you",
+    "person"
+   ],
+   "role": "END",
+   "ideas": [
+    "freezeframe",
+    "doublexposure",
+    "rackfocus",
+    "hologram",
+    "wellshaft",
+    "searchbeam"
+   ],
+   "meaning": "Subscribe, because the picture in your head is different now",
+   "feeling": "joy",
+   "shows": "the star stands over Bethlehem, the button is pressed",
+   "device": "bethstar+btn",
+   "why": "the star stands over the town and shows the whole big scene again",
+   "moves": "button is pressed on 'subscribe'",
+   "sound": "click, bell"
+  },
+  {
+   "n": 13,
+   "act": 1,
+   "text": "And when you see three wise men at the manger, ask: who counted them?",
+   "ref": null,
+   "seconds": 3.5,
+   "signals": [
+    "question",
+    "number",
+    "you"
+   ],
+   "role": "END",
+   "ideas": [
+    "poll",
+    "rackfocus",
+    "hologram",
+    "freezeframe",
+    "wellshaft",
+    "sunface"
+   ],
+   "meaning": "Next time you will look at the nativity scene with other eyes",
+   "feeling": "curious",
+   "shows": "the same scene as at the start, now as a paper book",
+   "device": "popupbook",
+   "why": "the scene is like a page in a children's book: who counted them",
+   "moves": "paper folds up",
+   "sound": "paper, chord"
+  }
+ ]
+}

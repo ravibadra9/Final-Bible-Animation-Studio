@@ -5,6 +5,11 @@ Example with both formats from the same code: `projects/format-test/film.py` (`F
 - **Devices:** 328 draw themselves tall (285 cinema + 43 old). The checklist offers only these. Wide only: bigfish, bookopen, breadbreak, cardflip, crashzoom, cubeturn, deepfall, filmstrip, fireeyes, liquidmorph, newsprint, polaroid, projector, starword, upsidedown. All other devices would stand on a small wide stage in the tall picture (`fit=` size, `fy=` middle): only if there is no better one.
 - **Places in pixels:** x 0 to 1080, y 0 to 1920. Words between y 150 and 1500 and x 90 to 990: below and on the right are YouTube's buttons.
 - **Cinema devices:** people get smaller by themselves (`vh=` sets the height in %), long words shrink or break into two lines (`vx`, `vy` = place).
-- **Length:** up to 58 s. One idea, one question, one answer. First sentence at most 16 words.
+- **Length:** 35 to 50 s (owner's plan, 2026-12-28). One idea, one question, one answer. First sentence at most 16 words.
 - **Subscribe:** once, after the answer, with a reason. The last sentence leads back to the first one (loop).
 - `window` and `truth` are not needed in a Short.
+
+- **Before the script: look into the plan** which Short comes next. Promise only a next Short that is really planned.
+- **Too long after the voice is made?** Cut whole sentences out of `voice/act1.wav` with the word times (no new credits), then change `script.md`, `build/lines.json`, `decide.py` and `film.py` in the same way.
+- Groups of people need `h` 33 or less, or the outer ones are cut off. "Three" must show three.
+- Title: search words first, 40 to 55 letters, one hashtag. Finished Shorts go to `D:\Bible Finished Videos\SHORTS\<name>`.

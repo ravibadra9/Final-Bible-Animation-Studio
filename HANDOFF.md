@@ -60,6 +60,8 @@
 - **FILM 13 (2026-12-27): "Why Does Everyone in the Bible Meet Their Wife at a Well?"**, `projects/why-wife-at-a-well`, 14:47, 193 shots, 21 new pictures. Finished and packed (`...\Why Does Everyone in the Bible Meet Their Wife at a Well`), movement 4.63, brightness 142. Waits for the owner's verdict. Master picture: a game card with seven boxes.
 - **FILM 14 (2026-12-27): "Why Did God Kill Uzzah for Touching the Ark?"**, `projects/why-god-killed-uzzah`, 14:29, 194 shots, 21 new pictures. Finished and packed (`...\Why Did God Kill Uzzah for Touching the Ark`), movement 3.75, brightness 110.0. Waits for the owner's verdict. Master picture: a hand that stops one second before the gold.
   A film is missing on this PC: `bash scripts/finish_film.sh projects/<slug>`.
+- **SHORT 2 (2026-12-28): "The Bible Never Says There Were Three Wise Men"**, `projects/short-three-wise-men`, 49 s, 9:16, 18 shots, 3 new pictures, about 870 voice credits. Finished. Short 1 (no innkeeper, 48 s) was rendered again from its paid voice. Both are in `D:\Bible Finished Videos\SHORTS`. Waits for the owner's verdict.
+- **THE YEAR PLAN IS THE SCHEDULE (owner, 2026-12-28):** the private plan is now on the laptop too (`docs/private/`, never on GitHub). Look there first for the next film or Short.
 - **MOVED (owner, 2026-12-27):** all finished films (films 6 to 14 of this list, folders and ZIPs) are in `D:\Bible Finished Videos` now, not on C any more. New films go there by themselves (`scripts/package_film.py`).
 - **Next:** the verdict of film 5 and of the Short, then the wise men Short.
 

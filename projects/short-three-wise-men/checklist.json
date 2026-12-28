@@ -1,0 +1,243 @@
+{
+ "made": 1798478880,
+ "lines": [
+  {
+   "n": 0,
+   "text": "Three wise men at the manger? Matthew never says three. And he never says manger.",
+   "device": "glassbreak+rackfocus",
+   "family": "edit",
+   "light": "bright",
+   "look": "stack",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "glass",
+   "ideas": [
+    "cupfill",
+    "firetongues",
+    "riverbend",
+    "ascension"
+   ]
+  },
+  {
+   "n": 1,
+   "text": "He only writes, \"wise men from the east came to Jerusalem.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "slide",
+   "cam": "slide",
+   "sound": "page turn",
+   "ideas": [
+    "verse",
+    "riverbend",
+    "waterline",
+    "netcast"
+   ]
+  },
+  {
+   "n": 2,
+   "text": "No number. No names. No crowns.",
+   "device": "dunewind+dropcrown",
+   "family": "earth",
+   "light": "bright",
+   "look": "slam",
+   "trans": "cut",
+   "cam": "shake",
+   "sound": "three hits",
+   "ideas": [
+    "firetongues",
+    "riverbend",
+    "ascension",
+    "drybones"
+   ]
+  },
+  {
+   "n": 3,
+   "text": "So where do we get the three?",
+   "device": "sonarping",
+   "family": "edit",
+   "light": "dark",
+   "look": "hollow",
+   "trans": "black",
+   "cam": "pull",
+   "sound": "scanner",
+   "ideas": [
+    "contourmap",
+    "rockspring",
+    "poollight",
+    "anointoil"
+   ]
+  },
+  {
+   "n": 4,
+   "text": "From the presents. Gold. Frankincense. Myrrh.",
+   "device": "strips",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "tear",
+   "cam": "slide",
+   "sound": "coin, fire, glass",
+   "ideas": [
+    "moltenpour",
+    "pixelsort",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 5,
+   "text": "But three presents don't mean three men. Maybe two. Maybe twelve.",
+   "device": "poll",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "travel",
+   "sound": "ticks, crowd",
+   "ideas": [
+    "pixelsort",
+    "firetongues",
+    "riverbend",
+    "ascension"
+   ]
+  },
+  {
+   "n": 6,
+   "text": "And now look at the stable.",
+   "device": "oldfilm",
+   "family": "edit",
+   "light": "middle",
+   "look": "hand",
+   "trans": "whip",
+   "cam": "push",
+   "sound": "projector",
+   "ideas": [
+    "saltpillar",
+    "firetongues",
+    "riverbend",
+    "ascension"
+   ]
+  },
+  {
+   "n": 7,
+   "text": "\"They came into the house and saw the young child.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "slide",
+   "cam": "slide",
+   "sound": "page turn",
+   "ideas": [
+    "verse",
+    "riverbend",
+    "sandpour",
+    "waterline"
+   ]
+  },
+  {
+   "n": 8,
+   "text": "A house. And a child, not a newborn.",
+   "device": "filmburn",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "flame, choir",
+   "ideas": [
+    "firetongues",
+    "riverbend",
+    "ascension",
+    "drybones"
+   ]
+  },
+  {
+   "n": 9,
+   "text": "Because Herod asked when the star appeared, and then he hunted boys up to two years old.",
+   "device": "stormfront+skyfire",
+   "family": "sky",
+   "light": "bright",
+   "look": "sign",
+   "trans": "iris",
+   "cam": "shake",
+   "sound": "thunder, hit",
+   "ideas": [
+    "ascension",
+    "ophanim",
+    "nebula",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 10,
+   "text": "But at the end, there was no palace. Only a small house, and a young mother.",
+   "device": "mountainpass+fireflies",
+   "family": "earth",
+   "light": "middle",
+   "look": "hand",
+   "trans": "slide",
+   "cam": "travel",
+   "sound": "wind, crickets",
+   "ideas": [
+    "towercloud",
+    "dewdrops",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 11,
+   "text": "And they fell down and worshiped him anyway.",
+   "device": "incense",
+   "family": "fire",
+   "light": "middle",
+   "look": "none",
+   "trans": "flash",
+   "cam": "still",
+   "sound": "choir",
+   "ideas": [
+    "firetongues",
+    "puddlerain",
+    "whirlpool",
+    "avalanche"
+   ]
+  },
+  {
+   "n": 12,
+   "text": "If your nativity scene just got bigger, subscribe.",
+   "device": "bethstar+btn",
+   "family": "light",
+   "light": "dark",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "click, bell",
+   "ideas": [
+    "oilpaint",
+    "anointoil",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 13,
+   "text": "And when you see three wise men at the manger, ask: who counted them?",
+   "device": "popupbook",
+   "family": "edit",
+   "light": "middle",
+   "look": "type",
+   "trans": "black",
+   "cam": "pull",
+   "sound": "paper, chord",
+   "ideas": [
+    "anointoil",
+    "firetongues",
+    "riverbend",
+    "ascension"
+   ]
+  }
+ ]
+}
