@@ -1,0 +1,404 @@
+{
+ "film": {
+  "one_line": "The enemy has to stand at the foot of the stairs and ask, and he only gets as much as God allows.",
+  "master_picture": "A dark figure, small, at the foot of a huge bright staircase; at the end a leash.",
+  "secret": "The question 'for nothing?' is answered by a man who has lost everything.",
+  "feeling_curve": "shock, warm, tense, dark, serious, fear, sad, awe, relief, peace",
+  "colours": "bright gold in heaven, violet for the enemy, grey ashes for Job, green night light at the end",
+  "speed": "fast to the limit, slow in the ashes"
+ },
+ "lines": [
+  {
+   "n": 0,
+   "act": 1,
+   "text": "If Satan is free, why did he have to ask God for permission?",
+   "ref": null,
+   "seconds": 3.9,
+   "signals": [
+    "question",
+    "satan",
+    "person"
+   ],
+   "role": "HOOK",
+   "ideas": [
+    "fuse",
+    "furnace",
+    "lavaflow",
+    "sunface",
+    "shadowpass",
+    "rootspread"
+   ],
+   "meaning": "The enemy is not free: he must ask",
+   "feeling": "shock",
+   "shows": "a small dark figure at the foot of bright stairs, then the word FREE is crossed out",
+   "device": "lightstairs+strikeout",
+   "why": "he stands far below and has to ask upwards: free is crossed out",
+   "moves": "red line on 'permission'",
+   "sound": "low boom, stamp"
+  },
+  {
+   "n": 1,
+   "act": 1,
+   "text": "Meet Job. He's rich. He's kind.",
+   "ref": null,
+   "seconds": 1.8,
+   "signals": [
+    "person",
+    "command"
+   ],
+   "role": "HOOK",
+   "ideas": [
+    "wordcloud",
+    "pointers",
+    "figure",
+    "bubblepic",
+    "zoomthrough",
+    "wordburn"
+   ],
+   "meaning": "A good man who did nothing wrong",
+   "feeling": "warm",
+   "shows": "Job with his family like a painted picture",
+   "device": "watercolour",
+   "why": "a rich and kind man, painted in soft warm colours",
+   "moves": "the colours run in",
+   "sound": "choir"
+  },
+  {
+   "n": 2,
+   "act": 1,
+   "text": "Satan stands before God, and he says, nobody loves you for nothing.",
+   "ref": null,
+   "seconds": 3.6,
+   "signals": [
+    "time",
+    "you",
+    "satan",
+    "hidden",
+    "proof",
+    "person"
+   ],
+   "role": "HOOK",
+   "ideas": [
+    "nightvision",
+    "glassword",
+    "doublexposure",
+    "daynight",
+    "campfire",
+    "woodcut"
+   ],
+   "meaning": "The accuser says that love is only bought",
+   "feeling": "tense",
+   "shows": "Satan points above the clouds",
+   "device": "cloudsea",
+   "why": "high over the clouds before God he accuses: nobody loves",
+   "moves": "clouds roll",
+   "sound": "wind"
+  },
+  {
+   "n": 3,
+   "act": 1,
+   "text": "\"Does Job fear God for nothing?\"",
+   "ref": "Job 1:9",
+   "seconds": 1.8,
+   "signals": [
+    "question",
+    "quote",
+    "heart",
+    "person",
+    "command",
+    "quote"
+   ],
+   "role": "",
+   "ideas": [
+    "bubblepic",
+    "woodcarve",
+    "thunder",
+    "sunface",
+    "stormfront",
+    "stonecarve"
+   ],
+   "meaning": "One dirty question",
+   "feeling": "serious",
+   "shows": "Bible page, 'for nothing' is marked",
+   "device": "verse",
+   "why": "his exact question is the heart of the story",
+   "moves": "words light up with the voice",
+   "sound": "page turn"
+  },
+  {
+   "n": 4,
+   "act": 1,
+   "text": "And God gives him permission, with a limit.",
+   "ref": null,
+   "seconds": 2.4,
+   "signals": [
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "figure",
+    "wordcloud",
+    "pointers",
+    "zoomthrough",
+    "wordburn",
+    "woodcut"
+   ],
+   "meaning": "God lets him go only up to a line",
+   "feeling": "serious",
+   "shows": "the word LIMIT is written with light",
+   "device": "lightwrite",
+   "why": "God himself writes the limit in light",
+   "moves": "light draws the letters",
+   "sound": "riser, stamp"
+  },
+  {
+   "n": 5,
+   "act": 1,
+   "text": "\"Behold, all that he has is in your power. Only on himself don't stretch out your hand.\"",
+   "ref": "Job 1:12",
+   "seconds": 5.2,
+   "signals": [
+    "quote",
+    "you",
+    "person",
+    "quote"
+   ],
+   "role": "",
+   "ideas": [
+    "scrollopen",
+    "rackfocus",
+    "hologram",
+    "freezeframe",
+    "forge",
+    "doublexposure"
+   ],
+   "meaning": "The line is exact: not Job himself",
+   "feeling": "awe",
+   "shows": "Bible page, 'only on himself' is marked",
+   "device": "verse",
+   "why": "God's exact words show how short the leash is",
+   "moves": "words light up with the voice",
+   "sound": "page turn, boom"
+  },
+  {
+   "n": 6,
+   "act": 1,
+   "text": "And then? In one day, the messengers come. One after the other.",
+   "ref": null,
+   "seconds": 3.6,
+   "signals": [
+    "time",
+    "number",
+    "person"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "windowbeam",
+    "sunriser",
+    "neonword",
+    "moonroom",
+    "longshadow",
+    "goldenhour"
+   ],
+   "meaning": "Bad news without a break",
+   "feeling": "fear",
+   "shows": "a messenger runs before a whirlwind",
+   "device": "whirlwind",
+   "why": "messengers come like a storm, one after the other",
+   "moves": "the wind turns",
+   "sound": "wind, two hits"
+  },
+  {
+   "n": 7,
+   "act": 1,
+   "text": "The animals are gone. The servants are gone.",
+   "ref": null,
+   "seconds": 2.4,
+   "signals": [],
+   "role": "",
+   "ideas": [
+    "zoomthrough",
+    "wordburn",
+    "woodcut",
+    "witheredtree",
+    "wipefog",
+    "wineturn"
+   ],
+   "meaning": "Everything he had is lost",
+   "feeling": "sad",
+   "shows": "the sheep turn to dust",
+   "device": "dissolvedust",
+   "why": "gone like dust: the animals, the servants",
+   "moves": "dust flies on 'gone'",
+   "sound": "wind"
+  },
+  {
+   "n": 8,
+   "act": 1,
+   "text": "But Job sat in the ashes, with nothing left in his hands, and he said this.",
+   "ref": null,
+   "seconds": 4.8,
+   "signals": [
+    "contrast",
+    "list",
+    "journey",
+    "proof",
+    "person",
+    "command"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "wipefog",
+    "underwater",
+    "speedramp",
+    "sinking",
+    "riverbend",
+    "partedsea"
+   ],
+   "meaning": "He has nothing left, but he doesn't curse",
+   "feeling": "sad",
+   "shows": "Job sits in his ruined house, ashes fall",
+   "device": "ashfall",
+   "why": "ashes fall on a man who sits in the ashes",
+   "moves": "ashes fall slowly",
+   "sound": "soft fire, one note"
+  },
+  {
+   "n": 9,
+   "act": 1,
+   "text": "\"Yahweh gave, and Yahweh has taken away. Blessed be Yahweh's name.\"",
+   "ref": "Job 1:21",
+   "seconds": 3.3,
+   "signals": [
+    "quote",
+    "run",
+    "person",
+    "quote"
+   ],
+   "role": "",
+   "ideas": [
+    "stonecarve",
+    "sandwriting",
+    "lightwrite",
+    "forge",
+    "fogmirror",
+    "bubblepic"
+   ],
+   "meaning": "He loves God without presents",
+   "feeling": "awe",
+   "shows": "Bible page, 'blessed' is marked",
+   "device": "verse",
+   "why": "his answer is one of the greatest sentences of the Bible",
+   "moves": "words light up with the voice",
+   "sound": "choir"
+  },
+  {
+   "n": 10,
+   "act": 1,
+   "text": "And in that moment, the question was dead.",
+   "ref": null,
+   "seconds": 2.4,
+   "signals": [],
+   "role": "",
+   "ideas": [
+    "woodcut",
+    "witheredtree",
+    "wineturn",
+    "windlines",
+    "wildfire",
+    "whitebirds"
+   ],
+   "meaning": "Satan's question is answered for ever",
+   "feeling": "hope",
+   "shows": "the words 'for nothing' break",
+   "device": "crackword",
+   "why": "the question is dead, so its words break",
+   "moves": "breaks on 'dead'",
+   "sound": "glass"
+  },
+  {
+   "n": 11,
+   "act": 1,
+   "text": "So the enemy is real. But he's on a leash.",
+   "ref": null,
+   "seconds": 3.0,
+   "signals": [
+    "contrast",
+    "cause",
+    "hidden",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "glassbreak",
+    "doublexposure",
+    "tileflip",
+    "nightvision",
+    "stainedlight",
+    "smolder"
+   ],
+   "meaning": "The enemy is dangerous but held",
+   "feeling": "serious",
+   "shows": "light from above shows the leash on his neck",
+   "device": "godrays",
+   "why": "light falls on him and we see what he hides: he's on a leash",
+   "moves": "light falls, the leash creaks",
+   "sound": "riser, creak"
+  },
+  {
+   "n": 12,
+   "act": 1,
+   "text": "If that gives you peace tonight, subscribe.",
+   "ref": null,
+   "seconds": 2.1,
+   "signals": [
+    "time",
+    "you",
+    "person"
+   ],
+   "role": "END",
+   "ideas": [
+    "daynight",
+    "timetunnel",
+    "searchbeam",
+    "outline",
+    "neonword",
+    "moonroom"
+   ],
+   "meaning": "Subscribe, because this gives peace",
+   "feeling": "joy",
+   "shows": "a calm night with northern lights, the button is pressed",
+   "device": "aurora+btn",
+   "why": "a quiet sky for a quiet heart: peace tonight",
+   "moves": "button is pressed on 'subscribe'",
+   "sound": "crickets, bell"
+  },
+  {
+   "n": 13,
+   "act": 1,
+   "text": "And the full answer is in the film. Tap the link.",
+   "ref": null,
+   "seconds": 3.3,
+   "signals": [
+    "person",
+    "answer"
+   ],
+   "role": "END",
+   "ideas": [
+    "supernova",
+    "silhouette",
+    "prisonbars",
+    "prism",
+    "ophanim",
+    "morningroom"
+   ],
+   "meaning": "The film has the whole answer",
+   "feeling": "curious",
+   "shows": "the red button of the film and an arrow to the link",
+   "device": "pointers",
+   "why": "arrows point to the film and to the link",
+   "moves": "second arrow on 'tap'",
+   "sound": "click, chord"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+"""Short 9:16: Satan had to ask God for permission. Plan = CHECKLIST.md. x 0..1080, y 0..1920; words between y 150 and 1500."""
+import sys; from pathlib import Path; sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "scripts")); from filmlib import *
+def O(at, dev, bg="#000000", **k): S(at, bg, k.pop("L", []), k.pop("X", []), k.pop("fx", []), dev if isinstance(dev, list) else [dev], cam=k.pop("cam", dict(z=[1, 1])), bgBlur=k.pop("blur", 2), **k)
+WH = lambda t, s, at, x=540, y=430: dict(k="whisper", text=t, x=x, y=y, s=s, at=at)
+# ===== ACT 1
+O("0", D("lightstairs", 0, **sc("heaven", fig("foe-back", 50, 38, 10))), X=[ST(540, 260, ("IF SATAN IS FREE", 124, "w", 0, dict(f="a")), ("WHY DID HE ASK?", 128, "y", "0:why", dict(f="a")))], sfx=["boom_low", "why_note4@0:why"])
+O("0:ask", D("strikeout", 0, a="FREE?", b="HE ASKS", go="0:permission-.2"), "heaven", L=[F("foe-point", 540, 1720, 620, "up", 0)], blur=4, shake=["0:permission"], sfx=["whip", "stamp@0:permission"])
+O("1", D("watercolour", 0, z="back", **sc("job-house", fig("job-family", 50, 48, 12))), X=[GI("JOB", 540, 420, 330, "1:Meet", c="y", st=1)], tr="flash", sfx=["sparkle", "choir_swell@1:kind"])
+O("2", D("cloudsea", 0, **sc("heaven", fig("foe-point", 50, 46, 14))), X=[WH("for nothing?", 130, "2:nothing-.2", x=540, y=640)], tr="whip", sfx=["wind_gust", "why_shadow@2:nobody"])
+V("3", "Job 1:9", "Does Job fear God for nothing?", [4, 5], 0, [F("foe-think", 540, 1660, 640, "up", 0)], y=600, cols=14, s=108, col="#c9b7d6", sfx=["page_turn", "why_note2@3:nothing"])
+O("4", D("lightwrite", 0, t="LIMIT", fs=330, ty=520), X=[ST(540, 260, ("PERMISSION", 130, "w", "4:permission", dict(f="a")), ("WITH A", 110, "y", "4:with", dict(f="a")))], tr="black", sfx=["riser", "stamp@4:limit"])
+V("5", "Job 1:12", "Behold, all that he has is in your power. Only on himself don't stretch out your hand.", [9, 16], 0, [F("god-hand", 540, 1740, 380, "up", 0, idle="none")], y=610, cols=17, s=80, col="#efe0b4", sfx=["page_turn", "boom_low@5:Only"])
+O("6", D("whirlwind", 0, **sc("desert-road", fig("messenger-run", 40, 44, 14))), X=[SL(("ONE", "6:One", dict(s=250)), ("AFTER THE OTHER", "6:after", dict(s=140)), x=540, y=400, st=1)], sfx=["wind_gust", "thud@6:One", "thud@6:after"])
+O("7", D("dissolvedust", 0, **sc("job-house", fig("sheep", 50, 30, 14)), go="7:gone-.1"), X=[HO("GONE", 540, 420, 320, "7:gone", fill="7:gone", c="r", c2="w")], sfx=["wind_gust@7:gone", "boom_low@7:servants"])
+O("8", D("ashfall", 0, **sc("job-ruin", fig("job", 50, 44, 14))), tr="fade", sfx=["amb_fire_soft", "why_note3@8:nothing"])
+V("9", "Job 1:21", "Yahweh gave, and Yahweh has taken away. Blessed be Yahweh's name.", [7, 10], 0, [F("job", 540, 1680, 560, "up", 0)], y=610, cols=15, s=90, col="#e6d3b8", sfx=["page_turn", "choir_swell@9:Blessed"])
+O("10", D("crackword", 0, t="FOR NOTHING?", y=560, fs=150, go="10:dead"), "job-ruin", L=[F("foe-rage", 540, 1720, 680, "up", 0)], blur=5, shake=["10:dead"], tr="tear", sfx=["glass@10:dead"])
+O("11", D("godrays", 0, z="back", lx=.5, ly=.9, **sc("palace-dark", fig("foe-leash", 50, 44, 14))), X=[TYP("on a leash", 200, 660, 118, "11:leash-.3", c="w")], tr="black", sfx=["riser", "door_creak@11:leash", "boom_low@11:leash"])
+O("12", [D("aurora", 0, z="back", **sc("night-count", fig("viewer", 50, 40, 14))), D("btn", "12:peace", kind="sub", x=540, y=880, s=1.25, hit="12:subscribe+.05")], X=[HA("peace tonight", 540, 420, 120, "12:peace", c="w")], sfx=["crickets_night", "pop@12:peace", "click@12:subscribe+.05", "ding@12:subscribe+.1"])
+O("13", D("pointers", 0, items=[dict(t="THE FULL FILM", x=540, y=460, tx=540, ty=760, at="13:film-.2"), dict(t="TAP THE LINK", x=640, y=1240, tx=250, ty=1500, at="13:Tap", c="r")]), "heaven", L=[F("button", 540, 1160, 420, "pop", 0, idle="none")], blur=5, sfx=["pop@13:film", "click@13:Tap", "why_chord@13:link"])
+main()
