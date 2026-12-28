@@ -13,6 +13,6 @@ Example with both formats from the same code: `projects/format-test/film.py` (`F
 - **Too long after the voice is made?** Cut whole sentences out of `voice/act1.wav` with the word times (no new credits), then change `script.md`, `build/lines.json`, `decide.py` and `film.py` in the same way.
 - Groups of people need `h` 33 or less, or the outer ones are cut off. "Three" must show three.
 - Title: search words first, 40 to 55 letters, one hashtag. Finished Shorts go to `D:\Bible Finished Videos\SHORTS\<name>`.
-- **Every Short gets a 9:16 cover (owner, 2026-12-28):** `covers.json` + `scripts/short_cover.py projects/<slug>` -> into the upload folder as `COVER_9x16.jpg`, always 2160 x 3840. The words on it must be true.
+- **Every Short gets a 9:16 cover (owner, 2026-12-28):** `covers.json` + `scripts/short_cover.py projects/<slug>` -> into the upload folder as `COVER_9x16.jpg`, always 1080 x 1920 (owner). The words on it must be true.
 - **Short out of a film:** `voice_from_film.py` (model: `projects/short-satan-permission`) cuts the sentences out of the paid film voice and orders only the new beginning and end.
 - Bible page: `y` 600 or more, or the logo lies on the first line. Text `GI` (giant) stands BEHIND: the cinema device needs `z="back"`.
