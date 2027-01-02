@@ -63,6 +63,7 @@
 - **SHORT 2 (2026-12-28): "The Bible Never Says There Were Three Wise Men"**, `projects/short-three-wise-men`, 49 s, 9:16, 18 shots, 3 new pictures, about 870 voice credits. Finished. Short 1 (no innkeeper, 48 s) was rendered again from its paid voice. Both are in `D:\Bible Finished Videos\SHORTS`. Waits for the owner's verdict.
 - **SHORT 3 (2026-12-29): "Satan Had to Ask God for Permission"**, `projects/short-satan-permission`, 50 s, voice out of the Satan film (only 243 new credits, `voice_from_film.py`: the pattern for every film Short). Finished, in `D:\Bible Finished Videos\SHORTS`. All three Shorts have a 9:16 cover now (`scripts/short_cover.py`, ideas in `covers.json`). Waits for the owner's verdict.
 - **THE YEAR PLAN IS THE SCHEDULE (owner, 2026-12-28):** the private plan is now on the laptop too (`docs/private/`, never on GitHub). Look there first for the next film or Short.
+- **DELETED BY THE OWNER'S WISH (2027-01-02):** the finished Satan film and the Satan Short (uploaded). Sources and paid voices are still here. New rule: the studio's own copies are deleted after packing (`scripts/free_space.py`).
 - **MOVED (owner, 2026-12-27):** all finished films (films 6 to 14 of this list, folders and ZIPs) are in `D:\Bible Finished Videos` now, not on C any more. New films go there by themselves (`scripts/package_film.py`).
 - **Next:** the verdict of film 5 and of the Short, then the wise men Short.
 

@@ -14,3 +14,4 @@ with zipfile.ZipFile(t, "w", zipfile.ZIP_STORED) as o:
     o.writestr(f"{fn}/START_HERE.txt", G)
     for s, n, k in C: shutil.copy2(s, D / n); o.write(s, f"{fn}/{k}/{n}")
 o = zipfile.ZipFile(t); assert o.testzip() is None; o.close(); t.replace(z); print("FOLDER", D); print("ZIP OK", z, round(z.stat().st_size / 1e6), "MB")
+import free_space; free_space.clean(P)   # owner, 2027-01-02: saved in the owner's folder = the studio's own copy goes away
