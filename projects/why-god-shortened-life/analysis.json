@@ -1,0 +1,3091 @@
+{
+ "film": {
+  "one_line": "Nine hundred and sixty-nine candles become eighty, and one sum shows who was waiting all that time.",
+  "master_picture": "A birthday cake with 969 candles, and a small cake with one.",
+  "secret": "187 + 182 + 600 = 969: Methuselah dies in the year of the flood. The longest life is the longest waiting.",
+  "feeling_curve": "playful, curious, sober, falling, tense, afraid, tender, surprised, urgent, warm",
+  "colours": "warm candle gold, cold blue when the numbers fall, deep red for the tyrant, green and gold at the tree",
+  "speed": "fast and playful opening, slow countdown of the numbers, a stop at the sum, calm end"
+ },
+ "lines": [
+  {
+   "n": 0,
+   "act": 1,
+   "text": "Imagine a birthday cake with nine hundred and sixty-nine candles.",
+   "ref": null,
+   "seconds": 3.5,
+   "signals": [
+    "number",
+    "person"
+   ],
+   "role": "HOOK",
+   "ideas": [
+    "wordcloud",
+    "pointers",
+    "multiply",
+    "reveal",
+    "file",
+    "figure"
+   ],
+   "meaning": "a birthday cake with 969 candles",
+   "feeling": "curious",
+   "shows": "cake 969 in party room",
+   "device": "candlerow",
+   "why": "a birthday cake with 969 candles: rows of light",
+   "moves": "the camera goes closer",
+   "sound": "amb_fire_soft, sparkle"
+  },
+  {
+   "n": 1,
+   "act": 1,
+   "text": "When you light the last one, the first one has already burned down.",
+   "ref": null,
+   "seconds": 4.4,
+   "signals": [
+    "question",
+    "number",
+    "you",
+    "person",
+    "structure"
+   ],
+   "role": "HOOK",
+   "ideas": [
+    "rackfocus",
+    "hologram",
+    "freezeframe",
+    "window",
+    "poll",
+    "doublexposure"
+   ],
+   "meaning": "the last one burns and the first is already burned down",
+   "feeling": "funny",
+   "shows": "methuselah blow, cake 969 in party room",
+   "device": "speedramp",
+   "why": "the last one burns and the first is already burned down: too many candles for one man",
+   "moves": "the camera goes along",
+   "sound": "flame_whoosh, why_note2"
+  },
+  {
+   "n": 2,
+   "act": 1,
+   "text": "That's how old Methuselah was. The oldest man in the Bible.",
+   "ref": null,
+   "seconds": 3.8,
+   "signals": [
+    "proof",
+    "person"
+   ],
+   "role": "HOOK",
+   "ideas": [
+    "file",
+    "truth",
+    "rec",
+    "evidence",
+    "bookstacks",
+    "reveal"
+   ],
+   "meaning": "Methuselah",
+   "feeling": "awe",
+   "shows": "methuselah in field",
+   "device": "lensflare",
+   "why": "Methuselah, the oldest man in the Bible, steps into the light",
+   "moves": "the camera shows more and more",
+   "sound": "why_chord"
+  },
+  {
+   "n": 3,
+   "act": 1,
+   "text": "And you? If it goes well, you get about eighty.",
+   "ref": null,
+   "seconds": 3.5,
+   "signals": [
+    "you",
+    "person"
+   ],
+   "role": "HOOK",
+   "ideas": [
+    "freezeframe",
+    "doublexposure",
+    "rackfocus",
+    "hologram",
+    "wellshaft",
+    "searchbeam"
+   ],
+   "meaning": "and you",
+   "feeling": "sad",
+   "shows": "viewer count, cake one in bedroom",
+   "device": "candleglow",
+   "why": "and you, about eighty: one small cake with one candle",
+   "moves": "the camera rises",
+   "sound": "why_note3"
+  },
+  {
+   "n": 4,
+   "act": 1,
+   "text": "So what happened? Did God take more than eight hundred years away from us?",
+   "ref": null,
+   "seconds": 4.8,
+   "signals": [
+    "question",
+    "cause",
+    "time",
+    "number",
+    "you",
+    "run",
+    "person"
+   ],
+   "role": "HOOK",
+   "ideas": [
+    "daynight",
+    "woodcut",
+    "windowbeam",
+    "timetunnel",
+    "sunriser",
+    "sunface"
+   ],
+   "meaning": "more than eight hundred years are gone",
+   "feeling": "shock",
+   "shows": "in night count",
+   "device": "meter",
+   "why": "more than eight hundred years are gone: the level falls",
+   "moves": "the camera goes closer",
+   "sound": "why_note4, swoosh_up"
+  },
+  {
+   "n": 5,
+   "act": 1,
+   "text": "Some say, those numbers can't be real. Nobody gets that old.",
+   "ref": null,
+   "seconds": 3.8,
+   "signals": [
+    "hidden",
+    "person"
+   ],
+   "role": "HOOK",
+   "ideas": [
+    "stainedlight",
+    "smolder",
+    "smokereveal",
+    "sheetlight",
+    "seabed",
+    "roofdrip"
+   ],
+   "meaning": "some say those numbers can't be real",
+   "feeling": "curious",
+   "shows": "methuselah in field",
+   "device": "glitch",
+   "why": "some say those numbers can't be real: the picture jumps",
+   "moves": "the camera shows more and more",
+   "sound": "why_break"
+  },
+  {
+   "n": 6,
+   "act": 1,
+   "text": "Others say, they're real, and something broke.",
+   "ref": null,
+   "seconds": 2.5,
+   "signals": [
+    "list",
+    "hidden",
+    "person"
+   ],
+   "role": "HOOK",
+   "ideas": [
+    "smokereveal",
+    "sheetlight",
+    "seabed",
+    "roofdrip",
+    "redacted",
+    "nightvision"
+   ],
+   "meaning": "others say they're real and something broke",
+   "feeling": "tense",
+   "shows": "adam eve in garden",
+   "device": "mirrorcrack",
+   "why": "others say they're real and something broke",
+   "moves": "the camera goes along",
+   "sound": "glass"
+  },
+  {
+   "n": 7,
+   "act": 1,
+   "text": "Tonight, we'll look at both. And then we'll do some math with Methuselah's birthday.",
+   "ref": null,
+   "seconds": 4.8,
+   "signals": [
+    "time",
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "daynight",
+    "windowbeam",
+    "timetunnel",
+    "sunriser",
+    "searchbeam",
+    "outline"
+   ],
+   "meaning": "first both sides",
+   "feeling": "curious",
+   "shows": "in hills judea",
+   "device": "roadmap",
+   "why": "first both sides, then the math: two stops on the way",
+   "moves": "only the picture itself moves",
+   "sound": "pop, pop"
+  },
+  {
+   "n": 8,
+   "act": 1,
+   "text": "You only have to add three numbers, and you know in which year he died. And I had to read it twice.",
+   "ref": null,
+   "seconds": 7.3,
+   "signals": [
+    "time",
+    "number",
+    "you",
+    "danger",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "torchline",
+    "redsky",
+    "wildfire",
+    "wallshadow",
+    "timetunnel",
+    "sunshower"
+   ],
+   "meaning": "only three numbers to add",
+   "feeling": "curious",
+   "shows": "in library",
+   "device": "boxes",
+   "why": "only three numbers to add, and you know the year he died",
+   "moves": "the camera goes closer",
+   "sound": "pop, click, why_chord"
+  },
+  {
+   "n": 9,
+   "act": 1,
+   "text": "But first, be honest. Would you like to live nine hundred years? Yes, or no? Write it in the comments.",
+   "ref": null,
+   "seconds": 6.7,
+   "signals": [
+    "contrast",
+    "time",
+    "number",
+    "you",
+    "choice",
+    "person",
+    "structure"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "timetunnel",
+    "nightvision",
+    "fork",
+    "woodcut",
+    "rackfocus",
+    "hologram"
+   ],
+   "meaning": "would you like to live nine hundred years",
+   "feeling": "funny",
+   "shows": "in living day",
+   "device": "poll",
+   "why": "would you like to live nine hundred years, yes or no",
+   "moves": "the camera goes along",
+   "sound": "pop, typing"
+  },
+  {
+   "n": 10,
+   "act": 1,
+   "text": "And here's my deal with you.",
+   "ref": null,
+   "seconds": 2.2,
+   "signals": [
+    "you"
+   ],
+   "role": "",
+   "ideas": [
+    "rackfocus",
+    "hologram",
+    "freezeframe",
+    "wellshaft",
+    "searchbeam",
+    "potterwheel"
+   ],
+   "meaning": "my deal with you",
+   "feeling": "serious",
+   "shows": "in library",
+   "device": "seal",
+   "why": "my deal with you: a seal is pressed on it",
+   "moves": "the camera shows more and more",
+   "sound": "stamp"
+  },
+  {
+   "n": 11,
+   "act": 1,
+   "text": "If a short life still looks like nothing but a punishment to you at the end, you owe me nothing.",
+   "ref": null,
+   "seconds": 6.7,
+   "signals": [
+    "contrast",
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "freezeframe",
+    "doublexposure",
+    "rackfocus",
+    "hologram",
+    "zoomthrough",
+    "wipefog"
+   ],
+   "meaning": "if it still looks like a punishment you owe me nothing",
+   "feeling": "serious",
+   "shows": "in bedroom",
+   "device": "ledger",
+   "why": "if it still looks like a punishment you owe me nothing",
+   "moves": "the camera rises",
+   "sound": "amb_pencil, coin"
+  },
+  {
+   "n": 12,
+   "act": 1,
+   "text": "But if you see a gift in it, you subscribe. Ready? Then light the candles.",
+   "ref": null,
+   "seconds": 5.1,
+   "signals": [
+    "contrast",
+    "time",
+    "you",
+    "person"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "woodcut",
+    "timetunnel",
+    "sunriser",
+    "searchbeam",
+    "outline",
+    "neonword"
+   ],
+   "meaning": "but if you see a gift in it",
+   "feeling": "warm",
+   "shows": "in living day; in party room",
+   "device": "gift+btn",
+   "why": "but if you see a gift in it",
+   "moves": "the camera goes closer",
+   "sound": "pop, ding, flame_whoosh"
+  },
+  {
+   "n": 13,
+   "act": 2,
+   "text": "There's a chapter in the Bible that almost everybody skips. Genesis five. Only names and numbers.",
+   "ref": null,
+   "seconds": 5.4,
+   "signals": [
+    "number",
+    "proof",
+    "opinion",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "truth",
+    "file",
+    "rec",
+    "multiply",
+    "evidence",
+    "bookstacks"
+   ],
+   "meaning": "a chapter that almost everybody skips stands up out of the book",
+   "feeling": "curious",
+   "shows": "bible open in library",
+   "device": "popupbook",
+   "why": "a chapter that almost everybody skips stands up out of the book",
+   "moves": "the camera goes along",
+   "sound": "page_turn, why_note1"
+  },
+  {
+   "n": 14,
+   "act": 2,
+   "text": "Adam, nine hundred and thirty. Seth, nine hundred and twelve. Jared, nine hundred and sixty-two.",
+   "ref": null,
+   "seconds": 5.1,
+   "signals": [
+    "number",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "multiply",
+    "reveal",
+    "figure",
+    "timer",
+    "stairs",
+    "reasons"
+   ],
+   "meaning": "Adam",
+   "feeling": "curious",
+   "shows": "in field, shelf",
+   "device": "shelf",
+   "why": "Adam, Seth, Jared: three ages on a shelf",
+   "moves": "the camera goes closer",
+   "sound": "pop, pop, pop"
+  },
+  {
+   "n": 15,
+   "act": 2,
+   "text": "Think about what that means. You could sit at the table with your grandfather's grandfather's grandfather.",
+   "ref": null,
+   "seconds": 5.4,
+   "signals": [
+    "you",
+    "opinion",
+    "word",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "wellshaft",
+    "searchbeam",
+    "potterwheel",
+    "potshatter",
+    "outline",
+    "oillamp"
+   ],
+   "meaning": "you could sit at the table with five generations",
+   "feeling": "warm",
+   "shows": "five generations in dining",
+   "device": "goldenhour",
+   "why": "you could sit at the table with five generations",
+   "moves": "the camera goes along",
+   "sound": "amb_leaves, why_note1"
+  },
+  {
+   "n": 16,
+   "act": 2,
+   "text": "You could learn twenty jobs. You could be wrong for three hundred years, and still have time to say sorry.",
+   "ref": null,
+   "seconds": 6.7,
+   "signals": [
+    "time",
+    "number",
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "sunriser",
+    "outline",
+    "neonword",
+    "moonroom",
+    "longshadow",
+    "lightrain"
+   ],
+   "meaning": "twenty jobs",
+   "feeling": "funny",
+   "shows": "viewer walk in field; in dining",
+   "device": "daynight+figure",
+   "why": "twenty jobs, three hundred years of being wrong: the days race by",
+   "moves": "the camera shows more and more",
+   "sound": "pop, tick, why_note1"
+  },
+  {
+   "n": 17,
+   "act": 2,
+   "text": "But read it out loud, and you hear something like a bell. After every name.",
+   "ref": null,
+   "seconds": 5.1,
+   "signals": [
+    "contrast",
+    "time",
+    "you",
+    "person"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "neonword",
+    "moonroom",
+    "longshadow",
+    "lightrain",
+    "goldenhour",
+    "fireflies"
+   ],
+   "meaning": "read it out loud and something rings after every name",
+   "feeling": "tense",
+   "shows": "bible open in library",
+   "device": "lightpulse",
+   "why": "read it out loud and something rings after every name: rings go out like from a bell",
+   "moves": "the camera rises",
+   "sound": "hammer_clang"
+  },
+  {
+   "n": 18,
+   "act": 2,
+   "text": "\"Then he died.\"",
+   "ref": "Genesis 5:5",
+   "seconds": 1.2,
+   "signals": [
+    "quote",
+    "time",
+    "danger",
+    "person",
+    "quote"
+   ],
+   "role": "",
+   "ideas": [
+    "torchline",
+    "redsky",
+    "wildfire",
+    "wallshadow",
+    "sunshower",
+    "starword"
+   ],
+   "meaning": "the bell of this chapter",
+   "feeling": "sad",
+   "shows": "the page Genesis 5:5, the words light up with the voice",
+   "device": "verse",
+   "why": "the bell of this chapter: then he died",
+   "moves": "the camera goes closer",
+   "sound": "page_turn, boom_low@:died"
+  },
+  {
+   "n": 19,
+   "act": 2,
+   "text": "Nine hundred and thirty years. Then he died. Nine hundred and twelve years. Then he died.",
+   "ref": null,
+   "seconds": 5.4,
+   "signals": [
+    "time",
+    "number",
+    "danger",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "wildfire",
+    "wallshadow",
+    "sunshower",
+    "skyfire",
+    "rainfall",
+    "moonclouds"
+   ],
+   "meaning": "nine hundred and thirty",
+   "feeling": "sad",
+   "shows": "in graveyard",
+   "device": "flap",
+   "why": "nine hundred and thirty, died, nine hundred and twelve, died: the board turns",
+   "moves": "the camera goes closer",
+   "sound": "tick, tick, boom_low"
+  },
+  {
+   "n": 20,
+   "act": 2,
+   "text": "Only one man gets another ending. Enoch. But he'll get his own film.",
+   "ref": null,
+   "seconds": 4.4,
+   "signals": [
+    "contrast",
+    "number",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "zoomthrough",
+    "wipefog",
+    "whippan",
+    "watercolour",
+    "vhs",
+    "veiltear"
+   ],
+   "meaning": "only Enoch gets another ending",
+   "feeling": "wonder",
+   "shows": "prophet in hills judea",
+   "device": "ascension",
+   "why": "only Enoch gets another ending: he goes up in light",
+   "moves": "the camera shows more and more",
+   "sound": "choir_swell"
+  },
+  {
+   "n": 21,
+   "act": 2,
+   "text": "So even the longest life in the world ends with the same three words.",
+   "ref": null,
+   "seconds": 4.8,
+   "signals": [
+    "cause",
+    "number",
+    "many",
+    "person",
+    "structure"
+   ],
+   "role": "",
+   "ideas": [
+    "disc",
+    "medal",
+    "tiltshift",
+    "reasons",
+    "multiply",
+    "whitebirds"
+   ],
+   "meaning": "even the longest life runs out",
+   "feeling": "sad",
+   "shows": "in graveyard",
+   "device": "hourglass",
+   "why": "even the longest life runs out: the sand falls",
+   "moves": "the camera goes along",
+   "sound": "why_note3"
+  },
+  {
+   "n": 22,
+   "act": 3,
+   "text": "So, are those numbers real?",
+   "ref": null,
+   "seconds": 1.9,
+   "signals": [
+    "question",
+    "cause",
+    "hidden",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "sunface",
+    "seabed",
+    "roofdrip",
+    "glassword",
+    "glassbreak",
+    "fuse"
+   ],
+   "meaning": "are those numbers real",
+   "feeling": "curious",
+   "shows": "in library",
+   "device": "bookstacks",
+   "why": "are those numbers real: two stacks of books",
+   "moves": "the camera goes closer",
+   "sound": "thud, thud"
+  },
+  {
+   "n": 23,
+   "act": 3,
+   "text": "The first side says, of course. The world was young. People were still close to the way God had made them.",
+   "ref": null,
+   "seconds": 7.0,
+   "signals": [
+    "proof",
+    "many",
+    "person",
+    "structure"
+   ],
+   "role": "",
+   "ideas": [
+    "bookstacks",
+    "tiltshift",
+    "medal",
+    "whitebirds",
+    "tidalwave",
+    "stampede"
+   ],
+   "meaning": "the world was young and close to the way God had made it",
+   "feeling": "warm",
+   "shows": "adam eve in paradise",
+   "device": "blossoms",
+   "why": "the world was young and close to the way God had made it: blossoms",
+   "moves": "the camera goes along",
+   "sound": "amb_leaves, sparkle"
+  },
+  {
+   "n": 24,
+   "act": 3,
+   "text": "And the Bible writes it down like a register. So many years, then a son. So many years, then the end.",
+   "ref": null,
+   "seconds": 7.0,
+   "signals": [
+    "cause",
+    "time",
+    "proof",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "longshadow",
+    "goldenhour",
+    "leaflight",
+    "windowbeam",
+    "sunriser",
+    "neonword"
+   ],
+   "meaning": "the Bible writes it down like a register",
+   "feeling": "serious",
+   "shows": "in library",
+   "device": "page",
+   "why": "the Bible writes it down like a register: years, a son, years, the end",
+   "moves": "the camera shows more and more",
+   "sound": "page_turn, amb_pencil"
+  },
+  {
+   "n": 25,
+   "act": 3,
+   "text": "The other side says, look at the neighbors. In old Sumer, there was a list of kings who lived before a great flood.",
+   "ref": null,
+   "seconds": 7.7,
+   "signals": [
+    "time",
+    "proof",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "leaflight",
+    "windowbeam",
+    "sunriser",
+    "neonword",
+    "moonroom",
+    "longshadow"
+   ],
+   "meaning": "the neighbors in old Sumer had a list of kings before a flood",
+   "feeling": "shock",
+   "shows": "sumer king in babylon",
+   "device": "papercut",
+   "why": "the neighbors in old Sumer had a list of kings before a flood",
+   "moves": "the camera rises",
+   "sound": "why_note2"
+  },
+  {
+   "n": 26,
+   "act": 3,
+   "text": "And the first king on that list rules for twenty-eight thousand eight hundred years.",
+   "ref": null,
+   "seconds": 4.8,
+   "signals": [
+    "time",
+    "number",
+    "king",
+    "structure"
+   ],
+   "role": "",
+   "ideas": [
+    "nebula",
+    "goldshine",
+    "glory",
+    "halospin",
+    "sunriser",
+    "neonword"
+   ],
+   "meaning": "the first king rules for 28",
+   "feeling": "shock",
+   "shows": "in babylon",
+   "device": "arrowshot",
+   "why": "the first king rules for 28,800 years: the arrow flies and flies",
+   "moves": "only the picture itself moves",
+   "sound": "whip, why_note2"
+  },
+  {
+   "n": 27,
+   "act": 3,
+   "text": "So what if a huge number only meant, this man was great? It didn't have to be a birth certificate.",
+   "ref": null,
+   "seconds": 6.7,
+   "signals": [
+    "cause",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "domino",
+    "figure",
+    "rewind",
+    "reasons",
+    "bubblepic",
+    "wordcloud"
+   ],
+   "meaning": "a huge number could mean this man was great",
+   "feeling": "curious",
+   "shows": "the picture stays and the words land",
+   "device": "peel",
+   "why": "a huge number could mean this man was great: what is under the number",
+   "moves": "the camera goes closer",
+   "sound": "paper_snap"
+  },
+  {
+   "n": 28,
+   "act": 3,
+   "text": "And next to that list, the Bible sounds almost modest.",
+   "ref": null,
+   "seconds": 3.5,
+   "signals": [
+    "proof",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "rec",
+    "evidence",
+    "desk",
+    "redacted",
+    "page",
+    "bubblepic"
+   ],
+   "meaning": "next to the king of that list the Bible sounds modest",
+   "feeling": "funny",
+   "shows": "in babylon",
+   "device": "giants",
+   "why": "next to the king of that list the Bible sounds modest",
+   "moves": "the camera shows more and more",
+   "sound": "thud, pop"
+  },
+  {
+   "n": 29,
+   "act": 3,
+   "text": "Good Christians think differently about it. I won't fight with you over that.",
+   "ref": null,
+   "seconds": 4.4,
+   "signals": [
+    "you",
+    "opinion",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "potterwheel",
+    "potshatter",
+    "oillamp",
+    "lightrain",
+    "fireflies",
+    "doorlight"
+   ],
+   "meaning": "good Christians think differently about it",
+   "feeling": "curious",
+   "shows": "in church old",
+   "device": "venn",
+   "why": "good Christians think differently about it, no fight",
+   "moves": "the camera goes along",
+   "sound": "why_note1"
+  },
+  {
+   "n": 30,
+   "act": 3,
+   "text": "Because both sides see the same thing when they keep reading. The numbers fall.",
+   "ref": null,
+   "seconds": 4.8,
+   "signals": [
+    "cause",
+    "person",
+    "answer"
+   ],
+   "role": "",
+   "ideas": [
+    "supernova",
+    "silhouette",
+    "projector",
+    "prisonbars",
+    "prism",
+    "ophanim"
+   ],
+   "meaning": "both sides see that the numbers fall",
+   "feeling": "shock",
+   "shows": "viewer in autumn",
+   "device": "leavesfall",
+   "why": "both sides see that the numbers fall: leaves",
+   "moves": "the camera goes closer",
+   "sound": "amb_leaves, why_note3"
+  },
+  {
+   "n": 31,
+   "act": 4,
+   "text": "Noah still gets nine hundred and fifty. And in his lifetime, the flood comes.",
+   "ref": null,
+   "seconds": 4.8,
+   "signals": [
+    "number",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "timer",
+    "stairs",
+    "reasons",
+    "hourglass",
+    "flap",
+    "bubblepic"
+   ],
+   "meaning": "Noah still gets 950",
+   "feeling": "tense",
+   "shows": "noah old in field",
+   "device": "stormfront",
+   "why": "Noah still gets 950, and in his lifetime the flood comes",
+   "moves": "the camera goes along",
+   "sound": "wind_gust, thunder"
+  },
+  {
+   "n": 32,
+   "act": 4,
+   "text": "His son Shem gets six hundred.",
+   "ref": null,
+   "seconds": 2.2,
+   "signals": [
+    "number",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "reasons",
+    "hourglass",
+    "flap",
+    "bubblepic",
+    "wordcloud",
+    "pointers"
+   ],
+   "meaning": "his son Shem gets six hundred",
+   "feeling": "serious",
+   "shows": "the words \"600\"",
+   "device": "sandwriting",
+   "why": "his son Shem gets six hundred: written in the sand",
+   "moves": "the camera shows more and more",
+   "sound": "why_note1"
+  },
+  {
+   "n": 33,
+   "act": 4,
+   "text": "A few names later, Peleg. Two hundred and thirty-nine.",
+   "ref": null,
+   "seconds": 3.2,
+   "signals": [
+    "time",
+    "number",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "sunriser",
+    "neonword",
+    "moonroom",
+    "longshadow",
+    "goldenhour",
+    "treegrow"
+   ],
+   "meaning": "Peleg",
+   "feeling": "serious",
+   "shows": "the words \"239\"",
+   "device": "woodcarve",
+   "why": "Peleg, two hundred and thirty-nine: cut into wood",
+   "moves": "the camera rises",
+   "sound": "rock_strike"
+  },
+  {
+   "n": 34,
+   "act": 4,
+   "text": "Abraham, a hundred and seventy-five.",
+   "ref": null,
+   "seconds": 1.9,
+   "signals": [
+    "number",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "flap",
+    "bubblepic",
+    "wordcloud",
+    "pointers",
+    "multiply",
+    "ruler"
+   ],
+   "meaning": "Abraham",
+   "feeling": "shock",
+   "shows": "the words \"175\"",
+   "device": "starword",
+   "why": "Abraham, a hundred and seventy-five: written in his stars",
+   "moves": "the camera goes closer",
+   "sound": "sparkle"
+  },
+  {
+   "n": 35,
+   "act": 4,
+   "text": "Moses, a hundred and twenty.",
+   "ref": null,
+   "seconds": 1.9,
+   "signals": [
+    "number",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "wordcloud",
+    "pointers",
+    "multiply",
+    "ruler",
+    "meter",
+    "reveal"
+   ],
+   "meaning": "Moses",
+   "feeling": "serious",
+   "shows": "moses lead in desert road",
+   "device": "dustdevil",
+   "why": "Moses, a hundred and twenty, in the desert wind",
+   "moves": "the camera shows more and more",
+   "sound": "wind_gust"
+  },
+  {
+   "n": 36,
+   "act": 4,
+   "text": "And King David? He's an old man at seventy.",
+   "ref": null,
+   "seconds": 3.2,
+   "signals": [
+    "king",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "glory",
+    "firewheel",
+    "halospin",
+    "brandmark",
+    "nebula",
+    "goldshine"
+   ],
+   "meaning": "King David is an old man at seventy",
+   "feeling": "shock",
+   "shows": "david harp in song room the words \"70\"",
+   "device": "oldfilm",
+   "why": "King David is an old man at seventy",
+   "moves": "the camera shows more and more",
+   "sound": "amb_film, why_note3"
+  },
+  {
+   "n": 37,
+   "act": 4,
+   "text": "It's like a lamp, and somebody is slowly turning it down.",
+   "ref": null,
+   "seconds": 3.8,
+   "signals": [
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "reveal",
+    "figure",
+    "wordburn",
+    "woodcarve",
+    "witheredtree",
+    "wineturn"
+   ],
+   "meaning": "somebody is slowly turning the light down",
+   "feeling": "sad",
+   "shows": "in song room",
+   "device": "candle",
+   "why": "somebody is slowly turning the light down",
+   "moves": "the camera goes along",
+   "sound": "amb_fire_soft, why_note3"
+  },
+  {
+   "n": 38,
+   "act": 4,
+   "text": "And old Jacob notices it himself. He's standing in front of Pharaoh, and the king asks him how old he is.",
+   "ref": null,
+   "seconds": 7.0,
+   "signals": [
+    "king",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "halospin",
+    "brandmark",
+    "nebula",
+    "goldshine",
+    "glory",
+    "firewheel"
+   ],
+   "meaning": "old Jacob stands in front of Pharaoh",
+   "feeling": "curious",
+   "shows": "jacob old, pharaoh point in egypt hall",
+   "device": "mosaic",
+   "why": "old Jacob stands in front of Pharaoh",
+   "moves": "the camera goes closer",
+   "sound": "why_note1"
+  },
+  {
+   "n": 39,
+   "act": 4,
+   "text": "\"Few and evil have been the days of the years of my life.\"",
+   "ref": "Genesis 47:9",
+   "seconds": 4.4,
+   "signals": [
+    "quote",
+    "time",
+    "sin",
+    "person",
+    "quote"
+   ],
+   "role": "",
+   "ideas": [
+    "whirlpool",
+    "volcano",
+    "strobe",
+    "starword",
+    "lightwrite",
+    "inferno"
+   ],
+   "meaning": "an old man's answer",
+   "feeling": "shock",
+   "shows": "the page Genesis 47:9, the words light up with the voice",
+   "device": "verse",
+   "why": "an old man's answer: few and evil",
+   "moves": "the camera goes closer",
+   "sound": "page_turn, why_note3@:Few"
+  },
+  {
+   "n": 40,
+   "act": 4,
+   "text": "He's a hundred and thirty when he says that. And to him, it feels short!",
+   "ref": null,
+   "seconds": 5.1,
+   "signals": [
+    "number",
+    "proof",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "desk",
+    "redacted",
+    "page",
+    "file",
+    "rec",
+    "multiply"
+   ],
+   "meaning": "a hundred and thirty",
+   "feeling": "funny",
+   "shows": "jacob old in egypt hall",
+   "device": "comicpop",
+   "why": "a hundred and thirty, and to him it feels short",
+   "moves": "the camera goes along",
+   "sound": "boing"
+  },
+  {
+   "n": 41,
+   "act": 4,
+   "text": "So who's turning the lamp down? And why?",
+   "ref": null,
+   "seconds": 2.8,
+   "signals": [
+    "question",
+    "cause",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "fuse",
+    "furnace",
+    "window",
+    "quietline",
+    "depth",
+    "sunface"
+   ],
+   "meaning": "who's turning the lamp down",
+   "feeling": "curious",
+   "shows": "the picture stays and the words land",
+   "device": "keyhole",
+   "why": "who's turning the lamp down, and why: a look through the keyhole",
+   "moves": "the camera shows more and more",
+   "sound": "door_creak, why_note4"
+  },
+  {
+   "n": 42,
+   "act": 5,
+   "text": "The Bible gives us one sentence from God about it. It comes right before the flood.",
+   "ref": null,
+   "seconds": 5.4,
+   "signals": [
+    "time",
+    "number",
+    "you",
+    "proof",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "lightrain",
+    "fireflies",
+    "doorlight",
+    "daynight",
+    "godrays",
+    "glassword"
+   ],
+   "meaning": "one sentence from God",
+   "feeling": "tense",
+   "shows": "noah old in hills judea",
+   "device": "thunder",
+   "why": "one sentence from God, right before the flood",
+   "moves": "the camera rises",
+   "sound": "amb_storm, thunder"
+  },
+  {
+   "n": 43,
+   "act": 5,
+   "text": "\"My Spirit will not strive with man forever, because he also is flesh; so his days will be one hundred twenty years.\"",
+   "ref": "Genesis 6:3",
+   "seconds": 7.3,
+   "signals": [
+    "quote",
+    "contrast",
+    "cause",
+    "time",
+    "number",
+    "person",
+    "answer",
+    "quote"
+   ],
+   "role": "",
+   "ideas": [
+    "starword",
+    "lightwrite",
+    "moonroom",
+    "longshadow",
+    "goldenhour",
+    "scrollopen"
+   ],
+   "meaning": "the sentence itself",
+   "feeling": "serious",
+   "shows": "the page Genesis 6:3, the words light up with the voice",
+   "device": "verse",
+   "why": "the sentence itself: one hundred twenty years",
+   "moves": "the camera goes closer",
+   "sound": "page_turn, boom_low@:hundred"
+  },
+  {
+   "n": 44,
+   "act": 5,
+   "text": "And even here, people read it in two ways.",
+   "ref": null,
+   "seconds": 3.2,
+   "signals": [
+    "number",
+    "many"
+   ],
+   "role": "",
+   "ideas": [
+    "multiply",
+    "disc",
+    "whitebirds",
+    "tidalwave",
+    "stampede",
+    "spread"
+   ],
+   "meaning": "people read it in two ways",
+   "feeling": "curious",
+   "shows": "scribe in library",
+   "device": "cubeturn",
+   "why": "people read it in two ways: the other side of the cube",
+   "moves": "the camera goes closer",
+   "sound": "whoosh_soft"
+  },
+  {
+   "n": 45,
+   "act": 5,
+   "text": "Some say, that's the new limit. From now on, a hundred and twenty at the most.",
+   "ref": null,
+   "seconds": 5.4,
+   "signals": [
+    "number",
+    "change",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "goldbody",
+    "dustbreath",
+    "witheredtree",
+    "wallcrumble",
+    "vinegrow",
+    "upsidedown"
+   ],
+   "meaning": "some say it's the new limit",
+   "feeling": "serious",
+   "shows": "the picture stays and the words land",
+   "device": "wall2",
+   "why": "some say it's the new limit: a wall with 120 on it",
+   "moves": "the camera shows more and more",
+   "sound": "stone_roll"
+  },
+  {
+   "n": 46,
+   "act": 5,
+   "text": "But wait. After that, Shem still lives six hundred years. And Abraham gets older than that, too.",
+   "ref": null,
+   "seconds": 5.7,
+   "signals": [
+    "contrast",
+    "time",
+    "number",
+    "person"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "moonroom",
+    "longshadow",
+    "goldenhour",
+    "treegrow",
+    "skyfire",
+    "rainfall"
+   ],
+   "meaning": "but Shem and Abraham get older than that",
+   "feeling": "shock",
+   "shows": "in hills judea the words \"120\"",
+   "device": "wallcrumble",
+   "why": "but Shem and Abraham get older than that: the limit crumbles",
+   "moves": "the camera goes along",
+   "sound": "rock_strike, stone_roll"
+  },
+  {
+   "n": 47,
+   "act": 5,
+   "text": "So others say, no, it's a countdown. A hundred and twenty years until the flood. Time to turn around.",
+   "ref": null,
+   "seconds": 6.4,
+   "signals": [
+    "cause",
+    "time",
+    "number",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "goldenhour",
+    "treegrow",
+    "skyfire",
+    "rainfall",
+    "moonclouds",
+    "manna"
+   ],
+   "meaning": "others say it's a countdown to the flood",
+   "feeling": "tense",
+   "shows": "noah old in field",
+   "device": "fuse",
+   "why": "others say it's a countdown to the flood",
+   "moves": "the camera goes closer",
+   "sound": "tick, tick, thunder"
+  },
+  {
+   "n": 48,
+   "act": 5,
+   "text": "I can't tell you for sure which one is right.",
+   "ref": null,
+   "seconds": 3.5,
+   "signals": [
+    "number",
+    "you"
+   ],
+   "role": "",
+   "ideas": [
+    "oillamp",
+    "doorlight",
+    "dissolvedust",
+    "anointoil",
+    "rackfocus",
+    "hologram"
+   ],
+   "meaning": "I can not tell for sure",
+   "feeling": "serious",
+   "shows": "in library",
+   "device": "quietline",
+   "why": "I can not tell for sure: one honest line",
+   "moves": "the camera goes along",
+   "sound": "why_note1"
+  },
+  {
+   "n": 49,
+   "act": 5,
+   "text": "But look at the reason. What did God see down there?",
+   "ref": null,
+   "seconds": 3.8,
+   "signals": [
+    "question",
+    "contrast",
+    "hidden",
+    "person"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "glassbreak",
+    "tileflip",
+    "peel",
+    "nightvision",
+    "roofdrip",
+    "glassword"
+   ],
+   "meaning": "what did God see down there",
+   "feeling": "awe",
+   "shows": "the picture stays and the words land",
+   "device": "planetrise",
+   "why": "what did God see down there: the world from above",
+   "moves": "the camera shows more and more",
+   "sound": "amb_deep, why_note4"
+  },
+  {
+   "n": 50,
+   "act": 5,
+   "text": "\"Every imagination of the thoughts of man's heart was continually only evil.\"",
+   "ref": "Genesis 6:5",
+   "seconds": 4.1,
+   "signals": [
+    "quote",
+    "sin",
+    "heart",
+    "person",
+    "quote"
+   ],
+   "role": "",
+   "ideas": [
+    "lavaflow",
+    "forge",
+    "fogmirror",
+    "firetongues",
+    "emberheart",
+    "burnedge"
+   ],
+   "meaning": "what he saw",
+   "feeling": "tense",
+   "shows": "the page Genesis 6:5, the words light up with the voice",
+   "device": "verse",
+   "why": "what he saw: continually only evil",
+   "moves": "the camera goes closer",
+   "sound": "page_turn, boom_low@:evil"
+  },
+  {
+   "n": 51,
+   "act": 5,
+   "text": "And it hurt him. The next verse says that it grieved him in his heart.",
+   "ref": null,
+   "seconds": 5.1,
+   "signals": [
+    "heart",
+    "proof"
+   ],
+   "role": "",
+   "ideas": [
+    "thunder",
+    "stormfront",
+    "planetrise",
+    "mirrorworld",
+    "emberheart",
+    "drought"
+   ],
+   "meaning": "it hurt him",
+   "feeling": "sad",
+   "shows": "in hills judea",
+   "device": "teardrop",
+   "why": "it hurt him, it grieved him in his heart: a tear falls",
+   "moves": "the camera rises",
+   "sound": "why_note3"
+  },
+  {
+   "n": 52,
+   "act": 6,
+   "text": "And now turn the question around.",
+   "ref": null,
+   "seconds": 2.2,
+   "signals": [],
+   "role": "",
+   "ideas": [
+    "wordburn",
+    "woodcarve",
+    "witheredtree",
+    "wineturn",
+    "windlines",
+    "whitebirds"
+   ],
+   "meaning": "now turn the question around",
+   "feeling": "curious",
+   "shows": "viewer in field",
+   "device": "upsidedown",
+   "why": "now turn the question around",
+   "moves": "the camera goes closer",
+   "sound": "whip"
+  },
+  {
+   "n": 53,
+   "act": 6,
+   "text": "We always ask, what could a good person do with nine hundred years?",
+   "ref": null,
+   "seconds": 4.4,
+   "signals": [
+    "question",
+    "time",
+    "number",
+    "again",
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "daynight",
+    "poll",
+    "godrays",
+    "glassword",
+    "sunface",
+    "searchbeam"
+   ],
+   "meaning": "what could a good person do with nine hundred years",
+   "feeling": "hope",
+   "shows": "calcutta in garden",
+   "device": "grassgrow",
+   "why": "what could a good person do with nine hundred years",
+   "moves": "the camera shows more and more",
+   "sound": "sparkle"
+  },
+  {
+   "n": 54,
+   "act": 6,
+   "text": "But what could a cruel one do?",
+   "ref": null,
+   "seconds": 2.5,
+   "signals": [
+    "question",
+    "contrast",
+    "number"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "window",
+    "whippan",
+    "watercolour",
+    "vhs",
+    "veiltear",
+    "upsidedown"
+   ],
+   "meaning": "but what could a cruel one do",
+   "feeling": "fear",
+   "shows": "tyrant in palace dark",
+   "device": "shadowpass",
+   "why": "but what could a cruel one do: a shadow goes over the throne",
+   "moves": "the camera goes along",
+   "sound": "why_shadow"
+  },
+  {
+   "n": 55,
+   "act": 6,
+   "text": "Think of the worst man in your history book. And now give him eight hundred more birthdays.",
+   "ref": null,
+   "seconds": 5.7,
+   "signals": [
+    "number",
+    "you",
+    "proof",
+    "opinion",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "dissolvedust",
+    "anointoil",
+    "rackfocus",
+    "hologram",
+    "freezeframe",
+    "watercolour"
+   ],
+   "meaning": "the worst man gets eight hundred more birthdays",
+   "feeling": "fear",
+   "shows": "tyrant, cake 969 in city wall",
+   "device": "bloodmoon",
+   "why": "the worst man gets eight hundred more birthdays",
+   "moves": "the camera goes closer",
+   "sound": "boom_low"
+  },
+  {
+   "n": 56,
+   "act": 6,
+   "text": "No funeral that ends the fear. Only him. And your children, and their children, and all of theirs.",
+   "ref": null,
+   "seconds": 6.1,
+   "signals": [
+    "list",
+    "you",
+    "heart",
+    "person",
+    "structure"
+   ],
+   "role": "",
+   "ideas": [
+    "mirrorworld",
+    "shelf",
+    "heartbeat",
+    "heart",
+    "planetrise",
+    "emberheart"
+   ],
+   "meaning": "no end of the fear",
+   "feeling": "sad",
+   "shows": "in city wall",
+   "device": "crowd",
+   "why": "no end of the fear: your children and their children and all of theirs",
+   "moves": "the camera goes along",
+   "sound": "amb_crowd, why_note3"
+  },
+  {
+   "n": 57,
+   "act": 6,
+   "text": "Or think of the person who hurt you the most. And you'd have to meet them at every family party. For nine hundred years.",
+   "ref": null,
+   "seconds": 8.0,
+   "signals": [
+    "time",
+    "number",
+    "you",
+    "choice",
+    "opinion",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "stage",
+    "godrays",
+    "glassword",
+    "fork",
+    "dial",
+    "btn"
+   ],
+   "meaning": "the person who hurt you at every family party",
+   "feeling": "tense",
+   "shows": "viewer sad, proud man in dining",
+   "device": "dollyzoom",
+   "why": "the person who hurt you at every family party, for nine hundred years",
+   "moves": "the camera shows more and more",
+   "sound": "why_note4, heartbeat"
+  },
+  {
+   "n": 58,
+   "act": 6,
+   "text": "And now your own worst habit. How strong would it be after seven centuries?",
+   "ref": null,
+   "seconds": 4.8,
+   "signals": [
+    "question",
+    "time",
+    "number",
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "glassword",
+    "sunface",
+    "searchbeam",
+    "outline",
+    "lightrain",
+    "fireflies"
+   ],
+   "meaning": "your worst habit after seven centuries pulls you down",
+   "feeling": "fear",
+   "shows": "the picture stays and the words land",
+   "device": "whirlpool",
+   "why": "your worst habit after seven centuries pulls you down",
+   "moves": "the camera rises",
+   "sound": "amb_sea, boom_low"
+  },
+  {
+   "n": 59,
+   "act": 6,
+   "text": "A long life doesn't make you good. It only makes you more of what you already are.",
+   "ref": null,
+   "seconds": 5.7,
+   "signals": [
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "rackfocus",
+    "hologram",
+    "freezeframe",
+    "watercolour",
+    "vhs",
+    "veiltear"
+   ],
+   "meaning": "a long life only makes you more of what you already are",
+   "feeling": "serious",
+   "shows": "viewer in bedroom",
+   "device": "mirrorworld",
+   "why": "a long life only makes you more of what you already are",
+   "moves": "the camera goes closer",
+   "sound": "why_note2"
+  },
+  {
+   "n": 60,
+   "act": 6,
+   "text": "So maybe a shorter life isn't only a punishment. Maybe it's also a wall. And the evil runs into it.",
+   "ref": null,
+   "seconds": 6.7,
+   "signals": [
+    "cause",
+    "run",
+    "sin",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "firetongues",
+    "underwater",
+    "whirlpool",
+    "volcano",
+    "strobe",
+    "seabed"
+   ],
+   "meaning": "maybe it's also a wall",
+   "feeling": "hope",
+   "shows": "in hills judea",
+   "device": "shield",
+   "why": "maybe it's also a wall, and the evil runs into it",
+   "moves": "the camera shows more and more",
+   "sound": "hit, thud"
+  },
+  {
+   "n": 61,
+   "act": 7,
+   "text": "And we've seen that wall before. On the very first pages.",
+   "ref": null,
+   "seconds": 3.8,
+   "signals": [
+    "time",
+    "you",
+    "person",
+    "structure"
+   ],
+   "role": "",
+   "ideas": [
+    "searchbeam",
+    "outline",
+    "lightrain",
+    "fireflies",
+    "doorlight",
+    "daynight"
+   ],
+   "meaning": "we've seen that wall on the first pages",
+   "feeling": "curious",
+   "shows": "viewer in hills judea",
+   "device": "filmstrip",
+   "why": "we've seen that wall on the first pages: back through the pictures",
+   "moves": "the camera goes along",
+   "sound": "amb_film, page_turn"
+  },
+  {
+   "n": 62,
+   "act": 7,
+   "text": "In the garden of Eden, there's another tree. The tree of life.",
+   "ref": null,
+   "seconds": 4.1,
+   "signals": [
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "witheredtree",
+    "wineturn",
+    "windlines",
+    "whitebirds",
+    "whirlwind",
+    "wetglass"
+   ],
+   "meaning": "another tree",
+   "feeling": "awe",
+   "shows": "tree life in paradise",
+   "device": "godrays",
+   "why": "another tree, the tree of life, in beams of light",
+   "moves": "the camera goes closer",
+   "sound": "choir_swell"
+  },
+  {
+   "n": 63,
+   "act": 7,
+   "text": "And after Adam and Eve have eaten the wrong fruit, God does something that looks cruel. He closes the way to it.",
+   "ref": null,
+   "seconds": 7.3,
+   "signals": [
+    "time",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "skyfire",
+    "rainfall",
+    "moonclouds",
+    "manna",
+    "leavesfall",
+    "inferno"
+   ],
+   "meaning": "God closes the way",
+   "feeling": "tense",
+   "shows": "cherub sword in eden gate",
+   "device": "firesword",
+   "why": "God closes the way: a flaming sword",
+   "moves": "the camera goes along",
+   "sound": "flame_whoosh, door_creak"
+  },
+  {
+   "n": 64,
+   "act": 7,
+   "text": "\"Lest he reach out his hand, and also take of the tree of life, and eat, and live forever.\"",
+   "ref": "Genesis 3:22",
+   "seconds": 6.4,
+   "signals": [
+    "quote",
+    "list",
+    "person",
+    "quote"
+   ],
+   "role": "",
+   "ideas": [
+    "stonecarve",
+    "scrollopen",
+    "sandwriting",
+    "fogmirror",
+    "bubblepic",
+    "strips"
+   ],
+   "meaning": "the reason is strange",
+   "feeling": "serious",
+   "shows": "the page Genesis 3:22, the words light up with the voice",
+   "device": "verse",
+   "why": "the reason is strange: and live forever",
+   "moves": "the camera goes closer",
+   "sound": "page_turn, why_note4@:forever"
+  },
+  {
+   "n": 65,
+   "act": 7,
+   "text": "Why not? Isn't it good to live forever?",
+   "ref": null,
+   "seconds": 2.8,
+   "signals": [
+    "question",
+    "contrast",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "watercolour",
+    "vhs",
+    "veiltear",
+    "upsidedown",
+    "thermal",
+    "stainedglass"
+   ],
+   "meaning": "isn't it good to live forever",
+   "feeling": "wonder",
+   "shows": "viewer in hills judea",
+   "device": "aurora",
+   "why": "isn't it good to live forever: lights in the sky",
+   "moves": "the camera shows more and more",
+   "sound": "sparkle"
+  },
+  {
+   "n": 66,
+   "act": 7,
+   "text": "Not like this. Not with the shame, and the lies, and a brother who kills his brother.",
+   "ref": null,
+   "seconds": 5.7,
+   "signals": [
+    "contrast",
+    "list",
+    "lie",
+    "sin",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "glitch",
+    "seabed",
+    "mask",
+    "whirlpool",
+    "volcano",
+    "firetongues"
+   ],
+   "meaning": "not with the shame",
+   "feeling": "sad",
+   "shows": "in field, three",
+   "device": "three",
+   "why": "not with the shame, the lies, and a brother who kills his brother",
+   "moves": "the camera rises",
+   "sound": "thud, thud, thud"
+  },
+  {
+   "n": 67,
+   "act": 7,
+   "text": "Imagine that you're very sick, and you can never die, and you can never get well.",
+   "ref": null,
+   "seconds": 5.4,
+   "signals": [
+    "list",
+    "you",
+    "danger",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "sunshower",
+    "heartbeat",
+    "hangclouds",
+    "firetext",
+    "firehail",
+    "filmburn"
+   ],
+   "meaning": "very sick and you can never die and never get well",
+   "feeling": "sad",
+   "shows": "sick bed in hospital night",
+   "device": "prisonbars",
+   "why": "very sick and you can never die and never get well: like a prison",
+   "moves": "the camera goes closer",
+   "sound": "heartbeat, why_note3"
+  },
+  {
+   "n": 68,
+   "act": 7,
+   "text": "God didn't lock that door because he'd stopped loving them. He locked it so that it wouldn't stay like this forever.",
+   "ref": null,
+   "seconds": 7.0,
+   "signals": [
+    "cause",
+    "person",
+    "answer"
+   ],
+   "role": "",
+   "ideas": [
+    "projector",
+    "prisonbars",
+    "prism",
+    "ophanim",
+    "morningroom",
+    "moonphases"
+   ],
+   "meaning": "he locked it so that it wouldn't stay like this forever",
+   "feeling": "warm",
+   "shows": "in eden gate",
+   "device": "lock",
+   "why": "he locked it so that it wouldn't stay like this forever",
+   "moves": "the camera shows more and more",
+   "sound": "click, choir_swell"
+  },
+  {
+   "n": 69,
+   "act": 8,
+   "text": "And now the math that I promised you. You can check it at home. It's all in Genesis five and seven.",
+   "ref": null,
+   "seconds": 7.0,
+   "signals": [
+    "number",
+    "you",
+    "prophecy",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "freezeframe",
+    "veiltear",
+    "upsidedown",
+    "thermal",
+    "stitch",
+    "step"
+   ],
+   "meaning": "the math that I promised",
+   "feeling": "curious",
+   "shows": "in library",
+   "device": "pen",
+   "why": "the math that I promised, you can check it at home",
+   "moves": "the camera goes along",
+   "sound": "amb_pencil"
+  },
+  {
+   "n": 70,
+   "act": 8,
+   "text": "Methuselah is a hundred and eighty-seven when his son Lamech is born.",
+   "ref": null,
+   "seconds": 4.1,
+   "signals": [
+    "number",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "ruler",
+    "meter",
+    "windlines",
+    "whitebirds",
+    "whirlwind",
+    "wetglass"
+   ],
+   "meaning": "Methuselah is 187 when Lamech is born",
+   "feeling": "joy",
+   "shows": "methuselah, mother basket in field",
+   "device": "sunshower",
+   "why": "Methuselah is 187 when Lamech is born",
+   "moves": "the camera goes closer",
+   "sound": "pop"
+  },
+  {
+   "n": 71,
+   "act": 8,
+   "text": "Lamech is a hundred and eighty-two when his son Noah is born.",
+   "ref": null,
+   "seconds": 4.1,
+   "signals": [
+    "number",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "windlines",
+    "whitebirds",
+    "whirlwind",
+    "wetglass",
+    "wavecrash",
+    "waterword"
+   ],
+   "meaning": "Lamech is 182 when Noah is born",
+   "feeling": "calm",
+   "shows": "father child in old village",
+   "device": "moonphases",
+   "why": "Lamech is 182 when Noah is born: moons go by",
+   "moves": "the camera goes along",
+   "sound": "pop"
+  },
+  {
+   "n": 72,
+   "act": 8,
+   "text": "And Noah is six hundred when the flood comes.",
+   "ref": null,
+   "seconds": 3.2,
+   "signals": [
+    "number",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "whirlwind",
+    "wetglass",
+    "wavecrash",
+    "waterword",
+    "waterpour",
+    "waterline"
+   ],
+   "meaning": "Noah is 600 when the flood comes",
+   "feeling": "tense",
+   "shows": "ark in hills judea",
+   "device": "cloudburst",
+   "why": "Noah is 600 when the flood comes: the wall of rain",
+   "moves": "the camera shows more and more",
+   "sound": "amb_rain, thunder"
+  },
+  {
+   "n": 73,
+   "act": 8,
+   "text": "So, a hundred and eighty-seven, plus a hundred and eighty-two, plus six hundred.",
+   "ref": null,
+   "seconds": 4.4,
+   "signals": [
+    "cause",
+    "number",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "reasons",
+    "rewind",
+    "domino",
+    "wavecrash",
+    "waterword",
+    "waterpour"
+   ],
+   "meaning": "three numbers on the board",
+   "feeling": "curious",
+   "shows": "the words \"187 + 182 + 600\"",
+   "device": "chalkboard",
+   "why": "three numbers on the board",
+   "moves": "the camera rises",
+   "sound": "amb_pencil, tick"
+  },
+  {
+   "n": 74,
+   "act": 8,
+   "text": "Nine hundred and sixty-nine. Do you recognize that number?",
+   "ref": null,
+   "seconds": 3.2,
+   "signals": [
+    "question",
+    "number",
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "knock",
+    "heart",
+    "poll",
+    "upsidedown",
+    "thermal",
+    "step"
+   ],
+   "meaning": "nine hundred and sixty-nine",
+   "feeling": "shock",
+   "shows": "the words \"969\"",
+   "device": "goldshine",
+   "why": "nine hundred and sixty-nine: you know this number",
+   "moves": "the camera goes closer",
+   "sound": "why_chord"
+  },
+  {
+   "n": 75,
+   "act": 8,
+   "text": "That's his whole life. The oldest man in the Bible dies in the year of the flood.",
+   "ref": null,
+   "seconds": 5.7,
+   "signals": [
+    "time",
+    "proof",
+    "many",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "moonclouds",
+    "manna",
+    "leavesfall",
+    "inferno",
+    "flood",
+    "cloudburst"
+   ],
+   "meaning": "his whole life",
+   "feeling": "shock",
+   "shows": "ark in hills judea",
+   "device": "tidalwave",
+   "why": "his whole life, and he dies in the year of the flood",
+   "moves": "the camera shows more and more",
+   "sound": "amb_sea, boom_low"
+  },
+  {
+   "n": 76,
+   "act": 8,
+   "text": "To be fair, the old Greek Bible counts a little differently. But in the Hebrew text, it fits exactly.",
+   "ref": null,
+   "seconds": 6.4,
+   "signals": [
+    "contrast",
+    "proof",
+    "word",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "upsidedown",
+    "thermal",
+    "stainedglass",
+    "splitscreen",
+    "speedramp",
+    "sonarping"
+   ],
+   "meaning": "to be fair",
+   "feeling": "serious",
+   "shows": "in library",
+   "device": "columns",
+   "why": "to be fair: the Greek Bible counts differently, the Hebrew text fits",
+   "moves": "only the picture itself moves",
+   "sound": "pop, stamp"
+  },
+  {
+   "n": 77,
+   "act": 8,
+   "text": "And the Bible doesn't say how he died. It only gives us the numbers.",
+   "ref": null,
+   "seconds": 4.8,
+   "signals": [
+    "you",
+    "danger",
+    "proof",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "hangclouds",
+    "firetext",
+    "firehail",
+    "filmburn",
+    "boltfield",
+    "wildfire"
+   ],
+   "meaning": "the Bible doesn't say how he died",
+   "feeling": "curious",
+   "shows": "in field, reveal",
+   "device": "reveal",
+   "why": "the Bible doesn't say how he died: he stays a dark shape",
+   "moves": "the camera goes along",
+   "sound": "why_note4"
+  },
+  {
+   "n": 78,
+   "act": 8,
+   "text": "But it looks as if somebody had waited. One more birthday. And one more. And as long as the old man was breathing, the rain didn't come.",
+   "ref": null,
+   "seconds": 9.0,
+   "signals": [
+    "contrast",
+    "number",
+    "person"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "stainedglass",
+    "splitscreen",
+    "speedramp",
+    "sonarping",
+    "sliceslide",
+    "sketchin"
+   ],
+   "meaning": "one more birthday and one more",
+   "feeling": "warm",
+   "shows": "methuselah blow, cake 969 in party room; ark in hills judea",
+   "device": "emberfall+hangclouds",
+   "why": "one more birthday and one more: as if somebody had waited",
+   "moves": "the camera goes closer",
+   "sound": "flame_whoosh, tick, wind_gust, why_note3"
+  },
+  {
+   "n": 79,
+   "act": 8,
+   "text": "Peter says that God is patient with us. And then he tells us why.",
+   "ref": null,
+   "seconds": 4.8,
+   "signals": [
+    "time",
+    "you",
+    "proof",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "lightrain",
+    "fireflies",
+    "doorlight",
+    "daynight",
+    "leavesfall",
+    "inferno"
+   ],
+   "meaning": "Peter says that God is patient",
+   "feeling": "serious",
+   "shows": "peter in library",
+   "device": "woodcut",
+   "why": "Peter says that God is patient",
+   "moves": "the camera shows more and more",
+   "sound": "why_note1"
+  },
+  {
+   "n": 80,
+   "act": 8,
+   "text": "\"Not wishing that any should perish.\"",
+   "ref": "2 Peter 3:9",
+   "seconds": 2.2,
+   "signals": [
+    "quote",
+    "contrast",
+    "person",
+    "quote"
+   ],
+   "role": "",
+   "ideas": [
+    "scrollopen",
+    "sandwriting",
+    "fogmirror",
+    "bubblepic",
+    "speedramp",
+    "sonarping"
+   ],
+   "meaning": "why he waits",
+   "feeling": "hope",
+   "shows": "the page 2 Peter 3:9, the words light up with the voice",
+   "device": "verse",
+   "why": "why he waits: that nobody gets lost",
+   "moves": "the camera goes closer",
+   "sound": "page_turn, choir_swell@:any"
+  },
+  {
+   "n": 81,
+   "act": 8,
+   "text": "So maybe the longest life in the Bible doesn't show us how strong a man was. It shows us how long God can wait.",
+   "ref": null,
+   "seconds": 8.0,
+   "signals": [
+    "cause",
+    "you",
+    "proof",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "step",
+    "speedramp",
+    "sonarping",
+    "sliceslide",
+    "sketchin",
+    "shadowtheatre"
+   ],
+   "meaning": "the longest life shows how long God can wait",
+   "feeling": "awe",
+   "shows": "methuselah in hills judea",
+   "device": "skylanterns",
+   "why": "the longest life shows how long God can wait: lights go up",
+   "moves": "the camera rises",
+   "sound": "choir_swell"
+  },
+  {
+   "n": 82,
+   "act": 9,
+   "text": "And now Moses. He's seen a whole generation die in the desert.",
+   "ref": null,
+   "seconds": 4.1,
+   "signals": [
+    "danger",
+    "many",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "tidalwave",
+    "stampede",
+    "locusts",
+    "firehail",
+    "boltfield",
+    "torchline"
+   ],
+   "meaning": "Moses has seen a whole generation die in the desert",
+   "feeling": "sad",
+   "shows": "moses lead in desert road",
+   "device": "sandstorm",
+   "why": "Moses has seen a whole generation die in the desert",
+   "moves": "the camera goes closer",
+   "sound": "amb_wind, why_note3"
+  },
+  {
+   "n": 83,
+   "act": 9,
+   "text": "And he writes a prayer. It's the only psalm with his name on it.",
+   "ref": null,
+   "seconds": 4.8,
+   "signals": [
+    "prayer",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "skylanterns",
+    "incense",
+    "candlerow",
+    "well",
+    "ladder",
+    "wavecrash"
+   ],
+   "meaning": "he writes a prayer",
+   "feeling": "calm",
+   "shows": "moses write in hills judea",
+   "device": "moonclouds",
+   "why": "he writes a prayer, the only psalm with his name",
+   "moves": "the camera shows more and more",
+   "sound": "amb_pencil, crickets_night"
+  },
+  {
+   "n": 84,
+   "act": 9,
+   "text": "\"The days of our years are seventy, or even by reason of strength eighty years.\"",
+   "ref": "Psalm 90:10",
+   "seconds": 5.1,
+   "signals": [
+    "quote",
+    "time",
+    "you",
+    "choice",
+    "hidden",
+    "quote"
+   ],
+   "role": "",
+   "ideas": [
+    "nightvision",
+    "glassword",
+    "campfire",
+    "doublexposure",
+    "fork",
+    "dial"
+   ],
+   "meaning": "three thousand years ago",
+   "feeling": "serious",
+   "shows": "the page Psalm 90:10, the words light up with the voice",
+   "device": "verse",
+   "why": "three thousand years ago: seventy, eighty",
+   "moves": "the camera goes closer",
+   "sound": "page_turn, tick@:seventy, tick@:eighty"
+  },
+  {
+   "n": 85,
+   "act": 9,
+   "text": "Seventy. Eighty. That was more than three thousand years ago. And today, with all our hospitals, we're still somewhere around there.",
+   "ref": null,
+   "seconds": 7.0,
+   "signals": [
+    "time",
+    "number",
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "doorlight",
+    "daynight",
+    "leavesfall",
+    "inferno",
+    "flood",
+    "cloudburst"
+   ],
+   "meaning": "with all our hospitals we're still somewhere around there",
+   "feeling": "wonder",
+   "shows": "the picture stays and the words land",
+   "device": "hologram",
+   "why": "with all our hospitals we're still somewhere around there",
+   "moves": "the camera goes along",
+   "sound": "amb_scan, heartbeat"
+  },
+  {
+   "n": 86,
+   "act": 9,
+   "text": "But he doesn't pray, give us more. Listen to what he asks for.",
+   "ref": null,
+   "seconds": 4.4,
+   "signals": [
+    "contrast",
+    "you",
+    "prayer",
+    "person"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "sonarping",
+    "sliceslide",
+    "sketchin",
+    "shadowtheatre",
+    "popupbook",
+    "polaroid"
+   ],
+   "meaning": "he doesn't pray give us more",
+   "feeling": "curious",
+   "shows": "in hills judea",
+   "device": "strikeout",
+   "why": "he doesn't pray give us more: crossed out",
+   "moves": "the camera goes closer",
+   "sound": "stamp, why_note4"
+  },
+  {
+   "n": 87,
+   "act": 9,
+   "text": "\"So teach us to count our days, that we may gain a heart of wisdom.\"",
+   "ref": "Psalm 90:12",
+   "seconds": 5.1,
+   "signals": [
+    "quote",
+    "cause",
+    "time",
+    "you",
+    "heart",
+    "person",
+    "quote"
+   ],
+   "role": "",
+   "ideas": [
+    "planetrise",
+    "drought",
+    "starword",
+    "mirrorworld",
+    "lightwrite",
+    "forge"
+   ],
+   "meaning": "what he asks for",
+   "feeling": "awe",
+   "shows": "the page Psalm 90:12, the words light up with the voice",
+   "device": "verse",
+   "why": "what he asks for: to count our days",
+   "moves": "the camera goes closer",
+   "sound": "page_turn, choir_swell@:count"
+  },
+  {
+   "n": 88,
+   "act": 9,
+   "text": "Count them. Not the years. The days.",
+   "ref": null,
+   "seconds": 2.5,
+   "signals": [
+    "contrast",
+    "time",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "leavesfall",
+    "inferno",
+    "flood",
+    "cloudburst",
+    "leaflight",
+    "woodcut"
+   ],
+   "meaning": "not the years",
+   "feeling": "curious",
+   "shows": "in night count",
+   "device": "multiply",
+   "why": "not the years, the days: so many small ones",
+   "moves": "only the picture itself moves",
+   "sound": "tick, sparkle"
+  },
+  {
+   "n": 89,
+   "act": 9,
+   "text": "Eighty years are about twenty-nine thousand days. And if you're forty, half of your candles are already burned down.",
+   "ref": null,
+   "seconds": 6.4,
+   "signals": [
+    "time",
+    "number",
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "flood",
+    "cloudburst",
+    "timer",
+    "leaflight",
+    "hourglass",
+    "godrays"
+   ],
+   "meaning": "about twenty-nine thousand days",
+   "feeling": "serious",
+   "shows": "in party room",
+   "device": "candle",
+   "why": "about twenty-nine thousand days, and half of your candles are already burned down",
+   "moves": "the camera goes along",
+   "sound": "tick, why_note3"
+  },
+  {
+   "n": 90,
+   "act": 9,
+   "text": "That's not there to scare you. It's there so that you call your mother today.",
+   "ref": null,
+   "seconds": 5.1,
+   "signals": [
+    "contrast",
+    "cause",
+    "time",
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "woodcut",
+    "timetunnel",
+    "sketchin",
+    "shadowtheatre",
+    "popupbook",
+    "polaroid"
+   ],
+   "meaning": "it's there so that you call your mother today",
+   "feeling": "warm",
+   "shows": "in kitchen",
+   "device": "phone",
+   "why": "it's there so that you call your mother today",
+   "moves": "the camera shows more and more",
+   "sound": "ding, choir_swell"
+  },
+  {
+   "n": 91,
+   "act": 9,
+   "text": "If you had nine hundred years, when would you forgive him? In three hundred years, maybe?",
+   "ref": null,
+   "seconds": 5.4,
+   "signals": [
+    "question",
+    "time",
+    "number",
+    "you",
+    "forgive",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "bookopen",
+    "waterfall",
+    "poollight",
+    "cloudbreak",
+    "candleglow",
+    "timer"
+   ],
+   "meaning": "when would you forgive him",
+   "feeling": "serious",
+   "shows": "the picture stays and the words land",
+   "device": "scroll",
+   "why": "when would you forgive him, in three hundred years maybe",
+   "moves": "the camera rises",
+   "sound": "whip, whip"
+  },
+  {
+   "n": 92,
+   "act": 9,
+   "text": "But you don't have three hundred years. You have this evening.",
+   "ref": null,
+   "seconds": 3.8,
+   "signals": [
+    "contrast",
+    "time",
+    "number",
+    "you",
+    "person"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "sketchin",
+    "shadowtheatre",
+    "popupbook",
+    "polaroid",
+    "pixelsort",
+    "papercut"
+   ],
+   "meaning": "but you have this evening",
+   "feeling": "warm",
+   "shows": "siblings hands in old village",
+   "device": "goldenhour",
+   "why": "but you have this evening",
+   "moves": "the camera goes closer",
+   "sound": "choir_swell"
+  },
+  {
+   "n": 93,
+   "act": 9,
+   "text": "And that's what a short life can do. It makes things urgent. And it makes them precious.",
+   "ref": null,
+   "seconds": 5.7,
+   "signals": [
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "wavecrash",
+    "waterword",
+    "waterpour",
+    "waterline",
+    "wallcrumble",
+    "vinegrow"
+   ],
+   "meaning": "a short life makes things urgent and precious",
+   "feeling": "wonder",
+   "shows": "in library",
+   "device": "geode",
+   "why": "a short life makes things urgent and precious: open the stone",
+   "moves": "the camera shows more and more",
+   "sound": "tick, rock_strike"
+  },
+  {
+   "n": 94,
+   "act": 10,
+   "text": "So why did God shorten human life from nine hundred years to eighty?",
+   "ref": null,
+   "seconds": 4.4,
+   "signals": [
+    "question",
+    "cause",
+    "time",
+    "number",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "timer",
+    "leaflight",
+    "hourglass",
+    "windowbeam",
+    "sunriser",
+    "sunface"
+   ],
+   "meaning": "from nine hundred years to eighty",
+   "feeling": "serious",
+   "shows": "the picture stays and the words land",
+   "device": "peel",
+   "why": "from nine hundred years to eighty: peel it off",
+   "moves": "the camera goes along",
+   "sound": "paper_snap"
+  },
+  {
+   "n": 95,
+   "act": 10,
+   "text": "The Bible doesn't give us one clean answer. But it gives us two hints.",
+   "ref": null,
+   "seconds": 4.8,
+   "signals": [
+    "contrast",
+    "number",
+    "you",
+    "proof",
+    "person",
+    "answer"
+   ],
+   "role": "",
+   "ideas": [
+    "popupbook",
+    "polaroid",
+    "pixelsort",
+    "papercut",
+    "paintmelt",
+    "pagefold"
+   ],
+   "meaning": "no clean answer",
+   "feeling": "curious",
+   "shows": "in library",
+   "device": "truth",
+   "why": "no clean answer, but two hints: an honest stamp",
+   "moves": "the camera goes closer",
+   "sound": "stamp, why_note4"
+  },
+  {
+   "n": 96,
+   "act": 10,
+   "text": "So that evil doesn't get nine hundred years. And so that we learn to count.",
+   "ref": null,
+   "seconds": 5.1,
+   "signals": [
+    "cause",
+    "time",
+    "number",
+    "you",
+    "sin",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "strobe",
+    "lightrain",
+    "moonwater",
+    "glowsea",
+    "firepillar",
+    "campfire"
+   ],
+   "meaning": "evil gets an end",
+   "feeling": "serious",
+   "shows": "in hills judea",
+   "device": "reasons",
+   "why": "evil gets an end, and we learn to count",
+   "moves": "only the picture itself moves",
+   "sound": "pop, pop"
+  },
+  {
+   "n": 97,
+   "act": 10,
+   "text": "And some lives are much shorter than eighty. A child. A husband. I won't explain that away with a nice sentence.",
+   "ref": null,
+   "seconds": 7.0,
+   "signals": [
+    "run"
+   ],
+   "role": "",
+   "ideas": [
+    "compass",
+    "waterpour",
+    "waterline",
+    "wallcrumble",
+    "vinegrow",
+    "towercloud"
+   ],
+   "meaning": "some lives are much shorter",
+   "feeling": "sad",
+   "shows": "mothers cry in graveyard",
+   "device": "wetglass",
+   "why": "some lives are much shorter, a child, a husband: I won't explain it away",
+   "moves": "the camera goes along",
+   "sound": "amb_rain_soft, why_note3"
+  },
+  {
+   "n": 98,
+   "act": 10,
+   "text": "But eighty isn't the last number in the Bible, either.",
+   "ref": null,
+   "seconds": 3.5,
+   "signals": [
+    "contrast",
+    "proof",
+    "person"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "pixelsort",
+    "papercut",
+    "paintmelt",
+    "pagefold",
+    "oldfilm",
+    "oilpaint"
+   ],
+   "meaning": "eighty isn't the last number",
+   "feeling": "hope",
+   "shows": "gravestone in graveyard",
+   "device": "cardflip",
+   "why": "eighty isn't the last number: turn the card",
+   "moves": "the camera shows more and more",
+   "sound": "paper_snap"
+  },
+  {
+   "n": 99,
+   "act": 10,
+   "text": "On the last page, there's a tree again. The same one. And nobody is guarding it anymore.",
+   "ref": null,
+   "seconds": 5.7,
+   "signals": [
+    "number",
+    "again",
+    "hidden",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "roofdrip",
+    "fogbank",
+    "campfire",
+    "scroll",
+    "pulse",
+    "peel"
+   ],
+   "meaning": "the same tree again on the last page",
+   "feeling": "wonder",
+   "shows": "tree life in new river",
+   "device": "butterflies",
+   "why": "the same tree again on the last page, and nobody is guarding it",
+   "moves": "the camera rises",
+   "sound": "choir_swell, sparkle"
+  },
+  {
+   "n": 100,
+   "act": 10,
+   "text": "\"The leaves of the tree were for the healing of the nations.\"",
+   "ref": "Revelation 22:2",
+   "seconds": 4.1,
+   "signals": [
+    "quote",
+    "many",
+    "quote"
+   ],
+   "role": "",
+   "ideas": [
+    "fogmirror",
+    "spread",
+    "seal",
+    "page",
+    "locusts",
+    "echo"
+   ],
+   "meaning": "the last page",
+   "feeling": "awe",
+   "shows": "the page Revelation 22:2, the words light up with the voice",
+   "device": "verse",
+   "why": "the last page: healing",
+   "moves": "the camera goes closer",
+   "sound": "page_turn, choir_swell@:healing"
+  },
+  {
+   "n": 101,
+   "act": 10,
+   "text": "The way is open again. Not for eighty years. Not for nine hundred. For good.",
+   "ref": null,
+   "seconds": 5.1,
+   "signals": [
+    "contrast",
+    "time",
+    "number",
+    "again",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "hourglass",
+    "windowbeam",
+    "sunriser",
+    "neonword",
+    "moonroom",
+    "longshadow"
+   ],
+   "meaning": "the way is open again",
+   "feeling": "joy",
+   "shows": "viewer walk in eden gate",
+   "device": "cloudbreak",
+   "why": "the way is open again, for good",
+   "moves": "the camera goes closer",
+   "sound": "choir_swell"
+  },
+  {
+   "n": 102,
+   "act": 10,
+   "text": "Because somebody died young, so that death doesn't get the last candle.",
+   "ref": null,
+   "seconds": 4.1,
+   "signals": [
+    "cause",
+    "danger",
+    "person",
+    "answer"
+   ],
+   "role": "",
+   "ideas": [
+    "firehail",
+    "boltfield",
+    "bloodmoon",
+    "wildfire",
+    "wallshadow",
+    "sunshower"
+   ],
+   "meaning": "because somebody died young",
+   "feeling": "awe",
+   "shows": "jesus cross in hill dark; in tomb open",
+   "device": "crosslight+figure",
+   "why": "because somebody died young",
+   "moves": "the camera shows more and more",
+   "sound": "why_note3, choir_swell"
+  },
+  {
+   "n": 103,
+   "act": 10,
+   "text": "So how does a short life look to you now? If you see a gift in it, we had a deal. Subscribe.",
+   "ref": null,
+   "seconds": 7.3,
+   "signals": [
+    "cause",
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "paintmelt",
+    "pagefold",
+    "oldfilm",
+    "oilpaint",
+    "newsprint",
+    "mosaic"
+   ],
+   "meaning": "if you see a gift in it we had a deal",
+   "feeling": "joy",
+   "shows": "in garden, btn",
+   "device": "btn",
+   "why": "if you see a gift in it we had a deal: subscribe",
+   "moves": "the camera goes along",
+   "sound": "coin, ding"
+  },
+  {
+   "n": 104,
+   "act": 10,
+   "text": "And if you miss somebody whose candle went out too early, write only three words. I miss you.",
+   "ref": null,
+   "seconds": 6.1,
+   "signals": [
+    "number",
+    "you",
+    "journey"
+   ],
+   "role": "END",
+   "ideas": [
+    "sinking",
+    "riverbend",
+    "partedsea",
+    "oceanwaves",
+    "dollyzoom",
+    "wipefog"
+   ],
+   "meaning": "whose candle went out too early",
+   "feeling": "sad",
+   "shows": "the picture stays and the words land",
+   "device": "window",
+   "why": "whose candle went out too early, write I miss you: our window lights up",
+   "moves": "only the picture itself moves",
+   "sound": "glass, choir_swell"
+  },
+  {
+   "n": 105,
+   "act": 10,
+   "text": "And if you see those words down there, be gentle.",
+   "ref": null,
+   "seconds": 3.5,
+   "signals": [
+    "you"
+   ],
+   "role": "END",
+   "ideas": [
+    "oldfilm",
+    "oilpaint",
+    "newsprint",
+    "mosaic",
+    "mirrorcrack",
+    "mirror"
+   ],
+   "meaning": "be gentle with those words",
+   "feeling": "warm",
+   "shows": "viewer in street",
+   "device": "bokehfade",
+   "why": "be gentle with those words: a soft light",
+   "moves": "the camera goes closer",
+   "sound": "choir_swell"
+  },
+  {
+   "n": 106,
+   "act": 10,
+   "text": "And next time, it gets under your skin. And I mean that literally.",
+   "ref": null,
+   "seconds": 4.4,
+   "signals": [
+    "you"
+   ],
+   "role": "END",
+   "ideas": [
+    "newsprint",
+    "mosaic",
+    "mirrorcrack",
+    "mirror",
+    "liquidmorph",
+    "kaleido"
+   ],
+   "meaning": "next time it gets under your skin",
+   "feeling": "curious",
+   "shows": "the words \"SKIN\"",
+   "device": "brandmark",
+   "why": "next time it gets under your skin, literally",
+   "moves": "the camera goes along",
+   "sound": "flame_whoosh"
+  },
+  {
+   "n": 107,
+   "act": 10,
+   "text": "Does God forbid tattoos? There's one verse. And everybody fights about it. That's next.",
+   "ref": null,
+   "seconds": 4.8,
+   "signals": [
+    "number",
+    "opinion",
+    "person"
+   ],
+   "role": "END",
+   "ideas": [
+    "magnify",
+    "waterline",
+    "wallcrumble",
+    "vinegrow",
+    "towercloud",
+    "torchlight"
+   ],
+   "meaning": "does God forbid tattoos",
+   "feeling": "curious",
+   "shows": "wrist cross in library",
+   "device": "crashzoom",
+   "why": "does God forbid tattoos: a cross on a wrist",
+   "moves": "the camera shows more and more",
+   "sound": "whip, why_chord"
+  }
+ ]
+}

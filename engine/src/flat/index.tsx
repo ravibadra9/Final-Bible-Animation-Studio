@@ -1,3 +1,4 @@
+import "./localfonts";
 import React from "react";
 import { Composition, registerRoot } from "remotion";
 import { Flat, Sheet, Sheet3, Video } from "./Flat";

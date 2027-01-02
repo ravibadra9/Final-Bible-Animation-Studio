@@ -1,0 +1,2130 @@
+{
+ "made": 1798889074,
+ "lines": [
+  {
+   "n": 0,
+   "text": "It's noon. And it gets dark.",
+   "device": "eclipse",
+   "family": "light",
+   "light": "dark",
+   "look": "slam",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "boom_low",
+   "ideas": [
+    "riverbend",
+    "ascension",
+    "waterline",
+    "bigfish"
+   ]
+  },
+  {
+   "n": 1,
+   "text": "For three hours, Matthew tells us nothing. Only the dark.",
+   "device": "fogbank",
+   "family": "sky",
+   "light": "bright",
+   "look": "whisper",
+   "trans": "fade",
+   "cam": "slide",
+   "sound": "wind_gust",
+   "ideas": [
+    "cupfill",
+    "blackhole",
+    "lavafall",
+    "anointoil"
+   ]
+  },
+  {
+   "n": 2,
+   "text": "And then the man on the middle cross shouts.",
+   "device": "boltstrike",
+   "family": "sky",
+   "light": "dark",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "thunder",
+   "ideas": [
+    "ascension",
+    "chiasm",
+    "ophanim",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 3,
+   "text": "\"My God, my God, why have you forsaken me?\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "tear",
+   "cam": "push",
+   "sound": "page_turn, boom_low@:forsaken",
+   "ideas": [
+    "verse",
+    "anointoil",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 4,
+   "text": "Wait. Who's asking that? That's Jesus. If anybody never had to ask that, it's him.",
+   "device": "zoomthrough+figure",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "slide",
+   "cam": "rise",
+   "sound": "whoosh_soft, why_note2, why_note1",
+   "ideas": [
+    "firetongues",
+    "riverbend",
+    "ascension",
+    "drybones"
+   ]
+  },
+  {
+   "n": 5,
+   "text": "Some Christians say, in that moment, the Father turned his back on his own Son.",
+   "device": "longshadow+figure",
+   "family": "light",
+   "light": "bright",
+   "look": "hollow",
+   "trans": "whip",
+   "cam": "push",
+   "sound": "why_shadow, why_note3",
+   "ideas": [
+    "saltpillar",
+    "bigfish",
+    "floodgates",
+    "drybones"
+   ]
+  },
+  {
+   "n": 6,
+   "text": "Others say, no, never. He was starting a song.",
+   "device": "notes",
+   "family": "old",
+   "light": "?",
+   "look": "sign",
+   "trans": "iris",
+   "cam": "pull",
+   "sound": "magic, choir_swell",
+   "ideas": [
+    "firetongues",
+    "riverbend",
+    "ascension",
+    "drybones"
+   ]
+  },
+  {
+   "n": 7,
+   "text": "So who's right? Did God leave him, or not?",
+   "device": "fork",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "still",
+   "sound": "why_note4, whip",
+   "ideas": [
+    "netcast",
+    "flamewipe",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 8,
+   "text": "Tonight, we'll read that whole song. It has thirty-one verses. And I promise you, the last line changes the first one.",
+   "device": "scrollopen+figure",
+   "family": "edit",
+   "light": "bright",
+   "look": "giant",
+   "trans": "through",
+   "cam": "slide",
+   "sound": "page_turn, why_chord, why_note4",
+   "ideas": [
+    "nightvision",
+    "ascension",
+    "board",
+    "mosaic"
+   ]
+  },
+  {
+   "n": 9,
+   "text": "But before that, one word in the comments. Have you ever felt that God had left you? Yes, or no?",
+   "device": "poll+figure",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "blur",
+   "cam": "push",
+   "sound": "pop, typing, why_note3",
+   "ideas": [
+    "orbit",
+    "firetongues",
+    "waterword",
+    "rain"
+   ]
+  },
+  {
+   "n": 10,
+   "text": "And here's my deal with you.",
+   "device": "matchstrike",
+   "family": "fire",
+   "light": "middle",
+   "look": "none",
+   "trans": "fade",
+   "cam": "slide",
+   "sound": "flame_whoosh, coin",
+   "ideas": [
+    "anointoil",
+    "firetongues",
+    "riverbend",
+    "ascension"
+   ]
+  },
+  {
+   "n": 11,
+   "text": "If that sentence still sounds like the end when we're done, you owe me nothing.",
+   "device": "scale",
+   "family": "kit",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "stone_roll, coin",
+   "ideas": [
+    "lavafall",
+    "claybody",
+    "ripples",
+    "anointoil"
+   ]
+  },
+  {
+   "n": 12,
+   "text": "But if you hear something else in it, you subscribe. Ready? Then come into the dark with me.",
+   "device": "btn+figure",
+   "family": "old",
+   "light": "?",
+   "look": "sign",
+   "trans": "slide",
+   "cam": "rise",
+   "sound": "pop, ding, wind_gust",
+   "ideas": [
+    "bigfish",
+    "fireeyes",
+    "ascension",
+    "waterpour"
+   ]
+  },
+  {
+   "n": 13,
+   "text": "They've been laughing at him all morning.",
+   "device": "drought",
+   "family": "earth",
+   "light": "bright",
+   "look": "none",
+   "trans": "black",
+   "cam": "push",
+   "sound": "crowd_shout",
+   "ideas": [
+    "ascension",
+    "dewdrops",
+    "ophanim",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 14,
+   "text": "The soldiers. The priests. Even the men who are dying beside him.",
+   "device": "strips",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "whip",
+   "cam": "still",
+   "sound": "crowd_shout, crowd_shout, why_note3",
+   "ideas": [
+    "firetongues",
+    "riverbend",
+    "ascension",
+    "drybones"
+   ]
+  },
+  {
+   "n": 15,
+   "text": "\"He trusts in God. Let God deliver him now.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "page_turn, crowd_shout@:deliver",
+   "ideas": [
+    "verse",
+    "firetongues",
+    "riverbend",
+    "ascension"
+   ]
+  },
+  {
+   "n": 16,
+   "text": "Remember that sentence. We'll meet it again, and it'll surprise you.",
+   "device": "pause",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "click, why_note4",
+   "ideas": [
+    "drybones",
+    "anointoil",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 17,
+   "text": "His friends have run away. His mother is standing there, and she can't help him.",
+   "device": "rainfall",
+   "family": "sky",
+   "light": "middle",
+   "look": "none",
+   "trans": "iris",
+   "cam": "slide",
+   "sound": "amb_rain_soft, why_note3",
+   "ideas": [
+    "rockspring",
+    "wipe",
+    "smokecolumn",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 18,
+   "text": "And then the light goes out.",
+   "device": "blackhole",
+   "family": "light",
+   "light": "dark",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "amb_deep, boom_low",
+   "ideas": [
+    "sinking",
+    "ascension",
+    "glowsea",
+    "lighthouse"
+   ]
+  },
+  {
+   "n": 19,
+   "text": "No birds. No jokes anymore. Only people breathing in the dark.",
+   "device": "coldbreath",
+   "family": "sky",
+   "light": "dark",
+   "look": "none",
+   "trans": "through",
+   "cam": "slide",
+   "sound": "wind_gust, heartbeat",
+   "ideas": [
+    "poollight",
+    "riverbend",
+    "ascension",
+    "dustbreath"
+   ]
+  },
+  {
+   "n": 20,
+   "text": "More than seven hundred years before, a prophet had written about a day like that.",
+   "device": "watercolour",
+   "family": "edit",
+   "light": "bright",
+   "look": "third",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "page_turn",
+   "ideas": [
+    "serpentcoil",
+    "ascension",
+    "note",
+    "lightrain"
+   ]
+  },
+  {
+   "n": 21,
+   "text": "\"I will cause the sun to go down at noon, and I will darken the earth in the clear day.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "page_turn, boom_low@:noon",
+   "ideas": [
+    "verse",
+    "firetongues",
+    "puddlerain",
+    "ascension"
+   ]
+  },
+  {
+   "n": 22,
+   "text": "And in the next line, he says that it'll be like mourning for an only son.",
+   "device": "candleglow",
+   "family": "fire",
+   "light": "dark",
+   "look": "none",
+   "trans": "blur",
+   "cam": "rise",
+   "sound": "why_note3",
+   "ideas": [
+    "deepfall",
+    "firetongues",
+    "riverbend",
+    "ascension"
+   ]
+  },
+  {
+   "n": 23,
+   "text": "And at about three o'clock, he takes one more breath.",
+   "device": "heartbeat",
+   "family": "edit",
+   "light": "middle",
+   "look": "rank",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "heartbeat, heartbeat",
+   "ideas": [
+    "dustbreath",
+    "cloudshape",
+    "serpentcoil",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 24,
+   "text": "And he doesn't whisper it. Matthew says, with a loud voice.",
+   "device": "lightpulse",
+   "family": "light",
+   "light": "bright",
+   "look": "hand",
+   "trans": "fade",
+   "cam": "pull",
+   "sound": "boom_low",
+   "ideas": [
+    "cupfill",
+    "firetongues",
+    "riverbend",
+    "ascension"
+   ]
+  },
+  {
+   "n": 25,
+   "text": "\"Eli, Eli, lima sabachthani?\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "tear",
+   "cam": "push",
+   "sound": "page_turn, why_note3@:Eli",
+   "ideas": [
+    "verse",
+    "firetongues",
+    "riverbend",
+    "ascension"
+   ]
+  },
+  {
+   "n": 26,
+   "text": "That's how people talked at home. It's how you shout when it really hurts.",
+   "device": "morningroom+crashzoom",
+   "family": "light",
+   "light": "middle",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "why_note1, whip",
+   "ideas": [
+    "poollight",
+    "firewheel",
+    "anointoil",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 27,
+   "text": "And the people down there get it wrong. They think he's calling Elijah.",
+   "device": "wordcloud",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "pop, crowd_shout",
+   "ideas": [
+    "firetongues",
+    "puddlerain",
+    "icewalk",
+    "towercloud"
+   ]
+  },
+  {
+   "n": 28,
+   "text": "So even his last question, nobody understands.",
+   "device": "hillmist",
+   "family": "sky",
+   "light": "bright",
+   "look": "none",
+   "trans": "whip",
+   "cam": "pull",
+   "sound": "wind_gust, why_note3",
+   "ideas": [
+    "fireball",
+    "firelake",
+    "rockspring",
+    "ophanim"
+   ]
+  },
+  {
+   "n": 29,
+   "text": "And for two thousand years, Christians have asked what happened there.",
+   "device": "starwheel",
+   "family": "sky",
+   "light": "dark",
+   "look": "sign",
+   "trans": "black",
+   "cam": "rise",
+   "sound": "tick, tick",
+   "ideas": [
+    "ascension",
+    "smokecolumn",
+    "contourmap",
+    "ophanim"
+   ]
+  },
+  {
+   "n": 30,
+   "text": "The first side says, he carried everything that we ever did. The lies. The blood. The things that nobody knows about you.",
+   "device": "burden",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "thud, thud, thud",
+   "ideas": [
+    "avalanche",
+    "firetongues",
+    "orbit",
+    "fireball"
+   ]
+  },
+  {
+   "n": 31,
+   "text": "\"Yahweh has laid on him the iniquity of us all.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "page_turn, thud@:laid",
+   "ideas": [
+    "verse",
+    "anointoil",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 32,
+   "text": "And a holy God can't look at that, they say. So he looked away.",
+   "device": "silhouette",
+   "family": "light",
+   "light": "bright",
+   "look": "none",
+   "trans": "iris",
+   "cam": "pull",
+   "sound": "why_note3",
+   "ideas": [
+    "saltpillar",
+    "wipe",
+    "smokecolumn",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 33,
+   "text": "Jesus was really alone. So that you never have to be.",
+   "device": "frostover",
+   "family": "water",
+   "light": "middle",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "amb_ice, choir_swell",
+   "ideas": [
+    "firewheel",
+    "anointoil",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 34,
+   "text": "That's hard. But do you feel how much love is in it?",
+   "device": "heart",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "through",
+   "cam": "push",
+   "sound": "heartbeat",
+   "ideas": [
+    "lavaflow",
+    "multiply",
+    "pixelsort",
+    "contourmap"
+   ]
+  },
+  {
+   "n": 35,
+   "text": "And the second side says, wait. Can God leave God?",
+   "device": "glassbreak",
+   "family": "edit",
+   "light": "bright",
+   "look": "giant",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "glass",
+   "ideas": [
+    "netcast",
+    "flamewipe",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 36,
+   "text": "The night before, Jesus had told his friends something.",
+   "device": "campfire",
+   "family": "fire",
+   "light": "dark",
+   "look": "none",
+   "trans": "blur",
+   "cam": "pull",
+   "sound": "amb_fire_soft",
+   "ideas": [
+    "inferno",
+    "bigfish",
+    "ascension",
+    "torchline"
+   ]
+  },
+  {
+   "n": 37,
+   "text": "\"Yet I am not alone, because the Father is with me.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "page_turn, choir_swell@:alone",
+   "ideas": [
+    "verse",
+    "ascension",
+    "ophanim",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 38,
+   "text": "So was he wrong? Did he promise too much?",
+   "device": "columns",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "still",
+   "sound": "pop, pop",
+   "ideas": [
+    "icewalk",
+    "multiply",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 39,
+   "text": "And Paul writes that on that cross, God wasn't far away at all. He was in it.",
+   "device": "crosslight",
+   "family": "light",
+   "light": "middle",
+   "look": "none",
+   "trans": "fade",
+   "cam": "rise",
+   "sound": "choir_swell",
+   "ideas": [
+    "wipe",
+    "smokecolumn",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 40,
+   "text": "\"God was in Christ reconciling the world to himself.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "page_turn, choir_swell@:Christ",
+   "ideas": [
+    "verse",
+    "puddlerain",
+    "waterline",
+    "wipe"
+   ]
+  },
+  {
+   "n": 41,
+   "text": "Good, serious people are standing on both sides. I won't laugh at either of them.",
+   "device": "splitscreen",
+   "family": "edit",
+   "light": "middle",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "why_note1",
+   "ideas": [
+    "grapes",
+    "poollight",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 42,
+   "text": "But there's a clue that most of us never noticed. And it's a thousand years older than the cross.",
+   "device": "timetunnel",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "whoosh_soft, why_note4",
+   "ideas": [
+    "ascension",
+    "serpentcoil",
+    "nightvision",
+    "pixelsort"
+   ]
+  },
+  {
+   "n": 43,
+   "text": "Let's play a little game. I'll start, and you finish. Amazing grace, how sweet the...",
+   "device": "neonword",
+   "family": "light",
+   "light": "middle",
+   "look": "inside",
+   "trans": "black",
+   "cam": "slide",
+   "sound": "pop, why_note1",
+   "ideas": [
+    "claybody",
+    "towercloud",
+    "multiply",
+    "anointoil"
+   ]
+  },
+  {
+   "n": 44,
+   "text": "You heard it, didn't you? You finished it in your head. You couldn't stop it.",
+   "device": "eyereflect",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "sparkle",
+   "ideas": [
+    "anointoil",
+    "coalbed",
+    "claybody",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 45,
+   "text": "One line is enough, and the whole song is there.",
+   "device": "domino",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "whip",
+   "cam": "slide",
+   "sound": "thud",
+   "ideas": [
+    "manna",
+    "firetongues",
+    "riverbend",
+    "ascension"
+   ]
+  },
+  {
+   "n": 46,
+   "text": "Now, people back then knew the psalms by heart. And there's one that begins like this.",
+   "device": "goldenfield",
+   "family": "earth",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "amb_leaves, why_note2",
+   "ideas": [
+    "lavaflow",
+    "floodgates",
+    "saltpillar",
+    "tidalwave"
+   ]
+  },
+  {
+   "n": 47,
+   "text": "\"My God, my God, why have you forsaken me?\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "flash",
+   "cam": "push",
+   "sound": "page_turn, why_chord@:forsaken",
+   "ideas": [
+    "verse",
+    "anointoil",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 48,
+   "text": "Every word. He didn't invent that question. He was praying it.",
+   "device": "stitch",
+   "family": "sig",
+   "light": "?",
+   "look": "none",
+   "trans": "iris",
+   "cam": "rise",
+   "sound": "paper_snap, choir_swell",
+   "ideas": [
+    "rain",
+    "orbit",
+    "waterword",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 49,
+   "text": "And everybody on that hill who'd learned it as a child could have gone on.",
+   "device": "echo",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "why_note4",
+   "ideas": [
+    "firetongues",
+    "riverbend",
+    "ascension",
+    "drybones"
+   ]
+  },
+  {
+   "n": 50,
+   "text": "So let's do what they could have done. Let's go on.",
+   "device": "pagefold",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "through",
+   "cam": "pull",
+   "sound": "page_turn, sparkle",
+   "ideas": [
+    "firetongues",
+    "riverbend",
+    "ascension",
+    "drybones"
+   ]
+  },
+  {
+   "n": 51,
+   "text": "King David's name is over this song. He lived about a thousand years before that Friday.",
+   "device": "oillamp",
+   "family": "fire",
+   "light": "dark",
+   "look": "third",
+   "trans": "black",
+   "cam": "slide",
+   "sound": "amb_fire_soft",
+   "ideas": [
+    "firewheel",
+    "ascension",
+    "towercloud",
+    "anointoil"
+   ]
+  },
+  {
+   "n": 52,
+   "text": "And it doesn't sound like a king. It sounds like somebody at three in the morning.",
+   "device": "moonwater",
+   "family": "water",
+   "light": "dark",
+   "look": "type",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "amb_sea, why_note3",
+   "ideas": [
+    "firewheel",
+    "ascension",
+    "towercloud",
+    "ophanim"
+   ]
+  },
+  {
+   "n": 53,
+   "text": "\"My God, I cry in the daytime, but you don't answer.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "page_turn, why_note3@:answer",
+   "ideas": [
+    "verse",
+    "ascension",
+    "pixelsort",
+    "contourmap"
+   ]
+  },
+  {
+   "n": 54,
+   "text": "Do you know that prayer? You talk to the ceiling, and the ceiling says nothing.",
+   "device": "moonroom",
+   "family": "light",
+   "light": "dark",
+   "look": "none",
+   "trans": "blur",
+   "cam": "slide",
+   "sound": "crickets_night, why_note3",
+   "ideas": [
+    "lavafall",
+    "anointoil",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 55,
+   "text": "And then come lines that give me goose bumps.",
+   "device": "windlines",
+   "family": "sky",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "amb_wind",
+   "ideas": [
+    "ascension",
+    "ophanim",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 56,
+   "text": "\"All those who see me mock me.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "page_turn, crowd_shout@:mock",
+   "ideas": [
+    "verse",
+    "firetongues",
+    "riverbend",
+    "ascension"
+   ]
+  },
+  {
+   "n": 57,
+   "text": "And what do they say to him? Listen.",
+   "device": "peek",
+   "family": "old",
+   "light": "?",
+   "look": "hand",
+   "trans": "fade",
+   "cam": "rise",
+   "sound": "why_note2",
+   "ideas": [
+    "firetongues",
+    "riverbend",
+    "ascension",
+    "drybones"
+   ]
+  },
+  {
+   "n": 58,
+   "text": "\"He trusts in Yahweh. Let him deliver him.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "tear",
+   "cam": "push",
+   "sound": "page_turn, boom_low@:deliver",
+   "ideas": [
+    "verse",
+    "firetongues",
+    "riverbend",
+    "ascension"
+   ]
+  },
+  {
+   "n": 59,
+   "text": "But you know that sentence! The priests said it. Under the cross. Almost word for word.",
+   "device": "duel",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "pop, pop, stamp",
+   "ideas": [
+    "waterline",
+    "rain",
+    "woodcarve",
+    "orbit"
+   ]
+  },
+  {
+   "n": 60,
+   "text": "They thought that they were laughing at him. And they were reading his song out loud.",
+   "device": "puppeteer",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "boing, why_note4",
+   "ideas": [
+    "firetongues",
+    "riverbend",
+    "ascension",
+    "drybones"
+   ]
+  },
+  {
+   "n": 61,
+   "text": "And it goes on.",
+   "device": "vinegrow",
+   "family": "earth",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "page_turn",
+   "ideas": [
+    "firetongues",
+    "riverbend",
+    "ascension",
+    "drybones"
+   ]
+  },
+  {
+   "n": 62,
+   "text": "\"My tongue sticks to the roof of my mouth.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "tear",
+   "cam": "push",
+   "sound": "page_turn, why_note3@:tongue",
+   "ideas": [
+    "verse",
+    "firetongues",
+    "riverbend",
+    "ascension"
+   ]
+  },
+  {
+   "n": 63,
+   "text": "And on the cross, he says, I'm thirsty.",
+   "device": "mirage",
+   "family": "earth",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "wind_gust, why_note3",
+   "ideas": [
+    "waterword",
+    "firetongues",
+    "riverbend",
+    "ascension"
+   ]
+  },
+  {
+   "n": 64,
+   "text": "\"They divide my garments among them. They cast lots for my clothing.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "page_turn, coin@:lots",
+   "ideas": [
+    "verse",
+    "netcast",
+    "moltenpour",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 65,
+   "text": "And right below him, the soldiers are playing for his shirt.",
+   "device": "freezeframe",
+   "family": "edit",
+   "light": "bright",
+   "look": "inside",
+   "trans": "whip",
+   "cam": "push",
+   "sound": "coin, click",
+   "ideas": [
+    "lavafall",
+    "netcast",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 66,
+   "text": "And then there's a line that I'd never noticed before.",
+   "device": "magnify",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "amb_scan, why_note4",
+   "ideas": [
+    "ascension",
+    "ophanim",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 67,
+   "text": "\"You made me trust while at my mother's breasts.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "page_turn, choir_swell@:mother's",
+   "ideas": [
+    "verse",
+    "ascension",
+    "anointoil",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 68,
+   "text": "And his mother is standing right there. She probably sang these psalms to him when he was small. Can you imagine what she hears now?",
+   "device": "rainshafts+goldenhour",
+   "family": "sky",
+   "light": "bright",
+   "look": "none",
+   "trans": "iris",
+   "cam": "pull",
+   "sound": "why_note3, choir_swell, choir_swell",
+   "ideas": [
+    "netcast",
+    "ripples",
+    "towercloud",
+    "dewdrops"
+   ]
+  },
+  {
+   "n": 69,
+   "text": "There's one more line, about his hands and his feet. Many Bibles say pierced. Most Jewish Bibles read it differently, and that's fair to know.",
+   "device": "redacted+figure",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "through",
+   "cam": "push",
+   "sound": "paper_snap, why_note1, page_turn",
+   "ideas": [
+    "waterpour",
+    "fireball",
+    "serpentcoil",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 70,
+   "text": "But do we even need it? The rest is enough to make me very quiet.",
+   "device": "snowfall",
+   "family": "sky",
+   "light": "middle",
+   "look": "none",
+   "trans": "blur",
+   "cam": "pull",
+   "sound": "wind_gust, why_note1",
+   "ideas": [
+    "stainedglass",
+    "manna",
+    "pixelsort",
+    "contourmap"
+   ]
+  },
+  {
+   "n": 71,
+   "text": "So is that all? A sad song for a dying man?",
+   "device": "ashfall",
+   "family": "fire",
+   "light": "dark",
+   "look": "none",
+   "trans": "black",
+   "cam": "slide",
+   "sound": "wind_gust, why_note2",
+   "ideas": [
+    "firetongues",
+    "riverbend",
+    "ascension",
+    "drybones"
+   ]
+  },
+  {
+   "n": 72,
+   "text": "No. Because something happens in the middle. And you almost miss it.",
+   "device": "stairs",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "pop, why_break",
+   "ideas": [
+    "smokecolumn",
+    "contourmap",
+    "bigfish",
+    "ascension"
+   ]
+  },
+  {
+   "n": 73,
+   "text": "\"Yes, from the horns of the wild oxen, you have answered me.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "flash",
+   "cam": "push",
+   "sound": "page_turn, why_chord@:answered",
+   "ideas": [
+    "verse",
+    "anointoil",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 74,
+   "text": "Wait. You have answered me? At the beginning, nobody was answering.",
+   "device": "rewind",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "fade",
+   "cam": "slide",
+   "sound": "whip, why_note4",
+   "ideas": [
+    "fireball",
+    "firelake",
+    "rockspring",
+    "ophanim"
+   ]
+  },
+  {
+   "n": 75,
+   "text": "There's no explanation. No angel comes. The pain isn't gone.",
+   "device": "cloudrace",
+   "family": "sky",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "wind_gust, why_note3",
+   "ideas": [
+    "firetongues",
+    "drybones",
+    "avalanche",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 76,
+   "text": "But from that line on, it's a different song.",
+   "device": "firstlight",
+   "family": "light",
+   "light": "bright",
+   "look": "inside",
+   "trans": "slide",
+   "cam": "rise",
+   "sound": "choir_swell",
+   "ideas": [
+    "firetongues",
+    "riverbend",
+    "ascension",
+    "drybones"
+   ]
+  },
+  {
+   "n": 77,
+   "text": "And now comes the verse that I've wanted to show you the whole time.",
+   "device": "curtain",
+   "family": "kit",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "curtain_whoosh",
+   "ideas": [
+    "firetongues",
+    "drybones",
+    "avalanche",
+    "anointoil"
+   ]
+  },
+  {
+   "n": 78,
+   "text": "\"Neither has he hidden his face from him; but when he cried to him, he heard.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "flash",
+   "cam": "push",
+   "sound": "page_turn, choir_swell@:face",
+   "ideas": [
+    "verse",
+    "flutedglass",
+    "firewheel",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 79,
+   "text": "Read that again, slowly. He didn't hide his face. He heard.",
+   "device": "sunriser",
+   "family": "light",
+   "light": "bright",
+   "look": "slam",
+   "trans": "whip",
+   "cam": "pull",
+   "sound": "choir_swell",
+   "ideas": [
+    "drybones",
+    "deepfall",
+    "flutedglass",
+    "firewheel"
+   ]
+  },
+  {
+   "n": 80,
+   "text": "So the song begins with, why have you left me? And the same song answers, he never looked away.",
+   "device": "loop",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "still",
+   "sound": "why_note2, choir_swell",
+   "ideas": [
+    "paintmelt",
+    "smokecolumn",
+    "wipe",
+    "anointoil"
+   ]
+  },
+  {
+   "n": 81,
+   "text": "And how does it end? I promised you the last line.",
+   "device": "halospin",
+   "family": "light",
+   "light": "middle",
+   "look": "none",
+   "trans": "black",
+   "cam": "slide",
+   "sound": "sparkle, why_note4",
+   "ideas": [
+    "anointoil",
+    "firetongues",
+    "riverbend",
+    "ascension"
+   ]
+  },
+  {
+   "n": 82,
+   "text": "The song gets bigger and bigger. First it's one man. Then his brothers. Then all the ends of the earth.",
+   "device": "circles",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "iris",
+   "cam": "push",
+   "sound": "pop, choir_swell",
+   "ideas": [
+    "ascension",
+    "ophanim",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 83,
+   "text": "Then even people who aren't born yet. That's you, by the way.",
+   "device": "galaxy",
+   "family": "light",
+   "light": "dark",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "choir_swell, boing",
+   "ideas": [
+    "ascension",
+    "poollight",
+    "nightvision",
+    "pixelsort"
+   ]
+  },
+  {
+   "n": 84,
+   "text": "And what will somebody tell them? Only four words.",
+   "device": "timer",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "through",
+   "cam": "pull",
+   "sound": "tick, why_note4",
+   "ideas": [
+    "cloudshape",
+    "rain",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 85,
+   "text": "\"He has done it.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "flash",
+   "cam": "push",
+   "sound": "page_turn, why_chord@:done",
+   "ideas": [
+    "verse",
+    "firetongues",
+    "riverbend",
+    "ascension"
+   ]
+  },
+  {
+   "n": 86,
+   "text": "And now go back to that hill. John tells us what Jesus said at the very end.",
+   "device": "whippan",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "whip",
+   "ideas": [
+    "coalbed",
+    "netcast",
+    "floodgates",
+    "saltpillar"
+   ]
+  },
+  {
+   "n": 87,
+   "text": "\"It is finished.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "fade",
+   "cam": "push",
+   "sound": "page_turn, choir_swell@:finished",
+   "ideas": [
+    "verse",
+    "claybody",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 88,
+   "text": "Do you hear it? The first line at three o'clock. And the last line, a few breaths later.",
+   "device": "stops",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "blur",
+   "cam": "still",
+   "sound": "why_note4, choir_swell",
+   "ideas": [
+    "surfacing",
+    "ascension",
+    "lavaflow",
+    "dustbreath"
+   ]
+  },
+  {
+   "n": 89,
+   "text": "I can't prove to you that he prayed all thirty-one verses in between. Nobody can.",
+   "device": "fogmirror",
+   "family": "water",
+   "light": "bright",
+   "look": "inside",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "why_note1",
+   "ideas": [
+    "nightvision",
+    "fireball",
+    "firelake",
+    "waterline"
+   ]
+  },
+  {
+   "n": 90,
+   "text": "But he began where the song begins. And he stopped where the song stops.",
+   "device": "lightwrite",
+   "family": "light",
+   "light": "dark",
+   "look": "inside",
+   "trans": "fade",
+   "cam": "push",
+   "sound": "choir_swell",
+   "ideas": [
+    "contourmap",
+    "rockspring",
+    "poollight",
+    "sea"
+   ]
+  },
+  {
+   "n": 91,
+   "text": "So who was right? The first side, or the second?",
+   "device": "gavel",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "black",
+   "cam": "pull",
+   "sound": "hammer_clang",
+   "ideas": [
+    "netcast",
+    "firetongues",
+    "riverbend",
+    "ascension"
+   ]
+  },
+  {
+   "n": 92,
+   "text": "Maybe they're holding two ends of the same rope.",
+   "device": "stainedlight",
+   "family": "light",
+   "light": "middle",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "choir_swell",
+   "ideas": [
+    "firetongues",
+    "riverbend",
+    "ascension",
+    "drybones"
+   ]
+  },
+  {
+   "n": 93,
+   "text": "Because please, don't make it too easy. He wasn't only quoting a poem.",
+   "device": "strikeout",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "stamp",
+   "ideas": [
+    "ascension",
+    "ophanim",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 94,
+   "text": "You don't shout like that when you feel fine.",
+   "device": "stormsea",
+   "family": "water",
+   "light": "middle",
+   "look": "whisper",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "amb_storm",
+   "ideas": [
+    "anointoil",
+    "firetongues",
+    "riverbend",
+    "ascension"
+   ]
+  },
+  {
+   "n": 95,
+   "text": "He went down to the place where you feel nothing from God anymore. All the way down.",
+   "device": "wellshaft",
+   "family": "water",
+   "light": "dark",
+   "look": "banner",
+   "trans": "whip",
+   "cam": "pull",
+   "sound": "amb_deep, boom_low",
+   "ideas": [
+    "poollight",
+    "rockspring",
+    "firetongues",
+    "wellshaft"
+   ]
+  },
+  {
+   "n": 96,
+   "text": "But look at the first two words. My God.",
+   "device": "stonecarve",
+   "family": "earth",
+   "light": "middle",
+   "look": "inside",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "rock_strike, rock_strike",
+   "ideas": [
+    "saltpillar",
+    "nightvision",
+    "rain",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 97,
+   "text": "You don't say my to somebody whom you've given up.",
+   "device": "embroidery",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "iris",
+   "cam": "push",
+   "sound": "why_note1",
+   "ideas": [
+    "cloudshape",
+    "anointoil",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 98,
+   "text": "And the last thing that Luke heard about isn't a question anymore.",
+   "device": "chalkboard",
+   "family": "edit",
+   "light": "dark",
+   "look": "inside",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "amb_pencil, why_note2",
+   "ideas": [
+    "fishschool",
+    "firetongues",
+    "riverbend",
+    "ascension"
+   ]
+  },
+  {
+   "n": 99,
+   "text": "\"Father, into your hands I commit my spirit!\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "page_turn, choir_swell@:Father",
+   "ideas": [
+    "verse",
+    "fireball",
+    "waterpour",
+    "anointoil"
+   ]
+  },
+  {
+   "n": 100,
+   "text": "Father. The word is back.",
+   "device": "glory",
+   "family": "light",
+   "light": "bright",
+   "look": "giant",
+   "trans": "through",
+   "cam": "slide",
+   "sound": "why_chord",
+   "ideas": [
+    "floodgates",
+    "saltpillar",
+    "rain",
+    "orbit"
+   ]
+  },
+  {
+   "n": 101,
+   "text": "That's a line from a psalm as well. To this day, many Jewish people pray it at night, before they fall asleep.",
+   "device": "candlerow",
+   "family": "fire",
+   "light": "middle",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "amb_fire_soft, why_note1",
+   "ideas": [
+    "inferno",
+    "torchline",
+    "nebula",
+    "anointoil"
+   ]
+  },
+  {
+   "n": 102,
+   "text": "So he dies like a child who's being put to bed. Not like somebody who's been thrown away.",
+   "device": "featherfall",
+   "family": "sky",
+   "light": "middle",
+   "look": "none",
+   "trans": "blur",
+   "cam": "slide",
+   "sound": "whoosh_soft",
+   "ideas": [
+    "wipe",
+    "paintmelt",
+    "cloudshape",
+    "smokecolumn"
+   ]
+  },
+  {
+   "n": 103,
+   "text": "And now I have to ask you something.",
+   "device": "deepcamera",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "black",
+   "cam": "pull",
+   "sound": "why_note1",
+   "ideas": [
+    "bigfish",
+    "smokecolumn",
+    "waterpour",
+    "anointoil"
+   ]
+  },
+  {
+   "n": 104,
+   "text": "Who told you that a good Christian never says that sentence?",
+   "device": "bubblepic",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "why_note4",
+   "ideas": [
+    "grapes",
+    "anointoil",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 105,
+   "text": "Somebody in church, maybe. You need more faith. You mustn't ask why.",
+   "device": "orbit",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "fade",
+   "cam": "push",
+   "sound": "pop, pop, pop",
+   "ideas": [
+    "icewalk",
+    "cloudshape",
+    "serpentcoil",
+    "anointoil"
+   ]
+  },
+  {
+   "n": 106,
+   "text": "Then let me tell you about a small woman in Calcutta. Every morning, she got up and washed the people whom nobody wanted to touch.",
+   "device": "polaroid+figure",
+   "family": "edit",
+   "light": "middle",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "click, why_note1",
+   "ideas": [
+    "dewdrops",
+    "ophanim",
+    "fireball",
+    "firelake"
+   ]
+  },
+  {
+   "n": 107,
+   "text": "And in secret, she wrote letters. For almost fifty years, she felt nothing from God. Only silence.",
+   "device": "letter",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "page_turn, amb_pencil",
+   "ideas": [
+    "nightvision",
+    "lavafall",
+    "ascension",
+    "rain"
+   ]
+  },
+  {
+   "n": 108,
+   "text": "You know her name. Mother Teresa.",
+   "device": "windowbeam",
+   "family": "light",
+   "light": "dark",
+   "look": "third",
+   "trans": "whip",
+   "cam": "push",
+   "sound": "choir_swell",
+   "ideas": [
+    "anointoil",
+    "firetongues",
+    "riverbend",
+    "ascension"
+   ]
+  },
+  {
+   "n": 109,
+   "text": "Did she have too little faith? Or did she stay in the song, although she couldn't hear it?",
+   "device": "tug",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "door_creak, choir_swell",
+   "ideas": [
+    "icewalk",
+    "lavaflow",
+    "towercloud",
+    "multiply"
+   ]
+  },
+  {
+   "n": 110,
+   "text": "My God, why have you forsaken me. That's in the Bible. And Jesus himself prayed it.",
+   "device": "bookopen",
+   "family": "edit",
+   "light": "middle",
+   "look": "none",
+   "trans": "iris",
+   "cam": "pull",
+   "sound": "page_turn, why_note4",
+   "ideas": [
+    "anointoil",
+    "firetongues",
+    "riverbend",
+    "ascension"
+   ]
+  },
+  {
+   "n": 111,
+   "text": "So if you're in the dark tonight, you haven't lost your faith. You're somewhere in verse two.",
+   "device": "searchbeam",
+   "family": "light",
+   "light": "dark",
+   "look": "rank",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "choir_swell",
+   "ideas": [
+    "icewalk",
+    "ascension",
+    "lighthouse",
+    "anointoil"
+   ]
+  },
+  {
+   "n": 112,
+   "text": "I don't know how many verses it takes until your song turns. I wish I knew.",
+   "device": "roadmap",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "through",
+   "cam": "still",
+   "sound": "pop, pop, pop",
+   "ideas": [
+    "cloudshape",
+    "bookstacks",
+    "anointoil",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 113,
+   "text": "And I won't tell you that it doesn't hurt.",
+   "device": "wetglass",
+   "family": "sky",
+   "light": "middle",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "amb_rain_soft, why_note3",
+   "ideas": [
+    "anointoil",
+    "firetongues",
+    "riverbend",
+    "ascension"
+   ]
+  },
+  {
+   "n": 114,
+   "text": "But he's been there. And since he went down there, that place isn't empty anymore.",
+   "device": "doorlight",
+   "family": "light",
+   "light": "dark",
+   "look": "none",
+   "trans": "blur",
+   "cam": "pull",
+   "sound": "door_creak, choir_swell",
+   "ideas": [
+    "firetongues",
+    "whirlpool",
+    "poollight",
+    "puddlerain"
+   ]
+  },
+  {
+   "n": 115,
+   "text": "\"I will in no way leave you, neither will I in any way forsake you.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "flash",
+   "cam": "push",
+   "sound": "page_turn, choir_swell@:leave",
+   "ideas": [
+    "verse",
+    "flamewipe",
+    "anointoil",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 116,
+   "text": "So please, do one thing. Don't stop singing after verse one.",
+   "device": "brushpaint",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "sparkle",
+   "ideas": [
+    "ascension",
+    "flood",
+    "ophanim",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 117,
+   "text": "So why did Jesus cry, my God, why have you forsaken me?",
+   "device": "flap",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "black",
+   "cam": "push",
+   "sound": "tick",
+   "ideas": [
+    "anointoil",
+    "firetongues",
+    "riverbend",
+    "ascension"
+   ]
+  },
+  {
+   "n": 118,
+   "text": "Because it was real. He'd gone down to where we are.",
+   "device": "footprints",
+   "family": "earth",
+   "light": "bright",
+   "look": "none",
+   "trans": "fade",
+   "cam": "slide",
+   "sound": "wind_gust, why_note1",
+   "ideas": [
+    "firetongues",
+    "contourmap",
+    "puddlerain",
+    "rockspring"
+   ]
+  },
+  {
+   "n": 119,
+   "text": "And because he knew how that song ends.",
+   "device": "goldleaf",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "choir_swell",
+   "ideas": [
+    "ascension",
+    "ophanim",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 120,
+   "text": "So how does that sentence sound to you now? If it isn't the end anymore, we had a deal. Subscribe.",
+   "device": "btn",
+   "family": "old",
+   "light": "?",
+   "look": "sign",
+   "trans": "slide",
+   "cam": "rise",
+   "sound": "coin, ding",
+   "ideas": [
+    "anointoil",
+    "firetongues",
+    "riverbend",
+    "ascension"
+   ]
+  },
+  {
+   "n": 121,
+   "text": "And if you're still in the dark, write only one word. Why. That's a prayer, too.",
+   "device": "window",
+   "family": "sig",
+   "light": "?",
+   "look": "giant",
+   "trans": "cut",
+   "cam": "still",
+   "sound": "glass, choir_swell",
+   "ideas": [
+    "ripples",
+    "waterword",
+    "claybody",
+    "rain"
+   ]
+  },
+  {
+   "n": 122,
+   "text": "And if you see that word down there, don't explain anything. Just write, I'm here.",
+   "device": "truth",
+   "family": "sig",
+   "light": "?",
+   "look": "none",
+   "trans": "whip",
+   "cam": "push",
+   "sound": "stamp",
+   "ideas": [
+    "firetongues",
+    "puddlerain",
+    "ophanim",
+    "rain"
+   ]
+  },
+  {
+   "n": 123,
+   "text": "And next time, we ask why we get so little time for all our questions.",
+   "device": "sundial",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "tick",
+   "ideas": [
+    "fuse",
+    "deepfall",
+    "towercloud",
+    "multiply"
+   ]
+  },
+  {
+   "n": 124,
+   "text": "Methuselah lived nine hundred and sixty-nine years. We get about eighty. Why did God make it so short? That's next.",
+   "device": "treegrow+figure",
+   "family": "earth",
+   "light": "bright",
+   "look": "stack",
+   "trans": "iris",
+   "cam": "slide",
+   "sound": "amb_leaves, why_chord, why_note4",
+   "ideas": [
+    "deepfall",
+    "ascension",
+    "note",
+    "anointoil"
+   ]
+  }
+ ]
+}

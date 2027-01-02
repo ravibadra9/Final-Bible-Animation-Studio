@@ -151,3 +151,6 @@
 - `waterline`, `flood` put people under water; `calmsea` is a storm with waves; `ripples` hides people; `sheetlight`, `searchbeam`, `goldshine`, `waterword` are very dark; `smolder`/`coalbed` behind the cross look like hell (use `mirage`, `ashfall`); black `SL` text cannot be read (use yellow).
 - The free pictures have a daily limit (about 90). Three films need about 75: order them first.
 - The daily limit (200) opens again at midnight, Indian time.
+- 2027-01-02: the internet broke off in the middle of a render and the render stopped, because the fonts came from the web. The fonts now lie in `engine/src/flat/fonts` (`localfonts.ts`): a render needs no internet.
+- `living-room` and `dining` are decorated for CHRISTMAS: only for Christmas films. Use `kitchen`, `party-room`, `bedroom`, `living-day`.
+- `multiply` shows loaves of bread; `proud-man` carries a suitcase; `candle` p = how much is BURNED (0 new, 1 gone); `mask` turns into a sad dark face; `geode` word = on the stone, say = inside. No rainbow before the flood.

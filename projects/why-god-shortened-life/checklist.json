@@ -1,0 +1,1841 @@
+{
+ "made": 1798894356,
+ "lines": [
+  {
+   "n": 0,
+   "text": "Imagine a birthday cake with nine hundred and sixty-nine candles.",
+   "device": "candlerow",
+   "family": "fire",
+   "light": "middle",
+   "look": "slam",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "amb_fire_soft, sparkle",
+   "ideas": [
+    "firetongues",
+    "riverbend",
+    "ascension",
+    "drybones"
+   ]
+  },
+  {
+   "n": 1,
+   "text": "When you light the last one, the first one has already burned down.",
+   "device": "speedramp",
+   "family": "edit",
+   "light": "middle",
+   "look": "none",
+   "trans": "fade",
+   "cam": "slide",
+   "sound": "flame_whoosh, why_note2",
+   "ideas": [
+    "upsidedown",
+    "firetongues",
+    "puddlerain",
+    "hexreveal"
+   ]
+  },
+  {
+   "n": 2,
+   "text": "That's how old Methuselah was. The oldest man in the Bible.",
+   "device": "lensflare",
+   "family": "light",
+   "light": "bright",
+   "look": "third",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "why_chord",
+   "ideas": [
+    "firetongues",
+    "riverbend",
+    "ascension",
+    "drybones"
+   ]
+  },
+  {
+   "n": 3,
+   "text": "And you? If it goes well, you get about eighty.",
+   "device": "candleglow",
+   "family": "fire",
+   "light": "dark",
+   "look": "none",
+   "trans": "slide",
+   "cam": "rise",
+   "sound": "why_note3",
+   "ideas": [
+    "anointoil",
+    "firetongues",
+    "riverbend",
+    "ascension"
+   ]
+  },
+  {
+   "n": 4,
+   "text": "So what happened? Did God take more than eight hundred years away from us?",
+   "device": "meter",
+   "family": "kit",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "why_note4, swoosh_up",
+   "ideas": [
+    "ascension",
+    "smokecolumn",
+    "serpentcoil",
+    "contourmap"
+   ]
+  },
+  {
+   "n": 5,
+   "text": "Some say, those numbers can't be real. Nobody gets that old.",
+   "device": "glitch",
+   "family": "edit",
+   "light": "middle",
+   "look": "sign",
+   "trans": "whip",
+   "cam": "pull",
+   "sound": "why_break",
+   "ideas": [
+    "fireball",
+    "firelake",
+    "bigfish",
+    "rockspring"
+   ]
+  },
+  {
+   "n": 6,
+   "text": "Others say, they're real, and something broke.",
+   "device": "mirrorcrack",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "glass",
+   "ideas": [
+    "bigfish",
+    "smokecolumn",
+    "waterpour",
+    "mend"
+   ]
+  },
+  {
+   "n": 7,
+   "text": "Tonight, we'll look at both. And then we'll do some math with Methuselah's birthday.",
+   "device": "roadmap",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "iris",
+   "cam": "still",
+   "sound": "pop, pop",
+   "ideas": [
+    "bigfish",
+    "saltpillar",
+    "ascension",
+    "glassword"
+   ]
+  },
+  {
+   "n": 8,
+   "text": "You only have to add three numbers, and you know in which year he died. And I had to read it twice.",
+   "device": "boxes",
+   "family": "kit",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "pop, click, why_chord",
+   "ideas": [
+    "multiply",
+    "firetongues",
+    "ascension",
+    "locusts"
+   ]
+  },
+  {
+   "n": 9,
+   "text": "But first, be honest. Would you like to live nine hundred years? Yes, or no? Write it in the comments.",
+   "device": "poll",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "through",
+   "cam": "slide",
+   "sound": "pop, typing",
+   "ideas": [
+    "ascension",
+    "nightvision",
+    "pixelsort",
+    "contourmap"
+   ]
+  },
+  {
+   "n": 10,
+   "text": "And here's my deal with you.",
+   "device": "seal",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "stamp",
+   "ideas": [
+    "anointoil",
+    "firetongues",
+    "riverbend",
+    "ascension"
+   ]
+  },
+  {
+   "n": 11,
+   "text": "If a short life still looks like nothing but a punishment to you at the end, you owe me nothing.",
+   "device": "ledger",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "blur",
+   "cam": "rise",
+   "sound": "amb_pencil, coin",
+   "ideas": [
+    "thermal",
+    "lavafall",
+    "waterline",
+    "claybody"
+   ]
+  },
+  {
+   "n": 12,
+   "text": "But if you see a gift in it, you subscribe. Ready? Then light the candles.",
+   "device": "gift+btn",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "pop, ding, flame_whoosh",
+   "ideas": [
+    "prism",
+    "hexreveal",
+    "ascension",
+    "stainedglass"
+   ]
+  },
+  {
+   "n": 13,
+   "text": "There's a chapter in the Bible that almost everybody skips. Genesis five. Only names and numbers.",
+   "device": "popupbook",
+   "family": "edit",
+   "light": "middle",
+   "look": "third",
+   "trans": "black",
+   "cam": "slide",
+   "sound": "page_turn, why_note1",
+   "ideas": [
+    "floodgates",
+    "saltpillar",
+    "dustbreath",
+    "firesword"
+   ]
+  },
+  {
+   "n": 14,
+   "text": "Adam, nine hundred and thirty. Seth, nine hundred and twelve. Jared, nine hundred and sixty-two.",
+   "device": "shelf",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "pop, pop, pop",
+   "ideas": [
+    "firetongues",
+    "riverbend",
+    "ascension",
+    "drybones"
+   ]
+  },
+  {
+   "n": 15,
+   "text": "Think about what that means. You could sit at the table with your grandfather's grandfather's grandfather.",
+   "device": "goldenhour",
+   "family": "light",
+   "light": "bright",
+   "look": "none",
+   "trans": "slide",
+   "cam": "slide",
+   "sound": "amb_leaves, why_note1",
+   "ideas": [
+    "anointoil",
+    "firetongues",
+    "riverbend",
+    "ascension"
+   ]
+  },
+  {
+   "n": 16,
+   "text": "You could learn twenty jobs. You could be wrong for three hundred years, and still have time to say sorry.",
+   "device": "daynight+figure",
+   "family": "light",
+   "light": "middle",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "pop, tick, why_note1",
+   "ideas": [
+    "icewalk",
+    "claybody",
+    "ascension",
+    "ripples"
+   ]
+  },
+  {
+   "n": 17,
+   "text": "But read it out loud, and you hear something like a bell. After every name.",
+   "device": "lightpulse",
+   "family": "light",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "hammer_clang",
+   "ideas": [
+    "bigfish",
+    "lavaflow",
+    "smokecolumn",
+    "waterpour"
+   ]
+  },
+  {
+   "n": 18,
+   "text": "\"Then he died.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "fade",
+   "cam": "push",
+   "sound": "page_turn, boom_low@:died",
+   "ideas": [
+    "verse",
+    "firetongues",
+    "manna",
+    "inferno"
+   ]
+  },
+  {
+   "n": 19,
+   "text": "Nine hundred and thirty years. Then he died. Nine hundred and twelve years. Then he died.",
+   "device": "flap",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "iris",
+   "cam": "push",
+   "sound": "tick, tick, boom_low",
+   "ideas": [
+    "firetongues",
+    "ascension",
+    "nightvision",
+    "manna"
+   ]
+  },
+  {
+   "n": 20,
+   "text": "Only one man gets another ending. Enoch. But he'll get his own film.",
+   "device": "ascension",
+   "family": "light",
+   "light": "bright",
+   "look": "sign",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "choir_swell",
+   "ideas": [
+    "firetongues",
+    "riverbend",
+    "ascension",
+    "drybones"
+   ]
+  },
+  {
+   "n": 21,
+   "text": "So even the longest life in the world ends with the same three words.",
+   "device": "hourglass",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "through",
+   "cam": "slide",
+   "sound": "why_note3",
+   "ideas": [
+    "waterline",
+    "puddlerain",
+    "wipe",
+    "worlds"
+   ]
+  },
+  {
+   "n": 22,
+   "text": "So, are those numbers real?",
+   "device": "bookstacks",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "black",
+   "cam": "push",
+   "sound": "thud, thud",
+   "ideas": [
+    "multiply",
+    "firewheel",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 23,
+   "text": "The first side says, of course. The world was young. People were still close to the way God had made them.",
+   "device": "blossoms",
+   "family": "earth",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "amb_leaves, sparkle",
+   "ideas": [
+    "puddlerain",
+    "waterline",
+    "netcast",
+    "claybody"
+   ]
+  },
+  {
+   "n": 24,
+   "text": "And the Bible writes it down like a register. So many years, then a son. So many years, then the end.",
+   "device": "page",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "blur",
+   "cam": "pull",
+   "sound": "page_turn, amb_pencil",
+   "ideas": [
+    "firetongues",
+    "puddlerain",
+    "whirlpool",
+    "avalanche"
+   ]
+  },
+  {
+   "n": 25,
+   "text": "The other side says, look at the neighbors. In old Sumer, there was a list of kings who lived before a great flood.",
+   "device": "papercut",
+   "family": "edit",
+   "light": "bright",
+   "look": "third",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "why_note2",
+   "ideas": [
+    "firewheel",
+    "bigfish",
+    "netcast",
+    "saltpillar"
+   ]
+  },
+  {
+   "n": 26,
+   "text": "And the first king on that list rules for twenty-eight thousand eight hundred years.",
+   "device": "arrowshot",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "fade",
+   "cam": "still",
+   "sound": "whip, why_note2",
+   "ideas": [
+    "firewheel",
+    "towercloud",
+    "ophanim",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 27,
+   "text": "So what if a huge number only meant, this man was great? It didn't have to be a birth certificate.",
+   "device": "peel",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "paper_snap",
+   "ideas": [
+    "bigfish",
+    "multiply",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 28,
+   "text": "And next to that list, the Bible sounds almost modest.",
+   "device": "giants",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "slide",
+   "cam": "pull",
+   "sound": "thud, pop",
+   "ideas": [
+    "deepfall",
+    "firetongues",
+    "riverbend",
+    "drybones"
+   ]
+  },
+  {
+   "n": 29,
+   "text": "Good Christians think differently about it. I won't fight with you over that.",
+   "device": "venn",
+   "family": "kit",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "why_note1",
+   "ideas": [
+    "grapes",
+    "anointoil",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 30,
+   "text": "Because both sides see the same thing when they keep reading. The numbers fall.",
+   "device": "leavesfall",
+   "family": "earth",
+   "light": "bright",
+   "look": "hand",
+   "trans": "whip",
+   "cam": "push",
+   "sound": "amb_leaves, why_note3",
+   "ideas": [
+    "inferno",
+    "avalanche",
+    "pixelsort",
+    "multiply"
+   ]
+  },
+  {
+   "n": 31,
+   "text": "Noah still gets nine hundred and fifty. And in his lifetime, the flood comes.",
+   "device": "stormfront",
+   "family": "sky",
+   "light": "bright",
+   "look": "rank",
+   "trans": "black",
+   "cam": "slide",
+   "sound": "wind_gust, thunder",
+   "ideas": [
+    "firetongues",
+    "drybones",
+    "claybody",
+    "ripples"
+   ]
+  },
+  {
+   "n": 32,
+   "text": "His son Shem gets six hundred.",
+   "device": "sandwriting",
+   "family": "earth",
+   "light": "bright",
+   "look": "inside",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "why_note1",
+   "ideas": [
+    "firetongues",
+    "riverbend",
+    "drybones",
+    "puddlerain"
+   ]
+  },
+  {
+   "n": 33,
+   "text": "A few names later, Peleg. Two hundred and thirty-nine.",
+   "device": "woodcarve",
+   "family": "earth",
+   "light": "middle",
+   "look": "inside",
+   "trans": "iris",
+   "cam": "rise",
+   "sound": "rock_strike",
+   "ideas": [
+    "nightvision",
+    "ophanim",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 34,
+   "text": "Abraham, a hundred and seventy-five.",
+   "device": "starword",
+   "family": "light",
+   "light": "dark",
+   "look": "inside",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "sparkle",
+   "ideas": [
+    "firetongues",
+    "riverbend",
+    "altarfire",
+    "puddlerain"
+   ]
+  },
+  {
+   "n": 35,
+   "text": "Moses, a hundred and twenty.",
+   "device": "dustdevil",
+   "family": "sky",
+   "light": "bright",
+   "look": "giant",
+   "trans": "through",
+   "cam": "pull",
+   "sound": "wind_gust",
+   "ideas": [
+    "firetongues",
+    "riverbend",
+    "drybones",
+    "puddlerain"
+   ]
+  },
+  {
+   "n": 36,
+   "text": "And King David? He's an old man at seventy.",
+   "device": "oldfilm",
+   "family": "edit",
+   "light": "middle",
+   "look": "inside",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "amb_film, why_note3",
+   "ideas": [
+    "firewheel",
+    "towercloud",
+    "anointoil",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 37,
+   "text": "It's like a lamp, and somebody is slowly turning it down.",
+   "device": "candle",
+   "family": "sig",
+   "light": "?",
+   "look": "none",
+   "trans": "blur",
+   "cam": "slide",
+   "sound": "amb_fire_soft, why_note3",
+   "ideas": [
+    "firetongues",
+    "puddlerain",
+    "cloudshape",
+    "whirlpool"
+   ]
+  },
+  {
+   "n": 38,
+   "text": "And old Jacob notices it himself. He's standing in front of Pharaoh, and the king asks him how old he is.",
+   "device": "mosaic",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "why_note1",
+   "ideas": [
+    "firewheel",
+    "towercloud",
+    "firetongues",
+    "fireball"
+   ]
+  },
+  {
+   "n": 39,
+   "text": "\"Few and evil have been the days of the years of my life.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "page_turn, why_note3@:Few",
+   "ideas": [
+    "verse",
+    "waterline",
+    "flood",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 40,
+   "text": "He's a hundred and thirty when he says that. And to him, it feels short!",
+   "device": "comicpop",
+   "family": "edit",
+   "light": "middle",
+   "look": "none",
+   "trans": "fade",
+   "cam": "slide",
+   "sound": "boing",
+   "ideas": [
+    "note",
+    "firetongues",
+    "riverbend",
+    "drybones"
+   ]
+  },
+  {
+   "n": 41,
+   "text": "So who's turning the lamp down? And why?",
+   "device": "keyhole",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "door_creak, why_note4",
+   "ideas": [
+    "firetongues",
+    "puddlerain",
+    "whirlpool",
+    "avalanche"
+   ]
+  },
+  {
+   "n": 42,
+   "text": "The Bible gives us one sentence from God about it. It comes right before the flood.",
+   "device": "thunder",
+   "family": "sky",
+   "light": "dark",
+   "look": "none",
+   "trans": "black",
+   "cam": "rise",
+   "sound": "amb_storm, thunder",
+   "ideas": [
+    "firetongues",
+    "drybones",
+    "netcast",
+    "avalanche"
+   ]
+  },
+  {
+   "n": 43,
+   "text": "\"My Spirit will not strive with man forever, because he also is flesh; so his days will be one hundred twenty years.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "page_turn, boom_low@:hundred",
+   "ideas": [
+    "verse",
+    "ophanim",
+    "flood",
+    "nebula"
+   ]
+  },
+  {
+   "n": 44,
+   "text": "And even here, people read it in two ways.",
+   "device": "cubeturn",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "whoosh_soft",
+   "ideas": [
+    "poollight",
+    "firetongues",
+    "riverbend",
+    "drybones"
+   ]
+  },
+  {
+   "n": 45,
+   "text": "Some say, that's the new limit. From now on, a hundred and twenty at the most.",
+   "device": "wall2",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "stone_roll",
+   "ideas": [
+    "bigfish",
+    "drybones",
+    "bloodriver",
+    "cloudshape"
+   ]
+  },
+  {
+   "n": 46,
+   "text": "But wait. After that, Shem still lives six hundred years. And Abraham gets older than that, too.",
+   "device": "wallcrumble",
+   "family": "earth",
+   "light": "bright",
+   "look": "inside",
+   "trans": "whip",
+   "cam": "slide",
+   "sound": "rock_strike, stone_roll",
+   "ideas": [
+    "claybody",
+    "ripples",
+    "serpentcoil",
+    "ophanim"
+   ]
+  },
+  {
+   "n": 47,
+   "text": "So others say, no, it's a countdown. A hundred and twenty years until the flood. Time to turn around.",
+   "device": "fuse",
+   "family": "fire",
+   "light": "dark",
+   "look": "type",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "tick, tick, thunder",
+   "ideas": [
+    "worlds",
+    "firering",
+    "serpentcoil",
+    "ophanim"
+   ]
+  },
+  {
+   "n": 48,
+   "text": "I can't tell you for sure which one is right.",
+   "device": "quietline",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "iris",
+   "cam": "slide",
+   "sound": "why_note1",
+   "ideas": [
+    "netcast",
+    "anointoil",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 49,
+   "text": "But look at the reason. What did God see down there?",
+   "device": "planetrise",
+   "family": "light",
+   "light": "dark",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "amb_deep, why_note4",
+   "ideas": [
+    "firetongues",
+    "nightvision",
+    "puddlerain",
+    "saltpillar"
+   ]
+  },
+  {
+   "n": 50,
+   "text": "\"Every imagination of the thoughts of man's heart was continually only evil.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "tear",
+   "cam": "push",
+   "sound": "page_turn, boom_low@:evil",
+   "ideas": [
+    "verse",
+    "lavaflow",
+    "emberheart",
+    "icemelt"
+   ]
+  },
+  {
+   "n": 51,
+   "text": "And it hurt him. The next verse says that it grieved him in his heart.",
+   "device": "teardrop",
+   "family": "water",
+   "light": "middle",
+   "look": "whisper",
+   "trans": "through",
+   "cam": "rise",
+   "sound": "why_note3",
+   "ideas": [
+    "lavaflow",
+    "emberheart",
+    "icemelt",
+    "deepfall"
+   ]
+  },
+  {
+   "n": 52,
+   "text": "And now turn the question around.",
+   "device": "upsidedown",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "black",
+   "cam": "push",
+   "sound": "whip",
+   "ideas": [
+    "firering",
+    "serpentcoil",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 53,
+   "text": "We always ask, what could a good person do with nine hundred years?",
+   "device": "grassgrow",
+   "family": "earth",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "sparkle",
+   "ideas": [
+    "worlds",
+    "grapes",
+    "anointoil",
+    "ophanim"
+   ]
+  },
+  {
+   "n": 54,
+   "text": "But what could a cruel one do?",
+   "device": "shadowpass",
+   "family": "light",
+   "light": "middle",
+   "look": "none",
+   "trans": "blur",
+   "cam": "slide",
+   "sound": "why_shadow",
+   "ideas": [
+    "firetongues",
+    "riverbend",
+    "drybones",
+    "wipe"
+   ]
+  },
+  {
+   "n": 55,
+   "text": "Think of the worst man in your history book. And now give him eight hundred more birthdays.",
+   "device": "bloodmoon",
+   "family": "light",
+   "light": "dark",
+   "look": "banner",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "boom_low",
+   "ideas": [
+    "serpentcoil",
+    "anointoil",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 56,
+   "text": "No funeral that ends the fear. Only him. And your children, and their children, and all of theirs.",
+   "device": "crowd",
+   "family": "kit",
+   "light": "?",
+   "look": "none",
+   "trans": "fade",
+   "cam": "slide",
+   "sound": "amb_crowd, why_note3",
+   "ideas": [
+    "anointoil",
+    "firetongues",
+    "riverbend",
+    "drybones"
+   ]
+  },
+  {
+   "n": 57,
+   "text": "Or think of the person who hurt you the most. And you'd have to meet them at every family party. For nine hundred years.",
+   "device": "dollyzoom",
+   "family": "edit",
+   "light": "dark",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "why_note4, heartbeat",
+   "ideas": [
+    "worlds",
+    "anointoil",
+    "ophanim",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 58,
+   "text": "And now your own worst habit. How strong would it be after seven centuries?",
+   "device": "whirlpool",
+   "family": "water",
+   "light": "dark",
+   "look": "hollow",
+   "trans": "slide",
+   "cam": "rise",
+   "sound": "amb_sea, boom_low",
+   "ideas": [
+    "anointoil",
+    "ophanim",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 59,
+   "text": "A long life doesn't make you good. It only makes you more of what you already are.",
+   "device": "mirrorworld",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "why_note2",
+   "ideas": [
+    "riverbend",
+    "stainedglass",
+    "pixelsort",
+    "waterline"
+   ]
+  },
+  {
+   "n": 60,
+   "text": "So maybe a shorter life isn't only a punishment. Maybe it's also a wall. And the evil runs into it.",
+   "device": "shield",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "whip",
+   "cam": "pull",
+   "sound": "hit, thud",
+   "ideas": [
+    "waterline",
+    "firering",
+    "flamewipe",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 61,
+   "text": "And we've seen that wall before. On the very first pages.",
+   "device": "filmstrip",
+   "family": "edit",
+   "light": "middle",
+   "look": "none",
+   "trans": "black",
+   "cam": "slide",
+   "sound": "amb_film, page_turn",
+   "ideas": [
+    "riverbend",
+    "firering",
+    "smokecolumn",
+    "anointoil"
+   ]
+  },
+  {
+   "n": 62,
+   "text": "In the garden of Eden, there's another tree. The tree of life.",
+   "device": "godrays",
+   "family": "light",
+   "light": "bright",
+   "look": "third",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "choir_swell",
+   "ideas": [
+    "witheredtree",
+    "waterline",
+    "dustbreath",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 63,
+   "text": "And after Adam and Eve have eaten the wrong fruit, God does something that looks cruel. He closes the way to it.",
+   "device": "firesword",
+   "family": "fire",
+   "light": "middle",
+   "look": "none",
+   "trans": "iris",
+   "cam": "slide",
+   "sound": "flame_whoosh, door_creak",
+   "ideas": [
+    "bigfish",
+    "icewalk",
+    "saltpillar",
+    "grapes"
+   ]
+  },
+  {
+   "n": 64,
+   "text": "\"Lest he reach out his hand, and also take of the tree of life, and eat, and live forever.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "page_turn, why_note4@:forever",
+   "ideas": [
+    "verse",
+    "witheredtree",
+    "fireball",
+    "firelake"
+   ]
+  },
+  {
+   "n": 65,
+   "text": "Why not? Isn't it good to live forever?",
+   "device": "aurora",
+   "family": "sky",
+   "light": "dark",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "sparkle",
+   "ideas": [
+    "grapes",
+    "firetongues",
+    "riverbend",
+    "drybones"
+   ]
+  },
+  {
+   "n": 66,
+   "text": "Not like this. Not with the shame, and the lies, and a brother who kills his brother.",
+   "device": "three",
+   "family": "kit",
+   "light": "?",
+   "look": "none",
+   "trans": "through",
+   "cam": "rise",
+   "sound": "thud, thud, thud",
+   "ideas": [
+    "crown",
+    "firetongues",
+    "riverbend",
+    "seabed"
+   ]
+  },
+  {
+   "n": 67,
+   "text": "Imagine that you're very sick, and you can never die, and you can never get well.",
+   "device": "prisonbars",
+   "family": "light",
+   "light": "dark",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "heartbeat, why_note3",
+   "ideas": [
+    "firetongues",
+    "puddlerain",
+    "fireball",
+    "coalbed"
+   ]
+  },
+  {
+   "n": 68,
+   "text": "God didn't lock that door because he'd stopped loving them. He locked it so that it wouldn't stay like this forever.",
+   "device": "lock",
+   "family": "kit",
+   "light": "?",
+   "look": "sign",
+   "trans": "blur",
+   "cam": "pull",
+   "sound": "click, choir_swell",
+   "ideas": [
+    "ophanim",
+    "firetongues",
+    "riverbend",
+    "drybones"
+   ]
+  },
+  {
+   "n": 69,
+   "text": "And now the math that I promised you. You can check it at home. It's all in Genesis five and seven.",
+   "device": "pen",
+   "family": "kit",
+   "light": "?",
+   "look": "none",
+   "trans": "black",
+   "cam": "slide",
+   "sound": "amb_pencil",
+   "ideas": [
+    "floodgates",
+    "saltpillar",
+    "dustbreath",
+    "smokecolumn"
+   ]
+  },
+  {
+   "n": 70,
+   "text": "Methuselah is a hundred and eighty-seven when his son Lamech is born.",
+   "device": "sunshower",
+   "family": "sky",
+   "light": "bright",
+   "look": "rank",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "pop",
+   "ideas": [
+    "firetongues",
+    "riverbend",
+    "drybones",
+    "puddlerain"
+   ]
+  },
+  {
+   "n": 71,
+   "text": "Lamech is a hundred and eighty-two when his son Noah is born.",
+   "device": "moonphases",
+   "family": "light",
+   "light": "dark",
+   "look": "giant",
+   "trans": "fade",
+   "cam": "slide",
+   "sound": "pop",
+   "ideas": [
+    "firetongues",
+    "riverbend",
+    "drybones",
+    "flood"
+   ]
+  },
+  {
+   "n": 72,
+   "text": "And Noah is six hundred when the flood comes.",
+   "device": "cloudburst",
+   "family": "sky",
+   "light": "middle",
+   "look": "slam",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "amb_rain, thunder",
+   "ideas": [
+    "firetongues",
+    "drybones",
+    "avalanche",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 73,
+   "text": "So, a hundred and eighty-seven, plus a hundred and eighty-two, plus six hundred.",
+   "device": "chalkboard",
+   "family": "edit",
+   "light": "dark",
+   "look": "inside",
+   "trans": "slide",
+   "cam": "rise",
+   "sound": "amb_pencil, tick",
+   "ideas": [
+    "firetongues",
+    "riverbend",
+    "drybones",
+    "puddlerain"
+   ]
+  },
+  {
+   "n": 74,
+   "text": "Nine hundred and sixty-nine. Do you recognize that number?",
+   "device": "goldshine",
+   "family": "light",
+   "light": "dark",
+   "look": "inside",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "why_chord",
+   "ideas": [
+    "multiply",
+    "anointoil",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 75,
+   "text": "That's his whole life. The oldest man in the Bible dies in the year of the flood.",
+   "device": "tidalwave",
+   "family": "water",
+   "light": "middle",
+   "look": "stack",
+   "trans": "whip",
+   "cam": "pull",
+   "sound": "amb_sea, boom_low",
+   "ideas": [
+    "waterline",
+    "dustbreath",
+    "woodcut",
+    "ophanim"
+   ]
+  },
+  {
+   "n": 76,
+   "text": "To be fair, the old Greek Bible counts a little differently. But in the Hebrew text, it fits exactly.",
+   "device": "columns",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "still",
+   "sound": "pop, stamp",
+   "ideas": [
+    "contourmap",
+    "towercloud",
+    "multiply",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 77,
+   "text": "And the Bible doesn't say how he died. It only gives us the numbers.",
+   "device": "reveal",
+   "family": "kit",
+   "light": "?",
+   "look": "none",
+   "trans": "iris",
+   "cam": "slide",
+   "sound": "why_note4",
+   "ideas": [
+    "firetongues",
+    "locusts",
+    "multiply",
+    "puddlerain"
+   ]
+  },
+  {
+   "n": 78,
+   "text": "But it looks as if somebody had waited. One more birthday. And one more. And as long as the old man was breathing, the rain didn't come.",
+   "device": "emberfall+hangclouds",
+   "family": "fire",
+   "light": "dark",
+   "look": "type",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "flame_whoosh, tick, wind_gust, why_note3",
+   "ideas": [
+    "riverbend",
+    "pixelsort",
+    "puddlerain",
+    "saltpillar"
+   ]
+  },
+  {
+   "n": 79,
+   "text": "Peter says that God is patient with us. And then he tells us why.",
+   "device": "woodcut",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "why_note1",
+   "ideas": [
+    "anointoil",
+    "ophanim",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 80,
+   "text": "\"Not wishing that any should perish.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "flash",
+   "cam": "push",
+   "sound": "page_turn, choir_swell@:any",
+   "ideas": [
+    "verse",
+    "firelake",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 81,
+   "text": "So maybe the longest life in the Bible doesn't show us how strong a man was. It shows us how long God can wait.",
+   "device": "skylanterns",
+   "family": "light",
+   "light": "dark",
+   "look": "giant",
+   "trans": "blur",
+   "cam": "rise",
+   "sound": "choir_swell",
+   "ideas": [
+    "riverbend",
+    "pixelsort",
+    "waterline",
+    "firepillar"
+   ]
+  },
+  {
+   "n": 82,
+   "text": "And now Moses. He's seen a whole generation die in the desert.",
+   "device": "sandstorm",
+   "family": "sky",
+   "light": "bright",
+   "look": "none",
+   "trans": "black",
+   "cam": "push",
+   "sound": "amb_wind, why_note3",
+   "ideas": [
+    "riverbend",
+    "smokecolumn",
+    "firetongues",
+    "cityfire"
+   ]
+  },
+  {
+   "n": 83,
+   "text": "And he writes a prayer. It's the only psalm with his name on it.",
+   "device": "moonclouds",
+   "family": "sky",
+   "light": "dark",
+   "look": "hand",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "amb_pencil, crickets_night",
+   "ideas": [
+    "anointoil",
+    "nebula",
+    "pitview",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 84,
+   "text": "\"The days of our years are seventy, or even by reason of strength eighty years.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "slide",
+   "cam": "push",
+   "sound": "page_turn, tick@:seventy, tick@:eighty",
+   "ideas": [
+    "verse",
+    "flood",
+    "nightvision",
+    "firewheel"
+   ]
+  },
+  {
+   "n": 85,
+   "text": "Seventy. Eighty. That was more than three thousand years ago. And today, with all our hospitals, we're still somewhere around there.",
+   "device": "hologram",
+   "family": "edit",
+   "light": "dark",
+   "look": "rank",
+   "trans": "fade",
+   "cam": "slide",
+   "sound": "amb_scan, heartbeat",
+   "ideas": [
+    "serpentcoil",
+    "worlds",
+    "claybody",
+    "lightrain"
+   ]
+  },
+  {
+   "n": 86,
+   "text": "But he doesn't pray, give us more. Listen to what he asks for.",
+   "device": "strikeout",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "stamp, why_note4",
+   "ideas": [
+    "serpentcoil",
+    "pixelsort",
+    "contourmap",
+    "deepfall"
+   ]
+  },
+  {
+   "n": 87,
+   "text": "\"So teach us to count our days, that we may gain a heart of wisdom.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "flash",
+   "cam": "push",
+   "sound": "page_turn, choir_swell@:count",
+   "ideas": [
+    "verse",
+    "lavaflow",
+    "flood",
+    "emberheart"
+   ]
+  },
+  {
+   "n": 88,
+   "text": "Count them. Not the years. The days.",
+   "device": "multiply",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "slide",
+   "cam": "still",
+   "sound": "tick, sparkle",
+   "ideas": [
+    "flood",
+    "ophanim",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 89,
+   "text": "Eighty years are about twenty-nine thousand days. And if you're forty, half of your candles are already burned down.",
+   "device": "candle",
+   "family": "sig",
+   "light": "?",
+   "look": "giant",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "tick, why_note3",
+   "ideas": [
+    "firetongues",
+    "puddlerain",
+    "waterline",
+    "flood"
+   ]
+  },
+  {
+   "n": 90,
+   "text": "That's not there to scare you. It's there so that you call your mother today.",
+   "device": "phone",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "whip",
+   "cam": "pull",
+   "sound": "ding, choir_swell",
+   "ideas": [
+    "nightvision",
+    "pixelsort",
+    "contourmap",
+    "deepfall"
+   ]
+  },
+  {
+   "n": 91,
+   "text": "If you had nine hundred years, when would you forgive him? In three hundred years, maybe?",
+   "device": "scroll",
+   "family": "sig",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "rise",
+   "sound": "whip, whip",
+   "ideas": [
+    "anointoil",
+    "ophanim",
+    "firetongues",
+    "riverbend"
+   ]
+  },
+  {
+   "n": 92,
+   "text": "But you don't have three hundred years. You have this evening.",
+   "device": "goldenhour",
+   "family": "light",
+   "light": "bright",
+   "look": "none",
+   "trans": "iris",
+   "cam": "push",
+   "sound": "choir_swell",
+   "ideas": [
+    "nightvision",
+    "pixelsort",
+    "contourmap",
+    "deepfall"
+   ]
+  },
+  {
+   "n": 93,
+   "text": "And that's what a short life can do. It makes things urgent. And it makes them precious.",
+   "device": "geode",
+   "family": "sig",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "tick, rock_strike",
+   "ideas": [
+    "waterline",
+    "dustbreath",
+    "note",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 94,
+   "text": "So why did God shorten human life from nine hundred years to eighty?",
+   "device": "peel",
+   "family": "our",
+   "light": "?",
+   "look": "none",
+   "trans": "black",
+   "cam": "slide",
+   "sound": "paper_snap",
+   "ideas": [
+    "waterline",
+    "dustbreath",
+    "ophanim",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 95,
+   "text": "The Bible doesn't give us one clean answer. But it gives us two hints.",
+   "device": "truth",
+   "family": "sig",
+   "light": "?",
+   "look": "none",
+   "trans": "through",
+   "cam": "push",
+   "sound": "stamp, why_note4",
+   "ideas": [
+    "pixelsort",
+    "contourmap",
+    "deepfall",
+    "flutedglass"
+   ]
+  },
+  {
+   "n": 96,
+   "text": "So that evil doesn't get nine hundred years. And so that we learn to count.",
+   "device": "reasons",
+   "family": "old",
+   "light": "?",
+   "look": "none",
+   "trans": "cut",
+   "cam": "still",
+   "sound": "pop, pop",
+   "ideas": [
+    "anointoil",
+    "firetongues",
+    "riverbend",
+    "inferno"
+   ]
+  },
+  {
+   "n": 97,
+   "text": "And some lives are much shorter than eighty. A child. A husband. I won't explain that away with a nice sentence.",
+   "device": "wetglass",
+   "family": "sky",
+   "light": "middle",
+   "look": "none",
+   "trans": "blur",
+   "cam": "slide",
+   "sound": "amb_rain_soft, why_note3",
+   "ideas": [
+    "smokecolumn",
+    "bigfish",
+    "ophanim",
+    "wipe"
+   ]
+  },
+  {
+   "n": 98,
+   "text": "But eighty isn't the last number in the Bible, either.",
+   "device": "cardflip",
+   "family": "edit",
+   "light": "dark",
+   "look": "none",
+   "trans": "cut",
+   "cam": "pull",
+   "sound": "paper_snap",
+   "ideas": [
+    "firetongues",
+    "riverbend",
+    "drybones",
+    "wipe"
+   ]
+  },
+  {
+   "n": 99,
+   "text": "On the last page, there's a tree again. The same one. And nobody is guarding it anymore.",
+   "device": "butterflies",
+   "family": "earth",
+   "light": "bright",
+   "look": "none",
+   "trans": "fade",
+   "cam": "rise",
+   "sound": "choir_swell, sparkle",
+   "ideas": [
+    "drybones",
+    "fireball",
+    "firelake",
+    "rockspring"
+   ]
+  },
+  {
+   "n": 100,
+   "text": "\"The leaves of the tree were for the healing of the nations.\"",
+   "device": "verse",
+   "family": "text",
+   "light": "?",
+   "look": "verse",
+   "trans": "flash",
+   "cam": "push",
+   "sound": "page_turn, choir_swell@:healing",
+   "ideas": [
+    "verse",
+    "flamewipe",
+    "poollight",
+    "firetongues"
+   ]
+  },
+  {
+   "n": 101,
+   "text": "The way is open again. Not for eighty years. Not for nine hundred. For good.",
+   "device": "cloudbreak",
+   "family": "sky",
+   "light": "middle",
+   "look": "slam",
+   "trans": "cut",
+   "cam": "push",
+   "sound": "choir_swell",
+   "ideas": [
+    "drybones",
+    "firewings",
+    "floodgates",
+    "grapes"
+   ]
+  },
+  {
+   "n": 102,
+   "text": "Because somebody died young, so that death doesn't get the last candle.",
+   "device": "crosslight+figure",
+   "family": "light",
+   "light": "middle",
+   "look": "none",
+   "trans": "slide",
+   "cam": "pull",
+   "sound": "why_note3, choir_swell",
+   "ideas": [
+    "cloudshape",
+    "waterline",
+    "firetongues",
+    "ravens"
+   ]
+  },
+  {
+   "n": 103,
+   "text": "So how does a short life look to you now? If you see a gift in it, we had a deal. Subscribe.",
+   "device": "btn",
+   "family": "old",
+   "light": "?",
+   "look": "sign",
+   "trans": "whip",
+   "cam": "slide",
+   "sound": "coin, ding",
+   "ideas": [
+    "waterline",
+    "saltpillar",
+    "nightvision",
+    "dustbreath"
+   ]
+  },
+  {
+   "n": 104,
+   "text": "And if you miss somebody whose candle went out too early, write only three words. I miss you.",
+   "device": "window",
+   "family": "sig",
+   "light": "?",
+   "look": "giant",
+   "trans": "cut",
+   "cam": "still",
+   "sound": "glass, choir_swell",
+   "ideas": [
+    "anointoil",
+    "riverbend",
+    "cloudshape",
+    "rain"
+   ]
+  },
+  {
+   "n": 105,
+   "text": "And if you see those words down there, be gentle.",
+   "device": "bokehfade",
+   "family": "edit",
+   "light": "bright",
+   "look": "none",
+   "trans": "iris",
+   "cam": "push",
+   "sound": "choir_swell",
+   "ideas": [
+    "firetongues",
+    "puddlerain",
+    "avalanche",
+    "rain"
+   ]
+  },
+  {
+   "n": 106,
+   "text": "And next time, it gets under your skin. And I mean that literally.",
+   "device": "brandmark",
+   "family": "fire",
+   "light": "middle",
+   "look": "inside",
+   "trans": "cut",
+   "cam": "slide",
+   "sound": "flame_whoosh",
+   "ideas": [
+    "deepfall",
+    "waterline",
+    "lavaflow",
+    "anointoil"
+   ]
+  },
+  {
+   "n": 107,
+   "text": "Does God forbid tattoos? There's one verse. And everybody fights about it. That's next.",
+   "device": "crashzoom",
+   "family": "edit",
+   "light": "middle",
+   "look": "giant",
+   "trans": "through",
+   "cam": "pull",
+   "sound": "whip, why_chord",
+   "ideas": [
+    "deepfall",
+    "firetongues",
+    "riverbend",
+    "drybones"
+   ]
+  }
+ ]
+}

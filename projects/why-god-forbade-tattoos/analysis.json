@@ -1,0 +1,2775 @@
+{
+ "film": {
+  "one_line": "",
+  "master_picture": "",
+  "secret": "",
+  "feeling_curve": "",
+  "colours": "",
+  "speed": ""
+ },
+ "lines": [
+  {
+   "n": 0,
+   "act": 1,
+   "text": "The needle stops one inch above the skin.",
+   "ref": null,
+   "seconds": 2.4,
+   "signals": [
+    "number"
+   ],
+   "role": "HOOK",
+   "ideas": [
+    "multiply",
+    "timer",
+    "stairs",
+    "reasons",
+    "hourglass",
+    "flap"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 1,
+   "act": 1,
+   "text": "He wants a small cross. On his wrist. For his grandmother, who has just died.",
+   "ref": null,
+   "seconds": 4.5,
+   "signals": [
+    "danger",
+    "person"
+   ],
+   "role": "HOOK",
+   "ideas": [
+    "wildfire",
+    "torchline",
+    "sunshower",
+    "redsky",
+    "hangclouds",
+    "firetext"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 2,
+   "act": 1,
+   "text": "And his mother calls and says, don't do it. God forbids that!",
+   "ref": null,
+   "seconds": 3.6,
+   "signals": [
+    "proof",
+    "person"
+   ],
+   "role": "HOOK",
+   "ideas": [
+    "file",
+    "wordcloud",
+    "truth",
+    "rec",
+    "pointers",
+    "evidence"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 3,
+   "act": 1,
+   "text": "Is she right? Does one little cross make God angry?",
+   "ref": null,
+   "seconds": 3.0,
+   "signals": [
+    "question",
+    "number",
+    "heart",
+    "person"
+   ],
+   "role": "HOOK",
+   "ideas": [
+    "heart",
+    "thunder",
+    "sunface",
+    "stormfront",
+    "planetrise",
+    "mirrorworld"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 4,
+   "act": 1,
+   "text": "Some say, of course. It's in the Bible, in black and white.",
+   "ref": null,
+   "seconds": 3.6,
+   "signals": [
+    "proof",
+    "person"
+   ],
+   "role": "HOOK",
+   "ideas": [
+    "file",
+    "truth",
+    "rec",
+    "pointers",
+    "evidence",
+    "bookstacks"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 5,
+   "act": 1,
+   "text": "Others say, that verse is about something completely different. And you break the one right next to it every week.",
+   "ref": null,
+   "seconds": 6.1,
+   "signals": [
+    "number",
+    "you",
+    "person"
+   ],
+   "role": "HOOK",
+   "ideas": [
+    "rackfocus",
+    "hologram",
+    "freezeframe",
+    "doublexposure",
+    "wellshaft",
+    "searchbeam"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 6,
+   "act": 1,
+   "text": "Tonight, we'll read that one verse. And the one in front of it. And the one behind it.",
+   "ref": null,
+   "seconds": 5.5,
+   "signals": [
+    "time",
+    "number",
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "daynight",
+    "woodcut",
+    "windowbeam",
+    "timetunnel",
+    "sunriser",
+    "searchbeam"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 7,
+   "act": 1,
+   "text": "And then I'll show you a place in the Bible where somebody has a name engraved in his own hands. You won't guess who it is.",
+   "ref": null,
+   "seconds": 7.9,
+   "signals": [
+    "time",
+    "you",
+    "proof",
+    "person"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "daynight",
+    "windowbeam",
+    "timetunnel",
+    "sunriser",
+    "searchbeam",
+    "outline"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 8,
+   "act": 1,
+   "text": "But first, tell me. Do you have a tattoo? Yes, no, or I'd like one? Write it in the comments.",
+   "ref": null,
+   "seconds": 6.1,
+   "signals": [
+    "contrast",
+    "number",
+    "you",
+    "choice",
+    "person",
+    "structure"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "freezeframe",
+    "fork",
+    "doublexposure",
+    "rackfocus",
+    "hologram",
+    "zoomthrough"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 9,
+   "act": 1,
+   "text": "And here's my deal with you.",
+   "ref": null,
+   "seconds": 1.8,
+   "signals": [
+    "you"
+   ],
+   "role": "",
+   "ideas": [
+    "doublexposure",
+    "rackfocus",
+    "hologram",
+    "freezeframe",
+    "wellshaft",
+    "searchbeam"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 10,
+   "act": 1,
+   "text": "If at the end you only know whether it's allowed or not, you owe me nothing.",
+   "ref": null,
+   "seconds": 4.8,
+   "signals": [
+    "contrast",
+    "you",
+    "choice",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "hologram",
+    "freezeframe",
+    "fork",
+    "doublexposure",
+    "rackfocus",
+    "zoomthrough"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 11,
+   "act": 1,
+   "text": "But if you've found a much better question, you subscribe. Ready? Then put the needle down for a moment.",
+   "ref": null,
+   "seconds": 5.8,
+   "signals": [
+    "contrast",
+    "time",
+    "you",
+    "person"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "timetunnel",
+    "nightvision",
+    "woodcut",
+    "sunriser",
+    "searchbeam",
+    "outline"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 12,
+   "act": 2,
+   "text": "In the whole Bible, there's exactly one verse that forbids it.",
+   "ref": null,
+   "seconds": 3.3,
+   "signals": [
+    "number",
+    "proof",
+    "many",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "disc",
+    "bookstacks",
+    "tiltshift",
+    "multiply",
+    "whitebirds",
+    "tidalwave"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 13,
+   "act": 2,
+   "text": "\"You shall not make any cuttings in your flesh for the dead, nor tattoo any marks on you. I am Yahweh.\"",
+   "ref": "Leviticus 19:28",
+   "seconds": 6.4,
+   "signals": [
+    "quote",
+    "contrast",
+    "you",
+    "person",
+    "command",
+    "quote"
+   ],
+   "role": "",
+   "ideas": [
+    "scrollopen",
+    "forge",
+    "doublexposure",
+    "rackfocus",
+    "hologram",
+    "freezeframe"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 14,
+   "act": 2,
+   "text": "That's clear, isn't it?",
+   "ref": null,
+   "seconds": 1.2,
+   "signals": [
+    "question",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "sunface",
+    "fuse",
+    "furnace",
+    "window",
+    "quietline",
+    "pointers"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 15,
+   "act": 2,
+   "text": "But now it gets strange. The Hebrew word for that mark appears only here. Nowhere else in the whole Bible.",
+   "ref": null,
+   "seconds": 6.1,
+   "signals": [
+    "contrast",
+    "proof",
+    "many",
+    "word",
+    "person"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "tiltshift",
+    "orbit",
+    "bookstacks",
+    "zoomthrough",
+    "wipefog",
+    "whitebirds"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 16,
+   "act": 2,
+   "text": "And the old King James Bible doesn't say tattoo at all. It can't. The word wasn't in the English language yet.",
+   "ref": null,
+   "seconds": 6.4,
+   "signals": [
+    "contrast",
+    "proof",
+    "king",
+    "word",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "newsprint",
+    "nebula",
+    "goldshine",
+    "glory",
+    "firewheel",
+    "clothwave"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 17,
+   "act": 2,
+   "text": "It only came a hundred and fifty years later. With sailors, from the islands of the Pacific.",
+   "ref": null,
+   "seconds": 5.2,
+   "signals": [
+    "time",
+    "number",
+    "journey",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "underwater",
+    "sunriser",
+    "starflight",
+    "sinking",
+    "riverbend",
+    "partedsea"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 18,
+   "act": 2,
+   "text": "So we have to ask, what did the people see when Moses said that to them?",
+   "ref": null,
+   "seconds": 4.8,
+   "signals": [
+    "question",
+    "cause",
+    "you",
+    "proof",
+    "many",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "poll",
+    "tiltshift",
+    "wellshaft",
+    "searchbeam",
+    "potterwheel",
+    "potshatter"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 19,
+   "act": 3,
+   "text": "Let's do what almost nobody does. Let's read the neighbors.",
+   "ref": null,
+   "seconds": 3.0,
+   "signals": [
+    "hidden",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "stainedlight",
+    "smolder",
+    "smokereveal",
+    "sheetlight",
+    "seabed",
+    "roofdrip"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 20,
+   "act": 3,
+   "text": "One verse before it says something about your barber.",
+   "ref": null,
+   "seconds": 2.7,
+   "signals": [
+    "time",
+    "number",
+    "you",
+    "proof",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "searchbeam",
+    "outline",
+    "neonword",
+    "moonroom",
+    "longshadow",
+    "lightrain"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 21,
+   "act": 3,
+   "text": "\"You shall not cut the hair on the sides of your head or clip off the edge of your beard.\"",
+   "ref": "Leviticus 19:27",
+   "seconds": 6.1,
+   "signals": [
+    "quote",
+    "contrast",
+    "you",
+    "choice",
+    "person",
+    "command",
+    "quote"
+   ],
+   "role": "",
+   "ideas": [
+    "scrollopen",
+    "fork",
+    "doublexposure",
+    "rackfocus",
+    "hologram",
+    "freezeframe"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 22,
+   "act": 3,
+   "text": "Hands up. Who has broken that one this month?",
+   "ref": null,
+   "seconds": 2.7,
+   "signals": [
+    "question",
+    "number",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "furnace",
+    "window",
+    "quietline",
+    "pointers",
+    "depth",
+    "sunface"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 23,
+   "act": 3,
+   "text": "A little earlier, it says no clothes made of two kinds of material. Look at the label in your shirt.",
+   "ref": null,
+   "seconds": 6.1,
+   "signals": [
+    "number",
+    "you",
+    "proof",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "wellshaft",
+    "potterwheel",
+    "potshatter",
+    "oillamp",
+    "lightrain",
+    "fireflies"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 24,
+   "act": 3,
+   "text": "So one side says, those were rules for Israel back then. We don't keep the beard, so why the skin?",
+   "ref": null,
+   "seconds": 6.1,
+   "signals": [
+    "question",
+    "cause",
+    "time",
+    "number",
+    "you",
+    "proof",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "neonword",
+    "moonroom",
+    "longshadow",
+    "lightrain",
+    "goldenhour",
+    "fireflies"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 25,
+   "act": 3,
+   "text": "That sounds like a good answer. But careful. It's too easy.",
+   "ref": null,
+   "seconds": 3.3,
+   "signals": [
+    "contrast",
+    "person",
+    "answer"
+   ],
+   "role": "",
+   "ideas": [
+    "supernova",
+    "silhouette",
+    "projector",
+    "prisonbars",
+    "prism",
+    "ophanim"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 26,
+   "act": 3,
+   "text": "Because one verse after the tattoo, it says you mustn't sell your own daughter into prostitution.",
+   "ref": null,
+   "seconds": 4.8,
+   "signals": [
+    "cause",
+    "time",
+    "number",
+    "you",
+    "proof",
+    "person",
+    "answer"
+   ],
+   "role": "",
+   "ideas": [
+    "longshadow",
+    "lightrain",
+    "goldenhour",
+    "fireflies",
+    "doorlight",
+    "daynight"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 27,
+   "act": 3,
+   "text": "And a few lines later, it says this.",
+   "ref": null,
+   "seconds": 2.4,
+   "signals": [
+    "time",
+    "proof"
+   ],
+   "role": "",
+   "ideas": [
+    "goldenhour",
+    "leaflight",
+    "windowbeam",
+    "sunriser",
+    "neonword",
+    "moonroom"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 28,
+   "act": 3,
+   "text": "\"You shall love him as yourself.\"",
+   "ref": "Leviticus 19:34",
+   "seconds": 1.8,
+   "signals": [
+    "quote",
+    "you",
+    "heart",
+    "person",
+    "command",
+    "quote"
+   ],
+   "role": "",
+   "ideas": [
+    "mirrorworld",
+    "tablet",
+    "seal",
+    "heartbeat",
+    "bubblepic",
+    "forge"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 29,
+   "act": 3,
+   "text": "Him. The stranger. Do you want to throw that away, too?",
+   "ref": null,
+   "seconds": 3.3,
+   "signals": [
+    "question",
+    "you",
+    "run",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "potshatter",
+    "oillamp",
+    "knock",
+    "fireflies",
+    "doorlight",
+    "dissolvedust"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 30,
+   "act": 3,
+   "text": "So, old rule doesn't mean wrong rule. We have to look at the why.",
+   "ref": null,
+   "seconds": 4.2,
+   "signals": [
+    "cause",
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "fireflies",
+    "doorlight",
+    "dissolvedust",
+    "anointoil",
+    "doublexposure",
+    "rackfocus"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 31,
+   "act": 4,
+   "text": "And the why is hiding in three little words. For the dead.",
+   "ref": null,
+   "seconds": 3.6,
+   "signals": [
+    "number",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "pointers",
+    "reveal",
+    "figure",
+    "stairs",
+    "reasons",
+    "hourglass"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 32,
+   "act": 4,
+   "text": "Imagine a funeral back then. Somebody's lying there. And the people scream, and take a knife.",
+   "ref": null,
+   "seconds": 4.8,
+   "signals": [
+    "time",
+    "many",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "windowbeam",
+    "sunriser",
+    "neonword",
+    "moonroom",
+    "longshadow",
+    "goldenhour"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 33,
+   "act": 4,
+   "text": "They cut their arms until the blood runs. Some so that the dead person isn't forgotten. Some so that the gods finally look down.",
+   "ref": null,
+   "seconds": 7.3,
+   "signals": [
+    "cause",
+    "run",
+    "person",
+    "structure"
+   ],
+   "role": "",
+   "ideas": [
+    "medal",
+    "gift",
+    "domino",
+    "chiasm",
+    "figure",
+    "board"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 34,
+   "act": 4,
+   "text": "We see it once, on a mountain. Four hundred and fifty prophets of Baal are calling their god. And he doesn't answer.",
+   "ref": null,
+   "seconds": 6.7,
+   "signals": [
+    "number",
+    "you",
+    "person",
+    "answer"
+   ],
+   "role": "",
+   "ideas": [
+    "godrays",
+    "glassword",
+    "searchbeam",
+    "outline",
+    "lightrain",
+    "fireflies"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 35,
+   "act": 4,
+   "text": "\"They cried aloud, and cut themselves in their way with knives and lances, until the blood gushed out on them.\"",
+   "ref": "1 Kings 18:28",
+   "seconds": 6.1,
+   "signals": [
+    "quote",
+    "person",
+    "quote"
+   ],
+   "role": "",
+   "ideas": [
+    "bubblepic",
+    "woodcarve",
+    "stonecarve",
+    "starword",
+    "sandwriting",
+    "lightwrite"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 36,
+   "act": 4,
+   "text": "Blood, so that somebody up there listens.",
+   "ref": null,
+   "seconds": 2.1,
+   "signals": [
+    "cause",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "domino",
+    "figure",
+    "rewind",
+    "reasons",
+    "wordcloud",
+    "pointers"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 37,
+   "act": 4,
+   "text": "And now God says to his people, not you. You don't have to bleed for me to hear you.",
+   "ref": null,
+   "seconds": 5.8,
+   "signals": [
+    "contrast",
+    "you",
+    "proof",
+    "many",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "doublexposure",
+    "tiltshift",
+    "rackfocus",
+    "hologram",
+    "freezeframe",
+    "zoomthrough"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 38,
+   "act": 4,
+   "text": "Do you notice it? That isn't a strict sentence. That's a tender one.",
+   "ref": null,
+   "seconds": 3.9,
+   "signals": [
+    "number",
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "dissolvedust",
+    "anointoil",
+    "rackfocus",
+    "hologram",
+    "freezeframe",
+    "zoomthrough"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 39,
+   "act": 4,
+   "text": "And let me say this quietly. If you cut yourself because something inside hurts so much, you don't have to do that, either. Please tell somebody. Tonight.",
+   "ref": null,
+   "seconds": 8.2,
+   "signals": [
+    "cause",
+    "time",
+    "you",
+    "person",
+    "answer"
+   ],
+   "role": "",
+   "ideas": [
+    "daynight",
+    "searchbeam",
+    "outline",
+    "neonword",
+    "moonroom",
+    "longshadow"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 40,
+   "act": 5,
+   "text": "But there's a second half. Nor tattoo any marks on you.",
+   "ref": null,
+   "seconds": 3.3,
+   "signals": [
+    "contrast",
+    "you",
+    "person",
+    "structure"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "rackfocus",
+    "hologram",
+    "freezeframe",
+    "zoomthrough",
+    "wipefog",
+    "whippan"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 41,
+   "act": 5,
+   "text": "Where did Israel come from? Out of Egypt. Out of slavery.",
+   "ref": null,
+   "seconds": 3.3,
+   "signals": [
+    "question",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "quietline",
+    "depth",
+    "sunface",
+    "fuse",
+    "furnace",
+    "pause"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 42,
+   "act": 5,
+   "text": "And in Egypt, they've found pictures on a temple wall. Prisoners are standing in line. And they're being marked.",
+   "ref": null,
+   "seconds": 5.8,
+   "signals": [
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "wordcloud",
+    "pointers",
+    "reveal",
+    "figure",
+    "zoomthrough",
+    "wordburn"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 43,
+   "act": 5,
+   "text": "In the ancient world, a mark on the skin often meant one thing. You belong to somebody. To a master, to a king, or to a god.",
+   "ref": null,
+   "seconds": 8.2,
+   "signals": [
+    "number",
+    "you",
+    "choice",
+    "king",
+    "many",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "goldshine",
+    "glory",
+    "firewheel",
+    "clothwave",
+    "stage",
+    "halospin"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 44,
+   "act": 5,
+   "text": "Archaeologists have also found women in Egypt with flowers and holy signs on their skin. They wore their gods on their bodies.",
+   "ref": null,
+   "seconds": 6.7,
+   "signals": [
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "reveal",
+    "figure",
+    "zoomthrough",
+    "wordburn",
+    "witheredtree",
+    "wipefog"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 45,
+   "act": 5,
+   "text": "And now these freed slaves are standing in the desert. And God says, nobody writes on you anymore.",
+   "ref": null,
+   "seconds": 5.5,
+   "signals": [
+    "you",
+    "hidden",
+    "proof",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "glassbreak",
+    "doublexposure",
+    "tileflip",
+    "nightvision",
+    "glassword",
+    "smokereveal"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 46,
+   "act": 5,
+   "text": "And then he puts his own name under it. I am Yahweh.",
+   "ref": null,
+   "seconds": 3.6,
+   "signals": [
+    "time",
+    "person"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "neonword",
+    "moonroom",
+    "longshadow",
+    "goldenhour",
+    "treegrow",
+    "skyfire"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 47,
+   "act": 5,
+   "text": "It's as if he'd say, you aren't Pharaoh's. You aren't death's. You're mine.",
+   "ref": null,
+   "seconds": 3.9,
+   "signals": [
+    "you",
+    "danger",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "sunshower",
+    "redsky",
+    "heartbeat",
+    "hangclouds",
+    "firetext",
+    "firehail"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 48,
+   "act": 5,
+   "text": "Nobody can prove that this was the only reason. But it fits the time like a key fits a lock.",
+   "ref": null,
+   "seconds": 6.1,
+   "signals": [
+    "contrast",
+    "hidden",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "tileflip",
+    "peel",
+    "nightvision",
+    "glassbreak",
+    "smokereveal",
+    "sheetlight"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 49,
+   "act": 6,
+   "text": "All right. But what about the cross for grandma?",
+   "ref": null,
+   "seconds": 2.7,
+   "signals": [
+    "question",
+    "contrast",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "zoomthrough",
+    "wipefog",
+    "whippan",
+    "watercolour",
+    "vhs",
+    "veiltear"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 50,
+   "act": 6,
+   "text": "The first side says, God doesn't change. And Paul writes something that you can't just wipe away.",
+   "ref": null,
+   "seconds": 5.2,
+   "signals": [
+    "you",
+    "run",
+    "proof",
+    "person",
+    "structure"
+   ],
+   "role": "",
+   "ideas": [
+    "freezeframe",
+    "medal",
+    "whippan",
+    "watercolour",
+    "vhs",
+    "veiltear"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 51,
+   "act": 6,
+   "text": "\"Your body is a temple of the Holy Spirit.\"",
+   "ref": "1 Corinthians 6:19",
+   "seconds": 2.7,
+   "signals": [
+    "quote",
+    "you",
+    "person",
+    "quote"
+   ],
+   "role": "",
+   "ideas": [
+    "forge",
+    "stonecarve",
+    "starword",
+    "sandwriting",
+    "lightwrite",
+    "fogmirror"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 52,
+   "act": 6,
+   "text": "You don't spray paint on a temple, they say.",
+   "ref": null,
+   "seconds": 2.7,
+   "signals": [
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "whippan",
+    "watercolour",
+    "vhs",
+    "veiltear",
+    "upsidedown",
+    "thermal"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 53,
+   "act": 6,
+   "text": "And the other side smiles, and says, but temples were full of pictures. And Paul isn't talking about ink there. He's talking about prostitutes.",
+   "ref": null,
+   "seconds": 7.3,
+   "signals": [
+    "contrast",
+    "proof",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "vhs",
+    "veiltear",
+    "upsidedown",
+    "thermal",
+    "stainedglass",
+    "splitscreen"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 54,
+   "act": 6,
+   "text": "And that's true. Look it up.",
+   "ref": null,
+   "seconds": 1.8,
+   "signals": [
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "wordburn",
+    "witheredtree",
+    "wineturn",
+    "windlines",
+    "whitebirds",
+    "whirlwind"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 55,
+   "act": 6,
+   "text": "And Paul also says that Christians don't live under the old law anymore. So they don't, and they do? It's complicated.",
+   "ref": null,
+   "seconds": 6.4,
+   "signals": [
+    "cause",
+    "proof",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "rec",
+    "evidence",
+    "desk",
+    "rewind",
+    "redacted",
+    "reasons"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 56,
+   "act": 6,
+   "text": "For many Jewish people, by the way, the answer is still no. And for some families, it goes deeper than any rule.",
+   "ref": null,
+   "seconds": 6.7,
+   "signals": [
+    "many",
+    "person",
+    "answer"
+   ],
+   "role": "",
+   "ideas": [
+    "projector",
+    "prisonbars",
+    "prism",
+    "ophanim",
+    "morningroom",
+    "moonphases"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 57,
+   "act": 6,
+   "text": "Because their grandparents had a number on the arm. And they hadn't asked for it.",
+   "ref": null,
+   "seconds": 4.5,
+   "signals": [
+    "cause",
+    "person",
+    "answer"
+   ],
+   "role": "",
+   "ideas": [
+    "prism",
+    "ophanim",
+    "morningroom",
+    "moonphases",
+    "lightstairs",
+    "lightpulse"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 58,
+   "act": 7,
+   "text": "And then there are Christians in Egypt. The Copts.",
+   "ref": null,
+   "seconds": 2.7,
+   "signals": [
+    "time",
+    "person"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "longshadow",
+    "goldenhour",
+    "treegrow",
+    "skyfire",
+    "rainfall",
+    "moonclouds"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 59,
+   "act": 7,
+   "text": "Many of them have a little cross on the wrist. Often since they were children.",
+   "ref": null,
+   "seconds": 4.5,
+   "signals": [
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "wineturn",
+    "windlines",
+    "whitebirds",
+    "whirlwind",
+    "whirlpool",
+    "wetglass"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 60,
+   "act": 7,
+   "text": "For hundreds of years, it was dangerous to wear it. Everyone could see right away who you were.",
+   "ref": null,
+   "seconds": 5.5,
+   "signals": [
+    "time",
+    "you",
+    "run",
+    "many",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "woodcut",
+    "timetunnel",
+    "outline",
+    "lightrain",
+    "fireflies",
+    "doorlight"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 61,
+   "act": 7,
+   "text": "You can take off a necklace when they come. You can't take off your skin.",
+   "ref": null,
+   "seconds": 4.5,
+   "signals": [
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "upsidedown",
+    "thermal",
+    "step",
+    "stainedglass",
+    "splitscreen",
+    "speedramp"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 62,
+   "act": 7,
+   "text": "And in Jerusalem, one family has been tattooing pilgrims for many generations. With old wooden stamps.",
+   "ref": null,
+   "seconds": 4.8,
+   "signals": [
+    "number",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "stairs",
+    "reasons",
+    "hourglass",
+    "flap",
+    "multiply",
+    "ruler"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 63,
+   "act": 7,
+   "text": "So the same sign. In one place it's forbidden. In the other place, people were ready to die with it.",
+   "ref": null,
+   "seconds": 6.1,
+   "signals": [
+    "cause",
+    "number",
+    "danger",
+    "many",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "torchline",
+    "tidalwave",
+    "stampede",
+    "locusts",
+    "hangclouds",
+    "firetext"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 64,
+   "act": 7,
+   "text": "Who's right now? Maybe the needle isn't the real question at all.",
+   "ref": null,
+   "seconds": 3.6,
+   "signals": [
+    "question",
+    "hidden",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "smokereveal",
+    "sheetlight",
+    "seabed",
+    "roofdrip",
+    "fogbank",
+    "campfire"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 65,
+   "act": 8,
+   "text": "And now I owe you something. The one with the name in his hands.",
+   "ref": null,
+   "seconds": 4.2,
+   "signals": [
+    "number",
+    "you"
+   ],
+   "role": "",
+   "ideas": [
+    "step",
+    "stainedglass",
+    "splitscreen",
+    "speedramp",
+    "sonarping",
+    "sliceslide"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 66,
+   "act": 8,
+   "text": "Israel has lost everything. Their city is burned down. And they say, God has forgotten us.",
+   "ref": null,
+   "seconds": 4.8,
+   "signals": [
+    "you",
+    "many",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "whitebirds",
+    "stampede",
+    "spread",
+    "splitscreen",
+    "speedramp",
+    "sonarping"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 67,
+   "act": 8,
+   "text": "And God answers them with a question. Can a mother forget her baby?",
+   "ref": null,
+   "seconds": 3.9,
+   "signals": [
+    "question",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "sunface",
+    "fuse",
+    "furnace",
+    "pause",
+    "knock",
+    "window"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 68,
+   "act": 8,
+   "text": "Even if she could, he says, I won't forget you. And then comes this.",
+   "ref": null,
+   "seconds": 4.2,
+   "signals": [
+    "time",
+    "you",
+    "proof",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "outline",
+    "lightrain",
+    "fireflies",
+    "doorlight",
+    "daynight",
+    "treegrow"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 69,
+   "act": 8,
+   "text": "\"Behold, I have engraved you on the palms of my hands.\"",
+   "ref": "Isaiah 49:16",
+   "seconds": 3.3,
+   "signals": [
+    "quote",
+    "you",
+    "person",
+    "quote"
+   ],
+   "role": "",
+   "ideas": [
+    "starword",
+    "sandwriting",
+    "lightwrite",
+    "fogmirror",
+    "bubblepic",
+    "scrollopen"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 70,
+   "act": 8,
+   "text": "Wait. Who has a mark there? God!",
+   "ref": null,
+   "seconds": 2.1,
+   "signals": [
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "whirlwind",
+    "whirlpool",
+    "wetglass",
+    "wavecrash",
+    "waterword",
+    "waterpour"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 71,
+   "act": 8,
+   "text": "It's a picture, of course. But what a picture! Back then, the slave wore the name of his master.",
+   "ref": null,
+   "seconds": 5.8,
+   "signals": [
+    "contrast",
+    "time",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "treegrow",
+    "skyfire",
+    "rainfall",
+    "moonclouds",
+    "manna",
+    "leavesfall"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 72,
+   "act": 8,
+   "text": "And here the master wears the name of the slave.",
+   "ref": null,
+   "seconds": 3.0,
+   "signals": [],
+   "role": "",
+   "ideas": [
+    "wetglass",
+    "wavecrash",
+    "waterword",
+    "waterpour",
+    "waterline",
+    "waterfall"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 73,
+   "act": 8,
+   "text": "And hundreds of years later, a man's standing in a locked room. And his friend can't believe it's really him.",
+   "ref": null,
+   "seconds": 6.1,
+   "signals": [
+    "time",
+    "hidden",
+    "opinion"
+   ],
+   "role": "",
+   "ideas": [
+    "campfire",
+    "stainedlight",
+    "nightvision",
+    "glassword",
+    "seabed",
+    "roofdrip"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 74,
+   "act": 8,
+   "text": "So he shows him something. Not a crown. Not a sword.",
+   "ref": null,
+   "seconds": 3.3,
+   "signals": [
+    "contrast",
+    "cause",
+    "danger",
+    "king",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "firewheel",
+    "firetext",
+    "brandmark",
+    "wildfire",
+    "wallshadow",
+    "torchlight"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 75,
+   "act": 8,
+   "text": "\"Reach here your finger, and see my hands.\"",
+   "ref": "John 20:27",
+   "seconds": 2.4,
+   "signals": [
+    "quote",
+    "you",
+    "person",
+    "quote"
+   ],
+   "role": "",
+   "ideas": [
+    "lightwrite",
+    "fogmirror",
+    "bubblepic",
+    "scrollopen",
+    "forge",
+    "splitscreen"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 76,
+   "act": 8,
+   "text": "He's risen from the dead. And the marks are still there. He kept them.",
+   "ref": null,
+   "seconds": 4.2,
+   "signals": [
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "waterword",
+    "waterpour",
+    "waterline",
+    "waterfall",
+    "wallshadow",
+    "wallcrumble"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 77,
+   "act": 9,
+   "text": "So maybe the question isn't, am I allowed to?",
+   "ref": null,
+   "seconds": 2.7,
+   "signals": [
+    "question",
+    "cause",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "furnace",
+    "rewind",
+    "pause",
+    "knock",
+    "window",
+    "quietline"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 78,
+   "act": 9,
+   "text": "Maybe it's, what am I trying to say with it? And to whom?",
+   "ref": null,
+   "seconds": 3.9,
+   "signals": [
+    "question",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "pause",
+    "knock",
+    "window",
+    "quietline",
+    "depth",
+    "sunface"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 79,
+   "act": 9,
+   "text": "Do I want to hold on to somebody who's gone? Then you may know that God isn't letting go of them.",
+   "ref": null,
+   "seconds": 6.4,
+   "signals": [
+    "time",
+    "you",
+    "person",
+    "command"
+   ],
+   "role": "",
+   "ideas": [
+    "fireflies",
+    "doorlight",
+    "daynight",
+    "rainfall",
+    "moonclouds",
+    "manna"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 80,
+   "act": 9,
+   "text": "Do I want to belong somewhere? You already do.",
+   "ref": null,
+   "seconds": 2.7,
+   "signals": [
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "splitscreen",
+    "speedramp",
+    "sonarping",
+    "sliceslide",
+    "sketchin",
+    "shadowtheatre"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 81,
+   "act": 9,
+   "text": "Do I want my parents to see me at last? Then maybe a phone call is better than a needle.",
+   "ref": null,
+   "seconds": 6.1,
+   "signals": [
+    "time",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "rainfall",
+    "moonclouds",
+    "manna",
+    "leavesfall",
+    "inferno",
+    "flood"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 82,
+   "act": 9,
+   "text": "And if you already have one, and now you're scared? Listen to this.",
+   "ref": null,
+   "seconds": 3.9,
+   "signals": [
+    "number",
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "sonarping",
+    "sliceslide",
+    "sketchin",
+    "shadowtheatre",
+    "popupbook",
+    "polaroid"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 83,
+   "act": 9,
+   "text": "\"Man looks at the outward appearance, but Yahweh looks at the heart.\"",
+   "ref": "1 Samuel 16:7",
+   "seconds": 3.6,
+   "signals": [
+    "quote",
+    "contrast",
+    "heart",
+    "person",
+    "quote"
+   ],
+   "role": "",
+   "ideas": [
+    "heartbeat",
+    "mirrorworld",
+    "xray",
+    "stormfront",
+    "planetrise",
+    "lavaflow"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 84,
+   "act": 9,
+   "text": "Nobody will be standing at heaven's door, checking your arms.",
+   "ref": null,
+   "seconds": 3.0,
+   "signals": [
+    "you",
+    "hidden",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "nightvision",
+    "glassword",
+    "glassbreak",
+    "doublexposure",
+    "seabed",
+    "roofdrip"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 85,
+   "act": 9,
+   "text": "And if you're the one who shakes his head in church when somebody comes in with full sleeves? The same verse is for you.",
+   "ref": null,
+   "seconds": 7.3,
+   "signals": [
+    "number",
+    "you"
+   ],
+   "role": "",
+   "ideas": [
+    "sketchin",
+    "shadowtheatre",
+    "popupbook",
+    "polaroid",
+    "pixelsort",
+    "papercut"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 86,
+   "act": 10,
+   "text": "So why did God forbid tattoos?",
+   "ref": null,
+   "seconds": 1.8,
+   "signals": [
+    "question",
+    "cause",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "window",
+    "quietline",
+    "domino",
+    "depth",
+    "sunface",
+    "fuse"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 87,
+   "act": 10,
+   "text": "Because his people shouldn't bleed for the dead. And because they shouldn't wear the name of another master.",
+   "ref": null,
+   "seconds": 5.5,
+   "signals": [
+    "cause",
+    "many",
+    "person",
+    "answer"
+   ],
+   "role": "",
+   "ideas": [
+    "morningroom",
+    "moonphases",
+    "lightstairs",
+    "lightpulse",
+    "lighthouse",
+    "lensflare"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 88,
+   "act": 10,
+   "text": "Does that forbid the little cross today? Some good Christians say yes. Some say no.",
+   "ref": null,
+   "seconds": 4.5,
+   "signals": [
+    "time",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "manna",
+    "leavesfall",
+    "inferno",
+    "flood",
+    "cloudburst",
+    "leaflight"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 89,
+   "act": 10,
+   "text": "Paul says about such questions, let each man be fully assured in his own mind.",
+   "ref": null,
+   "seconds": 4.5,
+   "signals": [
+    "proof",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "desk",
+    "redacted",
+    "page",
+    "file",
+    "truth",
+    "rec"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 90,
+   "act": 10,
+   "text": "So pray about it. Ask somebody wise. And sleep on it. The needle can wait.",
+   "ref": null,
+   "seconds": 4.5,
+   "signals": [
+    "cause",
+    "prayer",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "skylanterns",
+    "incense",
+    "candlerow",
+    "well",
+    "ladder",
+    "domino"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 91,
+   "act": 10,
+   "text": "And the young man with his grandmother? I don't know what he did.",
+   "ref": null,
+   "seconds": 3.9,
+   "signals": [],
+   "role": "",
+   "ideas": [
+    "waterline",
+    "waterfall",
+    "wallshadow",
+    "wallcrumble",
+    "volcano",
+    "vinegrow"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 92,
+   "act": 10,
+   "text": "But I know whose hands she's in. And there's a name in them. Maybe yours, too.",
+   "ref": null,
+   "seconds": 4.8,
+   "signals": [
+    "contrast",
+    "person"
+   ],
+   "role": "TURN",
+   "ideas": [
+    "popupbook",
+    "polaroid",
+    "pixelsort",
+    "papercut",
+    "paintmelt",
+    "pagefold"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 93,
+   "act": 10,
+   "text": "Did you find a better question tonight? Then we had a deal. Subscribe.",
+   "ref": null,
+   "seconds": 3.9,
+   "signals": [
+    "time",
+    "you",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "daynight",
+    "inferno",
+    "flood",
+    "cloudburst",
+    "leaflight",
+    "godrays"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 94,
+   "act": 10,
+   "text": "And if you have a mark on your skin, or on your soul, write one word. His.",
+   "ref": null,
+   "seconds": 5.2,
+   "signals": [
+    "number",
+    "you",
+    "choice",
+    "word",
+    "person"
+   ],
+   "role": "",
+   "ideas": [
+    "stage",
+    "btn",
+    "poll",
+    "pixelsort",
+    "papercut",
+    "paintmelt"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 95,
+   "act": 10,
+   "text": "And if somebody writes that, don't ask what they mean. Just say, me too.",
+   "ref": null,
+   "seconds": 4.2,
+   "signals": [
+    "person"
+   ],
+   "role": "END",
+   "ideas": [
+    "wallshadow",
+    "wallcrumble",
+    "volcano",
+    "vinegrow",
+    "towercloud",
+    "torchlight"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 96,
+   "act": 10,
+   "text": "And next time, we'll open a book that somebody left out.",
+   "ref": null,
+   "seconds": 3.3,
+   "signals": [
+    "you",
+    "journey"
+   ],
+   "role": "END",
+   "ideas": [
+    "sinking",
+    "riverbend",
+    "partedsea",
+    "paintmelt",
+    "oceanwaves",
+    "dollyzoom"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  },
+  {
+   "n": 97,
+   "act": 10,
+   "text": "It talks about angels and giants. The Bible even quotes it. So why isn't the Book of Enoch in your Bible? That's next.",
+   "ref": null,
+   "seconds": 7.0,
+   "signals": [
+    "cause",
+    "you",
+    "proof",
+    "person"
+   ],
+   "role": "END",
+   "ideas": [
+    "pixelsort",
+    "papercut",
+    "paintmelt",
+    "pagefold",
+    "oldfilm",
+    "oilpaint"
+   ],
+   "meaning": "",
+   "feeling": "",
+   "shows": "",
+   "device": "",
+   "why": "",
+   "moves": "",
+   "sound": ""
+  }
+ ]
+}
